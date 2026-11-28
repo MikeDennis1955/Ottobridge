@@ -1,0 +1,83 @@
+# Lesson 7, Mike's Exercise 1 (2026-11-28). South's cards are Mike's; North passes first so the board rotation stays real. Count your trumps: eight, so stop at the 2-level.
+title: Your Exercise 1: overcall with a good suit
+id: L07-01
+type: exercise
+lesson: 7
+concepts: 7.1, 7.5
+student: S
+board: 1
+
+deal:            # spades  hearts  diamonds  clubs
+  N  J86    AJ93   T6      JT74
+  E  A3     K876   K8752   KQ
+  S  KQT95  Q4     943     A86
+  W  742    T52    AQJ     9532
+
+auction:
+  N Pass   = Not enough to open
+  E 1D     = 13+ points, 4+ diamonds
+  S 1S     = 10+ points, a good 5+ card suit
+     key: You wouldn't open this hand, but 11 points and a good five-card spade suit are plenty for an overcall. And if partner ends up on lead, you'd like a spade.
+     not Pass: You have 11 points and a good five-card spade suit, a suit you'd like partner to lead. Is that worth a bid?
+     not X: A takeout double asks partner to pick a suit, so it promises support for hearts and clubs too. With a good spade suit of your own, what could you bid?
+     not *: With a good five-card spade suit, the simplest bid is the best one.
+  W 2D     = 6-9 points, 3+ diamonds
+  N 2S     = 6-9 points, 3+ spades
+  E 3D     = Competing: extra diamond length
+  S Pass*  = Eight trumps: let them have the 3-level
+     key: Count your trumps: your five spades plus the three partner's raise promised make eight. With eight, compete to the 2-level, and let the opponents have the 3-level.
+     not 3S: Count your trumps. Partner's raise promised three, so you have eight together. With eight, how high does the lesson say to compete?
+     not *: Count your trumps: five plus partner's three is eight. How high does the lesson say to compete with eight?
+  W Pass   = Nothing to add
+  N Pass   = Nothing to add
+
+auction recap:
+  East opened 1♦ and you overcalled 1♠ with a good five-card suit. West
+  raised diamonds, partner raised spades, and East pushed on to 3♦. Your
+  side has eight spades, so you let them have it. East is declarer, and so
+  you, South, will lead to the first trick.
+
+lead planning:
+  declarer: 13-17 = East opened 1♦ and then competed alone: 13 or more, and no more than about 17.
+  dummy: 6-9 = West's single raise showed 6 to 9.
+  partner: 3-10 = 40, minus your 11, East's 13 to 17 and West's 6 to 9, leaves 3 to 10. Partner's raise said 6 to 9.
+  remind: You overcalled spades, and partner raised them.
+
+play:
+  1   S SK*  W S2  N S6  E SA
+      SK key: Top of your spade sequence. You overcalled spades so that your side would lead them, and from K-Q-10 the king is safe.
+      SK not S: Right suit! From K-Q-10 at the top, lead the king.
+      SK not H: Leading from Q-4 can hand declarer a trick. Which suit did your side bid?
+      SK not D: A trump lead is seldom wrong, but here your side has a suit of its own. Which suit did you and partner bid?
+      SK not C: Against a suit contract, don't lead away from your ace. Which suit did your side bid?
+      note: Declarer wins the ♠A.
+  2   E D2   S D3  W DJ  N D6
+      note: Declarer draws trumps.
+  3   W DA   N DT  E D5  S D4
+  4   W DQ   N C4  E D7  S D9
+      note: All your side's trumps are gone.
+  5   W HT   N H3  E HK  S H4
+      note: Declarer leads a heart toward his king. Partner keeps her ace for later.
+  6   E H8   S HQ  W H2  N H9
+      note: Your ♥Q wins.
+  7   S SQ   W S4  N S8  E S3
+      note: Now your ♠Q is the top spade. Cash it.
+  8   S CA   W C2  N C7  E CQ
+      note: And your ♣A.
+  9   S ST   W S7  N SJ  E D8
+      note: Another spade makes declarer use up a trump.
+  10  E CK   S C6  W C3  N CT
+  11  E H7   S S5  W H5  N HJ
+      note: Partner wins the ♥J...
+  12  N HA   E H6  S C8  W C5
+      note: ...and the ♥A: down one.
+  13  N CJ   E DK  S S9  W C9
+
+play recap:
+  Your ♠K got the defense going, and the defense took five tricks: two
+  spades, the ♣A and three hearts (counting partner's two). 3♦ went down one.
+
+  The bigger moment came in the auction. With eight spades between you,
+  you let East have the 3-level instead of bidding 3♠, which would also
+  have gone down. East broke the same rule: with only eight diamonds, his
+  3♦ was one level too high.

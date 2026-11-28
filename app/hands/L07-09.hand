@@ -1,0 +1,82 @@
+# Lesson 7, Mike's Exercise 5 (2026-11-28). South's cards are Mike's; North passes first so the board rotation stays real. A 2-level overcall on a strong six-card suit; partner's raise to 3 with nine trumps.
+title: Your Exercise 5: a strong suit at the 2-level
+id: L07-09
+type: exercise
+lesson: 7
+concepts: 7.1, 7.5
+student: S
+board: 9
+
+deal:            # spades  hearts  diamonds  clubs
+  N  T84    AQ3    987     AT86
+  E  AKQ96  JT98   J       Q43
+  S  75     K64    AKT532  97
+  W  J32    752    Q64     KJ52
+
+auction:
+  N Pass   = Not enough to open
+  E 1S     = 13+ points, 4+ spades
+  S 2D*    = 10+ points, a good 5+ card suit
+     key: Not quite an opening bid, but the length and strength of your diamonds give you some protection. And you'd love a diamond lead if partner is on lead.
+     not Pass: Only 10 points, but a strong six-card diamond suit. Is that enough to come in at the 2-level?
+     not X: A takeout double promises support for the unbid suits, especially hearts. With a strong diamond suit of your own, what could you bid?
+     not *: Your diamonds are long and strong. What's the simplest way to show them?
+  W 2S     = 6-9 points, 3+ spades
+  N 3D     = 3+ diamonds: competing
+  E Pass   = Nothing more to say
+  S Pass*  = Nine trumps: the 3-level is enough
+     key: Count your trumps: your six plus partner's three make nine, and partner has already taken you to the 3-level. That's as high as nine trumps say to go.
+     not 4D: Count your trumps: six plus partner's three is nine. How high does the lesson say to compete with nine?
+     not 3NT: Partner passed at first, and you have 10 points. There isn't enough for game.
+     not *: Nine trumps, and partner has already bid the 3-level. Is there anything more to say?
+  W Pass   = Nothing to add
+
+auction recap:
+  Partner passed, East opened 1♠ and you overcalled 2♦. When West raised
+  spades, partner pushed on to 3♦ with three diamonds: nine trumps between
+  you, so the 3-level. You are declarer, because you bid diamonds first, and
+  so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 3-4
+  spades: 2 = Two small spades. A third round could be ruffed.
+  hearts: 0 = The king, ace and queen.
+  diamonds: 0-1 = Nine diamonds missing the queen: cash the ace and king, and the queen may fall.
+  clubs: 1 = Dummy's ace wins one round, and your second club loses.
+  remind: You can afford four losers in 3♦. Count them suit by suit in your own hand.
+  remind: East opened 1♠. Where are the high cards likely to be?
+
+play:
+  1   W S2   N S4   E SQ   S S5
+      note: West leads his partner's suit.
+  2   E SA   S S7   W S3   N S8
+  3   E SK   S D2   W SJ   N ST
+      note: You ruff the third spade.
+  4   S DA   W D4   N D7   E DJ
+      note: Draw trumps. Start with the ace.
+  5   S DK   W D6   N D8   E C3
+      note: East is out. With nine trumps, play the king and hope the queen falls.
+  6   S DT   W DQ   N D9   E C4
+      note: It didn't, so give up the queen and get their last trump out.
+  7   W H7   N H3   E H8   S HK
+  8   S H6   W H5   N HQ   E H9
+      note: Over to dummy's hearts.
+  9   N HA   E HT   S H4   W H2
+      note: Dummy's ♥A.
+  10  N CA   E CQ   S C7   W C2
+      note: Dummy's ♣A, and East's queen drops.
+  11  N C6   E S6   S C9   W CJ
+      note: Give up your club loser.
+  12  W CK   N C8   E S9   S D3
+      note: You ruff, and your last trump makes the ninth trick.
+  13  S D5   W C5   N CT   E HJ
+      note: 9 tricks: 3♦ made.
+
+play recap:
+  The plan: ruff the third spade, draw trumps with the ace and king, and
+  give up the queen and one club. Four losers, nine tricks.
+
+  Your 2♦ overcall found the fit, and partner's raise took you to 3♦ with
+  nine trumps, just as the trump count says. Their 2♠ would have made,
+  so competing was a winner.
