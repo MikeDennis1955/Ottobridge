@@ -408,6 +408,10 @@ export const LESSONS: Lesson[] = [
           { auction: ['P', 'P', '1D', 'P', '1H', 'P', '1S', 'P', '3S', 'P', '4S', 'P', 'P', 'P'] },
           'North got very interested after opener\'s 1S rebid, and it seems possible that declarer will want to trump losing diamonds in the dummy. Consider a spade lead to make declarer\'s plan more difficult.',
         ] },
+      // PLACEHOLDER (2026-11-28): Mike's own words from chat, until he writes this section.
+      { id: '6.10', name: 'Top of nothing',
+        quote: 'Top of nothing is not usually great; it\'s a completely passive approach. But at least it doesn\'t give away any tricks of your own.',
+        text: [{ h: 'Top of nothing' }, 'When you lead a low spot card, you suggest honor cards, whereas a lead of a high spot card tends to deny honors in the suit (top of nothing). Top of nothing is not usually great; it\'s a completely passive approach. But at least it doesn\'t give away any tricks of your own. There are lots of hands that offer no attractive lead options, and top of nothing can be useful for those.'] },
     ],
   },
 ];

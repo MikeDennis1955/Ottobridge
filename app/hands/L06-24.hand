@@ -1,0 +1,73 @@
+# Lesson 6, batch 2 (2026-11-28): top of nothing (DRAFT: notes to be finalized against Mike's section text). Passive D9 from 973 against 4S. Makes.
+title: Top of nothing: limiting the damage
+id: L06-24
+type: exercise
+lesson: 6
+concepts: 6.10
+student: S
+board: 24
+
+deal:            # spades  hearts  diamonds  clubs
+  N  82     T83    KJ85    QT52
+  E  AKQJ9  AQ965  Q6      7
+  S  T5     KJ4    973     AJ864
+  W  7643   72     AT42    K93
+
+auction:
+  W Pass   = Not enough to open
+  N Pass   = Not enough to open
+  E 1S     = 13+ points, 4+ spades
+  S Pass   = Not enough to bid
+  W 2S     = 6-9 points, 3+ spades
+  N Pass   = Nothing to say
+  E 4S     = A good hand: game is worth bidding
+  S Pass   = Nothing to add
+  W Pass   = Done
+  N Pass   = Nothing to add
+
+auction recap:
+  East opened 1♠, West raised to 2♠, and East bid the game. East is
+  declarer, and so you, South, will lead to the first trick.
+
+lead planning:
+  declarer: 16-21 = East opened and went straight to game over a simple raise: about 16 or more.
+  dummy: 6-9 = West's raise to 2♠ showed 6 to 9.
+  partner: 1-9 = 40, minus your 9, East's 16 or more and West's 6 to 9, leaves at most 9.
+  remind: Look at each of your suits. Which can you lead from without giving anything away?
+
+play:
+  1   S D9*  W D2  N DK  E D6
+      D9 key: Your hearts and clubs both have honors you could lose by leading them, and a trump lead from 10-5 is no better. Diamonds hold nothing: lead the 9, the top of nothing.
+      D9 not D: Right suit! With nothing in the suit, lead the top card, the 9. A low card would suggest you hold an honor.
+      D9 not H: Leading away from your ♥K-J can hand declarer a trick. Which suit can you lead without giving anything away?
+      D9 not CA: Cashing the ♣A builds nothing, and it sets up dummy's king for a discard. Which suit can you lead without giving anything away?
+      D9 not C: Leading away from your ♣A against a suit contract can hand declarer a trick with the king. Which suit can you lead without giving anything away?
+      D9 not S: A trump lead is passive too, but from 10-5 it may help declarer. Which suit has nothing in it to lose?
+      note: Partner's king wins.
+  2   N S2  E S9  S S5  W S3
+      note: Partner gets out passively with a trump.
+  3   E SA  S ST  W S4  N S8
+      note: Declarer draws trumps.
+  4   E HA  S H4  W H2  N H3
+  5   E HQ  S HK  W H7  N H8
+      note: Your ♥K wins.
+  6   S CA  W C3  N C2  E C7
+      note: Cash your ♣A before dummy's king can take a discard: three tricks.
+  7   S D3  W DT  N DJ  E DQ
+  8   E H5  S HJ  W S6  N HT
+      note: Dummy ruffs a heart.
+  9   W CK  N C5  E H6  S C4
+      note: Dummy's ♣K takes care of another heart.
+  10  W DA  N D8  E H9  S D7
+  11  W D4  N D5  E SJ  S C8
+  12  E SQ  S CJ  W S7  N CT
+  13  E SK  S C6  W C9  N CQ
+      note: 4♠ makes.
+
+play recap:
+  No lead beats 4♠: declarer has a heart ruff and a club discard, and takes
+  ten tricks. Your ♦9 still did its job, though. It gave nothing away, and
+  the defense took everything that was there: the ♦K, the ♥K and the ♣A.
+  Lead away from your ♥K-J or your ♣A, and declarer makes eleven or twelve
+  tricks. Top of nothing won't beat many contracts on its own, but on a hand
+  like this it keeps the damage down.
