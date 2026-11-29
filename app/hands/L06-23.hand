@@ -1,4 +1,4 @@
-# Lesson 6, batch 2 (2026-11-28): top of nothing (DRAFT: notes to be finalized against Mike's section text). A hopeless hand against 3NT: lead the 8 from 873 for partner.
+# Lesson 6, batch 2 (2026-11-28): top of nothing (notes follow Mike's Lesson 6 addendum, 2026-11-29). A hopeless hand against 3NT: lead the 8 from 873 for partner.
 title: Top of nothing for partner
 id: L06-23
 type: exercise
@@ -37,11 +37,11 @@ lead planning:
 
 play:
   1   S H8*  W H6  N HQ  E H9
-      H8 key: Your hand is too weak to set up a suit of its own, so lead for partner. Hearts are unbid, and you have only three of them, so partner is more likely to be long there. From 8-7-3, lead the 8: top of nothing tells partner you have no heart honor.
-      H8 not H: Right suit! With nothing in the suit, lead the top card, the 8. A low card would tell partner you hold an honor.
+      H8 key: Your hand is too weak to set up a suit of its own, so lead for partner. Hearts are unbid, and you have only three of them, so partner is more likely to be long there. With no honor, lead a high spot card: the 8, top of nothing, tells partner you have nothing to offer in hearts.
+      H8 not H: Right suit! But with no honor in the suit, lead a high spot card, the 8. A low card would tell partner you hold an honor, and he would play the hand on that basis.
       H8 not S: Spades are unbid too, but you hold four of them, so partner is less likely to be long there. Where is partner's length most likely?
       H8 not D: West bid diamonds. Where is partner's length most likely?
-      H8 not C: With four small clubs you'd be leading low, which suggests an honor, and partner is more likely to be long in hearts. Where is partner's length most likely?
+      H8 not C: Clubs are a guess, and partner is more likely to be long in hearts, where you have only three. Where is partner's length most likely?
       note: Partner's queen wins: dummy ducks.
   2   N H2  E HT  S H7  W HA
       note: Your 8 told partner you have no heart honor, so declarer must hold the jack. Partner leads a low heart, keeping his king to capture it later. Dummy's ace wins.

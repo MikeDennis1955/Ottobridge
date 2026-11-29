@@ -408,10 +408,17 @@ export const LESSONS: Lesson[] = [
           { auction: ['P', 'P', '1D', 'P', '1H', 'P', '1S', 'P', '3S', 'P', '4S', 'P', 'P', 'P'] },
           'North got very interested after opener\'s 1S rebid, and it seems possible that declarer will want to trump losing diamonds in the dummy. Consider a spade lead to make declarer\'s plan more difficult.',
         ] },
-      // PLACEHOLDER (2026-11-28): Mike's own words from chat, until he writes this section.
       { id: '6.10', name: 'Top of nothing',
-        quote: 'Top of nothing is not usually great; it\'s a completely passive approach. But at least it doesn\'t give away any tricks of your own.',
-        text: [{ h: 'Top of nothing' }, 'When you lead a low spot card, you suggest honor cards, whereas a lead of a high spot card tends to deny honors in the suit (top of nothing). Top of nothing is not usually great; it\'s a completely passive approach. But at least it doesn\'t give away any tricks of your own. There are lots of hands that offer no attractive lead options, and top of nothing can be useful for those.'] },
+        quote: 'Leading your top spot card from an honorless suit is at the passive end of the passive/aggressive spectrum, but it gives nothing away.',
+        text: [
+          { h: 'Top of nothing' },
+          'Sometimes no lead is appealing. Maybe you have high cards in declarer\'s side suit, or a likely trump trick as long as you don\'t lead away from it, or suits with aces at a trump contract (generally a bad lead). Leading your top spot card from an honorless suit is at the passive end of the passive/aggressive spectrum, but it gives nothing away. Here\'s an example:',
+          { pre: '♠ Q 10 5\n♥ 9 7 6 4\n♦ K J 9\n♣ A 10 3' },
+          'You\'re South, and the auction proceeds as follows:',
+          { auction: ['', '1D', 'P', '1H', 'P', '1S', 'P', '2S', 'P', 'P', 'P'] },
+          'You have a good chance of scoring a trump trick, as long as you don\'t lead trumps. Your diamonds are favorably placed behind declarer, and no club card looks right. Lead the 9 of hearts. It\'s not an interesting lead, but it is likely to avoid a mistake.',
+          'This is called “top of nothing”, and it is an example of a broader principle: when leading away from one or more honors, lead your smallest spot card. When you don\'t have any honors in the suit you\'re leading, lead a high spot card instead. The lead of a low card suggests that it\'s safe to return the suit to you, while a high spot card suggests you have nothing to offer.',
+        ] },
     ],
   },
 ];

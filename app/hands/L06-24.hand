@@ -1,4 +1,4 @@
-# Lesson 6, batch 2 (2026-11-28): top of nothing (DRAFT: notes to be finalized against Mike's section text). Passive D9 from 973 against 4S. Makes.
+# Lesson 6, batch 2 (2026-11-28): top of nothing (notes follow Mike's Lesson 6 addendum, 2026-11-29). Passive D9 from 973 against 4S. Makes.
 title: Top of nothing: limiting the damage
 id: L06-24
 type: exercise
@@ -37,8 +37,8 @@ lead planning:
 
 play:
   1   S D9*  W D2  N DK  E D6
-      D9 key: Your hearts and clubs both have honors you could lose by leading them, and a trump lead from 10-5 is no better. Diamonds hold nothing: lead the 9, the top of nothing.
-      D9 not D: Right suit! With nothing in the suit, lead the top card, the 9. A low card would suggest you hold an honor.
+      D9 key: Your hearts and clubs both have honors you could lose by leading them, and a trump lead from 10-5 is no better. Your diamonds have no honor, so lead a high spot card: the 9, top of nothing. It won't beat many contracts, but it gives nothing away.
+      D9 not D: Right suit! But with no honor in the suit, lead a high spot card, the 9. A low card suggests an honor, and tells partner it's safe to return the suit.
       D9 not H: Leading away from your ♥K-J can hand declarer a trick. Which suit can you lead without giving anything away?
       D9 not CA: Cashing the ♣A builds nothing, and it sets up dummy's king for a discard. Which suit can you lead without giving anything away?
       D9 not C: Leading away from your ♣A against a suit contract can hand declarer a trick with the king. Which suit can you lead without giving anything away?

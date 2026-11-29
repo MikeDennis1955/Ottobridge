@@ -1,4 +1,4 @@
-# Lesson 6, batch 2 (2026-11-28): top of nothing (DRAFT: notes to be finalized against Mike's section text). No attractive lead against 4S; lead the 9 from 962.
+# Lesson 6, batch 2 (2026-11-28): top of nothing (notes follow Mike's Lesson 6 addendum, 2026-11-29). No attractive lead against 4S; lead the 9 from 962.
 title: Top of nothing against 4♠
 id: L06-22
 type: exercise
@@ -37,13 +37,13 @@ lead planning:
 
 play:
   1   S D9*  W D5  N DA  E DT
-      D9 key: Every other suit has an honor you could lose by leading it: the ♠A-J, the ♥K and the ♣Q. Your diamonds hold nothing: lead the 9, the top of nothing.
-      D9 not D: Right suit! With nothing in the suit, lead the top card, the 9. A low card would suggest you hold an honor.
+      D9 key: Every other suit has an honor you could lose by leading it: the ♠A-J, the ♥K and the ♣Q. Your diamonds have no honor, so lead a high spot card: the 9, top of nothing. It's not an interesting lead, but it is likely to avoid a mistake.
+      D9 not D: Right suit! But with no honor in the suit, lead a high spot card, the 9. A low card suggests an honor, and tells partner it's safe to return the suit.
       D9 not SA: Cashing the ♠A is safe, but it can set up declarer's king and queen, and your jack may be a trick if you wait. Which suit can you lead without giving anything away?
       D9 not S: Leading from ♠A-J-3 can cost you your jack. Which suit can you lead without giving anything away?
       D9 not H: Leading away from your ♥K can hand declarer a trick. Which suit can you lead without giving anything away?
       D9 not C: West bid clubs, and leading away from your ♣Q can help declarer set them up. Which suit can you lead without giving anything away?
-      note: Partner wins the ace. Your 9 told her you have nothing in diamonds.
+      note: Partner wins the ace. Your 9 told her you have nothing to offer in diamonds, so she won't return them.
   2   N S5  E SK  S SA  W S2
       note: Partner switches to a trump: dummy's singleton heart could ruff declarer's heart losers. Your ace wins.
   3   S D6  W DK  N D3  E DJ

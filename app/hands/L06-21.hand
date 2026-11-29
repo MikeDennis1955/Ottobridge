@@ -1,4 +1,4 @@
-# Lesson 6, batch 2 (2026-11-28): top of nothing (DRAFT: notes to be finalized against Mike's section text). No attractive lead against 4H; lead the 8 from 852.
+# Lesson 6, batch 2 (2026-11-28): top of nothing (notes follow Mike's Lesson 6 addendum, 2026-11-29). No attractive lead against 4H; lead the 8 from 852.
 title: Top of nothing: no lead looks good
 id: L06-21
 type: exercise
@@ -37,14 +37,14 @@ lead planning:
 
 play:
   1   S D8*  W D3  N DQ  E D6
-      D8 key: No suit looks attractive. A spade or a club leads away from an honor, and could hand declarer a trick. Your diamonds hold nothing to lose: lead the 8, the top of nothing. It gives nothing away, and the high spot card tells partner you have no diamond honor.
-      D8 not D: Right suit! With nothing in the suit, lead the top card, the 8. A low card would suggest you hold an honor.
+      D8 key: No suit looks attractive. A spade or a club leads away from an honor, and could hand declarer a trick. Your diamonds have no honor, so lead a high spot card: the 8, top of nothing. It's not an interesting lead, but it gives nothing away, and it tells partner you have nothing to offer in diamonds.
+      D8 not D: Right suit! But with no honor in the suit, lead a high spot card, the 8. A low card suggests an honor, and tells partner it's safe to return the suit.
       D8 not S: Leading away from your ♠K can hand declarer a trick. Which suit can you lead without giving anything away?
       D8 not C: Leading away from your ♣Q can hand declarer a trick. Which suit can you lead without giving anything away?
       D8 not H: Trumps can wait. Which side suit can you lead without giving anything away?
-      note: Partner's queen wins. Your 8 told him you have nothing in diamonds.
+      note: Partner's queen wins.
   2   N H4  E H8  S H3  W H5
-      note: Partner stays passive too, and gets out with a trump. Let declarer break the suits herself.
+      note: Your high diamond said you have nothing to offer there, so partner doesn't return the suit. He stays passive too, and gets out with a trump. Let declarer break the suits herself.
   3   E HA  S H7  W H6  N H2
       note: Declarer draws trumps.
   4   E SQ  S S4  W S2  N SA
