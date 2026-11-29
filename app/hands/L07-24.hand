@@ -1,0 +1,80 @@
+# Lesson 7, new hand (2026-11-29). West deals. Partner doubles, you answer 2H with 6, and partner's raise to 3H shows a strong double. With the bottom of your range, pass.
+title: Partner invites: pass with a minimum
+id: L07-24
+type: exercise
+lesson: 7
+concepts: 7.9
+student: S
+board: 24
+
+deal:            # spades  hearts  diamonds  clubs
+  N  K5     KQ87    QT83    AK3
+  E  962    J64     K6      T9872
+  S  A43    T953    J542    J5
+  W  QJT87  A2      A97     Q64
+
+auction:
+  W 1S     = 13+ points, 4+ spades
+  N X      = Takeout double: opening values, support for the unbid suits
+  E Pass   = Nothing to say
+  S 2H*    = 0-9 points, 4+ hearts
+     key: Partner's double asks you to bid, and you have four hearts. The 2-level is the cheapest place to bid them, and it still shows 0 to 9.
+     not Pass: East passed, so you're the only one who can answer partner's double. Which unbid major do you have?
+     not 2D: You have four diamonds and four hearts. Which suit was partner's double most hoping to hear about?
+     not 3H: A jump shows 10 to 12. You have 6. What's the simple answer?
+     not *: Partner asked you to pick a suit. Which unbid major do you have four of?
+  W Pass   = Nothing more to say
+  N 3H     = A strong double, about 17+: invites game
+  E Pass   = Nothing to say
+  S Pass*  = Bottom of your range: decline
+     key: Partner knew you might have nothing, and still raised: she has a strong double and invites game. But you have only 6 points, nearer the bottom of your 0-9 range, so say no by passing.
+     not 4H: Partner's raise asks whether you have the top of your 0-9 range. Is 6 points the top?
+     not *: Partner's raise invites game. With 6 points, are you at the top or the bottom of your range?
+  W Pass   = Nothing more to say
+
+auction recap:
+  West opened 1♠ and partner doubled. You answered 2♥, showing 0 to 9
+  points. Partner's raise showed a strong double and invited game, but
+  with only 6 points you passed. You are declarer, because you bid hearts
+  first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 3-4
+  spades: 0 = Your ace and dummy's king. Dummy can ruff your third spade.
+  hearts: 1-2 = Dummy's king and queen, but the ace is missing, and the jack too.
+  diamonds: 2 = The ace and king are missing.
+  clubs: 0 = Dummy's ace and king.
+  remind: You can afford four losers in 3♥. Count them suit by suit in your own hand.
+  remind: West opened 1♠. Where are the missing high cards likely to be?
+
+play:
+  1   W SQ   N S5   E S2   S SA
+      note: West leads top of his spade sequence. You win.
+  2   S HT   W H2   N HQ   E H4
+      note: Start on trumps: lead toward dummy's king and queen.
+  3   N HK   E H6   S H3   W HA
+      note: West wins the ♥A.
+  4   W DA   N D3   E D6   S D2
+  5   W SJ   N SK   E S6   S S3
+      note: Dummy's ♠K wins.
+  6   N H8   E HJ   S H5   W C4
+      note: Another trump. East wins the ♥J, his side's second trump trick.
+  7   E DK   S D4   W D7   N D8
+  8   E CT   S C5   W C6   N CK
+      note: That's four tricks for the defense. The rest are yours.
+  9   N CA   E C2   S CJ   W CQ
+  10  N DQ   E C7   S D5   W D9
+  11  N C3   E C8   S H9   W S7
+      note: You ruff dummy's last club...
+  12  S DJ   W S8   N DT   E S9
+      note: ...and your ♦J is a winner.
+  13  S S4   W ST   N H7   E C9
+      note: Dummy ruffs your last spade. 9 tricks: 3♥ made.
+
+play recap:
+  The plan: draw trumps, give up the ♥A and ♥J, and ruff your third spade
+  in dummy. You lost two trumps and two diamonds.
+
+  The key moment was your pass. Partner invited, and with 6 points, near
+  the bottom of your range, you declined.

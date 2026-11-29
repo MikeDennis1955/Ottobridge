@@ -1,0 +1,84 @@
+# Lesson 7, the takeout-double example from Mike's lesson text (South's cards and the auction are his). East deals. You double, partner answers 1S, East rebids 2H: your hand is already described, so pass.
+title: Don't tell the story twice
+id: L07-18
+type: exercise
+lesson: 7
+concepts: 7.6, 7.8
+student: S
+board: 18
+
+deal:            # spades  hearts  diamonds  clubs
+  N  QT98   K742    K85     T2
+  E  4      AQT863  QJ2     A73
+  S  KJ52   9       AT74    KQ86
+  W  A763   J5      963     J954
+
+auction:
+  E 1H     = 13+ points, 4+ hearts
+  S X*     = Takeout double: opening values, support for the unbid suits
+     key: Thirteen points, a singleton heart, and four cards in every other suit, including spades: the perfect takeout double.
+     not 1S: An overcall wants a good five-card suit. You have four spades, and good diamonds and clubs too. Which call shows support for all of them?
+     not 1NT: A 1NT overcall promises 15 to 17 and hearts stopped. You have 13 and a singleton heart.
+     not Pass: You'd have opened this hand, and you can play in any suit but hearts. Which call says so?
+     not *: Short in hearts, with support for everything else. Which call shows that?
+  W Pass   = Nothing to say
+  N 1S     = 0-9 points, 4+ spades
+  E 2H     = Extra hearts
+  S Pass*  = Your double already told your story
+     key: Your double already said "13 or so, short in hearts, support for the other suits." Partner's 1♠ might be zero points. Bidding 2♠ would tell the same story twice, and push partner higher with nothing extra to show.
+     not 2S: Your double promised spade support already, and partner may hold nothing. Do you have anything more to tell her?
+     not X: A second double still says "short in hearts, support for the rest," and partner's 1♠ may be very weak. Do you have more to show than you've already shown?
+     not *: Your double already described your hand. Is there anything new to say?
+  W Pass   = Nothing to add
+  N Pass   = Nothing more to say
+
+auction recap:
+  East opened 1♥ and you doubled for takeout. Partner was forced to bid
+  and answered 1♠, showing 0 to 9 points. When East rebid his hearts, you
+  passed: your double had already told your story. East is declarer, and
+  so you, South, will lead to the first trick.
+
+lead planning:
+  declarer: 13-17 = East opened and rebid his hearts alone: 13 or more, and no big hand.
+  dummy: 0-8 = West passed his partner's opening, even after your double: a weak hand.
+  partner: 0-9 = Partner's 1♠ was forced, and shows 0 to 9.
+  remind: Partner was forced to bid spades: she may not have much there.
+
+play:
+  1   S CK*  W C4   N CT   E CA
+      CK key: Top of your K-Q. Leading from a sequence is safe, and once the ace is gone your queen will be a winner.
+      CK not C: Right suit! From K-Q, lead the king.
+      CK not S: Partner bid spades only because your double forced her to. Leading away from your K-J could hand declarer a trick. Is there a safer start?
+      CK not D: Leading away from your ace against a suit contract can give declarer a trick he couldn't take himself. Is there a sequence to lead from?
+      CK not H: A trump lead from a singleton can cost partner a trump trick. Is there a sequence to lead from?
+      note: Declarer wins the ♣A.
+  2   E H3   S H9   W HJ   N HK
+      note: Declarer leads a trump toward dummy's jack. Partner covers with the king.
+  3   N C2   E C3   S CQ   W C5
+      note: Partner returns a club, and your queen wins.
+  4   S C6   W C9   N H2   E C7
+      note: Another club, and partner ruffs.
+  5   N ST   E S4   S S2   W SA
+      note: Partner switches to spades. Dummy's ace wins.
+  6   W S3   N S8   E H6   S S5
+      note: Declarer ruffs a spade...
+  7   E HA   S D4   W H5   N H4
+      note: ...and draws trumps.
+  8   E HQ   S SJ   W S6   N H7
+  9   E D2   S DT   W D3   N D5
+      note: Declarer leads a diamond, and your 10 wins.
+  10  S DA   W D6   N D8   E DJ
+  11  S D7   W D9   N DK   E DQ
+      note: Partner's ♦K takes the third diamond trick.
+  12  N SQ   E HT   S SK   W S7
+  13  E H8   S C8   W CJ   N S9
+      note: Down one.
+
+play recap:
+  Declarer's plan: draw trumps and give up the diamonds. The defense took
+  six tricks: the ♥K, the ♣Q, partner's club ruff and three diamonds. 2♥
+  went down one.
+
+  The point of the hand was your pass. Partner might have had nothing for
+  her 1♠, and your hand had already been described. Letting East play 2♥
+  was the sensible end to the auction.

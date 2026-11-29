@@ -1,0 +1,75 @@
+# Lesson 7, new hand (2026-11-29). West deals. Partner doubles 1C; with 5 points you must still bid, and four hearts is the answer. Partner passes a minimum.
+title: Bid even with nothing
+id: L07-20
+type: exercise
+lesson: 7
+concepts: 7.8, 7.9
+student: S
+board: 20
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJ53   AQ32    873     AT
+  E  KQ972  T986    T2      74
+  S  6      J754    J654    K952
+  W  T84    K       AKQ9    QJ863
+
+auction:
+  W 1C     = 13+ points, 3+ clubs
+  N X      = Takeout double: opening values, support for the unbid suits
+  E Pass   = Nothing to say
+  S 1H*    = 0-9 points, 4+ hearts
+     key: Only 5 points, but partner's double asks you to bid, and East's pass means nobody else will. Pick your best unbid suit: four hearts, at the 1-level.
+     not Pass: Passing would leave West in 1♣ doubled, and he'd likely make it with overtricks. Partner's double asked you to bid. Which unbid suit do you like?
+     not 1D: You have four hearts and four diamonds. Partner's double was mostly hoping to hear about a major. Which one do you have?
+     not 1NT: You don't have the points for 1NT, and no club stopper worth the name. Which suit can you name instead?
+     not *: Partner asked you to pick a suit. Which unbid major do you have four of?
+  W Pass   = Nothing more to say
+  N Pass   = A minimum double: nothing extra
+  E Pass   = Nothing to say
+
+auction recap:
+  West opened 1♣ and partner doubled. With East passing, you had to bid,
+  so you named your four hearts, showing 0 to 9 points. Partner, with a
+  minimum double, passed: she has already told her story. You are
+  declarer, because you bid hearts first, and so West will lead to the
+  first trick.
+
+planning:
+  trumps out: 5
+  losers: 6-7
+  spades: 0 = A singleton. Dummy's ace wins the first round, and you can ruff the rest.
+  hearts: 1-2 = Dummy's ace and queen, but the king is missing, and your jack may lose too.
+  diamonds: 3 = Four small diamonds opposite three. West opened, and he may hold the top honors.
+  clubs: 2 = Your king and dummy's ace. Your other two clubs are losers.
+  remind: You can afford six losers in 1♥. Count them suit by suit in your own hand.
+  remind: How many trumps are out?
+
+play:
+  1   W DA   N D3   E DT   S D4
+      note: West leads his top diamonds.
+  2   W DK   N D7   E D2   S D5
+  3   W DQ   N D8   E S2   S D6
+      note: East has no more diamonds.
+  4   W D9   N HQ   E H6   S DJ
+      note: East is out of diamonds, so dummy ruffs high with the queen. A low ruff would let East overruff.
+  5   N HA   E H8   S H4   W HK
+      note: The ♥A, and West's king falls.
+  6   N H3   E H9   S HJ   W C3
+  7   S CK   W C6   N CT   E C4
+      note: Now the clubs: the king first, from the shorter side.
+  8   S C9   W C8   N CA   E C7
+  9   N H2   E HT   S H5   W S4
+      note: East wins his last trump.
+  10  E SK   S S6   W S8   N S3
+  11  E SQ   S C2   W ST   N SA
+  12  N SJ   E S7   S C5   W CJ
+  13  N S5   E S9   S H7   W CQ
+      note: 8 tricks: 1♥ made with an overtrick.
+
+play recap:
+  The plan: ruff high when East can overruff, use dummy's top hearts, and
+  take the club tricks. You lost three diamonds, a heart and a spade.
+
+  The key moment was the first bid. Partner's double asked you to choose
+  a suit, and with East passing, you had to answer even with 5 points.
+  Partner, with a minimum, passed.

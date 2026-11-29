@@ -1,0 +1,86 @@
+# Lesson 7, new hand (2026-11-29). West deals. Partner doubles 1C and you have 13: cue-bid 2C to show it, then find the spade fit.
+title: The cue-bid: 13 or more
+id: L07-16
+type: exercise
+lesson: 7
+concepts: 7.9
+student: S
+board: 16
+
+deal:            # spades  hearts  diamonds  clubs
+  N  T82    AK52    KQT3    75
+  E  J76    J64     852     T983
+  S  AKQ93  T98     A97     64
+  W  54     Q73     J64     AKQJ2
+
+auction:
+  W 1C     = 13+ points, 3+ clubs
+  N X      = Takeout double: opening values, support for the unbid suits
+  E Pass   = Nothing to say
+  S 2C*    = The cue-bid: 13+ points
+     key: You have 13 points, and partner has an opening hand too. Game is in sight, so tell her with the cue-bid: a bid of their suit shows 13 or more. It says nothing about clubs.
+     not 1S: 1♠ shows 0 to 9 points. Partner would pass with a minimum, and you'd miss a game. Is there a bid that shows 13 or more?
+     not 2S: A jump shows 10 to 12. You have more. Which bid does the lesson say shows 13 or more?
+     not 4S: Game is likely, but partner may have only three spades, or four hearts. Can you show your strength first and find the best fit together?
+     not *: You have 13 points opposite an opening hand. Which bid shows that?
+  W Pass   = Nothing more to say
+  N 2H     = Her 4-card major
+  E Pass   = Nothing to say
+  S 2S*    = Five spades
+     key: Now show your suit. Partner knows you have 13 or more, so she won't drop you short of game.
+     not 4H: You have only three hearts. Partner's double promised support for spades too. What's your own suit?
+     not 3NT: West has strong clubs, and you have only two. Is there a better place, with your good five-card suit?
+     not *: You've shown your strength. Now show your suit.
+  W Pass   = Nothing to say
+  N 4S     = Three spades, and enough for game
+  E Pass   = Nothing to say
+  S Pass   = Game reached
+  W Pass   = Nothing more to say
+
+auction recap:
+  West opened 1♣ and partner doubled. With 13 points you cue-bid 2♣, which
+  says nothing about clubs: it shows 13 or more. Partner showed her four
+  hearts, you showed five spades, and with three of them she raised to
+  game. You are declarer, because you bid spades first, and so West will
+  lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 3
+  spades: 0 = The ace, king and queen.
+  hearts: 1 = Dummy's ace and king. The queen is missing.
+  diamonds: 0 = Your ace and dummy's king, queen and ten.
+  clubs: 2 = Two small clubs. The ace and king are missing.
+  remind: You can afford three losers in 4♠. Count them suit by suit in your own hand.
+  remind: How many trumps are out?
+
+play:
+  1   W CA   N C5   E C3   S C4
+      note: West leads his ♣A.
+  2   W CK   N C7   E C8   S C6
+  3   W CQ   N S2   E C9   S D7
+      note: Dummy ruffs the third club. You don't need to ruff in your hand as well.
+  4   N ST   E S6   S S3   W S4
+      note: Now draw trumps.
+  5   N S8   E S7   S S9   W S5
+  6   S SA   W C2   N H2   E SJ
+      note: The ♠A takes East's jack. Their trumps are all gone.
+  7   S DA   W D4   N D3   E D2
+      note: Now the diamonds: the ace first, from the shorter side.
+  8   S HT   W H3   N HK   E H4
+      note: Over to dummy.
+  9   N DK   E D5   S D9   W D6
+  10  N HA   E H6   S H8   W H7
+  11  N DQ   E D8   S H9   W DJ
+      note: Dummy's last diamonds are winners. You throw a heart.
+  12  N DT   E CT   S SQ   W CJ
+      note: You have only trumps left.
+  13  S SK   W HQ   N H5   E HJ
+      note: 11 tricks: 4♠ made with an overtrick.
+
+play recap:
+  The plan: lose two clubs, ruff the third in dummy, draw trumps, and take
+  your top cards. Dummy's fourth diamond gave you a home for a heart.
+
+  The key moment was the cue-bid. A simple 1♠ would have shown 0 to 9,
+  and partner, with a minimum double, would have passed.
