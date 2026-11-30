@@ -456,14 +456,14 @@ export const LESSONS: Lesson[] = [
           ] },
         ] },
       { id: '7.5', name: 'Balanced, 15-17, their suit stopped',
-        part: 'A special tool: the 1NT overcall',
+        part: 'The 1NT overcall',
         partIntro: ['Some good hands don\'t fit the general principles above: a strong balanced hand, or an opening hand with no long suit of its own. Two special calls handle them. The first is the 1NT overcall.'],
         quote: 'An overcall of 1NT shows the same general hand as an opening 1NT bid, with the proviso that you promise some strength in opener\'s suit.',
         text: [
           'An overcall of 1NT shows the same general hand as an opening 1NT bid, with the proviso that you promise some strength in opener\'s suit. After all, the opponents have already named a suit that is the most likely line of defensive attack against your possible NT contract, so you want to be able to keep them from running a bunch of tricks in that suit.',
         ] },
       { id: '7.6', name: 'What the double shows',
-        part: 'A special tool: the takeout double',
+        part: 'The takeout double',
         quote: 'The double of an opening bid is used to show opening bid values and support for the other suits.',
         text: [
           'This is another conventional bid, i.e., a call that means something other than its nominal meaning. It is even more universally played than the Stayman convention we studied earlier, and pops up more often. We will motivate this convention with an example: assume that your right-hand opponent has dealt and opened 1H. What do you bid with this hand?',
