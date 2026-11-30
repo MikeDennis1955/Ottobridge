@@ -1,0 +1,76 @@
+# Lesson 7, new hand (2026-11-30). North deals and passes. A good hand, but your strength is in East's suit: pass, and let them struggle.
+title: Strength in their suit: pass
+id: L07-25
+type: exercise
+lesson: 7
+concepts: 7.2
+student: S
+board: 25
+
+deal:            # spades  hearts  diamonds  clubs
+  N  2      QT943   AQ742   94
+  E  98763  AJ5     3       AK87
+  S  AKQ4   K76     965     Q32
+  W  JT5    82      KJT8    JT65
+
+auction:
+  N Pass   = Not enough to open
+  E 1S     = 13+ points, 4+ spades
+  S Pass*  = Your strength is in their suit
+     key: Fourteen points, but A-K-Q-4 of East's suit and no long suit of your own. This sounds like a hand where neither side has a good fit. Pass, and let East find out how bad his trumps are.
+     not X: A takeout double asks partner to pick a suit, so it promises shortness in spades. You have four of them, headed by the A-K-Q. Is that the hand partner expects?
+     not 1NT: A 1NT overcall shows 15 to 17. You have 14, and no five-card suit to bid. Is there a reason to come in at all?
+     not 2D: An overcall wants a good five-card suit. Your diamonds are 9-6-5. What are your spades telling you?
+     not *: Your strength is in East's suit. What does the lesson say about bidding with length and strength in their suit?
+  W 2S     = 6-9 points, 3+ spades
+  N Pass   = Nothing to say
+  E Pass   = A minimum: happy in 2♠
+  S Pass   = Still nothing to say
+
+auction recap:
+  Partner passed and East opened 1♠. With your strength in East's own suit,
+  you passed. West raised, and East passed. East is declarer, and so you,
+  South, will lead to the first trick.
+
+lead planning:
+  declarer: 13-15 = East opened, then passed West's raise: a minimum.
+  dummy: 6-9 = West's single raise showed 6 to 9.
+  partner: 2-7 = 40, minus your 14, East's 13 to 15 and West's 6 to 9, leaves 2 to 7.
+  remind: You hold the A-K-Q of their trump suit.
+
+play:
+  1   S SA*  W S5   N S2   E S3
+      SA key: With A-K-Q-4 of trumps, lead them. Every round you draw takes two of their trumps, and dummy can't ruff anything.
+      SA not S: Right suit! From A-K-Q, start with the ace.
+      SA not H: Leading away from your king can give declarer a trick. What could your strong trumps do?
+      SA not D: Diamonds are a quiet lead, but your trumps can do more. Every round of trumps takes two of theirs.
+      SA not C: Leading away from your queen can give declarer a trick. What could your strong trumps do?
+      ok: D
+      note: The ace wins. Partner has only one spade.
+  2   S SK   W ST   N D2   E S6
+  3   S SQ   W SJ   N H3   E S7
+      note: Dummy has no trumps left, and East has only two.
+  4   S D9   W D8   N D4   E D3
+      note: Your ♦9 wins.
+  5   S HK   W H2   N H4   E HA
+      note: Declarer wins the ♥A.
+  6   E S9   S S4   W C5   N C4
+      note: Declarer takes your last trump with his.
+  7   E CA   S C2   W C6   N C9
+  8   E CK   S C3   W CT   N D7
+  9   E C8   S CQ   W CJ   N H9
+      note: Your ♣Q wins.
+  10  S D6   W DT   N DQ   E S8
+      note: Declarer ruffs partner's ♦Q with his last trump.
+  11  E C7   S D5   W H8   N HT
+  12  E HJ   S H6   W DJ   N HQ
+  13  N DA   E H5   S H7   W DK
+      note: Down two.
+
+play recap:
+  Declarer's plan: draw trumps and take his top cards. But your A-K-Q-4
+  ruled the trump suit, and the defense took seven tricks. 2♠ went down
+  two.
+
+  The key moment was your pass. With your strength in East's suit, any bid
+  would have helped the opponents find a better spot.

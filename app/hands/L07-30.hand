@@ -1,0 +1,86 @@
+# Lesson 7, new hand (2026-11-30). East deals. A 1NT overcall works just like a 1NT opening: partner uses Stayman, and you find the heart fit.
+title: Stayman after a 1NT overcall
+id: L07-30
+type: exercise
+lesson: 7
+concepts: 7.5
+student: S
+board: 30
+
+deal:            # spades  hearts  diamonds  clubs
+  N  QT82   KQ54    2       K765
+  E  K94    A7      QJ53    A983
+  S  AJ3    JT93    AK6     QT2
+  W  765    862     T9874   J4
+
+auction:
+  E 1D     = 13+ points, 4+ diamonds
+  S 1NT*   = 15-17 points, balanced, diamonds stopped
+     key: Fifteen points, balanced, and A-K-6 in East's suit: a 1NT overcall.
+     not X: A takeout double asks partner to pick a suit, and you have a balanced hand with diamonds well stopped. Which bid describes it better?
+     not 1H: An overcall wants a good five-card suit. You have J-10-9-3. What bid shows a balanced 15 to 17?
+     not Pass: You'd have opened 1NT. Does East's opening stop you from showing the same hand?
+     not *: Balanced, 15 points, and diamonds stopped. What does the lesson say that shows?
+  W Pass   = Nothing to say
+  N 2C     = Stayman: 8+ points, asks for a 4-card major
+  E Pass   = Nothing more to say
+  S 2H*    = Four hearts
+     key: Partner treats your 1NT overcall just like a 1NT opening, so 2♣ is Stayman. You have four hearts: say so.
+     not 2D: 2♦ would deny a four-card major, and you have four hearts. What's the right answer to Stayman?
+     not 3C: 2♣ is Stayman, asking about majors, not suggesting clubs. Which four-card major do you have?
+     not *: 2♣ is Stayman. Do you have a four-card major?
+  W Pass   = Nothing to say
+  N 4H     = Four hearts too, and enough for game
+  E Pass   = Nothing to say
+  S Pass   = Game reached
+  W Pass   = Nothing more to say
+
+auction recap:
+  East opened 1♦ and you overcalled 1NT: 15 to 17, balanced, diamonds
+  stopped. Partner used Stayman, just as over a 1NT opening, you showed
+  four hearts, and she raised to game. You are declarer, because you bid
+  hearts first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 2-3
+  spades: 0-1 = The ace and jack, and dummy's queen and ten. The king is out.
+  hearts: 1 = The ace is missing.
+  diamonds: 0 = The ace and king, and dummy can ruff your third diamond.
+  clubs: 1 = Dummy's king and your Q-10. The ace is missing.
+  remind: You can afford three losers in 4♥. Count them suit by suit in your own hand.
+  remind: East opened 1♦. Who is likely to hold the missing high cards?
+
+play:
+  1   W DT   N D2   E D3   S DK
+      note: West leads his partner's suit. You win.
+  2   S HJ   W H2   N H4   E HA
+      note: Start on trumps. East wins the ace.
+  3   E CA   S C2   W C4   N C5
+  4   E C9   S CT   W CJ   N CK
+      note: Dummy's ♣K wins.
+  5   N HK   E H7   S H3   W H6
+      note: Draw the rest of the trumps.
+  6   N HQ   E C3   S H9   W H8
+  7   N SQ*  E S4   S S3   W S5
+      SQ key: East opened, so he probably holds the ♠K. Lead dummy's queen: if East doesn't cover, let it run.
+      SQ not S: Right suit! East probably holds the ♠K. Can you lead from dummy so the finesse works?
+      SQ not C: The clubs can wait. East opened, so he probably holds the ♠K. How can you trap it?
+      note: The queen wins.
+  8   N ST   E S9   S SJ   W S6
+      note: Repeat the finesse.
+  9   S DA   W D4   N S2   E D5
+  10  S SA   W S7   N S8   E SK
+      note: East's king falls under your ace.
+  11  S CQ   W D7   N C6   E C8
+  12  S D6   W D8   N H5   E DJ
+      note: Dummy ruffs your last diamond.
+  13  N C7   E DQ   S HT   W D9
+      note: 11 tricks: 4♥ made with an overtrick.
+
+play recap:
+  The plan: draw trumps, then finesse East for the ♠K by leading from
+  dummy. You lost only the ♥A and ♣A.
+
+  The auction was the point. Partner treated your 1NT overcall just like
+  a 1NT opening, and Stayman found the 4-4 heart fit.

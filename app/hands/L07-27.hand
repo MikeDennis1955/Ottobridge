@@ -1,0 +1,76 @@
+# Lesson 7, new hand (2026-11-30). South deals and passes. Partner doubles 1D; with 10 points and five spades, jump to 2S, and partner bids game.
+title: Jump, and partner bids game
+id: L07-27
+type: exercise
+lesson: 7
+concepts: 7.8
+student: S
+board: 27
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AQ87   A853    62      AJ5
+  E  965    Q964    J93     T98
+  S  KT432  K2      A4      7643
+  W  J      JT7     KQT875  KQ2
+
+auction:
+  S Pass   = Not enough to open
+  W 1D     = 13+ points, 4+ diamonds
+  N X      = Takeout double: opening values, support for the unbid suits
+  E Pass   = Nothing to say
+  S 2S*    = A jump: 10-12 points, 4+ spades
+     key: Ten points and five spades. A simple 1♠ would show 0 to 9, so jump to 2♠ to tell partner your side has most of the points.
+     not 1S: 1♠ shows 0 to 9, and partner might hold a minimum double and pass. How can you show 10?
+     not 4S: Game is possible, but partner may have a minimum. The jump shows your hand and lets her decide.
+     not 2D: The cue-bid shows 13 or more. You have 10. Which bid shows 10 to 12?
+     not *: Partner asked you to pick a suit. With five spades and 10 points, how can you show a good hand?
+  W Pass   = Nothing more to say
+  N 4S     = Enough for game
+  E Pass   = Nothing to say
+  S Pass   = Game reached
+  W Pass   = Nothing more to say
+
+auction recap:
+  You passed, West opened 1♦ and partner doubled. Your jump to 2♠ showed
+  10 to 12 points, and partner, with 15, bid game. You are declarer,
+  because you bid spades first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 3-4
+  spades: 0 = The king and ten, and dummy's ace and queen.
+  hearts: 0 = Your king and dummy's ace.
+  diamonds: 1 = Your ace wins one. The second diamond is a loser.
+  clubs: 2-3 = Four small clubs opposite dummy's ace and jack. The king and queen are out.
+  remind: You can afford three losers in 4♠. Count them suit by suit in your own hand.
+  remind: West opened 1♦. Where are the missing high cards likely to be?
+
+play:
+  1   W DK   N D2   E D3   S DA
+      note: West leads the top of his diamonds. You win.
+  2   S SK   W SJ   N S7   E S5
+      note: Draw trumps.
+  3   S ST   W C2   N S8   E S6
+  4   S S4   W D5   N SQ   E S9
+      note: Their trumps are gone.
+  5   N HA   E H4   S H2   W H7
+  6   N CA   E C8   S C3   W CQ
+  7   N H8   E H6   S HK   W HT
+  8   S C7   W CK   N C5   E C9
+      note: Give up a club.
+  9   W DQ   N D6   E D9   S D4
+  10  W DT   N SA   E DJ   S C4
+      note: Dummy ruffs.
+  11  N CJ   E CT   S C6   W D7
+      note: Dummy's ♣J is now the top club.
+  12  N H5   E H9   S S2   W HJ
+      note: You ruff a heart...
+  13  S S3   W D8   N H3   E HQ
+      note: ...and your last trump wins. 11 tricks: 4♠ made with an overtrick.
+
+play recap:
+  The plan: draw trumps, then work on the clubs. West's ♣Q and ♣K fell
+  to give dummy's jack a trick, and ruffs did the rest.
+
+  The key moment was the jump. A simple 1♠ would have shown 0 to 9, and
+  partner might have stopped there.
