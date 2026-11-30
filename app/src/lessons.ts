@@ -2,7 +2,7 @@
 // split at his own headings and assigned to the concept ids used in the .hand files.
 // Blocks: a plain string is a paragraph; {list: [...]} is a bullet list; {h: '...'} a small heading.
 export type Block = string | { list: string[] } | { h: string } | { sub: string } | { pre: string } | { auction: string[] } | { note: string } | { ol: string[] } | { aside: string; text: string[] } | { fold: string; text: string[] }; // aside: a boxed sidebar in Mike's text // auction: calls in order, North deals
-export interface Concept { id: string; name: string; quote: string; text: Block[]; practice?: Block[] }
+export interface Concept { id: string; name: string; quote: string; text: Block[]; practice?: Block[]; part?: string; partIntro?: Block[] } // part: a major heading that opens a group of concepts
 export interface Lesson { conceptsSub?: boolean; n: number; title: string; date?: string; introFold?: string; intro: Block[]; concepts: Concept[]; outro?: Block[]; practiceIntro?: Block[]; body?: Block[] } // practiceIntro: lead-in above the Practice button at the end
 
 export const LESSONS: Lesson[] = [
@@ -426,6 +426,7 @@ export const LESSONS: Lesson[] = [
     ],
     concepts: [
       { id: '7.1', name: 'Overcalls: fewer points, a better suit',
+        part: 'General principles: suit and fit over points',
         quote: 'You should have a somewhat better suit to “overcall”, i.e., enter the auction after the opponents have opened.',
         text: [
           'The high-card requirements for entering the auction are reduced, compared to opening the bidding. You could consider bidding over the opponents with as few as 10 points.',
@@ -437,20 +438,15 @@ export const LESSONS: Lesson[] = [
         text: [
           'Don\'t try to get into the bidding in most cases with substantial length and/or strength in the opponents\' suit(s). This sounds like a hand in which neither side has a good fit, and plenty of reason to let the opponents overbid.',
         ] },
-      { id: '7.3', name: 'The 1NT overcall',
-        quote: 'An overcall of 1NT shows the same general hand as an opening 1NT bid, with the proviso that you promise some strength in opener\'s suit.',
-        text: [
-          'An overcall of 1NT shows the same general hand as an opening 1NT bid, with the proviso that you promise some strength in opener\'s suit. After all, the opponents have already named a suit that is the most likely line of defensive attack against your possible NT contract, so you want to be able to keep them from running a bunch of tricks in that suit.',
-        ] },
-      { id: '7.4', name: 'Advancing an overcall',
+      { id: '7.3', name: 'Advancing an overcall',
         quote: 'The key factor in competing further is how well your hand fits with partner.',
         text: [
           'The partner of the overcaller (sometimes called the “advancer”) should remember that the range of overcaller\'s strength is decreased by 3 points or so relative to the strength shown by an opening bid. As compared to responding to an opening bid, advancer should not feel pressured to “keep the bidding open” with every random 6- or 7-point hand. Instead, the key factor in competing further is how well your hand fits with partner. With a strong fit in partner\'s suit (4 cards or more), it can make sense to “advance” the bidding by raising partner with as few as 5 or 6 HCP, but a somewhat stronger hand without a good fit might pass.',
         ] },
-      { id: '7.5', name: 'Count your trumps',
+      { id: '7.4', name: 'Count your trumps',
         quote: 'With 8 trumps together, be willing to compete to the 2-level; with 9, to the 3-level.',
         text: [
-          'Once both sides are bidding, the question is less “how many points do we have?” and more “how many trumps do we have between us?” A handy guide: with 8 trumps together, be willing to compete to the 2-level; with 9, to the 3-level. With only 8, think twice before bidding at the 3-level, and let the opponents have the last word. To count, add what partner has promised to what you hold: an overcall promises 5 cards, and a takeout double (coming up next) usually promises 4 in an unbid major.',
+          'Once both sides are bidding, the question is less “how many points do we have?” and more “how many trumps do we have between us?” A handy guide: with 8 trumps together, be willing to compete to the 2-level; with 9, to the 3-level. With only 8, think twice before bidding at the 3-level, and let the opponents have the last word. To count, add what partner has promised to what you hold: an overcall promises 5 cards, and a takeout double (coming up later) usually promises 4 in an unbid major.',
           'This guide has a name, the Law of Total Tricks (or just “the Law”), and there\'s a reason it works. You don\'t need the reason to use it, but if you\'re curious, open the box below.',
           { fold: 'Why does this work? (more advanced)', text: [
             'Picture both sides playing in their own best trump suit: we\'re in hearts, say, and they\'re in spades. Now add the tricks we\'d take in hearts to the tricks they\'d take in spades.',
@@ -459,7 +455,15 @@ export const LESSONS: Lesson[] = [
             'So suppose they bid 2S and we have 9 hearts. If they\'d take 8 tricks in spades, we should take about 9 in hearts, and 3H makes. If they\'d take 9, we\'d take about 8, so 3H goes down one, but they\'d have made 3S, and down one usually costs less than letting them make their contract. Either way, bidding 3H was right. With only 8 hearts, the arithmetic doesn\'t work out as well, which is why we\'re reluctant.',
           ] },
         ] },
-      { id: '7.6', name: 'The takeout double',
+      { id: '7.5', name: 'Balanced, 15-17, their suit stopped',
+        part: 'A special tool: the 1NT overcall',
+        partIntro: ['Some good hands don\'t fit the general principles above: a strong balanced hand, or an opening hand with no long suit of its own. Two special calls handle them. The first is the 1NT overcall.'],
+        quote: 'An overcall of 1NT shows the same general hand as an opening 1NT bid, with the proviso that you promise some strength in opener\'s suit.',
+        text: [
+          'An overcall of 1NT shows the same general hand as an opening 1NT bid, with the proviso that you promise some strength in opener\'s suit. After all, the opponents have already named a suit that is the most likely line of defensive attack against your possible NT contract, so you want to be able to keep them from running a bunch of tricks in that suit.',
+        ] },
+      { id: '7.6', name: 'What the double shows',
+        part: 'A special tool: the takeout double',
         quote: 'The double of an opening bid is used to show opening bid values and support for the other suits.',
         text: [
           'This is another conventional bid, i.e., a call that means something other than its nominal meaning. It is even more universally played than the Stayman convention we studied earlier, and pops up more often. We will motivate this convention with an example: assume that your right-hand opponent has dealt and opened 1H. What do you bid with this hand?',

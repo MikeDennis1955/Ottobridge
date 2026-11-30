@@ -326,6 +326,7 @@ function renderLesson() {
   else for (const c of les.concepts) {
     // a topic with its own lead-in (Lesson 1's demonstrations) keeps its hand button in the text
     const own = c.practice ? handsFor(les.n, c.id) : [];
+    if (c.part) parts.push(`<div class="lpart"><h2>${bidSyms(c.part)}</h2>${c.partIntro ? blocksHTML(c.partIntro) : ''}</div>`);
     parts.push(`<section class="lconcept" id="concept-${c.id.replace('.', '-')}"><div class="lchead"><h2${les.conceptsSub ? ' class="sub"' : ''}>${bidSyms(c.name)}</h2></div>${blocksHTML(c.text)}${own.length ? `<div class="lpractice">${blocksHTML(c.practice!)}<div class="lhands">${own.map(({ h, i }) => `<button class="lhand" data-go="${i}"><b>${prose(h.script!.title)}</b>${progGet(h.script!.id) ? '<span class="pdone">done</span>' : ''}</button>`).join('')}</div></div>` : ''}</section>`);
   }
   if (les.outro) parts.push(`<div class="lprose">${blocksHTML(les.outro)}</div>`);
