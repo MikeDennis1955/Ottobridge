@@ -443,7 +443,7 @@ export const LESSONS: Lesson[] = [
         text: [
           'The partner of the overcaller (sometimes called the “advancer”) should remember that the range of overcaller\'s strength is decreased by 3 points or so relative to the strength shown by an opening bid. As compared to responding to an opening bid, advancer should not feel pressured to “keep the bidding open” with every random 6- or 7-point hand. Instead, the key factor in competing further is how well your hand fits with partner. With a strong fit in partner\'s suit (4 cards or more), it can make sense to “advance” the bidding by raising partner with as few as 5 or 6 HCP, but a somewhat stronger hand without a good fit might pass.',
         ] },
-      { id: '7.4', name: 'Count your trumps',
+      { id: '7.4', name: 'How high should we compete? (Count your trumps)',
         quote: 'With 8 trumps together, be willing to compete to the 2-level; with 9, to the 3-level.',
         text: [
           'Once both sides are bidding, the question is less “how many points do we have?” and more “how many trumps do we have between us?” A handy guide: with 8 trumps together, be willing to compete to the 2-level; with 9, to the 3-level. With only 8, think twice before bidding at the 3-level, and let the opponents have the last word. To count, add what partner has promised to what you hold: an overcall promises 5 cards, and a takeout double (coming up later) usually promises 4 in an unbid major.',
