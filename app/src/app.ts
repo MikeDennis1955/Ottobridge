@@ -330,7 +330,13 @@ function renderLesson() {
     parts.push(`<section class="lconcept" id="concept-${c.id.replace('.', '-')}"><div class="lchead"><h2${les.conceptsSub ? ' class="sub"' : ''}>${bidSyms(c.name)}</h2></div>${blocksHTML(c.text)}${own.length ? `<div class="lpractice">${blocksHTML(c.practice!)}<div class="lhands">${own.map(({ h, i }) => `<button class="lhand" data-go="${i}"><b>${prose(h.script!.title)}</b>${progGet(h.script!.id) ? '<span class="pdone">done</span>' : ''}</button>`).join('')}</div></div>` : ''}</section>`);
   }
   if (les.outro) parts.push(`<div class="lprose">${blocksHTML(les.outro)}</div>`);
-  if (set.length && !les.concepts.some(c => c.practice)) parts.push(`<section class="lend">${les.practiceIntro ? blocksHTML(les.practiceIntro) : ''}${practiceBtn}</section>`);
+  if (set.length && !les.concepts.some(c => c.practice)) {
+    // a lesson with part headings gets a part heading for its practice hands too, so they don't read as part of the last topic
+    let pi = les.practiceIntro ?? [];
+    const h0 = pi[0];
+    if (les.concepts.some(c => c.part) && h0 && typeof h0 === 'object' && 'h' in h0) { parts.push(`<div class="lpart"><h2>${bidSyms(h0.h)}</h2></div>`); pi = pi.slice(1); }
+    parts.push(`<section class="lend">${blocksHTML(pi)}${practiceBtn}</section>`);
+  }
   el.innerHTML = `<div class="lpage">${parts.join('')}</div>`;
   el.querySelectorAll<HTMLButtonElement>('[data-go]').forEach(b => b.onclick = () => playHand(Number(b.dataset.go)));
   el.querySelectorAll<HTMLButtonElement>('[data-lesson]').forEach(b => b.onclick = () => openLesson(Number(b.dataset.lesson)));
