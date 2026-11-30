@@ -1,4 +1,4 @@
-# Lesson 7, the takeout-double example from Mike's lesson text (South's cards and the auction are his). East deals. You double, partner answers 1S, East rebids 2H: your hand is already described, so pass.
+# Lesson 7, the takeout-double example from Mike's lesson text (South's cards and the auction are his). East deals. You double, partner answers 1S, East rebids 2H: your hand is already described, so pass. Partner competes to 2S (Mike's note), East goes to 3H, and with eight trumps you pass again.
 title: Don't tell the story twice
 id: L07-18
 type: exercise
@@ -30,28 +30,39 @@ auction:
      not X: A second double still says "short in hearts, support for the rest," and partner's 1♠ may be very weak. Do you have more to show than you've already shown?
      not *: Your double already described your hand. Is there anything new to say?
   W Pass   = Nothing to add
+  N 2S     = Competing: eight spades, and the top of her 0-9
+  E 3H     = Six hearts: competing to the 3-level
+  S Pass*  = Eight trumps: let them have the 3-level
+     key: Partner's 2♠ was her own idea: she knows your double promised spades, and she has the top of her range. Four and four is eight trumps, so the 2-level was as high as you go. Let East have 3♥.
+     not 3S: Count your trumps: your four plus partner's four is eight. How high does eight trumps say to compete?
+     not X: Your double already told your story, and you don't have the trumps to punish 3♥. Is there anything new to say?
+     not *: Eight trumps, and your hand is already described. Let East have the 3-level.
+  W Pass   = Nothing to add
   N Pass   = Nothing more to say
 
 auction recap:
   East opened 1♥ and you doubled for takeout. Partner was forced to bid
   and answered 1♠, showing 0 to 9 points. When East rebid his hearts, you
-  passed: your double had already told your story. East is declarer, and
-  so you, South, will lead to the first trick.
+  passed: your double had already told your story. But partner, at the top
+  of her range and knowing your double promised spades, competed to 2♠.
+  East went on to 3♥, and with eight spades between you, you let him have
+  it. East is declarer, and so you, South, will lead to the first trick.
 
 lead planning:
-  declarer: 13-17 = East opened and rebid his hearts alone: 13 or more, and no big hand.
+  declarer: 13-17 = East opened and bid his hearts twice more on his own: 13 or more, with long hearts.
   dummy: 0-8 = West passed his partner's opening, even after your double: a weak hand.
-  partner: 0-9 = Partner's 1♠ was forced, and shows 0 to 9.
-  remind: Partner was forced to bid spades: she may not have much there.
+  partner: 6-9 = Partner's 1♠ was forced, but she bid 2♠ on her own: the top of her 0-9 range.
+  remind: Partner has four spades, and so do you.
 
 play:
   1   S CK*  W C4   N CT   E CA
       CK key: Top of your K-Q. Leading from a sequence is safe, and once the ace is gone your queen will be a winner.
       CK not C: Right suit! From K-Q, lead the king.
-      CK not S: Partner bid spades only because your double forced her to. Leading away from your K-J could hand declarer a trick. Is there a safer start?
+      CK not S: Partner's spades are a fine suit to lead, but leading away from your K-J could hand declarer a trick. Is there a safer start?
       CK not D: Leading away from your ace against a suit contract can give declarer a trick he couldn't take himself. Is there a sequence to lead from?
       CK not H: A trump lead from a singleton can cost partner a trump trick. Is there a sequence to lead from?
-      note: Declarer wins the ♣A.
+      ok: S
+      note: A spade, partner's suit, is a fine lead too. Declarer wins the ♣A.
   2   E H3   S H9   W HJ   N HK
       note: Declarer leads a trump toward dummy's jack. Partner covers with the king.
   3   N C2   E C3   S CQ   W C5
@@ -72,13 +83,14 @@ play:
       note: Partner's ♦K takes the third diamond trick.
   12  N SQ   E HT   S SK   W S7
   13  E H8   S C8   W CJ   N S9
-      note: Down one.
+      note: Down two.
 
 play recap:
   Declarer's plan: draw trumps and give up the diamonds. The defense took
-  six tricks: the ♥K, the ♣Q, partner's club ruff and three diamonds. 2♥
-  went down one.
+  six tricks: the ♥K, the ♣Q, partner's club ruff and three diamonds. 3♥
+  went down two.
 
-  The point of the hand was your pass. Partner might have had nothing for
-  her 1♠, and your hand had already been described. Letting East play 2♥
-  was the sensible end to the auction.
+  The point of the hand was your passes. Your double had already described
+  your hand, so you left the next move to partner. She knew about your
+  spades, and with the top of her range she competed to 2♠. Then, with
+  eight trumps, you both let East have the 3-level.

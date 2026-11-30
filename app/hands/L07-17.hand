@@ -52,23 +52,28 @@ play:
       note: Lead toward dummy's queen. East opened, so he is more likely to hold the king, but it costs nothing to try. Here West plays low, and the queen wins.
   5   N DK   E DJ   S D3   W D4
       note: Dummy's ♦K. East's jack falls.
-  6   N H7   E H9   S HA   W S2
+  6   N DT*  E H5   S D5   W D6
+      DT key: Cash dummy's ♦10 now, while you're in dummy. The high card from the short side: then your ♦Q can win too.
+      DT not H: Look at the diamonds first: dummy's lone ♦10 will be stuck there once you leave. Can you cash it now?
+      DT not C: Look at the diamonds first: dummy's lone ♦10 will be stuck there once you leave. Can you cash it now?
+      DT not S: Look at the diamonds first: dummy's lone ♦10 will be stuck there once you leave. Can you cash it now?
+      note: Dummy's ♦10 wins, and the diamonds can't get stuck.
+  7   N H7   E H9   S HA   W S2
       note: Back to your hand with the ♥A.
-  7   S DQ   W D6   N DT   E H5
-      note: Your ♦Q is the seventh trick: 1NT made.
-  8   S H8   W S4   N H6   E HQ
+  8   S DQ   W D9   N C5   E S6
+      note: Your ♦Q: that's eight tricks.
+  9   S H8   W S4   N H6   E HQ
       note: Now you have to let them in.
-  9   E SA   S S3   W S5   N S7
-  10  E SK   S S8   W SJ   N ST
-  11  E HK   S H3   W CT   N C5
-  12  E S9   S SQ   W CK   N C6
-      note: Your ♠Q wins the last spade.
-  13  S D5   W D9   N C7   E S6
-      note: 8 tricks: 1NT made with an overtrick.
+  10  E SA   S S3   W S5   N S7
+  11  E SK   S S8   W SJ   N ST
+  12  E HK   S H3   W CT   N C6
+  13  E S9   S SQ   W CK   N C7
+      note: Your ♠Q wins the last trick. 9 tricks: 1NT made with two overtricks.
 
 play recap:
-  The plan: take your seven tricks before giving up the lead: the two
-  heart winners, the top diamonds and the ♣A, and try dummy's ♣Q.
+  The plan: take your tricks before giving up the lead: the two heart
+  winners, four diamonds and the ♣A, and try dummy's ♣Q. Cashing dummy's
+  ♦10 while you were there kept the diamonds from getting stuck.
 
   The ♥10 lead ran into your A-J, just as the 1NT overcall had promised.
   Without that stopper, the defenders could have taken a string of

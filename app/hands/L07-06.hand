@@ -58,18 +58,19 @@ play:
   4   E D9   S D7  W DK  N DJ
   5   W CQ   N C2  E C6  S CA
       note: A club from dummy, and you win the ace.
-  6   S CJ   W C3  N C5  E CK
-      note: A club is your safest way out. A spade from your king-jack could hand declarer a trick.
-  7   E SA   S S7  W S2  N S3
-  8   E ST   S SK  W S6  N S5
-      note: Your ♠K wins.
-  9   S H9   W D6  N H7  E H8
-      note: Dummy ruffs your heart.
-  10  W SQ   N S9  E S4  S SJ
-  11  W CT   N C7  E D2  S C4
-  12  E D8   S H6  W S8  N DQ
+  6   S H9   W D6   N H7   E H8
+      note: Another heart is safe: dummy ruffs, but declarer's last heart was a loser dummy could always ruff. A club or a spade could give declarer a trick.
+  7   W CT   N C5   E CK   S C4
+  8   E D8   S H6   W S2   N DQ
       note: Partner's ♦Q wins a trick.
-  13  N HQ   E D4  S C9  W C8
+  9   N HQ   E D2   S S7   W C3
+      note: Declarer ruffs.
+  10  E SA   S SJ   W S6   N S3
+  11  E ST   S SK   W S8   N S5
+      note: Your ♠K wins.
+  12  S C9   W C8   N C7   E D4
+      note: You have only clubs left, and declarer ruffs.
+  13  E S4   S CJ   W SQ   N S9
       note: 9 tricks: 3♦ made.
 
 play recap:

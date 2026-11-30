@@ -1,4 +1,4 @@
-# Lesson 7, new hand (2026-11-29). West deals. Partner doubles, you answer 2H with 6, and partner's raise to 3H shows a strong double. With the bottom of your range, pass.
+# Lesson 7, new hand (2026-11-29). West deals. Partner doubles, you answer 2H with 6, and partner's raise to 3H shows a strong double. 6 points is mid-range: pass is scripted, 4H is called a fair shot (Mike's note).
 title: Partner invites: pass with a minimum
 id: L07-24
 type: exercise
@@ -26,9 +26,9 @@ auction:
   W Pass   = Nothing more to say
   N 3H     = A strong double, about 17+: invites game
   E Pass   = Nothing to say
-  S Pass*  = Bottom of your range: decline
-     key: Partner knew you might have nothing, and still raised: she has a strong double and invites game. But you have only 6 points, nearer the bottom of your 0-9 range, so say no by passing.
-     not 4H: Partner's raise asks whether you have the top of your 0-9 range. Is 6 points the top?
+  S Pass*  = Middle of your range: a close call, so decline
+     key: Partner knew you might have nothing, and still raised: she has a strong double and invites game. With 6 points you're in the middle of your 0-9 range, so it's a close call. Passing is the cautious choice; 4♥ would be a fair shot too.
+     not 4H: A fair shot: 6 points is right in the middle of your 0-9 range, and plenty of players would bid game. This hand takes the cautious road and passes.
      not *: Partner's raise invites game. With 6 points, are you at the top or the bottom of your range?
   W Pass   = Nothing more to say
 
@@ -52,29 +52,36 @@ play:
   1   W SQ   N S5   E S2   S SA
       note: West leads top of his spade sequence. You win.
   2   S HT   W H2   N HQ   E H4
-      note: Start on trumps: lead toward dummy's king and queen.
-  3   N HK   E H6   S H3   W HA
-      note: West wins the ♥A.
-  4   W DA   N D3   E D6   S D2
-  5   W SJ   N SK   E S6   S S3
+      note: Start on trumps: lead toward dummy's king and queen. The queen wins.
+  3   N CA*  E C7   S C5   W C4
+      CA key: West opened, so he surely holds the ♥A. Get back to your hand and lead toward dummy's hearts again. The top clubs, then a club ruff, will do it.
+      CA not H: The ♥K lets West's ace take it, and East's ♥J could become a trick. West surely holds the ace: can you get to your hand and lead toward dummy again?
+      ok: S D
+      note: Take the top clubs, then ruff a club to get to your hand.
+  4   N CK   E C8   S CJ   W C6
+  5   N C3   E C9   S H3   W CQ
+      note: You ruff dummy's last club. Now you're in your hand.
+  6   S H9   W HA   N H7   E H6
+      note: Lead toward dummy again. West's ♥A has to come up on air.
+  7   W SJ   N SK   E S6   S S3
       note: Dummy's ♠K wins.
-  6   N H8   E HJ   S H5   W C4
-      note: Another trump. East wins the ♥J, his side's second trump trick.
-  7   E DK   S D4   W D7   N D8
-  8   E CT   S C5   W C6   N CK
-      note: That's four tricks for the defense. The rest are yours.
-  9   N CA   E C2   S CJ   W CQ
-  10  N DQ   E C7   S D5   W D9
-  11  N C3   E C8   S H9   W S7
-      note: You ruff dummy's last club...
-  12  S DJ   W S8   N DT   E S9
-      note: ...and your ♦J is a winner.
-  13  S S4   W ST   N H7   E C9
-      note: Dummy ruffs your last spade. 9 tricks: 3♥ made.
+  8   N DQ   E D6   S D2   W DA
+      note: Now the diamonds. West wins the ace.
+  9   W ST   N H8   E S9   S S4
+      note: Dummy ruffs your last spade loser.
+  10  N DT   E DK   S D4   W D7
+  11  E CT   S H5   W S7   N D3
+      note: You ruff East's club.
+  12  S DJ   W D9   N D8   E HJ
+      note: East ruffs with his ♥J.
+  13  E C2   S D5   W S8   N HK
+      note: 9 tricks: 3♥ made.
 
 play recap:
-  The plan: draw trumps, give up the ♥A and ♥J, and ruff your third spade
-  in dummy. You lost two trumps and two diamonds.
+  The plan: lead toward dummy's hearts twice, so that West's ♥A wins
+  nothing of yours, and ruff your third spade in dummy. You lost the ♥A,
+  two diamonds and East's ruff with the ♥J.
 
-  The key moment was your pass. Partner invited, and with 6 points, near
-  the bottom of your range, you declined.
+  The key moment was your pass. Partner invited, and with 6 points, right
+  in the middle of your range, it was a close call. Passing and bidding
+  4♥ are both reasonable; here you took the cautious road.

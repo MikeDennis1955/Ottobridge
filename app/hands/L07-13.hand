@@ -1,4 +1,4 @@
-# Lesson 7, Mike's Exercise 10 (2026-11-28). South's cards are Mike's; North deals and passes. Overcall, partner raises, they push to 3C: eight trumps, so let them have it.
+# Lesson 7, Mike's Exercise 10 (2026-11-28). South's cards are Mike's; North deals and passes. Overcall, partner raises, they push to 3C: eight trumps, so let them have it. West given a fourth club (Mike's note); EW have nine and 3C makes.
 title: Your Exercise 10: eight trumps, so stop
 id: L07-13
 type: exercise
@@ -8,10 +8,10 @@ student: S
 board: 13
 
 deal:            # spades  hearts  diamonds  clubs
-  N  963    Q64    JT84    KQT
+  N  963    Q643   JT84    KQ
   E  AJ     KT2    A73     J7654
   S  QT854  A75    KQ9     98
-  W  K72    J983   652     A32
+  W  K72    J98    652     AT32
 
 auction:
   N Pass   = Not enough to open
@@ -24,19 +24,20 @@ auction:
      not *: With five spades, the simplest bid is the best one.
   W 2C     = 6-9 points, 3+ clubs
   N 2S     = 6-9 points, 3+ spades
-  E 3C     = Competing: extra club length
-  S Pass*  = Eight trumps: let them have the 3-level
-     key: Count your trumps: your five spades and partner's three make eight. With eight, compete to the 2-level and no higher.
-     not 3S: Partner's raise promised three spades, so you have eight between you. How high does the lesson say to compete with eight?
+  E 3C     = Competing: a fifth club
+  S Pass*  = At least eight trumps: partner can do the rest
+     key: Count your trumps: your five spades and partner's three or more make at least eight, enough for the 2-level. You can't see a ninth. If partner has a fourth spade, she's the one who knows you have nine, and she can bid 3♠ herself.
+     not 3S: Partner's raise promised three spades, so you know of eight between you. How high does eight say to compete? If she has a fourth, she can bid on.
      not X: You don't have the trump tricks to punish 3♣. Count your trumps: how high does eight say to go?
-     not *: Five spades plus partner's three is eight. How high does eight say to compete?
+     not *: Five spades plus partner's three is eight. How high does eight say to compete, and who would know about a ninth?
   W Pass   = Nothing to add
   N Pass   = Nothing to add
 
 auction recap:
   Partner passed and East opened 1♣. You overcalled 1♠, West raised clubs,
-  partner raised spades, and East went on to 3♣. With eight spades between
-  you, you let him have it. East is declarer, and so you, South, will lead
+  partner raised spades, and East went on to 3♣. You knew of eight spades
+  between you, so you passed, leaving any further move to partner. She
+  passed too, so she has exactly three spades. East is declarer, and so you, South, will lead
   to the first trick.
 
 lead planning:
@@ -44,6 +45,7 @@ lead planning:
   dummy: 6-9 = West's single raise showed 6 to 9.
   partner: 6-9 = Partner passed, then raised your spades: 6 to 9.
   remind: You overcalled spades, and partner raised them.
+  remind: How many spades does partner hold? Exactly three: with four, she'd have bid 3♠ over 3♣.
 
 play:
   1   S S5*  W S2   N S9   E SJ
@@ -57,30 +59,30 @@ play:
       note: Declarer starts on trumps. Partner wins the ♣Q.
   3   N S6   E SA   S S4   W S7
       note: Partner returns your suit, and declarer's ♠A wins.
-  4   E C4   S C9   W CA   N CT
-  5   W SK   N S3   E H2   S S8
-      note: Declarer cashes dummy's ♠K. Your ♠Q is now the top spade.
-  6   W HJ   N H4   E HT   S HA
-      note: Declarer leads a heart from dummy and finesses. Your ace wins.
-  7   S DK   W D2   N D4   E DA
-      note: Top of your K-Q.
-  8   E C7   S H5   W C3   N CK
-      note: Declarer leads a trump, and partner's king wins.
-  9   N DJ   E D3   S D9   W D5
-      note: Partner's ♦J wins...
-  10  N DT   E D7   S DQ   W D6
-      note: ...and your ♦Q takes the next one.
-  11  S SQ   W H3   N H6   E C5
-      note: Declarer ruffs your ♠Q. The rest are his.
-  12  E HK   S H7   W H8   N HQ
-  13  E C6   S ST   W H9   N D8
-      note: Down one.
+  4   E C7   S C9   W CA   N CK
+      note: Another trump. Partner's ♣K falls under dummy's ace.
+  5   W SK   N S3   E D3   S S8
+      note: Dummy's ♠K wins, and declarer throws a diamond.
+  6   W D6   N D4   E DA   S D9
+  7   E D7   S DQ   W D2   N D8
+      note: Your ♦Q wins.
+  8   S H5   W H8   N HQ   E HK
+      note: A quiet heart, hoping partner has something there. Her queen drives out declarer's king.
+  9   E C4   S ST   W C3   N DT
+      note: Declarer draws the last trump.
+  10  E H2   S H7   W HJ   N H3
+  11  W H9   N H6   E HT   S HA
+      note: Your ♥A wins.
+  12  S DK   W D5   N DJ   E C5
+      note: Your last diamond, but declarer ruffs it.
+  13  E C6   S SQ   W CT   N H4
+      note: 10 tricks: 3♣ made with an overtrick.
 
 play recap:
-  Declarer's plan: draw trumps and finesse in hearts. But the defense had
-  five tricks: two clubs for partner, the ♥A and two diamonds. 3♣ went down
-  one.
+  Declarer's plan: draw trumps and take his winners. West had four
+  clubs, so East-West had nine trumps, and 3♣ made with an overtrick. The
+  defense took only the ♣Q, the ♦Q and the ♥A.
 
-  The key moment was in the auction. With eight spades, you let East have
-  the 3-level instead of bidding 3♠, which would likely have gone down too. East
-  broke the same rule: eight clubs, so 3♣ was one level too high.
+  The key moment was in the auction. You knew of eight spades, so you let
+  East have the 3-level. Partner, the one who knew there was no ninth
+  spade, agreed. 3♠ would likely have gone down three.

@@ -59,20 +59,25 @@ play:
       note: Their trumps are gone.
   6   S DA   W D2   N D4   E DT
   7   S DK   W D7   N D5   E DJ
-  8   S S7   W S9   N SJ   E SK
-      note: Lead toward dummy's A-J. If West holds the ♠K, the jack wins. Here East has it.
-  9   E S6   S S2   W ST   N SA
-  10  N D8   E S3   S D3   W D9
-      note: Give up the diamond.
-  11  W SQ   N S8   E S5   S C4
+  8   S D3*  W D9   N D6   E S3
+      D3 key: Before you try the spades, test the diamonds. If they split 3-3, dummy's last diamond becomes a winner for your spade loser. It costs nothing: you had to lose a diamond anyway.
+      D3 not S: The spade finesse can wait. First give up your diamond: if they split 3-3, dummy's last diamond takes care of a spade loser.
+      note: East shows out, so dummy's diamond won't be a winner. West's ♦9 wins.
+  9   W DQ   N D8   E H4   S C4
+      note: You ruff.
+  10  S S7   W S4   N SJ   E SK
+      note: Now lead toward dummy's A-J. If West holds the ♠K, the jack wins. Here East has it.
+  11  E HJ   S C6   W S9   N S8
       note: You ruff, and the rest are yours.
-  12  S CT   W S4   N CA   E H4
-  13  N D6   E HJ   S C6   W DQ
+  12  S S2   W ST   N SA   E S5
+  13  N CA   E S6   S CT   W SQ
       note: 9 tricks: 3♣ made.
 
 play recap:
-  The plan: draw trumps, take your top diamonds, and try the spade
-  finesse. You lost two hearts, the ♠K and a diamond.
+  The plan: draw trumps, take your top diamonds, test whether the
+  diamonds split 3-3, and then try the spade finesse. Neither worked
+  today, but both cost nothing. You lost two hearts, a diamond and the
+  ♠K.
 
   The auction was the point. A good suit made the 2-level overcall safe,
   and partner's raise took your nine trumps to the 3-level.

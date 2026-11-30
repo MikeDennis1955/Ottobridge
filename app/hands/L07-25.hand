@@ -47,30 +47,31 @@ play:
       SA not C: Leading away from your queen can give declarer a trick. What could your strong trumps do?
       ok: D
       note: The ace wins. Partner has only one spade.
-  2   S SK   W ST   N D2   E S6
+  2   S SK   W ST   N D7   E S6
   3   S SQ   W SJ   N H3   E S7
       note: Dummy has no trumps left, and East has only two.
   4   S D9   W D8   N D4   E D3
-      note: Your ♦9 wins.
-  5   S HK   W H2   N H4   E HA
-      note: Declarer wins the ♥A.
-  6   E S9   S S4   W C5   N C4
+      note: Now a diamond, the safe suit: hearts and clubs would mean leading away from your king or queen. Your ♦9 wins.
+  5   S D6   W DT   N DQ   E S8
+      note: Your ♦9 won, so keep going with diamonds. Declarer has to ruff with one of his last two trumps.
+  6   E S9   S S4   W H2   N D2
       note: Declarer takes your last trump with his.
-  7   E CA   S C2   W C6   N C9
-  8   E CK   S C3   W CT   N D7
-  9   E C8   S CQ   W CJ   N H9
+  7   E CA   S C2   W C5   N C4
+  8   E CK   S C3   W C6   N C9
+  9   E C8   S CQ   W CT   N H4
       note: Your ♣Q wins.
-  10  S D6   W DT   N DQ   E S8
-      note: Declarer ruffs partner's ♦Q with his last trump.
-  11  E C7   S D5   W H8   N HT
-  12  E HJ   S H6   W DJ   N HQ
-  13  N DA   E H5   S H7   W DK
-      note: Down two.
+  10  S H6   W H8   N HQ   E HA
+      note: A low heart toward partner. Declarer wins the ♥A.
+  11  E C7   S D5   W CJ   N H9
+  12  W DK   N DA   E H5   S H7
+      note: Partner's ♦A wins.
+  13  N HT   E HJ   S HK   W DJ
+      note: Your ♥K takes the last trick. Down two.
 
 play recap:
   Declarer's plan: draw trumps and take his top cards. But your A-K-Q-4
-  ruled the trump suit, and the defense took seven tricks. 2♠ went down
-  two.
+  ruled the trump suit, and every diamond you led cost declarer another
+  trump. The defense took seven tricks, and 2♠ went down two.
 
   The key moment was your pass. With your strength in East's suit, any bid
   would have helped the opponents find a better spot.

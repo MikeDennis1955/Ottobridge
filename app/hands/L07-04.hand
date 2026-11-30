@@ -56,24 +56,24 @@ play:
       note: Draw the rest of the trumps.
   6   N H8   E C2   S HT   W H9
       note: All their trumps are gone.
-  7   S DA   W D3   N D9   E D4
-      note: Now the diamonds.
-  8   S DQ   W D5   N DT   E D6
-      note: The ♦Q next.
-  9   S D7   W D8   N DK   E DJ
-      note: Over to dummy's ♦K.
-  10  N CA   E C5   S C3   W C4
-      note: Dummy's clubs. The king is still out, so you'll lose one.
-  11  N CQ   E CK   S C7   W C9
-      note: Now the ♣Q, to give up the trick to the king.
-  12  E C8   S HJ   W ST   N CJ
-      note: East has only clubs left, and you ruff.
-  13  S HK   W S9   N CT   E C6
+  7   S C3   W C4   N CQ   E CK
+      note: Try the club finesse. If West holds the ♣K, the ♣Q wins and you lose no club. Today East has it.
+  8   E D4   S DQ   W D3   N D9
+      note: East gets out with a diamond.
+  9   S DA   W D5   N DT   E D6
+      note: Cash your diamonds, ending in dummy.
+  10  S D7   W D8   N DK   E DJ
+  11  N CA   E C5   S C7   W C9
+      note: Dummy's clubs are all winners now.
+  12  N CJ   E C6   S HJ   W ST
+      note: You have only trumps left, so you ruff partner's winner. No harm done.
+  13  S HK   W S9   N CT   E C8
       note: 9 tricks: 3♥ made.
 
 play recap:
   The plan: ruff the third spade in dummy, draw trumps, and take your
-  diamonds and clubs. You lost two spades, the ♥A and the ♣K.
+  diamonds and clubs, trying the club finesse on the way. It lost, but it
+  cost nothing to try. You lost two spades, the ♥A and the ♣K.
 
   The auction was the point. East's raise took away the need to bid, but
   nine trumps say compete to the 3-level, and 3♥ made.

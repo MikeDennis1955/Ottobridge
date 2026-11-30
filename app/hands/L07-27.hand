@@ -50,27 +50,30 @@ play:
       note: West leads the top of his diamonds. You win.
   2   S SK   W SJ   N S7   E S5
       note: Draw trumps.
-  3   S ST   W C2   N S8   E S6
-  4   S S4   W D5   N SQ   E S9
+  3   S ST   W D5   N S8   E S6
+  4   S S4   W D7   N SQ   E S9
       note: Their trumps are gone.
   5   N HA   E H4   S H2   W H7
-  6   N CA   E C8   S C3   W CQ
-  7   N H8   E H6   S HK   W HT
-  8   S C7   W CK   N C5   E C9
-      note: Give up a club.
-  9   W DQ   N D6   E D9   S D4
-  10  W DT   N SA   E DJ   S C4
-      note: Dummy ruffs.
-  11  N CJ   E CT   S C6   W D7
-      note: Dummy's ♣J is now the top club.
-  12  N H5   E H9   S S2   W HJ
-      note: You ruff a heart...
-  13  S S3   W D8   N H3   E HQ
-      note: ...and your last trump wins. 11 tricks: 4♠ made with an overtrick.
+  6   N H8   E H6   S HK   W HT
+      note: Your ♥K wins.
+  7   S C7   W C2   N CJ   E C8
+      note: Lead a club toward dummy's A-J. West opened, so he likely holds the club honors. He plays low, and the jack wins.
+  8   N CA   E C9   S C3   W CQ
+      note: The ♣A drops West's queen.
+  9   N H5   E H9   S S2   W HJ
+      note: You ruff dummy's last heart.
+  10  S C6   W CK   N C5   E CT
+      note: Give up a club to West's king.
+  11  W DQ   N D6   E D9   S D4
+      note: West cashes his ♦Q.
+  12  W DT   N SA   E DJ   S C4
+      note: Dummy ruffs, and your last club goes away.
+  13  N H3   E HQ   S S3   W D8
+      note: You ruff the last heart. 11 tricks: 4♠ made with an overtrick.
 
 play recap:
-  The plan: draw trumps, then work on the clubs. West's ♣Q and ♣K fell
-  to give dummy's jack a trick, and ruffs did the rest.
+  The plan: draw trumps, then work on the clubs. The ♣J won, the ace
+  dropped West's queen, and ruffs did the rest.
 
   The key moment was the jump. A simple 1♠ would have shown 0 to 9, and
   partner might have stopped there.

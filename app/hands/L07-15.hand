@@ -8,9 +8,9 @@ student: S
 board: 15
 
 deal:            # spades  hearts  diamonds  clubs
-  N  T6     AK87    AK3     J653
-  E  8742   94      JT76    QT4
-  S  K9     Q532    982     K982
+  N  T62    AK87    AK3     J65
+  E  87     94      JT762   QT43
+  S  K94    Q532    98      K982
   W  AQJ53  JT6     Q54     A7
 
 auction:
@@ -23,7 +23,7 @@ auction:
      not 2C: You have four clubs, but also four hearts. Which suit was partner's double most hoping to hear about?
      not Pass: With East passing, you're the only one who can answer partner's double. Which suit will you pick?
      not 3H: A jump shows 10 to 12. You have 8. What's the simple answer?
-     not 1NT: A no-trump answer needs spades stopped well, and your K-9 is shaky. Partner wants to hear about a suit. Which major do you have four of?
+     not 1NT: A no-trump answer needs spades stopped well, and your K-9-4 is shaky. Partner wants to hear about a suit. Which major do you have four of?
      not *: Partner asked you to pick a suit. Which unbid major do you have four of?
   W Pass   = Nothing more to say
   N Pass   = A minimum double: nothing extra
@@ -37,41 +37,41 @@ auction recap:
 
 planning:
   trumps out: 5
-  losers: 4-6
-  spades: 1-2 = The ace is missing. Your king may win if West, who opened, holds the ace.
+  losers: 4-5
+  spades: 2 = The ace and queen are missing. Your king may win a trick if West, who opened, holds the ace.
   hearts: 0-1 = The ace, king and queen. Lose none if the rest split 3-2.
-  diamonds: 1 = The ace and king, but your third diamond is a loser.
+  diamonds: 0 = Dummy's ace and king take care of your two.
   clubs: 2 = The ace and queen are missing.
   remind: You can afford six losers in 2♥. Count them suit by suit in your own hand.
   remind: How many trumps are out?
 
 play:
-  1   W SA   N S6   E S2   S S9
-      note: West leads his ♠A. Now your king is the top spade.
-  2   W CA   N C3   E C4   S C2
-  3   W SQ   N ST   E S4   S SK
+  1   W SA   N S2   E S7   S S4
+      note: West leads his ♠A.
+  2   W SQ   N S6   E S8   S SK
       note: Your ♠K wins.
-  4   S HQ   W H6   N H7   E H4
+  3   S HQ   W H6   N H7   E H4
       note: Now draw trumps.
-  5   S H5   W HT   N HK   E H9
-  6   N HA   E D6   S H2   W HJ
+  4   S H5   W HT   N HK   E H9
+  5   N HA   E D2   S H2   W HJ
       note: West's jack falls. All their trumps are gone.
-  7   N DA   E D7   S D2   W D4
-  8   N DK   E DT   S D8   W D5
-  9   N CJ   E CQ   S CK   W C7
-      note: Lead the ♣J from dummy. East covers with the queen, and your king wins.
-  10  S C9   W S3   N C5   E CT
-      note: Now East's ♣10 takes a trick.
-  11  E DJ   S D9   W DQ   N D3
-  12  W SJ   N H8   E S7   S C8
+  6   N DA   E D6   S D8   W D4
+      note: Dummy's top diamonds.
+  7   N DK   E D7   S D9   W D5
+  8   N CJ   E C3   S C2   W CA
+      note: Now a club. West wins the ace.
+  9   W SJ   N ST   E C4   S S9
+  10  W S5   N H8   E DT   S C8
       note: Dummy ruffs.
-  13  N C6   E S8   S H3   W S5
-      note: 9 tricks: 2♥ made with an overtrick.
+  11  N C6   E CT   S CK   W C7
+      note: Your ♣K wins.
+  12  S C9   W S3   N C5   E CQ
+  13  E DJ   S H3   W DQ   N D3
+      note: You ruff the last trick. 9 tricks: 2♥ made with an overtrick.
 
 play recap:
   The plan: draw trumps, take the top diamonds, and see whether your ♠K
-  and clubs bring extra tricks. You lost the ♠A, the ♣A, a club and a
-  diamond.
+  and clubs bring extra tricks. You lost two spades and two clubs.
 
   The key moment was the answer. Partner's double was mostly about the
   majors, and with four hearts you found your eight-card fit.
