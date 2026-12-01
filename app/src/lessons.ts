@@ -582,12 +582,13 @@ export const LESSONS: Lesson[] = [
         ] },
     ],
     outro: [
-      { fold: 'The revised bidding chart (Lessons 2, 5 and 8 together)', text: [
+      { fold: 'The revised bidding chart (Lessons 2, 5, 7, and 8 together)', text: [
         '**Opening bids.** Balanced: 15-17 HCP, 1NT; 21-22, 2NT; 23-25, 3NT. Otherwise 1 of a suit with 13+ points: **a major promises 5+ cards; a minor usually 4, sometimes 3.** With two 4-card suits, bid the lower; with two long suits, the longer; with two 5-card suits, the higher. 2 of a suit: 22+ points and a 5+ card suit, forcing.',
         '**Responding to 1 of a suit**, roughly in order of attractiveness: fewer than 6 points, pass. **6-9 and 3+ card support for partner\'s major: raise to 2.** **6-9 and 4+ (prefer 5) for partner\'s minor, with no major to bid: raise to 2.** An opening hand or better and 4+ card support: raise to 3, forcing. 6+ and a 4+ card higher-ranking suit: bid it at the 1 level. **6-9 HCP, balanced, no 4-card major to bid, poor support: 1NT.** 10+ and a 5-card lower-ranking suit: bid it at the 2 level. 12-14 HCP, balanced, no good support: 2NT.',
         '**Responding to 1NT:** 7 or fewer points and no long suit, pass; 7 or fewer and a long suit other than clubs, 2 of it, to play. 8-9 balanced without a 4-card major, 2NT (invitational); 10+, 3NT. 8+ with one or both majors of 4 or 5 cards: 2C, Stayman.',
         '**Responding to 2NT:** fewer than 4 HCP, pass; 4+ without a 4-card major, 3NT; 4+ and a 6-card major, 4 of the major; 4+ and one or both 4- or 5-card majors, 3C, Stayman.',
         '**Responding to 2 of a suit:** you must bid at least once. Almost always 2NT, to give partner room. With 3+ card support and a smattering of high cards, raise. Bid your own suit only with a pretty good hand and a good suit.',
+        '**Competitive bidding.** Takeout double of an opening suit bid: opening values and support for the unbid suits (ideally 4 cards in an unbid major), or a very strong hand (17+) with a good suit of its own, bid next. If the next player passes, partner must bid: a simple bid, 0-9 HCP; a jump, 10-12; a cue-bid of their suit, 13+. With a minimum, the doubler then passes.',
         'New in this lesson in bold.',
       ] },
     ],
