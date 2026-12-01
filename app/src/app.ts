@@ -202,6 +202,10 @@ function render() {
   const page = S.mode === 'student' && S.view !== 'hand';
   $('#lessonview').hidden = !page; ($('main') as HTMLElement).hidden = page;
   renderSetbar();
+  // Print this hand: only on a hand, and (for students) once it has been played out, so it never shows hidden hands early
+  const pm = $<HTMLButtonElement>('#m-print'), atEnd = L?.steps[S.step]?.kind === 'playRecap';
+  pm.hidden = page || !L?.script; pm.disabled = !atEnd;
+  pm.innerHTML = 'Print this hand' + (atEnd ? '' : ' <span class="muted small">(at the end of the hand)</span>');
   if (!(S.mode === 'student' && S.view === 'hand')) closeNotes();
   if (page) { S.view === 'home' ? renderHome() : S.view === 'wrap' ? renderWrap() : renderLesson(); return; }
   if (!L) return;
@@ -242,6 +246,46 @@ function scoreHTML(L: Loaded): string {
   else if (!sc.made && !c.doubled) how = `down ${c.level + 6 - d.declarerTricks} × ${s.vulnerable === 'both' || s.vulnerable === (sc.side === 'NS' ? 'EW' : 'NS') ? 100 : 50}`;
   else how = sc.lines.map(l => `${l.pts} ${l.label.toLowerCase()}`).join(' + ');
   return `<p class="scoreline"><b>${sc.side} +${sc.points}</b> <span class="muted">(${esc(how)})</span></p>`;
+}
+
+/** A one-page printout of the current hand: header, the four hands, the auction, both recaps and the result.
+ *  It goes into #printsheet, which only the print stylesheet shows; the browser's Print dialog can save it as a PDF. */
+function printHand() {
+  const L = S.hands[S.cur], s = L?.script, d = L?.derived;
+  if (!s || !d) return;
+  const c = d.contract, set = setOf(s.lesson), k = set.findIndex(x => x.i === S.cur);
+  const VUL_SHORT: Record<string, string> = { none: 'None vulnerable', NS: 'North-South vulnerable', EW: 'East-West vulnerable', both: 'Both vulnerable' };
+  const handBox = (seat: Seat) => {
+    const h = s.deal[seat] ?? [];
+    const rows = SUITS.map(su => {
+      const rs = h.filter(x => x.suit === su).sort((a, b) => RANKS.indexOf(a.rank) - RANKS.indexOf(b.rank)).map(x => x.rank === 'T' ? '10' : x.rank).join(' ');
+      return `<div>${suitSpan(su)} ${rs || '—'}</div>`;
+    }).join('');
+    return `<div class="ph ph-${seat}"><b>${SEAT_NAME[seat]}${seat === s.student ? ' (you)' : ''}</b>${rows}<span class="phcp">${hcp(h)} HCP</span></div>`;
+  };
+  // auction grid, West North East South, starting in the dealer's column
+  const order: Seat[] = ['W', 'N', 'E', 'S'];
+  const cells: string[] = Array(order.indexOf(s.dealer)).fill('<td></td>');
+  s.auction.forEach(a => cells.push(`<td>${callHTML(a.call, 'sm')}</td>`));
+  const rows: string[] = [];
+  for (let i = 0; i < cells.length; i += 4) rows.push(`<tr>${cells.slice(i, i + 4).join('')}</tr>`);
+  let result = '';
+  if (c) {
+    const need = c.level + 6, t = d.declarerTricks;
+    const res = t >= need ? (t > need ? `made with ${t - need} overtrick${t - need > 1 ? 's' : ''}` : 'made exactly') : `down ${need - t}`;
+    result = `<h2>Result</h2><p><b>${c.level}${c.strain === 'NT' ? 'NT' : suitSpan(c.strain)}${c.doubled ? ' ' + c.doubled : ''} by ${SEAT_NAME[c.declarer]}, ${res}.</b> Declarer's side took ${t} of 13 tricks.</p>${scoreHTML(L)}`;
+  }
+  const lesson = lessonMeta(s.lesson);
+  $('#printsheet').innerHTML = `<div class="phead"><div class="pbrand">Ottobridge</div><div>Lesson ${s.lesson}${lesson ? `: ${esc(lesson.title)}` : ''} · Hand ${k + 1} of ${set.length}</div></div>
+    <h1>${prose(s.title)}</h1>
+    <p class="pmeta">${s.board ? `Board ${s.board} · ` : ''}Dealer ${SEAT_NAME[s.dealer]} · ${VUL_SHORT[s.vulnerable]}</p>
+    <div class="pdeal">${handBox('N')}${handBox('W')}<div class="pcomp">N<br>W&nbsp;&nbsp;&nbsp;E<br>S</div>${handBox('E')}${handBox('S')}</div>
+    <h2>The auction</h2><table class="pauction"><tr>${order.map(x => `<th>${SEAT_NAME[x]}</th>`).join('')}</tr>${rows.join('')}</table>
+    ${s.auctionRecap ? `<h2>Auction recap</h2><p>${prose(s.auctionRecap)}</p>` : ''}
+    ${s.playRecap ? `<h2>Play recap</h2><p>${prose(s.playRecap)}</p>` : ''}
+    ${result}`;
+  $('#menu').hidden = true;
+  try { window.print(); } catch { /* printing blocked (e.g. inside a sandboxed frame) */ }
 }
 
 // --- Record play (Reviewer mode): Mike plays the hand; threads read it from the 'recordings' collection ---
@@ -643,7 +687,7 @@ function renderStepCard(L: Loaded, pos: Pos) {
     } else if (tr.note) parts.push(`<p class="muted small">Trick note appears after the fourth card.</p>`);
   } else if (st.kind === 'playRecap') {
     const d = L.derived!, c = d.contract!;
-    parts.push(`<div class="headline">Play recap</div><p class="muted">Declarer's side took ${d.declarerTricks} of 13; needed ${c.level + 6}.</p><p>${prose(s.playRecap)}</p>${scoreHTML(L)}`);
+    parts.push(`<div class="headline">Play recap</div><p class="muted">Declarer's side took ${d.declarerTricks} of 13; needed ${c.level + 6}.</p><p>${prose(s.playRecap)}</p>${scoreHTML(L)}<div class="row"><button class="btn" data-print>Print this hand</button></div>`);
   }
 
   // review note form
@@ -659,6 +703,7 @@ function renderStepCard(L: Loaded, pos: Pos) {
     <div class="row"><button type="submit" class="btn primary">Save note</button>${note ? '<button type="button" id="delnote" class="btn ghost">Remove</button>' : ''}<span id="saved" class="muted small">${note ? 'Saved ' + new Date(note.at).toLocaleString() : ''}</span></div>
   </form>`);
   $('#stepcard').innerHTML = parts.join('');
+  $('#stepcard').querySelectorAll<HTMLButtonElement>('[data-print]').forEach(b => b.onclick = printHand);
   $('#noteform').onsubmit = async e => {
     e.preventDefault();
     const flag = ($<HTMLInputElement>('#noteform input[name=flag]:checked')?.value) || (S.notes.get(key)?.flag) || 'problem';
@@ -1008,9 +1053,10 @@ function renderStudentCard(L: Loaded, pos: Pos) {
     if (S.mode === 'student') progSet(s.id, { right, total: judged.length });
     const stu = S.mode === 'student', nx = stu ? nextInSet() : (S.cur < S.hands.length - 1 ? S.cur + 1 : -1);
     const lastOfSet = stu && nx < 0 && setOf(s.lesson).length > 1;
-    parts.push(`<p>${prose(s.playRecap)}</p>${scoreHTML(L)}<div class="row"><button class="btn" id="again">Play it again</button>${stu ? `<button class="btn" id="backlesson">Back to the lesson</button>` : ''}${nx >= 0 ? `<button class="btn primary" id="nexthand" data-i="${nx}">Next hand</button>` : lastOfSet ? '<button class="btn primary" id="finish">Finish the lesson</button>' : ''}</div>`);
+    parts.push(`<p>${prose(s.playRecap)}</p>${scoreHTML(L)}<div class="row"><button class="btn" id="again">Play it again</button><button class="btn" data-print>Print this hand</button>${stu ? `<button class="btn" id="backlesson">Back to the lesson</button>` : ''}${nx >= 0 ? `<button class="btn primary" id="nexthand" data-i="${nx}">Next hand</button>` : lastOfSet ? '<button class="btn primary" id="finish">Finish the lesson</button>' : ''}</div>`);
   }
   $('#stepcard').innerHTML = parts.join('');
+  $('#stepcard').querySelectorAll<HTMLButtonElement>('[data-print]').forEach(b => b.onclick = printHand);
   $('#stepcard').querySelectorAll<HTMLButtonElement>('[data-call]').forEach(b => b.onclick = () => studentPick(b.dataset.call!));
   const pf = document.querySelector<HTMLFormElement>('#planform');
   if (pf) pf.onsubmit = e => {
@@ -1245,6 +1291,7 @@ function boot() {
   $('#m-home').onclick = () => { $('#menu').hidden = true; closeNotes(); goHome(); };
   $('#m-tour').onclick = takeTour;
   $('#m-system').onclick = () => { $('#menu').hidden = true; openSystem(); };
+  $('#m-print').onclick = printHand;
   $('#record').onclick = () => { void openRecorder(); };
   $('#m-review').onclick = () => { $('#menu').hidden = true; S.mode = S.mode === 'review' ? 'student' : 'review'; lsSet('bridge-mode', S.mode); $('#tabbody').innerHTML = ''; restart(); };
   window.addEventListener('resize', () => { if (tourStep >= 0) showTour(); });
