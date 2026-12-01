@@ -1,4 +1,4 @@
-# Lesson 2, new hand (Mike's texture pair, second hand): 13 HCP with poor texture, open reluctantly. Student sits South.
+# Lesson 2, new hand (Mike's texture pair, second hand): 13 HCP with poor texture, open reluctantly. Student sits South. 2026-12-01: hearts and clubs swapped (Mike), so North's 1NT response no longer hides a five-card major.
 title: A reluctant opening
 id: L02-32
 type: exercise
@@ -10,10 +10,10 @@ dealer: E
 vulnerable: EW
 
 deal:            # spades  hearts  diamonds  clubs
-  N  974    AQT93  85     T63
-  E  KT83   J76    AT93   Q8
-  S  QJ65   K82    QJ74   KJ
-  W  A2     54     K62    A97542
+  N  974    T63    85     AQT93
+  E  KT83   Q8     AT93   J76
+  S  QJ65   KJ     QJ74   K82
+  W  A2     A97542 K62    54
 
 auction:
   E Pass
@@ -42,28 +42,28 @@ play:
   1   E S3  S S5  W SA  N S4
   2   W S2  N S7  E SK  S S6
       note: West returns partner's suit.
-  3   E S8  S SJ  W C4  N S9
-  4   S HK  W H4  N H3  E H6
-      note: Declarer's plan: run the hearts. The king first, the high card from the short side.
-  5   S H8  W H5  N HA  E H7
+  3   E S8  S SJ  W H4  N S9
+  4   S CK  W C4  N C3  E C6
+      note: Declarer's plan: run the clubs. The king first, the high card from the short side.
+  5   S C8  W C5  N CA  E C7
       note: Back to declarer's hand.
-  6   N HQ  E HJ  S H2  W C5
+  6   N CQ  E CJ  S C2  W H5
       note: Keep going.
-  7   N HT  E C8  S D4  W C7
-      note: Declarer's hearts are all winners now.
-  8   N H9  E D3  S D7  W C9
-      note: The last heart.
+  7   N CT  E H8  S D4  W H7
+      note: Declarer's clubs are all winners now.
+  8   N C9  E D3  S D7  W H9
+      note: The last club.
   9   N D5  E D9  S DQ  W DK
       note: Declarer leads a diamond to try to set up a trick in dummy.
-  10  W CA  N C3  E CQ  S CJ
+  10  W HA  N H3  E HQ  S HJ
   11  W D6  N D8  E DA  S DJ
-  12  E DT  S CK  W D2  N C6
-  13  E ST  S SQ  W C2  N CT
+  12  E DT  S HK  W D2  N H6
+  13  E ST  S SQ  W H2  N HT
       note: Dummy's ♠Q wins the last trick. 7 tricks: 1NT made.
 
 play recap:
-  Declarer's plan: run the hearts.
+  Declarer's plan: run the clubs.
 
-  1NT made, mostly thanks to partner's hearts. Hands like yours, with
+  1NT made, mostly thanks to partner's clubs. Hands like yours, with
   queens and jacks but no aces, often take fewer tricks than the point
   count suggests.
