@@ -1,0 +1,72 @@
+# Lesson 8, new hand: partner opens 1C (three cards); 12 points with four spades and four clubs. Show spades, not a jump raise in clubs; then 3NT.
+title: Spades first, then game
+id: L08-16
+type: exercise
+lesson: 8
+concepts: 8.4
+student: S
+board: 16
+
+deal:            # spades  hearts  diamonds  clubs
+  N  K73     AQ84    KJ5     J92
+  E  98      T963    QT764   Q4
+  S  AQ64    K72     83      KT85
+  W  JT52    J5      A92     A763
+
+auction:
+  W Pass
+  N 1C     = 13+ points, 3+ clubs
+  E Pass
+  S 1S*    = 6+ points, 4+ spades
+     key: 12 points, four spades and four clubs. Partner's 1♣ may be only three cards, and a club raise would deny a four-card major. Show your spades first.
+     not 3C: Partner may have only three clubs, and a raise denies a four-card major. Which suit should you show first?
+     not 2NT: 2NT denies a four-card major. You have four spades.
+     not *: Over a minor, what should you show first?
+  W Pass
+  N 1NT    = 13-14, balanced, fewer than 4 spades
+  E Pass
+  S 3NT*   = Game
+     key: No spade fit: partner would have raised with four. But 12 plus 13-14 is 25 or more, and you're both balanced. Bid game in no-trump.
+     not Pass: Did you add it up? 12 plus 13-14 is 25 or 26: enough for game.
+     not 2NT: 12 plus 13-14 is at least 25. Why only invite?
+     not 3S: Partner didn't raise, so she has fewer than four spades. Is there a fit?
+     not 4S: Partner didn't raise, so she has fewer than four spades. Is there a fit?
+     not *: Partner showed a balanced 13-14 and no spade fit. Can your side have 25?
+  W Pass
+  N Pass   = Game reached
+  E Pass
+
+auction recap:
+  You showed your spades before thinking about clubs. Partner's 1NT said
+  she had no four spades and a balanced 13-14, so with your 12 you went to
+  3NT. North is declarer, because she bid no-trump first, and so East will
+  lead to the first trick.
+
+play:
+  1   E D6  S D3  W DA  N D5
+  2   W D9  N DJ  E DQ  S D8
+      note: West returns partner's suit.
+  3   E DT  S C5  W D2  N DK
+      note: Declarer's ♦K wins. East still has two diamond winners, so declarer must keep him off lead.
+  4   N SK  E S8  S S4  W S2
+      note: Declarer's plan: take the spades and hearts, then lose a club only to West, who has no diamonds left. Spades first, the king from the short side.
+  5   N S3  E S9  S SQ  W S5
+  6   S SA  W ST  N S7  E H3
+  7   S HK  W H5  N H4  E H6
+      note: Now the hearts, the king from the short side.
+  8   S H2  W HJ  N HA  E H9
+  9   N HQ  E HT  S H7  W C3
+  10  N H8  E D4  S C8  W C6
+      note: Declarer's last heart is a winner too.
+  11  N CJ  E C4  S CT  W CA
+      note: A club, and when East plays low, dummy plays low too: if anyone wins this trick, it should be West, who has no diamonds to lead.
+  12  W SJ  N C2  E D7  S S6
+  13  W C7  N C9  E CQ  S CK
+      note: Dummy's ♣K takes the last trick. 9 tricks: 3NT made.
+
+play recap:
+  The plan: take the spades and hearts, and keep East, with his long
+  diamonds, off lead. The club trick went to West, the safe hand.
+
+  3NT made. Bidding your spades first was right; when partner didn't
+  raise, 3NT was the natural game.

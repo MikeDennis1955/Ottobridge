@@ -1,0 +1,74 @@
+# Lesson 8, new hand: the lesson's own example, 4 spades, 4 hearts, 3 clubs, 2 diamonds, 13 HCP. Open 1C; partner shows spades.
+title: Both majors, open 1♣
+id: L08-10
+type: exercise
+lesson: 8
+concepts: 8.2
+student: S
+board: 10
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A963    852     K96     984
+  E  JT      KQ4     8732    KQ72
+  S  KQ84    AJ73    Q5      J63
+  W  752     T96     AJT4    AT5
+
+auction:
+  E Pass
+  S 1C*    = 13+ points, 3+ clubs
+     key: 13 HCP, four spades, four hearts, three clubs and two diamonds. No five-card major, so open your three-card minor: 1♣.
+     not 1H: 1♥ now promises five hearts. You have four. What do you open with no five-card major?
+     not 1S: 1♠ now promises five spades. You have four. What do you open with no five-card major?
+     not 1D: You have only two diamonds. Which minor has three?
+     not 1NT: 1NT shows 15-17. Did you count 13?
+     not Pass: Did you count your points? 13 is enough to open.
+     not *: With no five-card major and no four-card minor, which suit do you open?
+  W Pass
+  N 1S     = 6+ points, 4+ spades
+  E Pass
+  S 2S*    = 4-card support, a minimum
+     key: Partner has four or more spades, and you have four: eight trumps. Raise to show the fit and a minimum.
+     not 2H: You've found a spade fit already. Why look for another?
+     not 1NT: You have four spades, and partner has at least four. Isn't that a fit worth showing?
+     not 3S: 13 plus partner's 6 or more: you're not sure of 25. Why jump?
+     not *: Partner showed four spades, and you have four. How do you tell him?
+  W Pass
+  N Pass   = 7 points: no game
+  E Pass
+
+auction recap:
+  With four cards in each major, you opened 1♣: in Lesson 2 you'd have
+  opened 1♥. Partner showed spades, you raised, and the fit was found just
+  the same. North is declarer, because he bid spades first, and so East
+  will lead to the first trick.
+
+play:
+  1   E HK  S HA  W H6  N H2
+      note: East leads the king from K-Q. Dummy's ace wins.
+  2   S SK  W S2  N S3  E ST
+      note: Declarer's plan: draw trumps, then lead hearts toward dummy's jack. Trumps first.
+  3   S SQ  W S5  N S6  E SJ
+  4   S S4  W S7  N SA  E C2
+      note: The last trump.
+  5   N H5  E H4  S HJ  W H9
+      note: East's lead of the king showed the queen too. So lead toward dummy's jack: East has to play before dummy, and the jack wins.
+  6   S H7  W HT  N H8  E HQ
+      note: Give up a heart to East's queen. Dummy's ♥3 will be a winner.
+  7   E CK  S C3  W C5  N C4
+  8   E CQ  S C6  W CT  N C8
+  9   E C7  S CJ  W CA  N C9
+      note: The defense takes three clubs.
+  10  W D4  N DK  E D3  S D5
+  11  N D9  E D7  S DQ  W DA
+      note: Declarer gives up a diamond to the ace.
+  12  W DJ  N D6  E D8  S S8
+      note: Dummy ruffs.
+  13  S H3  W DT  N S9  E D2
+      note: 8 tricks: 2♠ made.
+
+play recap:
+  The plan: draw trumps, then lead toward dummy's ♥J. The defense took a
+  heart, three clubs and a diamond.
+
+  2♠ made. Opening 1♣ with both majors let partner show spades, and the
+  four-four fit was found at once.

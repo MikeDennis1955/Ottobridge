@@ -1,0 +1,82 @@
+# Lesson 8, Exercise 5 from the lesson text: K76 A76 Q3 AQJ74, 1NT-2C. A Stayman reminder: 2D says no four-card major.
+title: Remember Stayman?
+id: L08-07
+type: exercise
+lesson: 8
+concepts: 8.5
+student: S
+board: 7
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJ85    Q932    K54     82
+  E  932     KJ4     T62     KT65
+  S  K76     A76     Q3      AQJ74
+  W  QT4     T85     AJ987   93
+
+auction:
+  S 1NT*   = 15-17 points, balanced
+     key: 16 HCP and balanced. Five clubs don't stop you: open 1NT.
+     not 1C: A balanced 15-17 opens 1NT, even with five clubs.
+     not *: With a balanced 16, what do you open?
+  W Pass
+  N 2C     = Stayman: 8+ points, asks for a 4-card major
+  E Pass
+  S 2D*    = No 4-card major
+     key: Remember Stayman? Partner's 2♣ doesn't show clubs at all. He is asking if you have a four-card major. You don't, and 2♦ is the answer.
+     not 3C: Partner's 2♣ doesn't promise any clubs. What is he asking you?
+     not 2NT: Partner asked a question: do you have a four-card major? Which bid answers no?
+     not 2H: 2♥ says you have four hearts. Do you?
+     not 2S: 2♠ says you have four spades. Do you?
+     not *: Partner's 2♣ is Stayman. Which bid says you have no four-card major?
+  W Pass
+  N 3NT    = 10+ points: game, no major fit
+  E Pass
+  S Pass*  = Partner has chosen the game
+     key: Partner knows your hand and chose game in no-trump. Pass.
+     not *: Partner knows your range and that you have no major. Is there anything left to say?
+  W Pass
+
+auction recap:
+  Partner used Stayman to look for a four-four major fit. Your 2♦ said you
+  had no four-card major, so he settled for 3NT. Five-card majors don't
+  change Stayman one bit. You are declarer, because you bid no-trump first,
+  and so West will lead to the first trick.
+
+planning:
+  winners: 7-10
+  spades: 2 = Your king and dummy's ace.
+  hearts: 1 = Your ace.
+  diamonds: 1-2 = Your queen won the first trick; dummy's king may win another.
+  clubs: 3-5 = The A-Q-J opposite two small. The king is out; if East has it, leading toward your hand wins extra tricks.
+  remind: West led a diamond, likely from a long suit. Count your tricks before you let the defenders in.
+
+play:
+  1   W D8  N D4  E DT  S DQ
+      note: Your ♦Q wins.
+  2   S S6  W S4  N SA  E S2
+      note: The plan: lead clubs from dummy toward your A-Q-J twice, in case East has the king. Over to dummy's ♠A.
+  3   N C8  E C5  S CJ  W C3
+      note: A club toward your hand. East plays low, and the jack wins.
+  4   S D3  W D7  N DK  E D2
+      note: Back to dummy with the ♦K, to lead clubs again. West ducks, and the king wins.
+  5   N C2  E C6  S CQ  W C9
+      note: Again toward your hand. The queen wins.
+  6   S CA  W H5  N S5  E CT
+      note: The ♣A. West is out of clubs, so East's king will win the next one.
+  7   S C7  W H8  N H2  E CK
+      note: Give up a club to the king. Your last club will be a winner.
+  8   E D6  S H6  W DA  N D5
+  9   W DJ  N H3  E S3  S H7
+  10  W D9  N H9  E S9  S S7
+      note: West takes his diamonds.
+  11  W HT  N HQ  E HK  S HA
+  12  S SK  W SQ  N SJ  E HJ
+  13  S C4  W ST  N S8  E H4
+      note: Your last club takes the last trick. 9 tricks: 3NT made.
+
+play recap:
+  The plan: lead clubs from dummy toward your A-Q-J, using the ♠A and ♦K
+  to get there. East had the king, so your clubs brought in four tricks.
+
+  3NT made. Partner's Stayman found no major fit, and your 2♦ steered
+  your side to the right game.

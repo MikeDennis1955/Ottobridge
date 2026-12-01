@@ -1,0 +1,79 @@
+# Lesson 8, Exercise 4 from the lesson text: 7 KQT92 AT94 Q87, 1H-1S. Rebid 2D (Mike's answer was 1NT; 1NT kept as a fair shot).
+title: Your second suit
+id: L08-06
+type: exercise
+lesson: 8
+concepts: 8.5, 8.1
+student: S
+board: 6
+
+deal:            # spades  hearts  diamonds  clubs
+  N  Q984    J5      K632    J43
+  E  AT63    A63     75      K962
+  S  7       KQT92   AT94    Q87
+  W  KJ52    874     QJ8     AT5
+
+auction:
+  E Pass
+  S 1H*    = 13+ points, 5+ hearts
+     key: 11 HCP plus 2 for the singleton is 13, and five hearts. Open 1♥: the longer suit first.
+     not 1D: With five hearts and four diamonds, open the longer suit.
+     not Pass: Count the singleton: 11 plus 2 is 13, enough to open.
+     not *: With 13 points and five hearts, what do you open?
+  W Pass
+  N 1S     = 6+ points, 4+ spades
+  E Pass
+  S 2D*    = A minimum, 4+ diamonds
+     key: Partner's 1♠ has somewhat taken the wind out of your sails. Put on the brakes with a modest rebid: 2♦ shows your second suit and no extra strength.
+     not 1NT: 1NT is a fair shot too, and it's just as modest. But it promises a balanced hand, and a singleton spade isn't balanced.
+     not 2H: Repeating your hearts would promise six. You have five, and a second suit.
+     not 2S: Partner's spades might be only four, and you have one. Is that a fit?
+     not *: You have a minimum and a second suit. How can you show both?
+  W Pass
+  N Pass   = Prefers diamonds: no game
+  E Pass
+
+auction recap:
+  You opened 1♥ and partner bid spades, where you have a singleton. Your 2♦
+  showed a second suit and a minimum hand. Partner, with four diamonds and
+  only two hearts, was happy to pass. You are declarer, because you bid
+  diamonds first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 4-6
+  spades: 1 = One small spade.
+  hearts: 1 = The K-Q-10 drive out the ace; the rest are then winners.
+  diamonds: 0-1 = Ace and dummy's king, but the queen and jack are out. West led the queen, so he has the jack too.
+  clubs: 2-3 = The queen, opposite dummy's jack. The ace and king are out.
+  remind: You can afford six losers in 2♦. Count them suit by suit in your own hand.
+
+play:
+  1   W DQ  N D2  E D5  S DA
+      note: West leads a trump. You win the ace.
+  2   S D4  W D8  N DK  E D7
+      note: The plan: draw two rounds of trumps, then set up your hearts. Over to dummy's king.
+  3   N H5  E H3  S HQ  W H4
+      note: Lead a heart toward your K-Q. The queen wins.
+  4   S HK  W H7  N HJ  E HA
+      note: Keep going: drive out the ♥A.
+  5   E SA  S S7  W S2  N S4
+  6   E C2  S C7  W CA  N C3
+  7   W CT  N CJ  E CK  S C8
+  8   E C9  S CQ  W C5  N C4
+      note: Your ♣Q wins.
+  9   S HT  W H8  N S8  E H6
+      note: Now your hearts are winners.
+  10  S H9  W S5  N S9  E C6
+  11  S H2  W DJ  N SQ  E S3
+      note: West ruffs with his jack, the trump that was always going to win a trick.
+  12  W SK  N D3  E S6  S D9
+  13  S DT  W SJ  N D6  E ST
+      note: 8 tricks: 2♦ made.
+
+play recap:
+  The plan: draw two rounds of trumps, then drive out the ♥A and enjoy
+  the hearts. You lost a spade, a heart, two clubs and West's ♦J.
+
+  2♦ made. 1♥ then 2♦ showed partner both your suits, and he chose the
+  one where your side had eight cards.

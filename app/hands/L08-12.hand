@@ -1,0 +1,74 @@
+# Lesson 8, new hand: partner opens 1D; with four hearts and four diamonds, show the major first. (Under Lesson 2's chart the raise came first.)
+title: Hearts before the diamond raise
+id: L08-12
+type: exercise
+lesson: 8
+concepts: 8.4
+student: S
+board: 12
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJ3     Q72     AK84    T63
+  E  K762    T98     95      AQ84
+  S  85      KJ64    QT73    K92
+  W  QT94    A53     J62     J75
+
+auction:
+  W Pass
+  N 1D     = 13+ points, 3+ diamonds
+  E Pass
+  S 1H*    = 6+ points, 4+ hearts
+     key: 9 points, four diamonds and four hearts. A raise would deny a four-card major, so show your hearts first.
+     not 2D: Partner might have only three diamonds, and a raise would deny a four-card major. Which suit should you show first?
+     not 1NT: 1NT denies a four-card major. You have four hearts.
+     not Pass: Did you count your points? 9 is enough to respond.
+     not *: Over a minor, what should you show first?
+  W Pass
+  N 1NT    = 13-14, balanced, fewer than 4 hearts
+  E Pass
+  S Pass*  = No game: about 23
+     key: Partner has a balanced 13 or 14 and fewer than four hearts. 9 plus 14 is 23 at most. Pass.
+     not 2D: Partner is balanced, and 1NT is a fine spot. Why go back to diamonds?
+     not 2H: Partner didn't raise, so she has fewer than four hearts. Is that a fit?
+     not 2NT: Did you add it up? 9 plus 13-14 is 22 or 23, short of 25.
+     not *: Partner showed a balanced minimum. Can your side have 25?
+  W Pass
+
+auction recap:
+  Partner's 1♦ might have been only three cards, and under our new rules
+  responder strains to show a four-card major, so you bid 1♥ first. No
+  heart fit this time: partner rebid 1NT, a balanced minimum. North is
+  declarer, because she bid no-trump first, and so East will lead to the
+  first trick.
+
+play:
+  1   E S2  S S5  W SQ  N SA
+      note: Declarer wins the ♠A.
+  2   N DA  E D5  S D3  W D2
+      note: Declarer's plan: run the diamonds, then drive out the ♥A. The diamonds first.
+  3   N DK  E D9  S D7  W D6
+  4   N D4  E C4  S DQ  W DJ
+      note: West's jack falls under dummy's queen.
+  5   S DT  W C5  N D8  E H8
+      note: Dummy's last diamond is a winner too.
+  6   S HK  W H3  N H2  E H9
+      note: Now drive out the ♥A. The king wins.
+  7   S HJ  W HA  N H7  E HT
+  8   W ST  N SJ  E SK  S S8
+      note: West returns partner's suit.
+  9   E S7  S H4  W S4  N S3
+  10  E S6  S H6  W S9  N C3
+      note: The defense takes its spades.
+  11  W H5  N HQ  E C8  S C9
+      note: Declarer's ♥Q wins.
+  12  N C6  E CQ  S CK  W C7
+      note: A club toward dummy's king. It wins.
+  13  S C2  W CJ  N CT  E CA
+      note: 8 tricks: 1NT made with an overtrick.
+
+play recap:
+  The plan: run the diamonds, then drive out the ♥A. The defense took
+  three spades, the ♥A and the ♣A.
+
+  1NT made with an overtrick. Your 1♥ looked for a heart fit first; when
+  partner had none, 1NT was a fine spot.

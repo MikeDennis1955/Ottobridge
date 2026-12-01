@@ -1,0 +1,77 @@
+# Lesson 8, Exercise 6 from the lesson text: AQT5 K5 AJT753 3 over partner's 1H. Respond 2D; partner rebids 2H (six), and you bid game.
+title: A strong hand: take your time
+id: L08-09
+type: exercise
+lesson: 8
+concepts: 8.3, 8.5
+student: S
+board: 9
+
+deal:            # spades  hearts  diamonds  clubs
+  N  96      AQJ864  K4      KJ2
+  E  J84     T973    9       AQ985
+  S  AQT5    K5      AJT753  3
+  W  K732    2       Q862    T764
+
+auction:
+  N 1H     = 13+ points, 5+ hearts
+  E Pass
+  S 2D*    = 10+ points, 5+ diamonds
+     key: 14 HCP and six diamonds. With this much strength opposite an opening bid, you'll have room later to show spades or support hearts. Get the auction moving with a bid that hints at your strength.
+     not 1S: Your spades are good, but your diamonds are longer, and you're strong enough to bid them at the two level. Which suit tells partner more?
+     not 2H: 2♥ shows 6-9 points. Is that your hand?
+     not 3H: A jump to 3♥ promises four hearts. You have two.
+     not *: You have a good hand and six diamonds. Which response shows them?
+  W Pass
+  N 2H     = A minimum, 6+ hearts
+  E Pass
+  S 4H*    = Game
+     key: Partner's 2♥ shows six hearts, and you have two: eight trumps. Your 14 points (17 counting your short suits) plus her opening make well over 25. Bid game.
+     not 2S: Partner has six hearts and you have two: you've found your fit. Why keep looking?
+     not 3H: You know about the fit and you know there are enough points for game. Why stop short?
+     not Pass: Your strong hand plus partner's opening make more than 25. Is that a partscore?
+     not 3NT: Partner's six hearts and your two make eight. Isn't the major the better game?
+     not *: Partner showed six hearts. How many do you have, and how many points do you have together?
+  W Pass
+  N Pass   = Game reached
+  E Pass
+
+auction recap:
+  Your 2♦ showed a good hand with diamonds. Partner rebid her hearts,
+  promising six, so your doubleton king made eight trumps, and with your
+  strength you went straight to game. North is declarer, because she bid
+  hearts first, and so East will lead to the first trick.
+
+play:
+  1   E S4  S SA  W S2  N S6
+      note: Dummy's ace wins.
+  2   S HK  W H2  N H4  E H3
+      note: Declarer's plan: draw trumps, then set up dummy's diamonds. The king first, the high card from the short side.
+  3   S H5  W S3  N HA  E H7
+      note: West shows out: East started with four trumps.
+  4   N HQ  E H9  S C3  W S7
+      note: Keep drawing.
+  5   N HJ  E HT  S S5  W C4
+      note: East's last trump falls.
+  6   N DK  E D9  S D3  W D2
+      note: Now the diamonds: the king first, from the short side.
+  7   N D4  E C5  S DA  W D6
+      note: Over to dummy's ace. East shows out.
+  8   S DJ  W DQ  N H6  E C8
+      note: Ruff a diamond to wipe out West's queen. Dummy's 10 is now a winner.
+  9   N S9  E S8  S ST  W SK
+      note: Declarer leads a spade toward dummy's Q-10, hoping for a way back to the diamonds. West wins the king, but dummy's queen is now high.
+  10  W C6  N C2  E CQ  S D5
+  11  E CA  S D7  W C7  N CJ
+      note: East takes two clubs.
+  12  E SJ  S SQ  W D8  N CK
+      note: Dummy's ♠Q wins.
+  13  S DT  W CT  N H8  E C9
+      note: And the ♦10. 10 tricks: 4♥ made.
+
+play recap:
+  The plan: draw trumps, then set up dummy's diamonds with a ruff. The
+  defense took a spade and two clubs.
+
+  4♥ made. Your 2♦ showed a good hand first; when partner's 2♥ promised
+  six hearts, your two made eight, and you knew there was a game.

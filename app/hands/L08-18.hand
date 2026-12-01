@@ -1,0 +1,80 @@
+# Lesson 8, new hand: open 1S with five spades and four hearts; over 1NT, show the hearts. Partner has four.
+title: Five spades and four hearts
+id: L08-18
+type: exercise
+lesson: 8
+concepts: 8.5, 8.1
+student: S
+board: 18
+
+deal:            # spades  hearts  diamonds  clubs
+  N  82      KT75    Q964    KJ2
+  E  T93     42      JT72    AQT9
+  S  AKJ74   QJ93    K5      83
+  W  Q65     A86     A83     7654
+
+auction:
+  E Pass
+  S 1S*    = 13+ points, 5+ spades
+     key: 14 HCP, five spades and four hearts. Open the longer suit: 1♠.
+     not 1H: Hearts are your shorter suit, and 1♥ promises five. Which suit is longer?
+     not 1NT: 1NT shows 15-17 and a balanced hand. Did you count 14?
+     not *: With five spades and four hearts, which suit do you open?
+  W Pass
+  N 1NT    = 6-9 points, fewer than 3 spades
+  E Pass
+  S 2H*    = A minimum, 4+ hearts
+     key: No spade fit, but you have a second suit. Bid it: partner may have four hearts.
+     not 2S: Repeating spades would promise six. You have five, and four hearts.
+     not Pass: 1NT might be fine, but you have a second suit. Should partner hear about it?
+     not 2NT: Did you add it up? 14 plus 6-9 is unlikely to reach 25.
+     not *: Partner has fewer than three spades. What else can you tell her?
+  W Pass
+  N Pass   = Four hearts: happy to play there
+  E Pass
+
+auction recap:
+  Partner's 1NT denied three spades, so you showed your hearts, and she
+  had four. You are declarer, because you bid hearts first, and so West
+  will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 4-5
+  spades: 0-1 = A-K-J-7-4 opposite two small. The queen is out; dummy can ruff a third round.
+  hearts: 1 = Q-J-9-3 opposite K-10-7-5: only the ace is out.
+  diamonds: 1 = The king, opposite dummy's queen. The ace is out.
+  clubs: 2 = Two small, opposite dummy's K-J. The ace and queen are out.
+  remind: You can afford six losers in 2♥. Count them suit by suit in your own hand.
+
+play:
+  1   W C4  N C2  E CT  S C3
+  2   E CA  S C8  W C5  N CJ
+      note: East takes two clubs.
+  3   E H4  S HJ  W HA  N H5
+      note: The plan: draw trumps, set up the spades with a ruff in dummy, and lead toward your ♦K. Trumps first: drive out the ace.
+  4   W H6  N H7  E H2  S HQ
+  5   S H9  W H8  N HK  E S3
+      note: Overtake with dummy's king: the last trump, and you're in dummy to lead diamonds.
+  6   N D4  E D2  S DK*  W DA
+      DK key: Play the king. If East has the ace, the king wins; if West has it, he'd win either way.
+      DK not D5: Keep the king back, and it may fall under the ace later. Is there a reason not to try it now?
+      note: A diamond toward your king.
+  7   W D3  N DQ  E D7  S D5
+  8   N S2  E S9  S SA  W S5
+      note: Now the spades: the ace and king, then ruff one in dummy.
+  9   S SK  W S6  N S8  E ST
+  10  S S4  W SQ  N HT  E DT
+      note: Dummy ruffs. West's queen falls, so your ♠J-7 are winners.
+  11  N D9  E DJ  S H3  W D8
+      note: You ruff a diamond to get back to your hand.
+  12  S SJ  W C7  N D6  E C9
+  13  S S7  W C6  N CK  E CQ
+      note: 9 tricks: 2♥ made with an overtrick.
+
+play recap:
+  The plan: draw trumps, then set up the spades by ruffing one in dummy.
+  The defense took two clubs and the red aces.
+
+  2♥ made with an overtrick. After partner's 1NT, your 2♥ showed a second
+  suit, and partner's four hearts made an eight-card fit.

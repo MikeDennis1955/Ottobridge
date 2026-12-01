@@ -1,0 +1,80 @@
+# Lesson 8, new hand: an old sequence. Open 1S with five; partner's jump raise shows four and an opening hand; bid game.
+title: Partner jumps to 3♠
+id: L08-19
+type: exercise
+lesson: 8
+concepts: 8.1, 8.3
+student: S
+board: 19
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJ74    KQ3     Q8      J952
+  E  6       JT87    JT93    AKT6
+  S  KQT85   A4      K762    83
+  W  932     9652    A54     Q74
+
+auction:
+  S 1S*    = 13+ points, 5+ spades
+     key: 12 HCP plus 1 for each doubleton is 14, and five spades. Open 1♠.
+     not 1D: With five spades and four diamonds, open the longer suit.
+     not Pass: Count the doubletons: 12 plus 2 is 14, enough to open.
+     not *: With 14 points and five spades, what do you open?
+  W Pass
+  N 3S     = An opening hand or better, 4+ spades: forcing to game
+  E Pass
+  S 4S*    = Game
+     key: Partner's jump shows an opening hand and four spades: nine trumps, and two opening hands make game. Bid it.
+     not Pass: Partner's 3♠ is forcing. Two opening hands add up to game.
+     not 3NT: You have nine spades between you. Isn't the major the better game?
+     not *: Partner's jump raise is forcing to game. Which game?
+  W Pass
+  N Pass   = Game reached
+  E Pass
+
+auction recap:
+  Partner's jump raise promised an opening hand and four spades, so with
+  your five you had nine trumps and enough points for game. You are
+  declarer, because you bid spades first, and so West will lead to the
+  first trick.
+
+planning:
+  trumps out: 4
+  losers: 3-5
+  spades: 0 = K-Q-10-8-5 and dummy's A-J: all winners.
+  hearts: 0 = Your ace and dummy's K-Q.
+  diamonds: 1-3 = The king, opposite dummy's Q-8. The ace is out, but dummy can ruff the later rounds.
+  clubs: 2 = Two small, opposite dummy's jack. The ace, king and queen are out.
+  remind: You can afford three losers in 4♠. Count them suit by suit in your own hand.
+
+play:
+  1   W H2  N HK  E H7  S H4
+      note: Dummy's king wins.
+  2   N S4  E S6  S SQ  W S2
+      note: The plan: draw trumps, then set up the diamonds, ruffing in dummy. Trumps first.
+  3   S SK  W S3  N S7  E H8
+      note: East shows out. West still has one trump.
+  4   S S8  W S9  N SJ  E HT
+      note: West's last trump falls.
+  5   N D8  E D3  S DK  W D4
+      note: Now the diamonds, toward your king. It wins.
+  6   S D2  W D5  N DQ  E D9
+      note: Toward dummy's queen. West plays low, and the queen wins.
+  7   N HQ  E HJ  S HA  W H5
+      note: Back to your hand with the ♥A.
+  8   S D6  W DA  N SA  E DT
+      note: Dummy ruffs, and West's ace falls.
+  9   N H3  E C6  S S5  W H6
+      note: You ruff dummy's last heart.
+  10  S D7  W C4  N C2  E DJ
+      note: Your last diamond loses to East's jack.
+  11  E CA  S C3  W C7  N C5
+  12  E CK  S C8  W CQ  N C9
+  13  E CT  S ST  W H9  N CJ
+      note: Your last trump wins. 10 tricks: 4♠ made.
+
+play recap:
+  The plan: draw trumps, then work on the diamonds with a ruff in dummy.
+  You lost a diamond and two clubs.
+
+  4♠ made. Partner's jump raise showed an opening hand and four spades,
+  and the rest was easy: two opening hands and nine trumps.

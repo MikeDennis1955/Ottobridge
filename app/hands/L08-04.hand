@@ -1,0 +1,80 @@
+# Lesson 8, Exercise 2 from the lesson text: 7532 Q75 KQT7 65 over partner's 1D. Show the major, not the diamond support.
+title: Chunky diamonds, but bid your spades
+id: L08-04
+type: exercise
+lesson: 8
+concepts: 8.4
+student: S
+board: 4
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJ84    K6      A984    Q43
+  E  QT      J932    J63     A987
+  S  7532    Q75     KQT7    65
+  W  K96     AT84    52      KJT2
+
+auction:
+  W Pass
+  N 1D     = 13+ points, 3+ diamonds
+  E Pass
+  S 1S*    = 6+ points, 4+ spades
+     key: It's tempting to raise with such chunky diamonds, but it's a minor. With likely just one bid for this hand, use it to show your four-card major.
+     not 2D: Nice diamonds! But a raise of a minor denies a four-card major. Which suit is worth more if partner has four of them too?
+     not 1NT: 1NT denies a four-card major. You have four spades, ugly as they are.
+     not Pass: Did you count your points? 7 is enough to respond.
+     not *: Over a minor, what should you show first?
+  W Pass
+  N 2S     = 4-card support, a minimum
+  E Pass
+  S Pass*  = No game
+     key: Partner has four spades and a minimum. Your 7 points can't make 25. Pass, and enjoy the fit you found.
+     not 3S: Did you add it up? 7 plus a minimum opening is about 20.
+     not 3D: You've found eight spades. Why go back to diamonds?
+     not *: Partner raised you with a minimum. Is there a game?
+  W Pass
+
+auction recap:
+  Partner opened 1♦, and you bid your spades instead of raising diamonds.
+  It paid off: partner had four spades too. Eight trumps in a major,
+  instead of a diamond partscore. You are declarer, because you bid spades
+  first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 4-6
+  spades: 1-2 = Four small, opposite dummy's ace and jack. The king, queen and ten are out.
+  hearts: 1-2 = The queen and dummy's king, but the ace is out. Dummy can ruff a third heart.
+  diamonds: 0 = Your K-Q-10 and dummy's ace: all winners.
+  clubs: 2 = Two small clubs; dummy's queen won't stop the ace and king.
+  remind: You can afford six losers in 2♠. Count them suit by suit in your own hand.
+
+play:
+  1   W CJ  N C3  E C7  S C5
+  2   W CK  N C4  E C8  S C6
+      note: West takes two clubs.
+  3   W D5  N D8  E DJ  S DQ
+  4   S S2  W S6  N SA  E ST
+      note: The plan: knock out the top trumps, then use the diamonds and hearts. Cash dummy's ace first: sometimes an honor falls, and here East's ten does.
+  5   N SJ  E SQ  S S3  W S9
+      note: Now the jack, to drive out another high trump.
+  6   E D6  S DK  W D2  N D9
+  7   S H5  W H4  N HK  E H2
+      note: Lead a heart toward dummy's king. West plays low, and the king wins.
+  8   N H6  E H3  S HQ  W HA
+      note: Back toward your queen. West takes the ace.
+  9   W SK  N S8  E H9  S S5
+      note: West takes his trump king and draws a trump from dummy.
+  10  W CT  N CQ  E CA  S S7
+  11  S D7  W H8  N DA  E D3
+      note: Over to dummy's ♦A.
+  12  N D4  E HJ  S DT  W HT
+      note: Your ♦10 is the last diamond.
+  13  S H7  W C2  N S4  E C9
+      note: Dummy's last trump takes the last trick. 8 tricks: 2♠ made.
+
+play recap:
+  The plan: drive out the top trumps, then take your diamonds and the
+  hearts' king and queen. You lost two trumps, a heart and two clubs.
+
+  2♠ made. A diamond raise would have left you in diamonds, or passing at
+  the one level. Bidding your spades found the eight-card major fit.

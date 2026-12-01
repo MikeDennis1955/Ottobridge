@@ -1,0 +1,90 @@
+# Lesson 8, new hand: open 1S with six, partner responds 1NT, rebid 2S to show the sixth spade.
+title: Rebid your six-card suit
+id: L08-11
+type: exercise
+lesson: 8
+concepts: 8.5, 8.1
+student: S
+board: 11
+
+deal:            # spades  hearts  diamonds  clubs
+  N  82      QJ83    K954    J43
+  E  KT3     AT74    T62     KT9
+  S  AQJ964  K5      83      Q72
+  W  75      962     AQJ7    A865
+
+auction:
+  S 1S*    = 13+ points, 5+ spades
+     key: 12 HCP plus 1 for each doubleton is 14, and six good spades. Open 1♠.
+     not Pass: Count the doubletons: 12 plus 2 is 14, enough to open.
+     not 2S: A two-bid shows 22+ points. You have 14.
+     not *: With 14 points and six spades, what do you open?
+  W Pass
+  N 1NT    = 6-9 points, fewer than 3 spades
+  E Pass
+  S 2S*    = A minimum, 6+ spades
+     key: Partner has at most two spades, but you have six: with two, that's eight. Repeating your suit shows six of them and a minimum.
+     not Pass: 1NT is possible, but your six spades will take more tricks with spades as trumps. How can you show partner the extra length?
+     not 3S: A jump would show extra strength. 14 plus partner's 6-9 is short of 25.
+     not 2NT: Did you add it up? 14 plus 6-9 is unlikely to reach 25.
+     not *: Partner has at most two spades. How can you tell her you have six?
+  W Pass
+  N Pass   = Two spades: happy to play there
+  E Pass
+
+auction recap:
+  Your 1♠ promised five spades, so partner's 1NT, without three of them,
+  didn't mean no fit: your 2♠ showed a sixth spade, and partner's two make
+  eight trumps. You are declarer, because you bid spades first, and so West
+  will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 4-7
+  spades: 0-1 = A-Q-J-9-6-4 opposite two small. The king is out.
+  hearts: 1 = The king and dummy's Q-J, but the ace is out.
+  diamonds: 1-2 = Two small, opposite dummy's king.
+  clubs: 2-3 = The queen, opposite dummy's jack. The ace and king are out.
+  remind: You can afford six losers in 2♠. Count them suit by suit in your own hand.
+  remind: Dummy has few ways in. How will you get there?
+
+play:
+  1   W H9  N H3  E H4  S HK
+      note: Your ♥K wins.
+  2   S SA  W S5  N S2  E S3
+      note: The ace of trumps first.
+  3   S H5*  W H2  N HQ  E HA
+      H5 key: Drive out the ♥A now. Then dummy's ♥J is a winner: a way into dummy, and a place to throw a loser.
+      H5 not S: More trumps can wait. Dummy's hearts are your only way into dummy. How can you make them winners?
+      H5 not D: Dummy's hearts are your only way into dummy. How can you make them winners?
+      H5 not C: Dummy's hearts are your only way into dummy. How can you make them winners?
+      note: Lead a heart to drive out the ace.
+  4   E D2  S D3  W DJ  N DK
+      note: Dummy's king wins.
+  5   N HJ*  E H7  S D8  W H6
+      HJ key: Dummy's ♥J is a winner. Throw your last diamond on it.
+      HJ not S: First take the ♥J and throw away a diamond loser. Then lead a trump.
+      HJ not D: Dummy's ♥J is a winner. What can you throw on it?
+      HJ not C: Dummy's ♥J is a winner. What can you throw on it?
+      note: Cash the ♥J, and throw away your losing diamond.
+  6   N S8  E ST  S SJ  W S7
+      note: While you're in dummy, lead a trump toward your A-Q-J. East plays the ten, and your jack wins.
+  7   S SQ  W D7  N H8  E SK
+      note: Now the queen. East takes the king.
+  8   E D6  S S4  W DQ  N D5
+      note: You ruff the diamond.
+  9   S C2  W C5  N CJ  E CK
+      note: Now the clubs.
+  10  E DT  S S6  W DA  N D9
+      note: You ruff again.
+  11  S C7  W C6  N C3  E CT
+  12  E HT  S S9  W C8  N D4
+  13  S CQ  W CA  N C4  E C9
+      note: 8 tricks: 2♠ made.
+
+play recap:
+  The plan: drive out the ♥A so dummy's ♥J could take a trick, then throw
+  your diamond loser on it. You lost a heart, a trump and three clubs.
+
+  2♠ made. After partner's 1NT, your 2♠ showed the sixth spade: with
+  partner's two, an eight-card fit.
