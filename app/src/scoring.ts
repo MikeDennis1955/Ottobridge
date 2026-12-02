@@ -2,9 +2,11 @@
 // Copy-edited; arithmetic checked. Bids like 4H are shown with suit symbols by the page renderer.
 import type { Block } from './lessons';
 
+export interface TableBlock { table: string[][]; caption?: string } // first row is the header
+
 export const SCORING_TITLE = 'Scoring at Contract Bridge';
 
-export const SCORING: Block[] = [
+export const SCORING: (Block | TableBlock)[] = [
   { note: '**Note:** Please don\'t worry about memorizing all of this. You may never be asked to score up a hand, and the details are complex. Bridge scorepads are frequently printed with cheat sheets to help score hands.' },
   { h: 'The executive summary' },
   'Large bonuses are available for bidding and making the following contracts: 3NT, 4H, 4S, 5C and 5D. We call these “game contracts” because they each score 100 points or more in terms of the tricks bid and made (see below for details). Successful contracts at the six-level (“small slam”) or the seven-level (“grand slam”) offer much larger bonuses, but because they are so rare, we will not focus on them at this time. However, much of what you and your partner are exploring during the bidding is whether or not you have sufficient combined assets to bid a game contract with a reasonable shot of success. It is this framing of the bidding process that will deservedly receive most of our attention in studying bidding methods.',

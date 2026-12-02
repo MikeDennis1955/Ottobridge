@@ -1,7 +1,7 @@
 // Lesson text for the student's lesson pages. Mike's text, verbatim from the lesson PDFs,
 // split at his own headings and assigned to the concept ids used in the .hand files.
 // Blocks: a plain string is a paragraph; {list: [...]} is a bullet list; {h: '...'} a small heading.
-export type Block = string | { list: string[] } | { h: string } | { sub: string } | { pre: string } | { auction: string[] } | { note: string } | { ol: string[] } | { aside: string; text: string[] } | { table: string[][]; caption?: string }; // aside: a boxed sidebar in Mike's text // auction: calls in order, North deals
+export type Block = string | { list: string[] } | { h: string } | { sub: string } | { pre: string } | { auction: string[] } | { note: string } | { ol: string[] } | { aside: string; text: string[] }; // aside: a boxed sidebar in Mike's text // auction: calls in order, North deals
 export interface Concept { id: string; name: string; quote: string; text: Block[]; practice?: Block[] }
 export interface Lesson { conceptsSub?: boolean; n: number; title: string; date?: string; introFold?: string; intro: Block[]; concepts: Concept[]; outro?: Block[]; practiceIntro?: Block[]; body?: Block[] } // practiceIntro: lead-in above the Practice button at the end
 

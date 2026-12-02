@@ -8,7 +8,7 @@ declare const claude: any;
 import { scoreHand } from './score';
 import { Recorder, type Recording } from './recorder';
 import { LESSONS, CATALOG, systemFor, type Block, type Concept, type Lesson } from './lessons';
-import { SCORING, SCORING_TITLE } from './scoring';
+import { SCORING, SCORING_TITLE, type TableBlock } from './scoring';
 
 // ---------- state ----------
 type Step =
@@ -346,7 +346,7 @@ const bidSyms = (t: string) => prose(t).replace(/\b([1-7])([CDHS])\b/g, (_, n, s
   .replace(/\[\[scoring\|(.+?)\]\]/g, '<button class="linkbtn" data-page="scoring">$1</button>') // link to the Scoring page
   .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
 function blocksHTML(bs: Block[]) {
-  return bs.map(b => typeof b === 'string' ? `<p>${bidSyms(b)}</p>` : 'list' in b ? `<ul>${b.list.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ul>` : 'aside' in b ? `<aside class="laside"><div class="lasidet">${esc(b.aside)}</div>${b.text.map(x => `<p>${bidSyms(x)}</p>`).join('')}</aside>` : 'ol' in b ? `<ol>${b.ol.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ol>` : 'sub' in b ? `<h4>${esc(b.sub)}</h4>` : 'note' in b ? `<aside class="lnote">${bidSyms(b.note)}</aside>` : 'pre' in b ? `<pre class="lpre">${bidSyms(b.pre)}</pre>` : 'table' in b ? `<div class="ltablew"><table class="ltable">${b.table.map((r, i) => `<tr>${r.map(c => i ? `<td>${bidSyms(c)}</td>` : `<th>${bidSyms(c)}</th>`).join('')}</tr>`).join('')}</table>${b.caption ? `<div class="lcap">${esc(b.caption)}</div>` : ''}</div>` : 'auction' in b ? ((a: string[]) => `<table class="lauc"><tr><th>West</th><th>North</th><th>East</th><th>South</th></tr>${Array.from({ length: Math.ceil(a.length / 4) }, (_, r) => `<tr>${[0, 1, 2, 3].map(c => `<td>${a[r * 4 + c] ? bidSyms(a[r * 4 + c]) : ''}</td>`).join('')}</tr>`).join('')}</table>`)(['', ...b.auction]) : `<h3>${esc(b.h)}</h3>`).join('');
+  return bs.map(b => typeof b === 'string' ? `<p>${bidSyms(b)}</p>` : 'list' in b ? `<ul>${b.list.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ul>` : 'aside' in b ? `<aside class="laside"><div class="lasidet">${esc(b.aside)}</div>${b.text.map(x => `<p>${bidSyms(x)}</p>`).join('')}</aside>` : 'ol' in b ? `<ol>${b.ol.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ol>` : 'sub' in b ? `<h4>${esc(b.sub)}</h4>` : 'note' in b ? `<aside class="lnote">${bidSyms(b.note)}</aside>` : 'pre' in b ? `<pre class="lpre">${bidSyms(b.pre)}</pre>` : 'auction' in b ? ((a: string[]) => `<table class="lauc"><tr><th>West</th><th>North</th><th>East</th><th>South</th></tr>${Array.from({ length: Math.ceil(a.length / 4) }, (_, r) => `<tr>${[0, 1, 2, 3].map(c => `<td>${a[r * 4 + c] ? bidSyms(a[r * 4 + c]) : ''}</td>`).join('')}</tr>`).join('')}</table>`)(['', ...b.auction]) : `<h3>${esc(b.h)}</h3>`).join('');
 }
 function conceptOf(lesson: number, id: string): Concept | undefined { return LESSONS.find(l => l.n === lesson)?.concepts.find(c => c.id === id); }
 // --- progress and resume (browser storage only) ---
@@ -428,10 +428,13 @@ function renderWrap() {
   $('#tohome').onclick = goHome;
 }
 
+function tableHTML(b: TableBlock) {
+  return `<div class="ltablew"><table class="ltable">${b.table.map((r, i) => `<tr>${r.map(c => i ? `<td>${bidSyms(c)}</td>` : `<th>${bidSyms(c)}</th>`).join('')}</tr>`).join('')}</table>${b.caption ? `<div class="lcap">${esc(b.caption)}</div>` : ''}</div>`;
+}
 // The scoring write-up, its own page (linked from Lesson 1's last paragraph).
 function renderScoring() {
   const el = $('#lessonview');
-  el.innerHTML = `<div class="lpage"><h1>${esc(SCORING_TITLE)}</h1><div class="lprose">${blocksHTML(SCORING)}</div><div class="row wraprow">${S.lesson ? `<button class="btn" data-lesson="${S.lesson}">Back to Lesson ${S.lesson}</button>` : ''}<button class="btn" id="tohome">Back to your lessons</button></div></div>`;
+  el.innerHTML = `<div class="lpage"><h1>${esc(SCORING_TITLE)}</h1><div class="lprose">${SCORING.map(b => typeof b === 'object' && 'table' in b ? tableHTML(b) : blocksHTML([b])).join('')}</div><div class="row wraprow">${S.lesson ? `<button class="btn" data-lesson="${S.lesson}">Back to Lesson ${S.lesson}</button>` : ''}<button class="btn" id="tohome">Back to your lessons</button></div></div>`;
   el.querySelectorAll<HTMLButtonElement>('[data-lesson]').forEach(b => b.onclick = () => openLesson(Number(b.dataset.lesson)));
   $('#tohome').onclick = goHome;
 }
