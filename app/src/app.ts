@@ -873,6 +873,7 @@ function studentPlays(L: Loaded, i: number): boolean {
   const s = L.script!, st = L.steps[i]; if (st.kind !== 'card') return false;
   const pc = s.play[st.t].cards[st.c], c = L.derived?.contract;
   if (pc.studentDecides) return true;
+  if (s.type === 'example') return false; // a demo plays itself, even when the student is declarer
   if (!c) return false;
   if (c.declarer === s.student) return pc.seat === s.student || pc.seat === partner(s.student);
   if (partner(c.declarer) === s.student) return false; // student is dummy: partner plays
