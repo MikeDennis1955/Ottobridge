@@ -285,7 +285,35 @@ function printHand() {
     ${s.playRecap ? `<h2>Play recap</h2><p>${prose(s.playRecap)}</p>` : ''}
     ${result}`;
   $('#menu').hidden = true;
-  try { window.print(); } catch { /* printing blocked (e.g. inside a sandboxed frame) */ }
+  // Some frames (e.g. the claude.ai review link) silently ignore print(). If no print dialog starts, offer the sheet in a tab of its own.
+  let started = false;
+  const mark = () => { started = true; };
+  window.addEventListener('beforeprint', mark, { once: true });
+  try { window.print(); } catch { /* blocked */ }
+  setTimeout(() => { window.removeEventListener('beforeprint', mark); if (!started) printFallback(); }, 600);
+}
+const PF_HINT = `<p class="pfhint">To print this hand or save it as a PDF, use your browser's Print command (Ctrl+P, or ⌘P on a Mac) if the Print dialog doesn't open by itself.</p>`;
+/** The print sheet as a page of its own (with its print styles), for when this page can't open the print dialog. */
+function printSheetDoc(): string {
+  const css: string[] = [];
+  for (const sh of Array.from(document.styleSheets)) {
+    let rules: CSSRuleList; try { rules = sh.cssRules; } catch { continue; }
+    for (const r of Array.from(rules)) if (r instanceof CSSMediaRule && /print/.test(r.conditionText ?? r.media.mediaText)) for (const x of Array.from(r.cssRules)) css.push(x.cssText);
+  }
+
+  const title = document.querySelector('#printsheet h1')?.textContent ?? 'Ottobridge hand';
+  return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)}</title><style>${css.join('\n')}\nbody{margin:24px;background:#fff;color:#000}#printsheet{display:block!important;max-width:18cm}.pfhint{font:14px system-ui,sans-serif;background:#fff6d6;border:1px solid #e0c66a;border-radius:8px;padding:8px 12px;max-width:18cm}@media print{.pfhint{display:none}}</style></head><body>${$('#printsheet').outerHTML.replace(' aria-hidden="true">', '>' + PF_HINT)}<script>window.onload=function(){setTimeout(function(){window.print()},300)}<\/script></body></html>`;
+}
+function printFallback() {
+  const url = URL.createObjectURL(new Blob([printSheetDoc()], { type: 'text/html' }));
+  const w = window.open(url, '_blank');
+  if (w) return;
+  // pop-ups blocked too: offer the page as a download
+  const box = document.getElementById('printfallback') ?? Object.assign(document.body.appendChild(document.createElement('div')), { id: 'printfallback' });
+  box.setAttribute('role', 'dialog');
+  box.innerHTML = `<p><b>This page can't open the Print dialog here.</b> Download the hand as a page, open it, and print or save it as a PDF from there.</p><div class="row"><a class="btn primary" download="${esc((document.querySelector('#printsheet h1')?.textContent ?? 'hand').replace(/[^\w ]+/g, '').trim() || 'hand')}.html" href="${url}">Download the hand</a><button class="btn" id="pfclose">Close</button></div>`;
+  box.hidden = false;
+  $('#pfclose').onclick = () => { box.hidden = true; };
 }
 
 // --- Record play (Reviewer mode): Mike plays the hand; threads read it from the 'recordings' collection ---
