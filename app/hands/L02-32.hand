@@ -43,12 +43,12 @@ play:
   2   W S2  N S7  E SK  S S6
       note: West returns partner's suit.
   3   E S8  S SJ  W H4  N S9
-  4   S CK  W C4  N C3  E C6
-      note: Declarer's plan: run the clubs. The king first, the high card from the short side.
-  5   S C8  W C5  N CA  E C7
-      note: Back to declarer's hand.
-  6   N CQ  E CJ  S C2  W H5
-      note: Keep going.
+  4   S C2  W C4  N CA  E C6
+      note: Declarer's plan: run the clubs. The ace first, keeping declarer's ♣Q-10 together.
+  5   N C3  E C7  S CK  W C5
+      note: Over to your ♣K. If a defender had shown out, declarer could now lead from your hand toward the ♣Q-10.
+  6   S C8  W H5  N CQ  E CJ
+      note: The clubs split 3-2: East's jack falls under the queen.
   7   N CT  E H8  S D4  W H7
       note: Declarer's clubs are all winners now.
   8   N C9  E D3  S D7  W H9

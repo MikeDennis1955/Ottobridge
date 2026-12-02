@@ -50,20 +50,20 @@ play:
   4   W DT  N D2  E DA  S D5
   5   E D9  S DK  W D4  N D3
       note: East returns partner's suit. Dummy wins.
-  6   S HA  W H3  N H2  E H4
-      note: Declarer's plan: draw trumps, then lead toward the ♣K. Trumps first.
-  7   S H5  W H9  N HK  E H8
-  8   N HQ  E C2  S H6  W HJ
-      note: West's jack falls. Their trumps are gone.
-  9   N D6  E D8  S DQ  W D7
-      note: Over to dummy's ♦Q. Declarer's ♦J is now a winner too.
+  6   S H5  W H3  N HK  E H4
+      note: Declarer's plan: draw trumps, then lead toward the ♣K. Trumps first: the king and queen, keeping your ♥A-10 together.
+  7   N HQ  E H8  S H6  W H9
+  8   N H7  E C2  S HA  W HJ
+      note: Had West shown out on the second round, declarer could lead toward your ♥A-10 now. Instead East is out, and West's jack falls. Their trumps are gone.
+  9   S DQ  W D7  N D6  E D8
+      note: Your ♦Q wins. Declarer's ♦J is now a winner too.
   10  S C4  W C5  N CK  E C3
       note: A club from dummy, toward the king. East plays low, and the king wins.
   11  N DJ  E C6  S C9  W C7
       note: The ♦J.
   12  N C8  E CA  S CQ  W CJ
       note: Give up a club to the ace.
-  13  E CT  S HT  W S4  N H7
+  13  E CT  S HT  W S4  N H2
       note: Dummy ruffs the last trick. 8 tricks: 2♥ made.
 
 play recap:

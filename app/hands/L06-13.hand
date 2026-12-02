@@ -56,9 +56,9 @@ play:
   6   E CT  S D2  W CK  N C5
       note: You have no clubs left, so you throw a diamond.
   7   W CA  N C6  E H6  S D4
-  8   W DK  N D9  E D3  S D6
-  9   W D5  N H4  E DA  S D8
-  10  E DQ  S DJ  W D7  N H8
+  8   W D5  N D9  E DA  S D6
+  9   E D3  S D8  W DK  N H4
+  10  W D7  N H8  E DQ  S DJ
   11  E HJ  S H2  W H5  N HA
       note: Declarer has to lead a heart at last. Partner wins the ace...
   12  N S8  E HK  S H7  W H9
