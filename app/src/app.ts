@@ -854,7 +854,7 @@ function copyText(t: string, msgSel: string) {
 const allVisible = () => S.mode === 'review' && S.showAll;
 function selectHand(i: number) { S.cur = i; askReset(); restart(); }
 function restart() {
-  if (S.playing) { clearInterval(S.playing); S.playing = 0; }
+  if (S.playing) { clearTimeout(S.playing); S.playing = 0; }
   S.picks.clear(); S.auto.clear(); S.plan = { vals: {}, checked: false }; S.step = 0; $('#tabbody').innerHTML = ''; render();
 }
 /** The student makes every one of their own calls (not in Example hands), plus any call marked *. */
@@ -1139,9 +1139,14 @@ function nextTrick(dir: 1 | -1) {
   while (i > 0 && i < L.steps.length - 1) { const st = L.steps[i]; if (st.kind !== 'card' || st.c === (dir > 0 ? 3 : 0)) break; i += dir; }
   go(i);
 }
+/** Autoplay pace (Mike, 2026-12-01): about 1.7 s per card, 2.5 s to look at a finished trick, 1.2 s per call. */
+function autoDelay(L: Loaded): number {
+  const st = L.steps[S.step];
+  return st?.kind === 'card' ? (st.c === 3 ? 2500 : 1700) : 1200;
+}
 function toggleAuto() {
-  if (S.playing) { clearInterval(S.playing); S.playing = 0; render(); return; }
-  S.playing = setInterval(() => {
+  if (S.playing) { clearTimeout(S.playing); S.playing = 0; render(); return; }
+  const tick = () => {
     const L = S.hands[S.cur];
     if (S.step >= L.steps.length - 1) { toggleAuto(); return; }
     // Autoplay plays cards (and skips the planning pause) for the student; it still stops for their calls
@@ -1158,7 +1163,9 @@ function toggleAuto() {
       : st.kind === 'planning' && S.mode === 'student' ? false
       : st.kind !== 'deal';
     if (pauseHere) toggleAuto();
-  }, 900);
+    if (S.playing) S.playing = window.setTimeout(tick, autoDelay(L));
+  };
+  S.playing = window.setTimeout(tick, 700);
   render();
 }
 // ---------- Ask Claude: open a new claude.ai chat with what the student can see ----------
