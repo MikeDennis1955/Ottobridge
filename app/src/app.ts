@@ -308,10 +308,10 @@ function printFallback() {
   const url = URL.createObjectURL(new Blob([printSheetDoc()], { type: 'text/html' }));
   const w = window.open(url, '_blank');
   if (w) return;
-  // pop-ups blocked too: offer the page as a download
+  // pop-ups blocked too (downloads are blocked in that frame as well): point to the public site, where printing works
   const box = document.getElementById('printfallback') ?? Object.assign(document.body.appendChild(document.createElement('div')), { id: 'printfallback' });
   box.setAttribute('role', 'dialog');
-  box.innerHTML = `<p><b>This page can't open the Print dialog here.</b> Download the hand as a page, open it, and print or save it as a PDF from there.</p><div class="row"><a class="btn primary" download="${esc((document.querySelector('#printsheet h1')?.textContent ?? 'hand').replace(/[^\w ]+/g, '').trim() || 'hand')}.html" href="${url}">Download the hand</a><button class="btn" id="pfclose">Close</button></div>`;
+  box.innerHTML = `<p><b>This page can't open the Print dialog here.</b> Open the hand on the Ottobridge site, <span class="nowrap">mikedennis1955.github.io/Ottobridge</span>, and print it from there.</p><div class="row"><button class="btn" id="pfclose">Close</button></div>`;
   box.hidden = false;
   $('#pfclose').onclick = () => { box.hidden = true; };
 }
