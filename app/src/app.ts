@@ -279,7 +279,7 @@ function printHand() {
   $('#printsheet').innerHTML = `<div class="phead"><div class="pbrand">Ottobridge</div><div>Lesson ${s.lesson}${lesson ? `: ${esc(lesson.title)}` : ''} · Hand ${k + 1} of ${set.length}</div></div>
     <h1>${prose(s.title)}</h1>
     <p class="pmeta">${s.board ? `Board ${s.board} · ` : ''}Dealer ${SEAT_NAME[s.dealer]} · ${VUL_SHORT[s.vulnerable]}</p>
-    <div class="pdeal">${handBox('N')}${handBox('W')}<div class="pcomp">N<br>W&nbsp;&nbsp;&nbsp;E<br>S</div>${handBox('E')}${handBox('S')}</div>
+    <div class="pdeal">${handBox('N')}${handBox('W')}<div class="pcomp"></div>${handBox('E')}${handBox('S')}</div>
     <h2>The auction</h2><table class="pauction"><tr>${order.map(x => `<th>${SEAT_NAME[x]}</th>`).join('')}</tr>${rows.join('')}</table>
     ${s.auctionRecap ? `<h2>Auction recap</h2><p>${prose(s.auctionRecap)}</p>` : ''}
     ${s.playRecap ? `<h2>Play recap</h2><p>${prose(s.playRecap)}</p>` : ''}
