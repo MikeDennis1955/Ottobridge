@@ -52,7 +52,7 @@ export const LESSONS: Lesson[] = [
       { auction: ['1C', '1S', 'X', 'P', '2H', 'P', '3H', 'P', 'P', 'P'] },
       { auction: ['P', '2S', '3C', 'P', '3NT', 'P', 'P', 'P'] },
       'We have accurately described the “syntax”, or grammatical rules of the bidding. What remains, and will occupy much of our time and study through our engagement with this game, is the “semantics” of bidding, i.e., what is the meaning of each bid in a given sequence, and how does the information thus communicated help us to determine the appropriate contract? We will begin this discussion in our next lesson.',
-      'We haven\'t discussed points and scoring yet. Only one side can score points on a given hand. The offense scores only if they make or exceed the contract they bid to. The defense scores by preventing the offense from succeeding, which is called setting the contract. The details of scoring are complex, but the relevant scoring concepts will be presented as you move through the lessons. If you\'re curious now, here\'s a writeup.',
+      'We haven\'t discussed points and scoring yet. Only one side can score points on a given hand. The offense scores only if they make or exceed the contract they bid to. The defense scores by preventing the offense from succeeding, which is called setting the contract. The details of scoring are complex, but the relevant scoring concepts will be presented as you move through the lessons. If you\'re curious now, here\'s [[scoring|a write-up on scoring]].',
     ],
   },
   {

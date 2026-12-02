@@ -1,0 +1,60 @@
+// "Scoring at Contract Bridge": Mike's write-up (2026-12-02), linked from the end of Lesson 1.
+// Copy-edited; arithmetic checked. Bids like 4H are shown with suit symbols by the page renderer.
+import type { Block } from './lessons';
+
+export interface TableBlock { table: string[][]; caption?: string } // first row is the header
+
+export const SCORING_TITLE = 'Scoring at Contract Bridge';
+
+export const SCORING: (Block | TableBlock)[] = [
+  { note: '**Note:** Please don\'t worry about memorizing all of this. You may never be asked to score up a hand, and the details are complex. Bridge scorepads are frequently printed with cheat sheets to help score hands.' },
+  { h: 'The executive summary' },
+  'Large bonuses are available for bidding and making the following contracts: 3NT, 4H, 4S, 5C and 5D. We call these “game contracts” because they each score 100 points or more in terms of the tricks bid and made (see below for details). Successful contracts at the six-level (“small slam”) or the seven-level (“grand slam”) offer much larger bonuses, but because they are so rare, we will not focus on them at this time. However, much of what you and your partner are exploring during the bidding is whether or not you have sufficient combined assets to bid a game contract with a reasonable shot of success. It is this framing of the bidding process that will deservedly receive most of our attention in studying bidding methods.',
+  { h: 'The details' },
+  'Various forms of bridge differ primarily in how the results from individual hands are combined into an overall score. The scoring of the tricks won or lost is consistent across all forms of contract bridge, and so this is where we\'ll begin. On any given hand, only one side scores points. The offense scores by taking enough tricks to fulfill their contract, or the defense scores by setting that contract. For the offense, overtricks (extra tricks earned in fulfilling the contract) are treated differently from the tricks the offense promised to take. We also use the term “undertricks” for the number of tricks by which the contract failed (defensive points). We adopt the term “odd tricks” to designate the number taken in excess of 6, in line with the logic of the number of tricks specified in a contract. If your side bids to a contract of 2H and you take 9 tricks total, we say you\'ve scored 3 odd tricks. Here\'s how odd tricks are totted up for a successful contract:',
+  { list: ['**Minors:** 20 pts per odd trick', '**Majors:** 30 pts per odd trick', '**No-trump:** 40 pts for the first odd trick and 30 pts for each subsequent trick'] },
+  'And here are a few examples:',
+  { table: [['Contract', 'Result', 'Trick points'],
+    ['1S', 'Making 2 (2 odd tricks)', '60 (2 × 30)'],
+    ['3NT', 'Making 3 (3 odd tricks)', '100 (40 + 2 × 30)'],
+    ['4C', 'Making 6 (6 odd tricks)', '120 (6 × 20)']] },
+  'If the contract is doubled, then each bid trick is doubled in value, and quadrupled in the case of a redoubled contract. Important point: those doubled tricks do count toward the game bonus. For example, a successful contract of 1S doubled and redoubled scores 120 points (4 × 30) and a game bonus.',
+  '**Game bonuses:** All forms of scoring reward making game. The executive summary notes 3NT, 4H, 4S, 5C and 5D as “bonus-worthy”. That\'s because each of those contracts, if successful, scores at least 100 trick points, or “game”, in a single hand. Except for rubber bridge scoring, all forms assign a game bonus of 300 points non-vulnerable and 500 points vulnerable. Vulnerability is assigned on the hands played here and in any form of duplicate, but derives from a term in rubber bridge outlined below. Note that overtricks are counted as part of the overall score but do not count toward the 100-point threshold for game. Thus a contract of 3H making 4 is not awarded a game bonus, because only 90 of the total 120 points earned are credited toward earning that bonus. Successful contracts below game are awarded a much smaller part-score bonus of 50 points (except at rubber bridge).',
+  '**Slam bonuses:** Successful contracts at the 6- or 7-level earn large slam bonuses, in addition to the game bonuses (slam bonuses do work the same way in rubber). But as with the game bonuses, you can only earn them by bidding up to that level. A contract of 5D making 6 earns a game bonus but not a slam bonus. Terminology: a successful 6-level contract is a “small slam” and a successful 7-level contract is a “grand slam”. Again, you can\'t earn the bonus for a grand slam without bidding it, even if you take all 13 tricks.',
+  { table: [['', 'Non-vulnerable', 'Vulnerable'],
+    ['Small slam', '500', '750'],
+    ['Grand slam', '1000', '1500']], caption: 'Table 1. Slam bonuses, all forms of scoring' },
+  '**Overtricks:** Overtricks in an undoubled contract score at their nominal value: 20 points each in the minors, and 30 points each in the majors and in no-trump. Doubled overtricks are awarded 100 points apiece non-vulnerable and 200 points vulnerable. Redoubled overtricks score twice as much.',
+  '**Insult points:** Making a doubled contract earns the offense “insult points” of 50 points, and a similar 100 points for making a redoubled contract.',
+  'OK, let\'s score up some hands where the contract makes (not for rubber bridge).',
+  { table: [['Contract', 'Result', 'Score'],
+    ['3NT non-vulnerable', 'Making 4 (10 tricks)', '430 (40 + 3 × 30 + 300)'],
+    ['3H vulnerable', 'Making 5 (11 tricks)', '200 (5 × 30 + 50)'],
+    ['5C vulnerable', 'Making 5 (11 tricks)', '600 (5 × 20 + 500)'],
+    ['6S non-vulnerable', 'Making 7 (13 tricks)', '1010 (7 × 30 + 300 + 500)'],
+    ['7H vulnerable', 'Making 7 (13 tricks)', '2210 (7 × 30 + 500 + 1500)'],
+    ['4S doubled, non-vulnerable', 'Making 4 (10 tricks)', '590 (4 × 60 + 300 + 50)'],
+    ['5C redoubled, vulnerable', 'Making 6 (12 tricks)', '1400 (5 × 80 + 400 + 500 + 100)']], caption: 'Table 2. Examples of scoring made contracts' },
+  '**Scoring undertricks for the defense:** The value of undertricks depends on vulnerability and whether the contract is doubled or redoubled. In undoubled contracts, undertricks count as 50 points apiece against non-vulnerable opponents, or 100 points apiece against vulnerable opponents. The following table shows how doubled and redoubled undertricks are scored.',
+  { table: [['', 'Non-vul, doubled', 'Non-vul, redoubled', 'Vul, doubled', 'Vul, redoubled'],
+    ['1st undertrick', '100', '200', '200', '400'],
+    ['2nd and 3rd, each', '200', '400', '300', '600'],
+    ['4th and later, each', '300', '600', '300', '600']], caption: 'Table 3. Doubled and redoubled undertricks' },
+  'As always, we offer some examples, here for scoring undertricks at a failed contract:',
+  { table: [['Contract', 'Result', 'Score'],
+    ['3NT non-vulnerable', 'Down 2 (7 tricks)', '100 (2 × 50)'],
+    ['3H vulnerable', 'Down 1 (8 tricks)', '100'],
+    ['5C doubled, vulnerable', 'Down 2 (9 tricks)', '500 (200 + 300)'],
+    ['3NT doubled, non-vulnerable', 'Down 2 (7 tricks)', '300 (100 + 200)'],
+    ['7S doubled, non-vulnerable', 'Down 9 (4 tricks)', '2300 (100 + 2 × 200 + 6 × 300)'],
+    ['5D redoubled, vulnerable', 'Down 2 (9 tricks)', '1000 (400 + 600)']], caption: 'Table 4. Defensive scores for setting' },
+  { aside: 'Funny story', text: [
+    'When I was growing up and learning the game, the scores for non-vulnerable doubled (and redoubled) undertricks followed a simpler rule, more similar to the way vulnerable undertricks are scored: 100 for the first one and 200 thereafter. In that prior scoring, 7S doubled non-vulnerable down 9 earned the defense 1700 points, a big number but substantially less than the 2300 in the table above.',
+    'The rules were changed in 1987 in response to a situation that occurred in an international tournament. Jeff Meckstroth, who together with his partner Eric Rodwell dominated the bridge world for decades, heard his vulnerable opponents bid confidently to a contract of 7H. As you can see, that contract, if successful, would have earned them 2210 points. Meckstroth, non-vulnerable and holding five spades to the jack and not much else, reasoned that he could probably win a couple of tricks in spades, and even doubled, that would cost him just 2100 points, a little less than the value of the opponents\' grand slam, and he might even do better. So he bid 7S. Naturally the opponents doubled, and in the event Meckstroth took 4 tricks for a loss of 1700 points, substantially better than if the opponents had been allowed to play their grand slam. The scoring rule change was introduced the next year, and as you can see, Meckstroth\'s down 9 would no longer show a profit.',
+  ] },
+  { h: 'Rubber bridge' },
+  'This is the most common form of social bridge. The primary difference between rubber scoring and the schedule above is that instead of considering each hand separately, the conditions carry over from one hand to the next. In particular, part scores are cumulative across a game. If you earned 60 points toward game by making 3C on the first hand, those 60 points toward game are still active on the next hand, and until one side or the other successfully reaches 100 points, they will still be on the board counting toward game.',
+  'Suppose that after your 3C hand, the opponents bid and make 2NT. Now both sides have part scores toward the current game. Defensive sets don\'t erase those part scores, and their significance is that your side just needs to make a 40+ point contract, i.e. from 1NT on up. Similarly, the opponents just need to make a 30+ point contract to make game. When one side reaches 100 points toward the current game, the opponents\' part score, if any, no longer counts toward game. An active part score is called a “leg”, and of course if you score a game while the opponents have a leg, we say we cut off their leg. A part score that is cut off in this way isn\'t erased. The trick value still counts toward the overall point total, the same as overtricks or undertricks, but they\'ll have to restart their quest for game after we cut off their leg. It\'s a bloody game.',
+  'The main unit of competition is a rubber, or 2 out of 3 games. When one pair has scored a game, they are vulnerable (the origin of the concept of vulnerability). As you no doubt appreciate by now, vulnerability at any form of scoring increases both the reward for making contracts and the cost of going down. When one pair wins the first 2 games of a rubber, they earn a 700-point bonus. If it takes 3 games to win 2, a 500-point bonus is awarded. In either case, the rubber is concluded and a new one started. This rubber bonus effectively replaces the game bonuses assigned in other forms of scoring.',
+  'Rubber bridge is fun, although the format is not well suited to duplicate, where the scores on each hand are compared with other players playing the same hands. A comprehensive [article on bridge scoring](https://en.wikipedia.org/wiki/Bridge_scoring) is available on Wikipedia. In addition to the information here, it describes in greater detail the mechanics of scoring at rubber bridge and the competitive formats used in duplicate play, such as matchpoint pairs and IMP scoring. These and other formats are used in competitive duplicate events.',
+];
