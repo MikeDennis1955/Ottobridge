@@ -397,6 +397,8 @@ ul.catalogue li { margin: 3px 0; }
 
 /* ---- one-page printout of a hand (Print this hand) ---- */
 #printsheet { display: none; }
+#printfallback { position: fixed; left: 50%; top: 20%; transform: translateX(-50%); z-index: 50; max-width: 420px; width: calc(100% - 32px); background: var(--panel, #fff); color: var(--ink, #000); border: 1px solid var(--line, #ccc); border-radius: 12px; padding: 16px; box-shadow: 0 8px 30px rgba(0,0,0,.25); }
+#printfallback .row { display: flex; gap: 8px; margin-top: 10px; }
 .mitem:disabled { cursor: default; opacity: .55; }
 @media print {
   @page { size: auto; margin: 14mm; }
