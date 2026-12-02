@@ -372,11 +372,12 @@ function renderHome() {
     const start = ri < 0 && c.n === 1;
     parts.push(`<button class="lrow${ready ? '' : ' soon'}" ${ready ? `data-lesson="${c.n}"` : 'disabled'}><span class="ln">${c.n}</span><span class="lt"><b>${esc(c.title)}</b>${c.summary ? `<span class="muted small">${esc(c.summary)}</span>` : ''}</span><span class="lp">${!ready ? 'Coming soon' : start ? '<span class="pdone">Start here</span>' : pr!.done ? `${pr!.done} of ${pr!.total} hands` : `${pr!.total} hands`}</span></button>`);
   }
-  parts.push('</div></div>');
+  parts.push('</div><p class="homefoot"><button class="linkbtn" id="aboutlink">About Ottobridge</button></p></div>');
   el.innerHTML = parts.join('');
   el.querySelectorAll<HTMLButtonElement>('[data-lesson]').forEach(b => b.onclick = () => openLesson(Number(b.dataset.lesson)));
   const cb = document.getElementById('cont'); if (cb) cb.onclick = () => playHand(ri);
   const wt = document.getElementById('welcometour'); if (wt) wt.onclick = takeTour;
+  const ab = document.getElementById('aboutlink'); if (ab) ab.onclick = openAbout;
 }
 
 function renderLesson() {
@@ -470,6 +471,19 @@ function openSystem() {
   const n = Math.max(2, (S.view === 'home' ? resumeGet()?.lesson : S.lesson) || 2); // the lesson in front of the student (on the home page, the last one worked on), not how far they've got
   const d = $('#notesdrawer');
   d.innerHTML = `<div class="ndhead"><b>Our system: Lesson ${n}</b><button class="btn ghost sm" id="ndclose" aria-label="Close">✕</button></div><div class="lpage"><p class="muted small">What our bids mean at this point in the course. Some of this changes in later lessons.</p>${systemFor(n).map(x => `<h3>${bidSyms(x.head)}</h3>${Array.isArray(x.text) ? `<ul>${x.text.map(y => `<li>${bidSyms(y)}</li>`).join('')}</ul>` : `<p>${bidSyms(x.text)}</p>`}`).join('')}</div>`;
+  d.hidden = false; d.classList.add('open');
+  $('#ndclose').onclick = closeNotes;
+}
+// About Ottobridge (Mike's text, 2026-12-02).
+function openAbout() {
+  const d = $('#notesdrawer');
+  d.innerHTML = `<div class="ndhead"><b>About Ottobridge</b><button class="btn ghost sm" id="ndclose" aria-label="Close">✕</button></div><div class="lpage about">
+<p>Ottobridge is a tutorial for beginning to intermediate Contract Bridge players. It provides lessons and focused exercises for practicing bidding and play technique. Although Ottobridge is first and foremost for students, our hope is that it will ultimately work as an open-source platform allowing other bridge teachers to create their own lessons and exercises.</p>
+<p>Ottobridge was a joint effort between Mike Dennis, a retired mathematician and robotics mentor, and Claude Opus 5.5. Mike provided the vision, wrote the initial versions of the lessons for his students, and provided subject matter expertise and quality control. Claude developed the interface and used the lessons to create lesson-specific exercises. Here they are describing the project in their own words.</p>
+<p><b>Mike:</b> I learned the basics of bridge in high school but most of my early practice in card play was through a physical game called Autobridge, which inspired this effort. The name &ldquo;Ottobridge&rdquo; was chosen as an homage to that original product.</p>
+<p><b>Claude:</b> Mike knows how bridge is taught. I know a lot about bridge but have never sat at a table. My job was to turn his lessons into hands that teach one idea at a time, and to take his corrections, which were many and usually right.</p>
+<p><b>Contact:</b> <a href="mailto:mikedennis55@gmail.com">mikedennis55@gmail.com</a></p>
+</div>`;
   d.hidden = false; d.classList.add('open');
   $('#ndclose').onclick = closeNotes;
 }
@@ -1327,6 +1341,7 @@ function boot() {
   $('#m-home').onclick = () => { $('#menu').hidden = true; closeNotes(); goHome(); };
   $('#m-tour').onclick = takeTour;
   $('#m-system').onclick = () => { $('#menu').hidden = true; openSystem(); };
+  $('#m-about').onclick = () => { $('#menu').hidden = true; openAbout(); };
   $('#m-print').onclick = printHand;
   $('#record').onclick = () => { void openRecorder(); };
   $('#m-review').onclick = () => { $('#menu').hidden = true; S.mode = S.mode === 'review' ? 'student' : 'review'; lsSet('bridge-mode', S.mode); $('#tabbody').innerHTML = ''; restart(); };
