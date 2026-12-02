@@ -1357,6 +1357,7 @@ function boot() {
   $('#m-home').onclick = () => { $('#menu').hidden = true; closeNotes(); goHome(); };
   $('#m-tour').onclick = takeTour;
   $('#m-system').onclick = () => { $('#menu').hidden = true; openSystem(); };
+  $('#m-scoring').onclick = () => { $('#menu').hidden = true; openScoring(); };
   $('#m-about').onclick = () => { $('#menu').hidden = true; openAbout(); };
   $('#m-print').onclick = printHand;
   $('#record').onclick = () => { void openRecorder(); };
