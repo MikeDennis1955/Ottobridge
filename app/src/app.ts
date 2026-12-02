@@ -481,7 +481,7 @@ function openAbout() {
 <p>Ottobridge is a tutorial for beginning to intermediate Contract Bridge players. It provides lessons and focused exercises for practicing bidding and play technique. Although Ottobridge is first and foremost for students, our hope is that it will ultimately work as an open-source platform allowing other bridge teachers to create their own lessons and exercises.</p>
 <p>Ottobridge was a joint effort between Mike Dennis, a retired mathematician and robotics mentor, and Claude Opus 5.5. Mike provided the vision, wrote the initial versions of the lessons for his students, and provided subject matter expertise and quality control. Claude developed the interface and used the lessons to create lesson-specific exercises. Here they are describing the project in their own words.</p>
 <p><b>Mike:</b> I learned the basics of bridge in high school but most of my early practice in card play was through a physical game called Autobridge, which inspired this effort. The name &ldquo;Ottobridge&rdquo; was chosen as an homage to that original product.</p>
-<p><b>Claude:</b> I got nothin&rsquo;.</p>
+<p><b>Claude:</b> Mike knows how bridge is taught. I know a lot about bridge but have never sat at a table. My job was to turn his lessons into hands that teach one idea at a time, and to take his corrections, which were many and usually right.</p>
 <p><b>Contact:</b> <a href="mailto:mikedennis55@gmail.com">mikedennis55@gmail.com</a></p>
 </div>`;
   d.hidden = false; d.classList.add('open');
