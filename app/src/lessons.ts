@@ -1,7 +1,7 @@
 // Lesson text for the student's lesson pages. Mike's text, verbatim from the lesson PDFs,
 // split at his own headings and assigned to the concept ids used in the .hand files.
 // Blocks: a plain string is a paragraph; {list: [...]} is a bullet list; {h: '...'} a small heading.
-export type Block = string | { list: string[] } | { h: string } | { sub: string } | { pre: string } | { auction: string[] } | { note: string } | { ol: string[] } | { aside: string; text: string[] }; // aside: a boxed sidebar in Mike's text // auction: calls in order, North deals
+export type Block = string | { list: string[] } | { h: string } | { sub: string } | { pre: string } | { auction: string[] } | { note: string } | { ol: string[] } | { aside: string; text: string[] } | { table: string[][]; caption?: string }; // aside: a boxed sidebar in Mike's text // auction: calls in order, North deals
 export interface Concept { id: string; name: string; quote: string; text: Block[]; practice?: Block[] }
 export interface Lesson { conceptsSub?: boolean; n: number; title: string; date?: string; introFold?: string; intro: Block[]; concepts: Concept[]; outro?: Block[]; practiceIntro?: Block[]; body?: Block[] } // practiceIntro: lead-in above the Practice button at the end
 
@@ -52,7 +52,7 @@ export const LESSONS: Lesson[] = [
       { auction: ['1C', '1S', 'X', 'P', '2H', 'P', '3H', 'P', 'P', 'P'] },
       { auction: ['P', '2S', '3C', 'P', '3NT', 'P', 'P', 'P'] },
       'We have accurately described the “syntax”, or grammatical rules of the bidding. What remains, and will occupy much of our time and study through our engagement with this game, is the “semantics” of bidding, i.e., what is the meaning of each bid in a given sequence, and how does the information thus communicated help us to determine the appropriate contract? We will begin this discussion in our next lesson.',
-      'We haven\'t discussed points and scoring yet. Only one side can score points on a given hand. The offense scores only if they make or exceed the contract they bid to. The defense scores by preventing the offense from succeeding, which is called setting the contract. The details of scoring are complex, but the relevant scoring concepts will be presented as you move through the lessons. If you\'re curious now, here\'s a writeup.',
+      'We haven\'t discussed points and scoring yet. Only one side can score points on a given hand. The offense scores only if they make or exceed the contract they bid to. The defense scores by preventing the offense from succeeding, which is called setting the contract. The details of scoring are complex, but the relevant scoring concepts will be presented as you move through the lessons. If you\'re curious now, here\'s [[scoring|a write-up on scoring]].',
     ],
   },
   {

@@ -8,6 +8,7 @@ declare const claude: any;
 import { scoreHand } from './score';
 import { Recorder, type Recording } from './recorder';
 import { LESSONS, CATALOG, systemFor, type Block, type Concept, type Lesson } from './lessons';
+import { SCORING, SCORING_TITLE } from './scoring';
 
 // ---------- state ----------
 type Step =
@@ -42,7 +43,7 @@ const S = {
   notes: new Map<string, Note>(),
   db: null as any,
   playing: 0 as any,
-  view: 'home' as 'home' | 'lesson' | 'hand' | 'wrap',   // student mode screens
+  view: 'home' as 'home' | 'lesson' | 'hand' | 'wrap' | 'scoring',   // student mode screens
   fresh: false,   // reviewer preview: show the home page as a first-time visitor sees it
   lesson: 5,
   concept: '' as string,                  // concept the student came from
@@ -207,7 +208,7 @@ function render() {
   pm.hidden = page || !L?.script; pm.disabled = !atEnd;
   pm.innerHTML = 'Print this hand' + (atEnd ? '' : ' <span class="muted small">(at the end of the hand)</span>');
   if (!(S.mode === 'student' && S.view === 'hand')) closeNotes();
-  if (page) { S.view === 'home' ? renderHome() : S.view === 'wrap' ? renderWrap() : renderLesson(); return; }
+  if (page) { S.view === 'home' ? renderHome() : S.view === 'wrap' ? renderWrap() : S.view === 'scoring' ? renderScoring() : renderLesson(); return; }
   if (!L) return;
   const s = L.script;
   const fatal = !s || L.parseErrors.length > 0 && !L.steps.length;
@@ -341,9 +342,11 @@ function handsFor(lesson: number, concept?: string) {
 }
 function progGet(id: string): { right: number; total: number } | null { try { return JSON.parse(lsGet('prog:' + id) || 'null'); } catch { return null; } }
 function progSet(id: string, v: { right: number; total: number }) { lsSet('prog:' + id, JSON.stringify(v)); }
-const bidSyms = (t: string) => prose(t).replace(/\b([1-7])([CDHS])\b/g, (_, n, su) => n + suitSpan(su)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+const bidSyms = (t: string) => prose(t).replace(/\b([1-7])([CDHS])\b/g, (_, n, su) => n + suitSpan(su)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+  .replace(/\[\[scoring\|(.+?)\]\]/g, '<button class="linkbtn" data-page="scoring">$1</button>') // link to the Scoring page
+  .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
 function blocksHTML(bs: Block[]) {
-  return bs.map(b => typeof b === 'string' ? `<p>${bidSyms(b)}</p>` : 'list' in b ? `<ul>${b.list.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ul>` : 'aside' in b ? `<aside class="laside"><div class="lasidet">${esc(b.aside)}</div>${b.text.map(x => `<p>${bidSyms(x)}</p>`).join('')}</aside>` : 'ol' in b ? `<ol>${b.ol.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ol>` : 'sub' in b ? `<h4>${esc(b.sub)}</h4>` : 'note' in b ? `<aside class="lnote">${bidSyms(b.note)}</aside>` : 'pre' in b ? `<pre class="lpre">${bidSyms(b.pre)}</pre>` : 'auction' in b ? ((a: string[]) => `<table class="lauc"><tr><th>West</th><th>North</th><th>East</th><th>South</th></tr>${Array.from({ length: Math.ceil(a.length / 4) }, (_, r) => `<tr>${[0, 1, 2, 3].map(c => `<td>${a[r * 4 + c] ? bidSyms(a[r * 4 + c]) : ''}</td>`).join('')}</tr>`).join('')}</table>`)(['', ...b.auction]) : `<h3>${esc(b.h)}</h3>`).join('');
+  return bs.map(b => typeof b === 'string' ? `<p>${bidSyms(b)}</p>` : 'list' in b ? `<ul>${b.list.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ul>` : 'aside' in b ? `<aside class="laside"><div class="lasidet">${esc(b.aside)}</div>${b.text.map(x => `<p>${bidSyms(x)}</p>`).join('')}</aside>` : 'ol' in b ? `<ol>${b.ol.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ol>` : 'sub' in b ? `<h4>${esc(b.sub)}</h4>` : 'note' in b ? `<aside class="lnote">${bidSyms(b.note)}</aside>` : 'pre' in b ? `<pre class="lpre">${bidSyms(b.pre)}</pre>` : 'table' in b ? `<div class="ltablew"><table class="ltable">${b.table.map((r, i) => `<tr>${r.map(c => i ? `<td>${bidSyms(c)}</td>` : `<th>${bidSyms(c)}</th>`).join('')}</tr>`).join('')}</table>${b.caption ? `<div class="lcap">${esc(b.caption)}</div>` : ''}</div>` : 'auction' in b ? ((a: string[]) => `<table class="lauc"><tr><th>West</th><th>North</th><th>East</th><th>South</th></tr>${Array.from({ length: Math.ceil(a.length / 4) }, (_, r) => `<tr>${[0, 1, 2, 3].map(c => `<td>${a[r * 4 + c] ? bidSyms(a[r * 4 + c]) : ''}</td>`).join('')}</tr>`).join('')}</table>`)(['', ...b.auction]) : `<h3>${esc(b.h)}</h3>`).join('');
 }
 function conceptOf(lesson: number, id: string): Concept | undefined { return LESSONS.find(l => l.n === lesson)?.concepts.find(c => c.id === id); }
 // --- progress and resume (browser storage only) ---
@@ -425,6 +428,14 @@ function renderWrap() {
   $('#tohome').onclick = goHome;
 }
 
+// The scoring write-up, its own page (linked from Lesson 1's last paragraph).
+function renderScoring() {
+  const el = $('#lessonview');
+  el.innerHTML = `<div class="lpage"><h1>${esc(SCORING_TITLE)}</h1><div class="lprose">${blocksHTML(SCORING)}</div><div class="row wraprow">${S.lesson ? `<button class="btn" data-lesson="${S.lesson}">Back to Lesson ${S.lesson}</button>` : ''}<button class="btn" id="tohome">Back to your lessons</button></div></div>`;
+  el.querySelectorAll<HTMLButtonElement>('[data-lesson]').forEach(b => b.onclick = () => openLesson(Number(b.dataset.lesson)));
+  $('#tohome').onclick = goHome;
+}
+function openScoring() { closeNotes(); S.fresh = false; S.view = 'scoring'; render(); window.scrollTo(0, 0); }
 function goHome() { S.fresh = false; S.view = 'home'; render(); window.scrollTo(0, 0); }
 function openLesson(n: number, concept = '') {
   S.fresh = false;
@@ -498,6 +509,7 @@ function renderCrumbs() {
   if (S.view !== 'home') bits.push(`<button class="crumb" id="cr-les">Lesson ${S.lesson}${S.view === 'lesson' ? `: ${esc(lessonMeta(S.lesson)?.title ?? '')}` : ''}</button>`);
   if (S.view === 'hand' && L?.script) bits.push(`<span class="crumb cur">${prose(L.script.title)}</span>`);
   if (S.view === 'wrap') bits.push(`<span class="crumb cur">Wrap-up</span>`);
+  if (S.view === 'scoring') bits.push(`<span class="crumb cur">Scoring</span>`);
   el.innerHTML = bits.join('<span class="navsep">›</span>');
   $('#cr-home').onclick = goHome;
   const cl = document.getElementById('cr-les'); if (cl) cl.onclick = () => openLesson(S.lesson);
@@ -1336,6 +1348,7 @@ function boot() {
   $<HTMLInputElement>('#help').onchange = e => { S.help = (e.target as HTMLInputElement).checked; lsSet('bridge-help', S.help ? 'on' : 'off'); render(); };
   $('#restart').onclick = restart;
   $('#menubtn').onclick = e => { e.stopPropagation(); const m = $('#menu'); m.hidden = !m.hidden; };
+  document.addEventListener('click', e => { if ((e.target as HTMLElement).closest?.('[data-page="scoring"]')) openScoring(); });
   document.addEventListener('click', e => { const m = document.getElementById('menu'); if (m && !m.hidden && !m.contains(e.target as Node) && !e.composedPath().includes(document.getElementById('tour')!)) m.hidden = true; });
   $('#preview').onclick = () => { S.mode = 'student'; lsSet('bridge-mode', S.mode); $('#tabbody').innerHTML = ''; restart(); S.view = 'home'; S.fresh = true; render(); window.scrollTo(0, 0); };
   $('#m-home').onclick = () => { $('#menu').hidden = true; closeNotes(); goHome(); };
