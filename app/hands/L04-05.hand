@@ -1,5 +1,5 @@
-# Lesson 4, new exercise: the lesson's Q95 opposite A82. Lead toward dummy's queen first; when it loses, a 3-3 diamond split is still there as a fallback.
-title: Lead toward the queen
+# Lesson 4, new exercise (reworked 2026-12-03 for Mike's order rule): two chances for the ninth trick, a spade toward the king (East has the ace) and a 3-3 diamond split. Dummy's ♣A is its only side entry, so lead the spade from dummy first. Cashing the diamonds first strands you in your hand: down one.
+title: First things first
 id: L04-05
 type: exercise
 lesson: 4
@@ -10,10 +10,10 @@ dealer: S
 vulnerable: NS
 
 deal:            # spades  hearts  diamonds  clubs
-  N  Q95    Q73    KQ64   A54
-  E  K74    652    J95    QT87
-  S  A82    AK4    A73    9632
-  W  JT63   JT98   T82    KJ
+  N  732    76       AK7    A9543
+  E  A64    T985432  32     6
+  S  K95    AKQJ     Q864   82
+  W  QJT8   -        JT95   KQJT7
 
 auction:
   S 1NT    = 15-17 points, balanced
@@ -30,50 +30,47 @@ auction recap:
 
 planning:
   winners: 8-10
-  spades: 1-2 = The ace. Dummy's queen too, if West has the king and you lead toward the queen.
-  hearts: 3 = The ace, king and queen.
-  diamonds: 3-4 = The ace, king and queen. A fourth if they split 3-3.
-  clubs: 1 = The ace.
+  spades: 0-1 = Your king, if East has the ace and you lead toward it from dummy.
+  hearts: 4 = The ace, king, queen and jack.
+  diamonds: 3-4 = Dummy's ace and king, and your queen. A fourth if they split 3-3.
+  clubs: 1 = Dummy's ace.
   remind: You need 9 tricks. Count the obvious winners in each suit: spades, hearts, diamonds, clubs.
-  remind: You have two chances for a ninth trick. Which should you try first, so that the other is still there if it fails?
+  remind: You have two chances for a ninth trick. Which hand has to lead spades, and how many ways do you have to get there?
 play:
-  1   W HJ  N H3  E H2  S HK
-      note: Eight winners on top. The ninth could come from dummy's ♠Q if West has the king, or from a 3-3 diamond split. Win in your hand, ready to lead a spade.
-  2   S S2  W S3  N SQ*  E SK
-      note: Try the spades first. If the queen loses, the diamonds are still there as a second chance. Try the diamonds first, and when they don't split, you have handed the defenders a diamond trick and still have to guess spades.
-      SQ key: West played low, so play the queen. If West has the king, the queen wins.
-      SQ not *: Did you think about playing the queen? If West has the king, it can't beat the queen, because West has already played.
-  3   E H5  S H4  W HT  N HQ
-      note: Bad luck: East had the king. Still eight winners, and a second chance. East goes back to West's hearts. You still have the ♥A.
-  4   N D4  E D5  S DA  W D2
-      note: Now the diamonds. Your ace first, the high card from the short side.
-  5   S D3  W D8  N DK  E D9
-      note: Over to dummy's king and queen.
-  6   N DQ  E DJ  S D7  W DT
-      note: Both defenders follow three times: the diamonds split 3-3, and dummy's last one is a winner.
-  7   N D6  E C8  S C2  W S6
-      note: There's your ninth trick.
-  8   N CA  E C7  S C3  W CJ
-      note: Cash the rest of your winners: the ♣A,
-      ok: S
-  9   N S5  E S4  S SA  W ST
-      note: the ♠A,
-  10  S HA  W H8  N H7  E H6
-      note: and the ♥A. That's nine tricks.
-  11  S S8  W SJ  N S9  E S7
+  1   W CQ  N C3  E C6  S C2*
+      note: Eight obvious winners. The ninth can come from a spade led toward your king, or from a 3-3 diamond split.
+      C2 key: Hold up. West has a lot of clubs. Duck once, and East may have none left to lead back if East gets in.
+      C2 not *: Did you think about holding up? Win now, and if East gets in with the ♠A, East can lead a club to West's winners.
+  2   W CJ  N CA  E H2  S C8
+      note: East shows out, so East has no clubs left. Win dummy's ace. It's dummy's last way in outside diamonds.
+  3   N S2  E S4  S SK*  W S8
+      note: You're in dummy, so lead a spade toward your king now. If you cash the diamonds first and they don't split, you end in your hand with no way back to dummy.
+      SK key: East played low, so play the king. If East has the ace, the king wins.
+      SK not *: Did you think about the king? East has already played, so if East has the ace, your king wins now.
+  4   S D4  W D5  N DA  E D2
+      note: The king won: that's nine tricks. Now cash them. Dummy's ace and king first, the high cards from the short side.
+  5   N DK  E D3  S D6  W D9
+  6   N D7  E H3  S DQ  W DT
+      note: East shows out: the diamonds didn't split. Lucky you didn't need them.
+  7   S HA  W ST  N H6  E H4
+      note: Now the hearts.
+  8   S HK  W C7  N H7  E H5
+  9   S HQ  W CT  N C4  E H8
+  10  S HJ  W SJ  N C5  E H9
+      note: That's nine tricks.
+  11  S D8  W DJ  N C9  E HT
       note: Nothing left to win. Give up the rest.
-  12  W H9  N C5  E CT  S C6
-  13  W CK  N C4  E CQ  S C9
+  12  W CK  N S3  E S6  S S5
+  13  W SQ  N S7  E SA  S S9
       note: 9 tricks: 3NT made.
 
 play recap:
-  The plan: count eight winners on top, then look for the ninth. You had two
-  chances: dummy's ♠Q, and a 3-3 diamond split. Try the spades first. If the
-  queen loses, you still have the diamonds. Trying the diamonds first gives
-  the defenders a diamond trick whenever they don't split, and you still
-  need the spade finesse.
+  The plan: eight obvious winners and two chances for the ninth: a spade led
+  toward your king, and a 3-3 diamond split.
 
-  Leading toward the queen wins whenever West has the king: West must play
-  before dummy. Here East had it, so the queen lost, but the diamonds came
-  home. Two chances are better than one, as long as you take them in the
-  right order.
+  The order mattered. The spade had to be led from dummy, and dummy's only
+  way in outside diamonds was the ♣A. Cash the diamonds first (dummy's ace
+  and king, then over to your queen) and when they don't split you're stuck
+  in your hand: lead a spade from there and East's ace beats your king. Down
+  one. Lead the spade first, and if the king had lost, you'd still have had
+  the diamonds to try.
