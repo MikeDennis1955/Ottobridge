@@ -1,0 +1,76 @@
+# Lesson 9: six spades and 9 points. Transfer, then raise to 3♠ to invite. Partner has a minimum and passes.
+title: Six spades: transfer and invite
+id: L09-29
+type: exercise
+lesson: 9
+concepts: 9.4
+student: S
+board: 29
+
+deal:            # spades  hearts  diamonds  clubs
+  N  K5      AJ84    KQ73    Q92
+  E  Q4      KT9     AT95    JT84
+  S  AJ9763  72      J84     K5
+  W  T82     Q653    62      A763
+
+auction:
+  N 1NT    = 15-17 points, balanced
+  E Pass
+  S 2H*    = Transfer: 5+ spades. Please bid 2♠
+     key: Six spades: transfer first.
+     not 2S: 2♠ isn't a transfer. Bid the suit below your spades.
+     not 4S: With 9 points, game needs partner's maximum. Transfer, and then invite.
+     not *: You have six spades. Which bid shows them?
+  W Pass
+  N 2S     = Accepting the transfer
+  E Pass
+  S 3S*    = Six spades, 8-9 points: inviting game
+     key: Six spades and 9 points. Raising your own suit says "six or more, 8-9 points: an invitation." Partner knows you have a fit.
+     not 2NT: 2NT shows exactly five spades. You have six.
+     not 4S: 9 points opposite 15-17 is not enough for game unless partner has a maximum. Invite.
+     not Pass: With 9 points, game is possible. Invite, and let partner decide.
+     not *: Six spades and 9 points. Which bid invites game in spades?
+  W Pass
+  N Pass   = A minimum: no game
+     key: North has a minimum, 15, so she declines.
+  E Pass
+
+auction recap:
+  You transferred to spades and raised to 3♠: six spades and 8-9 points, an
+  invitation. North had a minimum and passed. North is declarer, because
+  North bid spades first, and so East will lead to the first trick.
+
+play:
+  1   E CJ  S C5  W C3  N CQ
+      note: East leads the ♣J, top of a sequence. West keeps his ace, and declarer's queen wins.
+  2   N SK  E S4  S S3  W S2
+      note: Declarer's plan: draw trumps, then knock out the ♦A and the ♥K. The king first, the high card from the short side.
+  3   N S5  E SQ  S SA  W S8
+      note: Over to dummy's ace. East's queen falls.
+  4   S SJ  W ST  N C2  E C4
+      note: One more round, and the trumps are all gone.
+  5   S DJ  W D2  N D3  E DA
+      note: Now drive out the ♦A.
+  6   E DT  S D4  W D6  N DQ
+      note: East returns a diamond. Declarer's queen wins.
+  7   N HA  E H9  S H2  W H3
+      note: Cash the ♥A.
+  8   N DK  E D5  S D8  W H5
+      note: And the ♦K.
+  9   N HJ  E HT  S H7  W HQ
+      note: Lead a heart. West's queen wins.
+  10  W CA  N C9  E C8  S CK
+      note: West cashes the ♣A, and dummy's king falls.
+  11  W C7  N H4  E CT  S S6
+      note: Dummy ruffs the club.
+  12  S S9  W H6  N D7  E D9
+      note: Dummy's trumps take the last two tricks.
+  13  S S7  W C6  N H8  E HK
+      note: 10 tricks: 3♠ made with an overtrick.
+
+play recap:
+  Declarer's plan: draw trumps, then knock out the ♦A, using dummy's long
+  spades as the trump tricks.
+
+  3♠ made with an overtrick. Raising to 3♠ told partner about your sixth
+  spade, and spades played well.

@@ -1,0 +1,88 @@
+# Lesson 9: partner transfers to spades, then bids 3♦, a new suit, forcing to game. With two spades and nothing special in diamonds, you bid 3NT.
+title: A new suit: pick the game
+id: L09-23
+type: exercise
+lesson: 9
+concepts: 9.7
+student: S
+board: 23
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJ963   K82     AQ84    7
+  E  QT75    973     T65     J43
+  S  K4      AQ5     J73     AQ982
+  W  82      JT64    K92     KT65
+
+auction:
+  S 1NT*   = 15-17 points, balanced
+     key: 16 HCP and a balanced hand: 1NT, even with five clubs.
+     not 1C: A balanced 16 opens 1NT, even with a five-card minor.
+     not *: 16 HCP, balanced. What's the opening bid?
+  W Pass
+  N 2H     = Transfer: 5+ spades. Please bid 2♠
+  E Pass
+  S 2S*    = Accepting the transfer
+     key: 2♥ is a transfer. Bid 2♠.
+     not *: 2♥ is a transfer. Which suit is partner asking you to bid?
+  W Pass
+  N 3D     = Five spades and four or more diamonds: forcing to game
+  E Pass
+  S 3NT*   = Only two spades: no-trump
+     key: Partner's new suit is forcing to game. With only two spades and three small diamonds, choose 3NT.
+     not Pass: A new suit after a transfer forces to game. Partner needs to hear from you.
+     not 3S: Partner has five spades and you have two. Seven together is not a fit.
+     not 4D: You have three small diamonds. With good stoppers everywhere, 3NT is the game.
+     not *: Partner showed five spades and four diamonds, and forced to game. You have two spades. Which game?
+  W Pass
+  N Pass   = Happy with 3NT
+  E Pass
+
+auction recap:
+  Partner's 2♥ showed five or more spades, and 3♦ showed diamonds too,
+  forcing to game. With only two spades, you chose 3NT. You are declarer,
+  because you bid no-trump first, and so West will lead to the first trick.
+
+planning:
+  winners: 8-11
+  spades: 2 = Your K-4 opposite dummy's A-J-9-6-3: the ace and king.
+  hearts: 3 = Your A-Q-5 opposite dummy's K-8-2.
+  diamonds: 2-4 = Your J-7-3 opposite dummy's A-Q-8-4: the ace, and the queen if West has the king.
+  clubs: 1-2 = Your A-Q-9-8-2 opposite dummy's 7: the ace, and the queen if West has the king.
+  remind: In 3NT you need nine tricks.
+
+play:
+  1   W HJ  N H2  E H3  S HQ
+      note: West leads the ♥J, top of a sequence. Your queen wins.
+  2   S DJ*  W D2  N D4  E D5
+      note: The plan: take the diamond finesse, then cash your winners.
+      DJ key: Lead the jack toward dummy's A-Q. If West has the king, the jack wins, and you can repeat the finesse.
+      DJ not D3: Lead the jack. If West plays low, it stays in your hand and you can lead toward the A-Q again.
+  3   S D7  W D9  N DQ  E D6
+      note: The jack won, so West has the king. Lead toward the A-Q again. The queen wins.
+  4   N SA  E S5  S S4  W S2
+      note: Cash dummy's ♠A.
+  5   N DA  E DT  S D3  W DK
+      note: The ♦A drops West's king.
+  6   N D8  E C3  S C2  W H4
+      note: And dummy's last diamond is good.
+  7   N SJ  E S7  S SK  W S8
+      note: Over to your ♠K.
+  8   S CA  W C5  N C7  E C4
+      note: Cash the ♣A.
+  9   S CQ  W C6  N S3  E CJ
+      note: Lead the ♣Q. West ducks, and it wins.
+  10  S HA  W H6  N H8  E H7
+      note: Cash the ♥A.
+  11  S C9  W CT  N S6  E H9
+      note: West's ♣10 wins.
+  12  W CK  N S9  E ST  S C8
+      note: And the ♣K.
+  13  W HT  N HK  E SQ  S H5
+      note: Dummy's ♥K takes the last trick. 11 tricks: 3NT made with two overtricks.
+
+play recap:
+  The plan: take the diamond finesse twice, then cash your winners. West
+  had the ♦K, so the diamonds gave you four tricks.
+
+  3NT made with two overtricks. With only two spades, no-trump was your
+  game.

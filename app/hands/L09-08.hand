@@ -1,0 +1,68 @@
+# Lesson 9: an old friend. Balanced, 8 points, no major: 2NT invites, and partner, with a maximum, bids 3NT.
+title: No major: the old 2NT invitation
+id: L09-08
+type: exercise
+lesson: 9
+concepts: 9.3
+student: S
+board: 8
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AQ5     K83     KJT4    A72
+  E  KT64    9765    3       QJ85
+  S  J72     QJ4     Q852    K63
+  W  983     AT2     A976    T94
+
+auction:
+  W Pass
+  N 1NT    = 15-17 points, balanced
+  E Pass
+  S 2NT*   = 8-9 points, balanced, no 4-card major: inviting 3NT
+     key: 8 points, balanced, and no major to look for. The old invitation still works: 2NT.
+     not 2C: Stayman asks for a major. You have none to find.
+     not 2D: 2♦ is a transfer now, promising five hearts.
+     not 3NT: With 8 points, game needs partner's maximum. Invite, and let partner decide.
+     not Pass: With 8 points, game is possible if partner has a maximum. Invite.
+     not *: 8 points, balanced, no four-card major. How do you invite game?
+  W Pass
+  N 3NT    = A maximum: yes
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  Transfers and Stayman are for hands with a major. With no major and 8
+  points, you invited with 2NT, and partner, with a maximum 17, accepted.
+  North is declarer, because North bid no-trump first, and so East will
+  lead to the first trick.
+
+play:
+  1   E S4  S S2  W S8  N SQ
+      note: East leads the ♠4, fourth from his longest and strongest suit. West's 8 doesn't stop declarer's queen.
+  2   N DK  E D3  S D2  W D6
+      note: Declarer's plan: knock out the ♦A and the ♥A to set up winners in both suits. Diamonds first.
+  3   N DJ  E C5  S D5  W DA
+      note: West takes the ♦A.
+  4   W S9  N SA  E S6  S S7
+      note: West returns partner's suit. Declarer wins the ace.
+  5   N H3  E H5  S HQ  W HA
+      note: Now knock out the ♥A.
+  6   W S3  N S5  E SK  S SJ
+      note: East takes the ♠K.
+  7   E ST  S C3  W C4  N C2
+      note: And the ♠10. That's four tricks for the defense, and the rest are declarer's.
+  8   E CQ  S C6  W C9  N CA
+  9   N HK  E H6  S H4  W H2
+      note: Cash the hearts.
+  10  N H8  E H7  S HJ  W HT
+  11  S DQ  W D7  N D4  E C8
+      note: And the diamonds.
+  12  S D8  W D9  N DT  E H9
+  13  N C7  E CJ  S CK  W CT
+      note: 9 tricks: 3NT made.
+
+play recap:
+  Declarer's plan: knock out the two red aces to set up enough winners for
+  nine tricks, before the defense could set up enough spades.
+
+  3NT made exactly. Your 2NT invited, and partner's maximum accepted.

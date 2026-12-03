@@ -1,0 +1,85 @@
+# Lesson 9: partner transfers, then bids 3NT (five hearts, game values). With two hearts, you pass and play 3NT.
+title: Partner offers a choice: 3NT
+id: L09-18
+type: exercise
+lesson: 9
+concepts: 9.5
+student: S
+board: 18
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A83     KT952   J73     K4
+  E  Q97     864     A952    753
+  S  KJ5     A7      KQ84    Q962
+  W  T642    QJ3     T6      AJT8
+
+auction:
+  E Pass
+  S 1NT*   = 15-17 points, balanced
+     key: 15 HCP and a balanced hand: 1NT.
+     not 1D: A balanced 15 opens 1NT.
+     not *: 15 HCP, balanced. What's the opening bid?
+  W Pass
+  N 2D     = Transfer: 5+ hearts. Please bid 2♥
+  E Pass
+  S 2H*    = Accepting the transfer
+     key: 2♦ is a transfer. Bid 2♥, even with only two hearts.
+     not *: 2♦ is a transfer. Which suit is partner asking you to bid?
+  W Pass
+  N 3NT    = Exactly five hearts, 10+ points: choose a game
+  E Pass
+  S Pass*  = Two hearts: 3NT is our game
+     key: Partner has exactly five hearts and you have two: only seven together. Stay in 3NT.
+     not 4H: Partner has five hearts and you have two. Seven trumps is not a fit. Which game is better?
+     not *: Partner showed five hearts and game values, and asks you to choose. How many hearts do you have?
+  W Pass
+
+auction recap:
+  Partner's 2♦ showed five or more hearts; her 3NT said "exactly five, and
+  enough for game: you choose." With only two hearts, you chose 3NT. You
+  are declarer, because you bid no-trump first, and so West will lead to the
+  first trick.
+
+planning:
+  winners: 8-9
+  spades: 2-3 = Your K-J-5 opposite dummy's A-8-3: the ace and king, and the jack if East has the queen.
+  hearts: 2 = Your A-7 opposite dummy's K-10-9-5-2: the ace and king for now.
+  diamonds: 3 = Your K-Q-8-4 opposite dummy's J-7-3: three tricks once the ace is gone.
+  clubs: 1 = West led a club. Dummy's king or your queen will win one trick.
+  remind: In 3NT you need nine tricks.
+
+play:
+  1   W C8  N C4  E C7  S CQ
+      note: West leads the ♣8, fourth from his longest suit. Your queen wins.
+  2   S HA*  W H3  N H2  E H4
+      note: The plan: knock out the ♦A, then take your spades, hearts and diamonds.
+      HA key: Cash the ace first, the high card from the short side, so the hearts aren't blocked.
+      HA not H7: Play the ace from the short side first. Then dummy's king is still there as a way to reach dummy.
+  3   S DK*  W D6  N D3  E DA
+      note: Now drive out the ♦A.
+      DK key: Knock out the ♦A while you still have the clubs stopped. Then the K-Q-J give you three tricks.
+      DK not S5: The spades can wait: those tricks are yours anyway. Set up the diamonds first.
+  4   E D9  S D4  W DT  N DJ
+      note: East returns a diamond. Dummy's jack wins.
+  5   N HK  E H6  S H7  W HJ
+      note: Cash dummy's ♥K.
+  6   N SA  E S7  S S5  W S2
+  7   N S8  E S9  S SJ  W S4
+      note: Lead a spade toward your K-J. East plays low, and the jack wins.
+  8   S DQ  W S6  N D7  E D2
+  9   S SK  W ST  N S3  E SQ
+      note: East's queen falls.
+  10  S D8  W CT  N H5  E D5
+      note: Your last diamond is a winner. That's nine tricks.
+  11  S C2  W CA  N CK  E C3
+      note: West takes the rest.
+  12  W HQ  N H9  E H8  S C6
+  13  W CJ  N HT  E C5  S C9
+      note: 9 tricks: 3NT made.
+
+play recap:
+  The plan: knock out the ♦A while clubs were still stopped, then cash
+  your winners. You made three spades (with the finesse), two hearts,
+  three diamonds and a club.
+
+  3NT made. With only two hearts, no-trump was the right game.

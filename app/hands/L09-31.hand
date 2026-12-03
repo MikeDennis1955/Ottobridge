@@ -1,0 +1,94 @@
+# Lesson 9: partner transfers to hearts and invites with 2NT. You have a maximum and three hearts: 4♥.
+title: Partner invites: a maximum, three hearts
+id: L09-31
+type: exercise
+lesson: 9
+concepts: 9.6
+student: S
+board: 31
+
+deal:            # spades  hearts  diamonds  clubs
+  N  93      KQ742   J85     Q63
+  E  AT82    J3      T94     T542
+  S  KJ4     A85     AQ732   K9
+  W  Q765    T96     K6      AJ87
+
+auction:
+  S 1NT*   = 15-17 points, balanced
+     key: 17 HCP and a balanced hand: 1NT, even with five diamonds.
+     not 1D: A balanced 17 opens 1NT, even with a five-card minor.
+     not *: 17 HCP, balanced. What's the opening bid?
+  W Pass
+  N 2D     = Transfer: 5+ hearts. Please bid 2♥
+  E Pass
+  S 2H*    = Accepting the transfer
+     key: 2♦ is a transfer. Bid 2♥.
+     not Pass: 2♦ isn't diamonds, even though you have five of them. Partner is asking you to bid 2♥.
+     not *: 2♦ is a transfer. Which suit is partner asking you to bid?
+  W Pass
+  N 2NT    = Exactly five hearts, 8-9 points: inviting game
+  E Pass
+  S 4H*    = A maximum, with three hearts
+     key: You have 17, a maximum, so accept. With three hearts there are eight together: game in hearts.
+     not 3NT: You have three hearts, and partner has five. With the eight-card fit, play in hearts.
+     not 3H: 3♥ declines the invitation. You have 17, the top of your range.
+     not Pass: Partner is inviting game, and you have a maximum.
+     not *: Partner showed five hearts and 8-9 points. You have 17 and three hearts. Which call?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Partner's 2♦ showed five or more hearts, and 2NT said "exactly five, 8-9
+  points: an invitation." With a maximum and three hearts, you bid 4♥. You
+  are declarer, because you bid hearts first, and so West will lead to the
+  first trick.
+
+planning:
+  trumps out: 5
+  losers: 2-5
+  spades: 1-2 = Dummy's 9-3 opposite your K-J-4: the ace and queen are out.
+  hearts: 0 = Dummy's K-Q-7-4-2 opposite your A-8-5.
+  diamonds: 0-1 = Dummy's J-8-5 opposite your A-Q-7-3-2: the king is out.
+  clubs: 1-2 = Dummy's Q-6-3 opposite your K-9: the ace and jack are out.
+  remind: Dummy has more trumps than you, so count the losers in dummy's hand.
+  remind: In 4♥ you can afford three losers.
+
+play:
+  1   W S5  N S3  E ST  S SJ
+      note: West leads the ♠5, fourth from his longest suit. East plays the 10, and your jack wins.
+  2   S HA*  W H6  N H2  E H3
+      note: The plan: draw trumps, ending in dummy, then try the diamond finesse.
+      HA key: Draw trumps first, so the opponents can't ruff your diamonds. The ace first, the high card from the short side.
+      HA not DA: Draw trumps first, so the opponents can't ruff your winners.
+  3   S H8  W H9  N HQ  E HJ
+      note: Over to dummy's queen.
+  4   N HK  E C2  S H5  W HT
+      note: Dummy's king draws the last trump, and you're in dummy.
+  5   N DJ*  E D4  S D2  W DK
+      note: Lead the ♦J and let it run. West has the king and wins.
+      DJ key: You're in dummy, so use the chance to lead toward your A-Q. If East has the king, the jack wins.
+      DJ not C3: Use dummy's lead for the diamonds. Lead toward your A-Q.
+  6   W CA  N C3  E C4  S C9
+      note: West cashes the ♣A.
+  7   W SQ  N S9  E SA  S S4
+      note: West leads the ♠Q, and East overtakes with the ace: your king would have won the queen anyway.
+  8   E S8  S SK  W S6  N D5
+      note: Your ♠K wins.
+  9   S DA  W D6  N D8  E D9
+      note: Now cash the diamonds.
+  10  S DQ  W S7  N C6  E DT
+      note: East's 10 falls, so your last two diamonds are good.
+  11  S CK  W C8  N CQ  E C5
+      note: Cash the ♣K.
+  12  S D7  W C7  N H4  E S2
+      note: Dummy has only trumps left, so it ruffs.
+  13  N H7  E CT  S D3  W CJ
+      note: 10 tricks: 4♥ made.
+
+play recap:
+  The plan: draw trumps, ending in dummy, then lead toward your A-Q of
+  diamonds. The finesse lost, but your long diamonds still made the game.
+  The defense took the ♦K, the ♣A and the ♠A.
+
+  4♥ made. With a maximum and three hearts, 4♥ was the right call.

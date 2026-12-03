@@ -1,0 +1,70 @@
+# Lesson 9: a weak hand with six hearts. Transfer, then pass.
+title: Weak with long hearts
+id: L09-16
+type: exercise
+lesson: 9
+concepts: 9.2
+student: S
+board: 16
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KQ7     A63     QJ94    K85
+  E  T64     KQ      AK32    T962
+  S  852     T98742  6       Q74
+  W  AJ93    J5      T875    AJ3
+
+auction:
+  W Pass
+  N 1NT    = 15-17 points, balanced
+  E Pass
+  S 2D*    = Transfer: 5+ hearts. Please bid 2♥
+     key: Six hearts and 2 points. Hearts will play far better than no-trump, so transfer.
+     not Pass: Your hand is worth almost nothing in 1NT, but with hearts as trumps your long suit can win tricks. Can you get there?
+     not 2H: 2♥ is a transfer to spades now. To show hearts, bid the suit below.
+     not *: You have six hearts and a weak hand. Which bid shows hearts?
+  W Pass
+  N 2H     = Accepting the transfer
+  E Pass
+  S Pass*  = Weak: let's play 2♥
+     key: You have 2 points. Game is far away. Pass, and let partner play 2♥.
+     not 3H: Raising to 3♥ invites game, with 8-9 points. You have 2.
+     not *: You've arrived where you wanted to play. Anything more to say?
+  W Pass
+
+auction recap:
+  You transferred to hearts and passed: a weak hand with long hearts. North
+  is declarer, because North bid hearts first, and so East will lead to the
+  first trick, toward North's strong hand.
+
+play:
+  1   E DA  S D6  W D5  N D4
+      note: East leads the ♦A, from the ace and king.
+  2   E HK  S H2  W H5  N HA
+      note: Seeing dummy's singleton diamond, East switches to a trump, so that dummy can't ruff diamonds.
+  3   N H3  E HQ  S H4  W HJ
+      note: Declarer's plan: draw trumps, then set up the black kings and queens. East's queen wins, and the trumps are all gone.
+  4   E S4  S S2  W SJ  N SQ
+      note: East leads a spade. Declarer's queen wins.
+  5   N DQ  E D2  S C4  W D7
+      note: Declarer leads the ♦Q. If East covers with the king, dummy ruffs. East ducks, so dummy throws a club and the queen wins.
+  6   N CK  E C2  S C7  W CA
+      note: Now drive out the ♣A.
+  7   W SA  N S7  E S6  S S5
+      note: West cashes the ♠A.
+  8   W S9  N SK  E ST  S S8
+  9   N C8  E C6  S CQ  W C3
+      note: Over to dummy's ♣Q.
+  10  S HT  W S3  N H6  E D3
+      note: Dummy's trumps take the rest.
+  11  S H9  W D8  N C5  E C9
+  12  S H8  W DT  N D9  E CT
+  13  S H7  W CJ  N DJ  E DK
+      note: 9 tricks: 2♥ made with an overtrick.
+
+play recap:
+  Declarer's plan: draw trumps, then set up the black suits. Your long
+  hearts took four tricks at the end.
+
+  2♥ made with an overtrick. In 1NT your hand would have been useless: no
+  entries and no tricks. With hearts as trumps, your six hearts were
+  worth four tricks.

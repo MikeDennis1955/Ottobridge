@@ -1,0 +1,89 @@
+# Lesson 9: you open 1NT and partner transfers to hearts, then passes. You play 2♥ from the strong side.
+title: Partner transfers, then passes
+id: L09-02
+type: exercise
+lesson: 9
+concepts: 9.1, 9.2
+student: S
+board: 2
+
+deal:            # spades  hearts  diamonds  clubs
+  N  82      QT7542  J93     K5
+  E  KQ53    J86     74      AJ92
+  S  AJ4     K93     KQ82    Q76
+  W  T976    A       AT65    T843
+
+auction:
+  E Pass
+  S 1NT*   = 15-17 points, balanced
+     key: 15 HCP and a balanced hand: 1NT.
+     not 1D: A balanced 15 opens 1NT. It tells partner almost everything in one bid.
+     not *: Count your points: 15, and no short suit. What's the opening bid for a balanced 15-17?
+  W Pass
+  N 2D     = Transfer: 5+ hearts. Please bid 2♥
+  E Pass
+  S 2H*    = Accepting the transfer (says nothing about hearts)
+     key: Partner's 2♦ is a transfer: it shows five or more hearts and asks you to bid 2♥. Do as you're told. Say "Transfer" when partner bids 2♦, so the opponents know.
+     not Pass: 2♦ doesn't mean diamonds. It's a transfer, and partner is counting on you to bid 2♥.
+     not 2NT: Partner hasn't asked about your strength. 2♦ asks you to bid 2♥, and nothing else.
+     not 3H: You have only three hearts and a minimum. Just bid 2♥: partner will tell you if there's more to come.
+     not *: 2♦ is a transfer. Which suit is partner asking you to bid?
+  W Pass
+  N Pass   = A weak hand with long hearts
+  E Pass
+
+auction recap:
+  Partner's 2♦ showed five or more hearts, and you accepted with 2♥. Then
+  partner passed: a weak hand with long hearts, happy to play 2♥. Before
+  transfers, partner would have bid 2♥ herself and played it. Now you are
+  declarer, because you bid hearts first, and your strong hand stays hidden.
+  West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 4-5
+  spades: 1 = Dummy's 8-2 opposite your A-J-4: the ace covers one spade, so dummy's second spade is a loser.
+  hearts: 1-2 = Dummy's long hearts are missing the ace and jack. The ace is a loser; the jack may be too.
+  diamonds: 1 = Dummy's J-9-3 opposite your K-Q-8-2: only the ace is missing.
+  clubs: 1 = Dummy's K-5 opposite your Q-7-6: the ace is missing.
+  remind: This time dummy has more trumps than you, so count the losers in dummy's hand and let your cards cover them.
+  remind: In 2♥ you can afford five losers.
+
+play:
+  1   W ST  N S2  E SQ  S SA
+      note: West leads the ♠10. Win the ace.
+  2   S H3*  W HA  N H2  E H6
+      note: The plan: draw trumps, then knock out the ♦A and the ♣A to set up your other winners. Start with trumps.
+      H3 key: Start drawing trumps right away. The opponents' trumps can't hurt you once they're gone.
+      H3 not D2: The diamonds can wait. Draw trumps first, so the opponents can't ruff your winners.
+  3   W S9  N S8  E SK  S S4
+      note: The defense takes a spade.
+  4   E D7  S DK  W DA  N D3
+      note: East switches to a diamond, and West takes the ace.
+  5   W S7  N H4  E S5  S SJ
+      note: Dummy ruffs the third spade.
+  6   N HQ  E H8  S H9  W C3
+      note: Keep drawing trumps. West shows out.
+  7   N HT  E HJ  S HK  W C4
+      note: East's last trump falls.
+  8   S DQ  W D5  N D9  E D4
+      note: Now the diamonds. They are all winners now that the ace is gone.
+  9   S D8  W D6  N DJ  E C2
+      note: Over to dummy's jack.
+  10  N C5  E C9  S CQ  W C8
+      note: Lead a club toward your queen. East has the ace, so the queen wins.
+  11  S D2  W DT  N H5  E CJ
+      note: Dummy ruffs your last diamond.
+  12  N CK  E CA  S C6  W CT
+      note: Dummy's ♣K drives out the ace.
+  13  E S3  S C7  W S6  N H7
+      note: Dummy ruffs the last spade. 9 tricks: 2♥ made with an overtrick.
+
+play recap:
+  The plan: draw trumps, then take your diamond and club winners. The
+  defense took the ♥A, a spade, the ♦A and the ♣A.
+
+  2♥ made with an overtrick. Partner's hand was the same as before
+  transfers, a weak hand with long hearts, but now you played it: the
+  opening lead came up to your A-J-4 of spades, and your strong hand stayed
+  out of sight.

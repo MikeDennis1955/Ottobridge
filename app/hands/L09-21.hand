@@ -1,0 +1,77 @@
+# Lesson 9: partner opens 2NT. Six spades and 4 points: transfer with 3♥, then bid 4♠ (the lesson's 2NT example).
+title: Partner opens 2NT: six spades
+id: L09-21
+type: exercise
+lesson: 9
+concepts: 9.8
+student: S
+board: 21
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AK4     KQ5     AQ83    KJ7
+  E  T       AT93    T64     Q9854
+  S  QJ9762  84      J52     63
+  W  853     J762    K97     AT2
+
+auction:
+  N 2NT    = 21-22 points, balanced
+  E Pass
+  S 3H*    = Transfer: 5+ spades. Please bid 3♠
+     key: Over 2NT, 3♥ is a transfer to spades, just as 2♥ is over 1NT.
+     not 3S: Over 2NT, bid the suit below your major: 3♥ asks partner to bid spades, so the 2NT hand plays it.
+     not 4S: You do want to play 4♠, but transfer first, so partner, with the big hand, is declarer.
+     not Pass: Six spades opposite a 2NT opener: your hand is worth much more in spades than it looks.
+     not *: Over 2NT, which bid shows your spades?
+  W Pass
+  N 3S     = Accepting the transfer
+  E Pass
+  S 4S*    = Six spades, enough for game opposite 2NT
+     key: Six spades and 4 points opposite 21-22: a good shot at game. Bid it.
+     not Pass: Partner has 21-22 points and at least two spades. Your six spades make a fit, and your points push the total near 25.
+     not 3NT: 3NT would show exactly five spades. You have six: eight trumps at least.
+     not *: You have six spades opposite a 2NT opener. Partscore or game?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Over 2NT, your 3♥ was a transfer to spades, and after partner's 3♠ you
+  raised to game: six spades and something like 4-8 points. North is
+  declarer, because North bid spades first, and so East will lead to the
+  first trick.
+
+play:
+  1   E C5  S C3  W CA  N C7
+      note: East leads a low club. West wins the ace.
+  2   W CT  N CK  E C4  S C6
+      note: West returns a club. Declarer wins the king.
+  3   N SA  E ST  S S2  W S3
+      note: Declarer's plan: draw trumps, finesse in diamonds, and ruff clubs and hearts in dummy.
+  4   N SK  E C9  S S6  W S5
+  5   N S4  E H3  S S9  W S8
+      note: The last trump falls, and dummy is on lead.
+  6   S DJ  W D7  N DQ  E D4
+      note: Lead the ♦J toward declarer's A-Q. West ducks, and the queen wins.
+  7   N DA  E D6  S D2  W D9
+      note: Cash the ♦A.
+  8   N CJ  E C8  S S7  W C2
+      note: Ruff a club in dummy.
+  9   S H4  W H2  N HK  E HA
+      note: Lead a heart toward declarer's K-Q. East has the ace.
+  10  E CQ  S SJ  W H6  N D3
+      note: Dummy ruffs East's club.
+  11  S H8  W H7  N HQ  E H9
+      note: Back to the ♥Q.
+  12  N H5  E HT  S SQ  W HJ
+      note: And ruff the last heart in dummy.
+  13  S D5  W DK  N D8  E DT
+      note: West's ♦K takes the last trick. 10 tricks: 4♠ made.
+
+play recap:
+  Declarer's plan: draw trumps, take the diamond finesse, and use dummy's
+  long trumps to ruff clubs and hearts. The defense took the ♣A, the ♥A and
+  the ♦K.
+
+  4♠ made. Your 4 points and six spades made game possible. In no-trump,
+  dummy would have been worth very little; with spades as trumps, it took
+  three ruffs.

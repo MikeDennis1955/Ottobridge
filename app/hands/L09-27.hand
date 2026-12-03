@@ -1,0 +1,88 @@
+# Lesson 9: garden-variety Stayman. Partner finds your four hearts and invites with 3♥; with a minimum you pass.
+title: Stayman, then an invitation
+id: L09-27
+type: exercise
+lesson: 9
+concepts: 9.3
+student: S
+board: 27
+
+deal:            # spades  hearts  diamonds  clubs
+  N  K85     QJ92    T83     K74
+  E  T642    73      AQ97    653
+  S  Q73     AK84    KJ5     Q92
+  W  AJ9     T65     642     AJT8
+
+auction:
+  S 1NT*   = 15-17 points, balanced
+     key: 15 HCP and a balanced hand: 1NT.
+     not 1H: In our system 1♥ promises five hearts. A balanced 15 opens 1NT.
+     not *: 15 HCP, balanced. What's the opening bid?
+  W Pass
+  N 2C     = Stayman: do you have a 4-card major?
+  E Pass
+  S 2H*    = Four hearts
+     key: Partner's 2♣ is Stayman. You have four hearts: say so.
+     not 2D: 2♦ says you have no four-card major. You have four hearts.
+     not Pass: 2♣ is Stayman, not clubs. Partner is asking you a question.
+     not *: Partner asked for a four-card major. Which one do you have?
+  W Pass
+  N 3H     = Four hearts, 8-9 points: inviting game
+  E Pass
+  S Pass*  = A minimum: no game
+     key: Partner has four hearts too, and 8-9 points: an invitation. You have 15, a minimum, so decline.
+     not 4H: Partner asked you to bid game with a maximum. Is 15 a maximum?
+     not 3NT: You have found an eight-card heart fit, and you have a minimum. Neither reason says 3NT.
+     not *: Partner raised your hearts to 3♥, inviting game. You have 15. Accept or decline?
+  W Pass
+
+auction recap:
+  Partner had four hearts, not five, so he used Stayman, not a transfer.
+  Your 2♥ found the fit, and his 3♥ invited game. With a minimum you
+  declined. You are declarer, because you bid hearts first, and so West
+  will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 3-6
+  spades: 1-2 = Your Q-7-3 opposite dummy's K-8-5: the ace and jack are out.
+  hearts: 0 = Your A-K-8-4 opposite dummy's Q-J-9-2.
+  diamonds: 1-2 = Your K-J-5 opposite dummy's 10-8-3: the ace and queen are out.
+  clubs: 1-2 = Your Q-9-2 opposite dummy's K-7-4: the ace, jack and ten are out.
+  remind: In 3♥ you can afford four losers.
+
+play:
+  1   W D6  N D3  E D7  S DJ
+      note: West leads the ♦6, the top of three small. East plays low, and your jack wins.
+  2   S HA*  W H5  N H2  E H3
+      note: The plan: draw trumps, ending in dummy, then go after the side suits.
+      HA key: Draw trumps first, so the opponents can't ruff your winners.
+      HA not S3: Draw trumps first, so your side winners are safe.
+  3   S HK  W H6  N H9  E H7
+      note: Keep drawing trumps.
+  4   S H8  W HT  N HJ  E S2
+      note: The last trump, ending in dummy.
+  5   N DT  E DQ  S DK  W D2
+      note: You're in dummy: lead the ♦10 toward your king. East covers with the queen, and your king wins.
+  6   S CQ  W C8  N C4  E C3
+      note: Now the ♣Q. West ducks, and it wins.
+  7   S SQ  W S9  N S5  E S4
+      note: And the ♠Q. Again West ducks, and it wins.
+  8   S S7  W SA  N S8  E S6
+      note: Another spade. West takes the ace.
+  9   W D4  N D8  E D9  S D5
+      note: East's ♦9 wins.
+  10  E ST  S S3  W SJ  N SK
+      note: Dummy's ♠K wins.
+  11  N CK  E C5  S C2  W CA
+      note: Lead the ♣K. West takes the ace.
+  12  W CJ  N C7  E C6  S C9
+      note: West's ♣J wins.
+  13  W CT  N HQ  E DA  S H4
+      note: Dummy ruffs the last club. 9 tricks: 3♥ made.
+
+play recap:
+  The plan: draw trumps, then go after the side suits. West ducked both of
+  your queens, and the defense took just four tricks.
+
+  3♥ made exactly.

@@ -1,0 +1,71 @@
+# Lesson 9: six hearts and game values. Transfer, then 4♥, so partner plays it.
+title: Six hearts and a game
+id: L09-24
+type: exercise
+lesson: 9
+concepts: 9.4
+student: S
+board: 24
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJ5     K7      KQ84    Q963
+  E  KT7     542     J93     AK42
+  S  84      AQT963  A72     85
+  W  Q9632   J8      T65     JT7
+
+auction:
+  W Pass
+  N 1NT    = 15-17 points, balanced
+  E Pass
+  S 2D*    = Transfer: 5+ hearts. Please bid 2♥
+     key: Six hearts and enough for game. Transfer first, then bid the game, so partner plays it.
+     not 4H: You want to play 4♥, but bid 2♦ first: then partner, with the strong hand, is declarer.
+     not 3H: Transfer first; jumping to 3♥ isn't part of our system.
+     not *: You have six hearts. Which bid shows them?
+  W Pass
+  N 2H     = Accepting the transfer
+  E Pass
+  S 4H*    = Six hearts and game values
+     key: Partner has at least two hearts, so you have eight or more. With 10 points opposite 15-17, bid game.
+     not 3NT: 3NT shows exactly five hearts. You have six: you know there's a fit.
+     not 3H: 3♥ invites, with 8-9 points. You have 10, and a good six-card suit: bid the game.
+     not *: You have six hearts and 10 points. Which game?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Your 2♦ showed five or more hearts, and 4♥ then showed six and game
+  values. North is declarer, because North bid hearts first, and so East
+  will lead to the first trick.
+
+play:
+  1   E CA  S C5  W CJ  N C3
+      note: East leads the ♣A, from the ace and king.
+  2   E CK  S C8  W C7  N C6
+  3   E H2  S H3  W H8  N HK
+      note: East switches to a trump. Declarer's plan: draw trumps, then run the diamonds to get rid of a spade.
+  4   N H7  E H4  S HA  W HJ
+      note: Keep drawing trumps. West's jack falls.
+  5   S HQ  W S2  N C9  E H5
+      note: The last trump.
+  6   S DA  W D5  N D4  E D3
+      note: Now the diamonds: dummy's ace first, the high card from the short side.
+  7   S D2  W D6  N DK  E D9
+  8   N DQ  E DJ  S D7  W DT
+      note: The diamonds split 3-3, so declarer's ♦8 is a winner.
+  9   N D8  E S7  S S4  W S3
+      note: Dummy throws a spade.
+  10  N SA  E ST  S S8  W S6
+  11  N S5  E SK  S H6  W S9
+      note: Dummy ruffs the last spade.
+  12  S HT  W SQ  N CQ  E C2
+  13  S H9  W CT  N SJ  E C4
+      note: 11 tricks: 4♥ made with an overtrick.
+
+play recap:
+  Declarer's plan: draw trumps, run the diamonds to throw a spade from
+  dummy, and ruff a spade. The defense took only two clubs.
+
+  4♥ made with an overtrick. Transferring first let the strong hand
+  declare, with the opening lead coming up to it.

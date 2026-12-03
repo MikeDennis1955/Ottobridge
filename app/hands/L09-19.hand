@@ -1,0 +1,80 @@
+# Lesson 9: an old friend. You open 1NT, partner invites with 2NT (no major), and with a minimum you pass.
+title: Partner invites with 2NT
+id: L09-19
+type: exercise
+lesson: 9
+concepts: 9.3
+student: S
+board: 19
+
+deal:            # spades  hearts  diamonds  clubs
+  N  Q95     K62     Q853    Q84
+  E  T873    J953    K       9762
+  S  KJ4     Q8      AJ72    KJ53
+  W  A62     AT74    T964    AT
+
+auction:
+  S 1NT*   = 15-17 points, balanced
+     key: 15 HCP and a balanced hand: 1NT.
+     not 1D: A balanced 15 opens 1NT.
+     not 1C: A balanced 15 opens 1NT. It tells partner almost everything in one bid.
+     not *: 15 HCP, balanced. What's the opening bid?
+  W Pass
+  N 2NT    = 8-9 points, balanced, no 4-card major: inviting 3NT
+  E Pass
+  S Pass*  = A minimum: no game
+     key: Partner's 2NT invites game with 8-9 points. You have 15, a minimum, so you decline.
+     not 3NT: Partner is asking you to bid game with a maximum. Is 15 a maximum?
+     not 3D: Partner has a balanced hand and no major. No-trump is the place.
+     not *: Partner invited game with 2NT. You have 15. Accept or decline?
+  W Pass
+
+auction recap:
+  Transfers and Stayman are for hands with a major. Partner had none, so he
+  invited with 2NT, the same bid as before transfers. With a minimum 15 you
+  declined. You are declarer, because you bid no-trump first, and so West
+  will lead to the first trick.
+
+planning:
+  winners: 7-9
+  spades: 2 = Your K-J-4 opposite dummy's Q-9-5: two tricks once the ace is gone.
+  hearts: 1-2 = Your Q-8 opposite dummy's K-6-2: West led from the ace, so the queen and king can both win.
+  diamonds: 2-3 = Your A-J-7-2 opposite dummy's Q-8-5-3: the ace and queen, and the jack if the king falls.
+  clubs: 2 = Your K-J-5-3 opposite dummy's Q-8-4: two tricks once the ace is gone.
+  remind: In 2NT you need eight tricks.
+
+play:
+  1   W H4  N H2  E HJ  S HQ
+      note: West leads the ♥4, fourth from his longest suit. East's jack can't beat your queen.
+  2   S DA*  W D4  N D3  E DK
+      note: The plan: take the diamonds, then knock out the ♣A to set up your clubs.
+      DA key: Nine diamonds between you: cash the ace and hope the king falls. Nine never!
+      DA not D2: With nine cards, play for the king to drop. Cash the ace first.
+  3   S D2  W D6  N DQ  E C2
+      note: The king fell! Now a diamond to dummy's queen.
+  4   N C4  E C6  S CJ  W CA
+      note: You're in dummy, so lead a club toward your K-J. West takes the ace.
+  5   W SA  N S5  E S3  S S4
+      note: West cashes the ♠A.
+  6   W DT  N D5  E H3  S DJ
+      note: West leads a diamond, and your jack wins.
+  7   S CK  W CT  N C8  E C7
+      note: Cash the ♣K. West's 10 falls.
+  8   S SK  W S2  N S9  E S7
+      note: And the ♠K.
+  9   S C5  W S6  N CQ  E C9
+      note: Over to dummy's ♣Q.
+  10  N SQ  E S8  S SJ  W H7
+      note: Dummy's ♠Q is good too.
+  11  N D8  E H5  S D7  W D9
+      note: West's ♦9 wins.
+  12  W HA  N H6  E H9  S H8
+      note: West cashes the ♥A.
+  13  W HT  N HK  E ST  S C3
+      note: 9 tricks: 2NT made with an overtrick.
+
+play recap:
+  The plan: take the diamonds, playing for the king to fall, then knock out
+  the ♣A. You made two hearts, three diamonds, two clubs and two spades.
+
+  2NT made with an overtrick.
