@@ -1,4 +1,4 @@
-# Lesson 8, new hand: partner opens 1D; with four hearts and four diamonds, show the major first. (Under Lesson 2's chart the raise came first.)
+# Lesson 8, new hand: partner opens 1D; with four hearts and four diamonds, show the major first. (Mike 2026-12-03: South then corrects 1NT to 2D, since North must have 4+ diamonds.) (Under Lesson 2's chart the raise came first.)
 title: Hearts before the diamond raise
 id: L08-12
 type: exercise
@@ -26,49 +26,52 @@ auction:
   W Pass
   N 1NT    = 13-14, balanced, fewer than 4 hearts
   E Pass
-  S Pass*  = No game: about 23
-     key: Partner has a balanced 13 or 14 and fewer than four hearts. 9 plus 14 is 23 at most. Pass.
-     not 2D: Partner is balanced, and 1NT is a fine spot. Why go back to diamonds?
+  S 2D*    = Back to diamonds: a weak hand
+     key: Partner opened 1♦ and has no four-card major, so she almost always has four or more diamonds: with three, she'd have both majors and raised your hearts. Your four make eight trumps. With your weak spades, 2♦ is a safer home than 1NT.
+     not Pass: 1NT is possible, but look at your spades. Partner must have four diamonds. Where are you safer?
      not 2H: Partner didn't raise, so she has fewer than four hearts. Is that a fit?
      not 2NT: Did you add it up? 9 plus 13-14 is 22 or 23, short of 25.
-     not *: Partner showed a balanced minimum. Can your side have 25?
+     not *: Partner showed a balanced minimum. How many diamonds must she have?
   W Pass
+  N Pass   = Content
+  E Pass
 
 auction recap:
   Partner's 1♦ might have been only three cards, and under our new rules
   responder strains to show a four-card major, so you bid 1♥ first. No
-  heart fit this time: partner rebid 1NT, a balanced minimum. North is
-  declarer, because she bid no-trump first, and so East will lead to the
-  first trick.
+  heart fit this time: partner rebid 1NT, a balanced minimum. But with no
+  four-card major, her 1♦ promised four, so you went back to the
+  eight-card diamond fit. North is declarer, because she bid diamonds
+  first, and so East will lead to the first trick.
 
 play:
   1   E S2  S S5  W SQ  N SA
       note: Declarer wins the ♠A.
   2   N DA  E D5  S D3  W D2
-      note: Declarer's plan: run the diamonds, then drive out the ♥A. The diamonds first.
+      note: Declarer's plan: draw trumps, drive out the ♥A, and ruff a spade in your hand. Trumps first.
   3   N DK  E D9  S D7  W D6
   4   N D4  E C4  S DQ  W DJ
-      note: West's jack falls under dummy's queen.
-  5   S DT  W C5  N D8  E H8
-      note: Dummy's last diamond is a winner too.
-  6   S HK  W H3  N H2  E H9
+      note: West's jack falls under your queen. Their trumps are gone.
+  5   S HK  W H3  N H2  E H9
       note: Now drive out the ♥A. The king wins.
-  7   S HJ  W HA  N H7  E HT
-  8   W ST  N SJ  E SK  S S8
+  6   S HJ  W HA  N H7  E HT
+  7   W ST  N SJ  E SK  S S8
       note: West returns partner's suit.
-  9   E S7  S H4  W S4  N S3
-  10  E S6  S H6  W S9  N C3
-      note: The defense takes its spades.
-  11  W H5  N HQ  E C8  S C9
-      note: Declarer's ♥Q wins.
-  12  N C6  E CQ  S CK  W C7
-      note: A club toward dummy's king. It wins.
-  13  S C2  W CJ  N CT  E CA
-      note: 8 tricks: 1NT made with an overtrick.
+  8   E S7  S DT  W S4  N S3
+      note: Your hand ruffs.
+  9   S H6  W H5  N HQ  E H8
+      note: Over to declarer's ♥Q.
+  10  N C3  E C8  S CK  W C5
+      note: A club toward your king. It wins.
+  11  S H4  W S9  N C6  E S6
+      note: Your last heart is a winner.
+  12  S C2  W CJ  N CT  E CQ
+  13  E CA  S C9  W C7  N D8
+      note: Declarer ruffs the last trick. 10 tricks: 2♦ made with two overtricks.
 
 play recap:
-  The plan: run the diamonds, then drive out the ♥A. The defense took
-  three spades, the ♥A and the ♣A.
+  The plan: draw trumps, drive out the ♥A, and ruff a spade. The defense
+  took a spade, the ♥A and the ♣Q.
 
-  1NT made with an overtrick. Your 1♥ looked for a heart fit first; when
-  partner had none, 1NT was a fine spot.
+  2♦ made with two overtricks. Your 1♥ looked for a heart fit first; when
+  partner had none, her four diamonds were a safer home than 1NT.

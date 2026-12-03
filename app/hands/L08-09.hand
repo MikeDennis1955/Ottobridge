@@ -1,4 +1,4 @@
-# Lesson 8, Exercise 6 from the lesson text: AQT5 K5 AJT753 3 over partner's 1H. Respond 2D; partner rebids 2H (six), and you bid game.
+# Lesson 8, Exercise 6 from the lesson text: AQT5 K5 AJT753 3 over partner's 1H. Respond 2D; partner jumps to 3H (six good hearts, forcing to game; Mike 2026-12-03), and you bid game.
 title: A strong hand: take your time
 id: L08-09
 type: exercise
@@ -23,23 +23,22 @@ auction:
      not 3H: A jump to 3♥ promises four hearts. You have two.
      not *: You have a good hand and six diamonds. Which response shows them?
   W Pass
-  N 2H     = A minimum, 6+ hearts
+  N 3H     = 6+ good hearts; we're going to game
   E Pass
   S 4H*    = Game
-     key: Partner's 2♥ shows six hearts, and you have two: eight trumps. Your 14 points (17 counting your short suits) plus her opening make well over 25. Bid game.
-     not 2S: Partner has six hearts and you have two: you've found your fit. Why keep looking?
-     not 3H: You know about the fit and you know there are enough points for game. Why stop short?
-     not Pass: Your strong hand plus partner's opening make more than 25. Is that a partscore?
+     key: Partner's jump to 3♥ shows six good hearts, and you have two: eight trumps. After your 2♦, her jump says your side is going to game. Your 14 points (17 counting your short suits) agree. Bid it.
+     not 3S: Partner has six hearts and you have two: you've found your fit. Why keep looking?
+     not Pass: Partner's jump asks you to keep bidding, and your strong hand plus her opening make more than 25. Is that a partscore?
      not 3NT: Partner's six hearts and your two make eight. Isn't the major the better game?
-     not *: Partner showed six hearts. How many do you have, and how many points do you have together?
+     not *: Partner showed six good hearts. How many do you have, and how many points do you have together?
   W Pass
   N Pass   = Game reached
   E Pass
 
 auction recap:
-  Your 2♦ showed a good hand with diamonds. Partner rebid her hearts,
-  promising six, so your doubleton king made eight trumps, and with your
-  strength you went straight to game. North is declarer, because she bid
+  Your 2♦ showed a good hand with diamonds. Partner jumped in her hearts,
+  promising six good ones and insisting on game, so your doubleton king
+  made eight trumps, and you bid the game. North is declarer, because she bid
   hearts first, and so East will lead to the first trick.
 
 play:

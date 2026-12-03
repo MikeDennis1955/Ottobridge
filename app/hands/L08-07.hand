@@ -1,5 +1,5 @@
 # Lesson 8, Exercise 5 from the lesson text: K76 A76 Q3 AQJ74, 1NT-2C. A Stayman reminder: 2D says no four-card major.
-title: Remember Stayman?
+title: Partner bids 2♣
 id: L08-07
 type: exercise
 lesson: 8
@@ -44,7 +44,7 @@ auction recap:
 
 planning:
   winners: 7-10
-  spades: 2 = Your king and dummy's ace.
+  spades: 2-4 = Your king and dummy's A-J. The queen is out; if West has it, the jack can win a trick too.
   hearts: 1 = Your ace.
   diamonds: 1-2 = Your queen won the first trick; dummy's king may win another.
   clubs: 3-5 = The A-Q-J opposite two small. The king is out; if East has it, leading toward your hand wins extra tricks.
@@ -53,30 +53,34 @@ planning:
 play:
   1   W D8  N D4  E DT  S DQ
       note: Your ♦Q wins.
-  2   S S6  W S4  N SA  E S2
-      note: The plan: lead clubs from dummy toward your A-Q-J twice, in case East has the king. Over to dummy's ♠A.
+  2   S S6  W S4  N SJ*  E S2
+      note: The plan: lead clubs from dummy toward your A-Q-J, in case East has the king. That takes trips to dummy. Lead a spade toward dummy's A-J.
+      SJ key: Try the jack. If West has the queen, it wins, and you have an extra way into dummy for the clubs.
+      SJ not SA: You may need extra spade tricks, and extra ways into dummy. Which spade wins if West has the queen?
+      SJ not *: If West has the ♠Q, which card wins this trick?
   3   N C8  E C5  S CJ  W C3
-      note: A club toward your hand. East plays low, and the jack wins.
-  4   S D3  W D7  N DK  E D2
-      note: Back to dummy with the ♦K, to lead clubs again. West ducks, and the king wins.
+      note: The jack held. Now a club toward your hand. East plays low, and your jack wins.
+  4   S S7  W ST  N SA  E S3
+      note: Back to dummy's ♠A, to lead clubs again.
   5   N C2  E C6  S CQ  W C9
       note: Again toward your hand. The queen wins.
-  6   S CA  W H5  N S5  E CT
+  6   S SK  W SQ  N S5  E S9
+      note: West's queen falls under your king, so dummy's ♠8 is a winner too.
+  7   S CA  W H5  N H2  E CT
       note: The ♣A. West is out of clubs, so East's king will win the next one.
-  7   S C7  W H8  N H2  E CK
+  8   S C7  W H8  N H3  E CK
       note: Give up a club to the king. Your last club will be a winner.
-  8   E D6  S H6  W DA  N D5
-  9   W DJ  N H3  E S3  S H7
-  10  W D9  N H9  E S9  S S7
-      note: West takes his diamonds.
-  11  W HT  N HQ  E HK  S HA
-  12  S SK  W SQ  N SJ  E HJ
-  13  S C4  W ST  N S8  E H4
-      note: Your last club takes the last trick. 9 tricks: 3NT made.
+  9   E D6  S D3  W DA  N D5
+  10  W HT  N H9  E HJ  S HA
+  11  S H7  W D7  N HQ  E HK
+  12  E D2  S H6  W D9  N DK
+  13  N S8  E H4  S C4  W DJ
+      note: Dummy's ♠8 takes the last trick. 10 tricks: 3NT made with an overtrick.
 
 play recap:
-  The plan: lead clubs from dummy toward your A-Q-J, using the ♠A and ♦K
-  to get there. East had the king, so your clubs brought in four tricks.
+  The plan: lead clubs from dummy toward your A-Q-J. The ♠J won, which
+  gave you the extra trip to dummy, and East had the ♣K. You took four
+  spades, a heart, two diamonds, and the ♣A, Q and J.
 
   3NT made. Partner's Stayman found no major fit, and your 2♦ steered
   your side to the right game.

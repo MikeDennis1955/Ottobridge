@@ -46,35 +46,39 @@ planning:
   hearts: 1-2 = The queen and dummy's king, but the ace is out. Dummy can ruff a third heart.
   diamonds: 0 = Your K-Q-10 and dummy's ace: all winners.
   clubs: 2 = Two small clubs; dummy's queen won't stop the ace and king.
-  remind: You can afford six losers in 2♠. Count them suit by suit in your own hand.
+  remind: You can afford five losers in 2♠. Count them suit by suit in your own hand.
 
 play:
   1   W CJ  N C3  E C7  S C5
   2   W CK  N C4  E C8  S C6
       note: West takes two clubs.
   3   W D5  N D8  E DJ  S DQ
-  4   S S2  W S6  N SA  E ST
-      note: The plan: knock out the top trumps, then use the diamonds and hearts. Cash dummy's ace first: sometimes an honor falls, and here East's ten does.
-  5   N SJ  E SQ  S S3  W S9
-      note: Now the jack, to drive out another high trump.
-  6   E D6  S DK  W D2  N D9
-  7   S H5  W H4  N HK  E H2
-      note: Lead a heart toward dummy's king. West plays low, and the king wins.
-  8   N H6  E H3  S HQ  W HA
-      note: Back toward your queen. West takes the ace.
-  9   W SK  N S8  E H9  S S5
-      note: West takes his trump king and draws a trump from dummy.
-  10  W CT  N CQ  E CA  S S7
-  11  S D7  W H8  N DA  E D3
-      note: Over to dummy's ♦A.
-  12  N D4  E HJ  S DT  W HT
-      note: Your ♦10 is the last diamond.
-  13  S H7  W C2  N S4  E C9
+  4   S S2  W S6  N SJ*  E SQ
+      note: The plan: give up the trump tricks you must lose, then use the diamonds and hearts. Lead toward dummy's jack: if West has both the king and queen, you lose only one trump.
+      SJ key: Lead toward the jack. It wins only if West has the king and queen, but playing low from dummy on the first round keeps you in charge of the suit either way.
+      SJ not SA: The ace can wait. If West has the king and queen, the jack scores a trick. Can the jack win this trick?
+      SJ not S4: The jack wins if West has both the king and queen. Is there any harm in trying it?
+      SJ not S8: The jack wins if West has both the king and queen. Is there any harm in trying it?
+  5   E D6  S DK  W D2  N D9
+      note: East returns a diamond. You win the king.
+  6   S S3  W S9  N SA  E ST
+      note: Now the ace. Leave West's last trump out: it is a winner anyway, and using two of your trumps to draw it would waste one.
+  7   N H6  E H2  S HQ  W HA
+      note: Lead a heart toward your queen. West takes the ace.
+  8   W SK  N S4  E H3  S S5
+      note: West takes his trump king.
+  9   W CT  N CQ  E CA  S S7
+      note: You ruff East's ♣A.
+  10  S H5  W H4  N HK  E H9
+      note: Over to dummy's ♥K.
+  11  N D4  E D3  S DT  W H8
+  12  S D7  W HT  N DA  E HJ
+  13  N S8  E C9  S H7  W C2
       note: Dummy's last trump takes the last trick. 8 tricks: 2♠ made.
 
 play recap:
-  The plan: drive out the top trumps, then take your diamonds and the
-  hearts' king and queen. You lost two trumps, a heart and two clubs.
+  The plan: give up the trump tricks you must lose early, then take your
+  diamonds and hearts. You lost two trumps, a heart and two clubs.
 
   2♠ made. A diamond raise would have left you in diamonds, or passing at
   the one level. Bidding your spades found the eight-card major fit.

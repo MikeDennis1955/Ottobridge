@@ -45,7 +45,7 @@ planning:
   hearts: 1 = The king and dummy's Q-J, but the ace is out.
   diamonds: 1-2 = Two small, opposite dummy's king.
   clubs: 2-3 = The queen, opposite dummy's jack. The ace and king are out.
-  remind: You can afford six losers in 2♠. Count them suit by suit in your own hand.
+  remind: You can afford five losers in 2♠. Count them suit by suit in your own hand.
   remind: Dummy has few ways in. How will you get there?
 
 play:

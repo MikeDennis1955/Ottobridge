@@ -42,7 +42,7 @@ planning:
   hearts: 0-1 = The ace, king and queen. Lose none if the rest split 3-2.
   diamonds: 0 = Dummy's ace and king take care of your two.
   clubs: 2 = The ace and queen are missing.
-  remind: You can afford six losers in 2♥. Count them suit by suit in your own hand.
+  remind: You can afford five losers in 2♥. Count them suit by suit in your own hand.
   remind: How many trumps are out?
 
 play:
