@@ -66,7 +66,7 @@ export const GLOSSARY: GlossEntry[] = [
   { term: 'Opening lead', def: 'The first card of the play, made by the defender on declarer\'s left before dummy comes down. It\'s the one card a defender must choose without seeing dummy.', see: ['Lead', 'Fourth best', 'Top of a sequence'] },
   { term: 'Overcall', def: 'A bid made after an opponent has opened the bidding. A one-level overcall usually shows a good five-card suit, and it can be a little lighter than an opening bid.', see: ['Advancer', 'Competitive auction'] },
   { term: 'Overruff', def: 'To ruff with a higher trump than one already played to the trick.', see: ['Ruff'] },
-  { term: 'Overtrick', def: 'A trick taken beyond what the contract requires. Overtricks score points but never count toward the game bonus.', see: ['Make', 'Undertrick'] },
+  { term: 'Overtrick', def: 'A trick taken beyond what the contract requires. Overtricks score points but never count toward game or slam bonuses.', see: ['Make', 'Undertrick'] },
   { term: 'Part score', def: 'A contract below game, such as 2H or 3C.', see: ['Game'] },
   { term: 'Partner', def: 'The player sitting opposite you. North and South are partners, and so are East and West.' },
   { term: 'Pass', def: 'A call that declines to bid this turn. Three passes in a row after a bid end the auction.', see: ['Call'] },
