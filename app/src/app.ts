@@ -9,6 +9,7 @@ import { scoreHand } from './score';
 import { Recorder, type Recording } from './recorder';
 import { LESSONS, CATALOG, systemFor, type Block, type Concept, type Lesson } from './lessons';
 import { SCORING, SCORING_TITLE, type TableBlock } from './scoring';
+import { GLOSSARY } from './glossary';
 
 // ---------- state ----------
 type Step =
@@ -43,7 +44,7 @@ const S = {
   notes: new Map<string, Note>(),
   db: null as any,
   playing: 0 as any,
-  view: 'home' as 'home' | 'lesson' | 'hand' | 'wrap' | 'scoring',   // student mode screens
+  view: 'home' as 'home' | 'lesson' | 'hand' | 'wrap' | 'scoring' | 'glossary',   // student mode screens
   fresh: false,   // reviewer preview: show the home page as a first-time visitor sees it
   lesson: 5,
   concept: '' as string,                  // concept the student came from
@@ -208,7 +209,7 @@ function render() {
   pm.hidden = page || !L?.script; pm.disabled = !atEnd;
   pm.innerHTML = 'Print this hand' + (atEnd ? '' : ' <span class="muted small">(at the end of the hand)</span>');
   if (!(S.mode === 'student' && S.view === 'hand')) closeNotes();
-  if (page) { S.view === 'home' ? renderHome() : S.view === 'wrap' ? renderWrap() : S.view === 'scoring' ? renderScoring() : renderLesson(); return; }
+  if (page) { S.view === 'home' ? renderHome() : S.view === 'wrap' ? renderWrap() : S.view === 'scoring' ? renderScoring() : S.view === 'glossary' ? renderGlossary() : renderLesson(); return; }
   if (!L) return;
   const s = L.script;
   const fatal = !s || L.parseErrors.length > 0 && !L.steps.length;
@@ -438,6 +439,34 @@ function renderScoring() {
   el.querySelectorAll<HTMLButtonElement>('[data-lesson]').forEach(b => b.onclick = () => openLesson(Number(b.dataset.lesson)));
   $('#tohome').onclick = goHome;
 }
+// Glossary page: A to Z, with a filter box and see-also links.
+const gslug = (t: string) => 'g-' + t.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+function renderGlossary() {
+  const el = $('#lessonview');
+  const known = new Set(GLOSSARY.map(g => g.term));
+  const sorted = [...GLOSSARY].sort((a, b) => a.term.localeCompare(b.term));
+  const letters = [...new Set(sorted.map(g => g.term[0].toUpperCase()))];
+  const body = letters.map(L => `<section class="gsec" data-letter="${L}"><h2 class="gletter" id="gl-${L}">${L}</h2>${sorted.filter(g => g.term[0].toUpperCase() === L).map(g =>
+    `<div class="gentry" id="${gslug(g.term)}" data-text="${esc((g.term + ' ' + g.def).toLowerCase())}"><dt>${esc(g.term)}</dt><dd>${bidSyms(g.def)}${g.see?.length ? `<span class="gsee">See also: ${g.see.filter(x => known.has(x)).map(x => `<button class="linkbtn" data-gloss="${esc(x)}">${esc(x)}</button>`).join(', ')}.</span>` : ''}</dd></div>`).join('')}</section>`).join('');
+  el.innerHTML = `<div class="lpage"><h1>Glossary</h1><p class="muted">Bridge has a lot of jargon. Here are the words you'll meet in the lessons and hands, in plain English.</p>
+<input id="gfilter" type="search" placeholder="Find a word" aria-label="Find a word" autocomplete="off"><nav class="gnav">${letters.map(L => `<a href="#gl-${L}" data-jump="${L}">${L}</a>`).join('')}</nav><dl class="glossary">${body}</dl><p class="muted small" id="gnone" hidden>No matches.</p></div>`;
+  const f = $<HTMLInputElement>('#gfilter');
+  f.oninput = () => {
+    const q = f.value.trim().toLowerCase(); let any = false;
+    el.querySelectorAll<HTMLElement>('.gsec').forEach(sec => {
+      let n = 0; sec.querySelectorAll<HTMLElement>('.gentry').forEach(e => { const on = !q || e.dataset.text!.includes(q); e.hidden = !on; if (on) n++; });
+      sec.hidden = !n; if (n) any = true;
+    });
+    $('#gnone').hidden = any;
+  };
+  el.querySelectorAll<HTMLAnchorElement>('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); document.getElementById('gl-' + a.dataset.jump)?.scrollIntoView({ block: 'start' }); });
+  el.querySelectorAll<HTMLButtonElement>('[data-gloss]').forEach(b => b.onclick = () => {
+    if (f.value) { f.value = ''; f.dispatchEvent(new Event('input')); }
+    const t = document.getElementById(gslug(b.dataset.gloss!)); if (!t) return;
+    t.scrollIntoView({ block: 'center' }); t.classList.remove('gflash'); void t.offsetWidth; t.classList.add('gflash');
+  });
+}
+function openGlossary() { closeNotes(); S.fresh = false; S.view = 'glossary'; render(); window.scrollTo(0, 0); }
 function openScoring() { closeNotes(); S.fresh = false; S.view = 'scoring'; render(); window.scrollTo(0, 0); }
 function goHome() { S.fresh = false; S.view = 'home'; render(); window.scrollTo(0, 0); }
 function openLesson(n: number, concept = '') {
@@ -509,10 +538,11 @@ function renderCrumbs() {
   if (S.mode !== 'student') { el.innerHTML = ''; return; }
   const L = S.hands[S.cur];
   const bits = [`<button class="crumb" id="cr-home">Lessons</button>`];
-  if (S.view !== 'home') bits.push(`<button class="crumb" id="cr-les">Lesson ${S.lesson}${S.view === 'lesson' ? `: ${esc(lessonMeta(S.lesson)?.title ?? '')}` : ''}</button>`);
+  if (S.view !== 'home' && S.view !== 'glossary' && S.view !== 'scoring') bits.push(`<button class="crumb" id="cr-les">Lesson ${S.lesson}${S.view === 'lesson' ? `: ${esc(lessonMeta(S.lesson)?.title ?? '')}` : ''}</button>`);
   if (S.view === 'hand' && L?.script) bits.push(`<span class="crumb cur">${prose(L.script.title)}</span>`);
   if (S.view === 'wrap') bits.push(`<span class="crumb cur">Wrap-up</span>`);
   if (S.view === 'scoring') bits.push(`<span class="crumb cur">Scoring</span>`);
+  if (S.view === 'glossary') bits.push(`<span class="crumb cur">Glossary</span>`);
   el.innerHTML = bits.join('<span class="navsep">›</span>');
   $('#cr-home').onclick = goHome;
   const cl = document.getElementById('cr-les'); if (cl) cl.onclick = () => openLesson(S.lesson);
@@ -1358,6 +1388,7 @@ function boot() {
   $('#m-tour').onclick = takeTour;
   $('#m-system').onclick = () => { $('#menu').hidden = true; openSystem(); };
   $('#m-scoring').onclick = () => { $('#menu').hidden = true; openScoring(); };
+  $('#m-glossary').onclick = () => { $('#menu').hidden = true; openGlossary(); };
   $('#m-about').onclick = () => { $('#menu').hidden = true; openAbout(); };
   $('#m-print').onclick = printHand;
   $('#record').onclick = () => { void openRecorder(); };
