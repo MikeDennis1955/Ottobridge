@@ -216,7 +216,7 @@ function render() {
   $('#meta').innerHTML = s ? [
     `<span class="chip type-${s.type}">${{ exercise: 'Exercise', example: 'Example', counting: 'Counting hand' }[s.type] ?? s.type}</span>`,
     `Lesson ${s.lesson}`, s.concepts.length && S.mode === 'review' ? `Concepts ${esc(s.concepts.join(', '))}` : '',
-    s.board ? `Board ${s.board}` : '', `Dealer ${SEAT_NAME[s.dealer]}`, `Vul ${s.vulnerable === 'none' ? 'none' : s.vulnerable}`,
+    s.board && S.mode === 'review' ? `Board ${s.board}` : '', `Dealer ${SEAT_NAME[s.dealer]}`, `Vul ${s.vulnerable === 'none' ? 'none' : s.vulnerable}`,
     `Student ${SEAT_NAME[s.student]}`, L.edited && S.mode === 'review' ? '<span class="chip edited">Edited</span>' : '',
   ].filter(Boolean).join('<span class="dot">·</span>') : '';
   renderChecksBadge(L);
@@ -279,7 +279,7 @@ function printHand() {
   const lesson = lessonMeta(s.lesson);
   $('#printsheet').innerHTML = `<div class="phead"><div class="pbrand">Ottobridge</div><div>Lesson ${s.lesson}${lesson ? `: ${esc(lesson.title)}` : ''} · Hand ${k + 1} of ${set.length}</div></div>
     <h1>${prose(s.title)}</h1>
-    <p class="pmeta">${s.board ? `Board ${s.board} · ` : ''}Dealer ${SEAT_NAME[s.dealer]} · ${VUL_SHORT[s.vulnerable]}</p>
+    <p class="pmeta">Dealer ${SEAT_NAME[s.dealer]} · ${VUL_SHORT[s.vulnerable]}</p>
     <div class="pdeal">${handBox('N')}${handBox('W')}<div class="pcomp"></div>${handBox('E')}${handBox('S')}</div>
     <h2>The auction</h2><table class="pauction"><tr>${order.map(x => `<th>${SEAT_NAME[x]}</th>`).join('')}</tr>${rows.join('')}</table>
     ${s.auctionRecap ? `<h2>Auction recap</h2><p>${prose(s.auctionRecap)}</p>` : ''}
@@ -1034,7 +1034,7 @@ function renderStudentCard(L: Loaded, pos: Pos) {
   const parts: string[] = [];
   if (st.kind === 'deal') {
     const intro = s.type === 'example' ? 'Watch this hand play itself. Press Autoplay, or step through with Next. It stops at the key moments.'
-      : `${s.board ? `Board ${s.board}. ` : ''}You are ${SEAT_NAME[s.student]}. ${SEAT_NAME[s.dealer]} deals; ${VUL_TEXT[s.vulnerable]}. Press Next to start the auction. When it's your turn, you choose.`;
+      : `You are ${SEAT_NAME[s.student]}. ${SEAT_NAME[s.dealer]} deals; ${VUL_TEXT[s.vulnerable]}. Press Next to start the auction. When it's your turn, you choose.`;
     const cid = s.concepts.includes(S.concept) ? S.concept : s.concepts[0];
     const con = cid ? conceptOf(s.lesson, cid) : undefined;
     if (con) parts.push(`<div class="ccard"><div class="lbl">Lesson ${s.lesson} · ${bidSyms(con.name)}</div><p>“${bidSyms(con.quote)}”</p><button class="linkbtn" id="tolesson">Lesson notes</button></div>`);
