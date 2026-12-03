@@ -1,0 +1,63 @@
+# Lesson 8, Exercise 3 from the lesson text: KT532 Q74 42 Q95 over partner's 1H. Partner has five hearts, so raise.
+title: Five spades, but raise hearts
+id: L08-05
+type: exercise
+lesson: 8
+concepts: 8.3
+student: S
+board: 5
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A6      AJ985   K73     J82
+  E  QJ9     K32     T865    K76
+  S  KT532   Q74     42      Q95
+  W  874     T6      AQJ9    AT43
+
+auction:
+  N 1H     = 13+ points, 5+ hearts
+  E Pass
+  S 2H*    = 6-9 points, 3+ hearts
+     key: Previously, partner might have had only four hearts, and you'd have been tempted to bid your five spades. But 1♥ now promises five, and your three make eight. Support her suit.
+     not 1S: Your spades are longer, but partner has five hearts and you have three. Isn't that a fit already?
+     not 1NT: With three hearts opposite five, you have a fit. Why not show it?
+     not 3H: 3♥ shows an opening hand and four hearts. Is your hand that strong?
+     not *: Partner has at least five hearts. How many do you have?
+  W Pass
+  N Pass   = A minimum: no game
+  E Pass
+
+auction recap:
+  Partner's 1♥ promised five hearts, so your three gave your side eight.
+  Your 2♥ showed the fit and 6-9 points at once. Partner had a minimum, so
+  she passed. North is declarer, because she bid hearts first, and so East
+  will lead to the first trick.
+
+play:
+  1   E SQ  S S2  W S4  N SA
+  2   N S6  E S9  S SK  W S7
+      note: Declarer's plan: set up dummy's long spades by ruffing, with the ♥Q as the way back to dummy. Cash the ♠K first.
+  3   S S3  W S8  N H5  E SJ
+      note: Ruff a spade. East's jack falls, and dummy's ♠10 and ♠5 are now winners.
+  4   N HA  E H2  S H4  W H6
+      note: Now trumps.
+  5   N H8  E H3  S HQ  W HT
+      note: Over to dummy's ♥Q, to use the spades.
+  6   S ST  W C3  N D3  E HK
+      note: The ♠10 is a winner. East ruffs with his king, a trick he was always going to take.
+  7   E D5  S D4  W DJ  N DK
+  8   N D7  E D6  S D2  W DQ
+      note: Declarer gives up a diamond.
+  9   W CA  N C2  E C6  S C5
+  10  W C4  N C8  E CK  S C9
+  11  E C7  S CQ  W CT  N CJ
+  12  S S5  W DA  N H9  E D8
+      note: Dummy's last spade.
+  13  N HJ  E DT  S H7  W D9
+      note: 9 tricks: 2♥ made with an overtrick.
+
+play recap:
+  The plan: ruff a spade to set up dummy's long spades, and use the ♥Q
+  to get back to them.
+
+  2♥ made with an overtrick. Your three-card raise found the eight-card
+  heart fit, and even your five spades turned into tricks.

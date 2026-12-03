@@ -39,7 +39,7 @@ planning:
   hearts: 2 = Three small hearts. Dummy can ruff the third.
   diamonds: 1-2 = Your queen and dummy's king, but the ace and jack are out.
   clubs: 1-2 = Your Q-10 and dummy's ace. The king and jack are out.
-  remind: You can afford six losers in 2♠. Count them suit by suit in your own hand.
+  remind: You can afford five losers in 2♠. Count them suit by suit in your own hand.
   remind: West opened 1♥. Where are the missing high cards likely to be?
 
 play:

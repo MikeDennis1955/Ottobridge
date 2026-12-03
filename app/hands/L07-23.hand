@@ -42,7 +42,7 @@ planning:
   hearts: 2-3 = Four small hearts. Dummy can ruff one, and dummy's queen may win a trick.
   diamonds: 0 = Dummy's ace and king.
   clubs: 1 = The ace is missing.
-  remind: You can afford six losers in 2♣. Count them suit by suit in your own hand.
+  remind: You can afford five losers in 2♣. Count them suit by suit in your own hand.
   remind: West opened 1♥. Where are the missing high cards likely to be?
 
 play:
