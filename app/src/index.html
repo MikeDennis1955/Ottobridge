@@ -181,6 +181,18 @@ body.student .hand .hcp { display: none; }
 .lpage h4, .lpage h2.sub { font-size: 15px; margin: 14px 0 4px; }
 .lpage h2.sub { margin: 0; }
 .ltablew { margin: 10px 0 16px; overflow-x: auto; }
+#gfilter { font: inherit; width: 100%; max-width: 360px; box-sizing: border-box; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: inherit; margin: 6px 0 10px; }
+.gnav { display: flex; flex-wrap: wrap; gap: 2px 10px; margin: 0 0 8px; }
+.gnav a { color: inherit; font-weight: 700; text-decoration: none; padding: 2px 0; }
+.gnav a:hover { text-decoration: underline; }
+.glossary { margin: 0; }
+.gletter { font-size: 18px; margin: 22px 0 4px; padding-bottom: 4px; border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
+.gentry { padding: 8px 0; border-radius: 6px; scroll-margin-top: 70px; }
+.gentry dt { font-weight: 700; }
+.gentry dd { margin: 2px 0 0; line-height: 1.55; }
+.gsee { display: block; font-size: 13.5px; color: var(--muted); margin-top: 2px; }
+.gflash { animation: gflash 1.6s ease-out; }
+@keyframes gflash { 0%, 40% { background: var(--panel); box-shadow: 0 0 0 6px var(--panel); } 100% { background: transparent; box-shadow: none; } }
 .ltable { border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); font-size: 14.5px; }
 .ltable th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); padding: 8px 12px 6px; border-bottom: 1px solid var(--line); }
 .ltable td { padding: 6px 12px; border-top: 1px solid var(--line); vertical-align: top; }
@@ -451,6 +463,7 @@ ul.catalogue li { margin: 3px 0; }
       <label class="mitem" id="m-help"><input type="checkbox" id="help" checked> Help hints <span class="muted small">(why-not notes, planning pause)</span></label>
       <button class="mitem" id="m-system" role="menuitem">Our system: what the bids mean</button>
       <button class="mitem" id="m-scoring" role="menuitem">Scoring at Contract Bridge</button>
+      <button class="mitem" id="m-glossary" role="menuitem">Glossary: bridge words explained</button>
       <button class="mitem" id="m-print" role="menuitem">Print this hand</button>
       <button class="mitem" id="m-tour" role="menuitem">Orientation Tour</button>
       <button class="mitem" id="m-about" role="menuitem">About Ottobridge</button>
