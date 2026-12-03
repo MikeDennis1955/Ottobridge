@@ -8,7 +8,7 @@ export interface Lesson { conceptsSub?: boolean; n: number; title: string; date?
 export const LESSONS: Lesson[] = [
   {
     conceptsSub: true, // Tricks and Trumps are subsections of Play of the Hand
-    n: 1, title: 'No-Trump and Trump', date: '10 May 2021',
+    n: 1, title: 'Tricks and Trumps', date: '10 May 2021',
     intro: [
       { h: 'Goal for Today\'s Lesson' },
       'To learn the basic structure of the play of one hand and master the initial vocabulary of the game. At the end of this lesson, you should have learned enough to watch and make general sense of what is happening in a game, although without any real insight about why players have bid and played as they have.',
@@ -355,7 +355,7 @@ export const LESSONS: Lesson[] = [
 // The full course, for the home page. A lesson is playable once it is in LESSONS and has hands.
 export interface CatalogEntry { n: number; title: string; summary?: string; builds?: number[] }
 export const CATALOG: CatalogEntry[] = [
-  { n: 1, title: 'No-Trump and Trump', summary: 'Tricks, trumps and how an auction works.' },
+  { n: 1, title: 'Tricks and Trumps', summary: 'Tricks, trumps and how an auction works.' },
   { n: 2, title: 'Intro to Bidding', summary: 'Counting points, opening bids and the first response.', builds: [1] },
   { n: 3, title: 'Intro to Play', summary: 'Counting winners and losers, and making a plan before you play.', builds: [2] },
   { n: 4, title: 'Playing With Finesse' },
