@@ -638,7 +638,7 @@ export const LESSONS: Lesson[] = [
         text: [
           '**3.**',
           { auction: ['1NT', 'P', '2H*', 'P', '2S', 'P', '3S'] },
-          'Responder shows a 6-card spade suit and invitational values (8-9 points). With more than that, responder transfers and then bids 4S, so opener still plays the hand. With less, she would pass 2S, fairly sure there is no game. She knows her side has at least eight spades, so spades are probably safer than no-trump. Opener passes 3S with a minimum and bids 4S with a maximum.',
+          'Responder shows a 6-card spade suit and invitational values (8-9 points). With a game-going hand, she would bid game after the transfer (4S over 2S), so opener still plays the hand. With less, she would pass 2S, fairly sure there is no game. She knows her side has at least eight spades, so spades are probably safer than no-trump. Opener passes 3S with a minimum and bids 4S with a maximum.',
         ] },
       { id: '9.5', name: 'Five cards and game values: 3NT',
         quote: '3NT is only a suggestion: responder asks opener to choose between game in hearts and game in no-trump.',
