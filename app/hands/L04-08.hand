@@ -39,7 +39,7 @@ planning:
   remind: You have nine tricks. What happens if you take a finesse and it loses?
 play:
   1   W SK  N S2  E S6  S SA
-      note: Nine winners on top. A diamond finesse could make a tenth, but if it lost, West would win the king and cash four more spades. Win the ♠A and take your nine tricks.
+      note: Nine winners on top (four clubs, three hearts, and the ace of each of spades and diamonds). A diamond finesse could make a tenth, but if it lost, West would win the king and cash four more spades. Win the ♠A and take your nine tricks.
   2   S CQ  W C7  N C3  E C5
       note: Start with the clubs, your queen first.
       ok: H

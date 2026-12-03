@@ -1,4 +1,4 @@
-# Lesson 4, new exercise: the lesson's Q95 opposite A82. Test the diamonds first; when they don't split, lead toward dummy's queen.
+# Lesson 4, new exercise: the lesson's Q95 opposite A82. Lead toward dummy's queen first; when it loses, a 3-3 diamond split is still there as a fallback.
 title: Lead toward the queen
 id: L04-05
 type: exercise
@@ -11,9 +11,9 @@ vulnerable: NS
 
 deal:            # spades  hearts  diamonds  clubs
   N  Q95    Q73    KQ64   A54
-  E  JT63   652    J952   Q8
+  E  K74    652    J95    QT87
   S  A82    AK4    A73    9632
-  W  K74    JT98   T8     KJT7
+  W  JT63   JT98   T82    KJ
 
 auction:
   S 1NT    = 15-17 points, balanced
@@ -35,41 +35,45 @@ planning:
   diamonds: 3-4 = The ace, king and queen. A fourth if they split 3-3.
   clubs: 1 = The ace.
   remind: You need 9 tricks. Count the obvious winners in each suit: spades, hearts, diamonds, clubs.
-  remind: You have two chances for a ninth trick. Which can you try without giving up the lead?
+  remind: You have two chances for a ninth trick. Which should you try first, so that the other is still there if it fails?
 play:
   1   W HJ  N H3  E H2  S HK
-      note: Eight winners on top. The ninth could come from a 3-3 diamond split, or from dummy's ♠Q if West has the king. Win in your hand.
-  2   S DA  W D8  N D4  E D2
-      note: Try the diamonds first: if they split 3-3 you have nine tricks without any risk. Your ace first, the high card from the short side.
-  3   S D3  W DT  N DK  E D5
-      note: Over to dummy's king and queen.
-  4   N DQ  E D9  S D7  W C7
-      note: West shows out, so East still has the ♦J. No fourth diamond trick. Time for the second chance.
-  5   N H7  E H5  S HA  W H8
-      note: Back to your hand, so you can lead a spade toward dummy's queen.
-  6   S S2  W S4  N SQ*  E S3
-      note: Lead a low spade toward the queen.
+      note: Eight winners on top. The ninth could come from dummy's ♠Q if West has the king, or from a 3-3 diamond split. Win in your hand, ready to lead a spade.
+  2   S S2  W S3  N SQ*  E SK
+      note: Try the spades first. If the queen loses, the diamonds are still there as a second chance. Try the diamonds first, and when they don't split, you have handed the defenders a diamond trick and still have to guess spades.
       SQ key: West played low, so play the queen. If West has the king, the queen wins.
       SQ not *: Did you think about playing the queen? If West has the king, it can't beat the queen, because West has already played.
-  7   N HQ  E H6  S H4  W H9
-      note: The queen won. Now cash dummy's ♥Q.
-  8   N S5  E S6  S SA  W S7
-      note: Then your ♠A.
-  9   S C2  W CT  N CA  E C8
-      note: And the ♣A. That's nine tricks.
-  10  N D6  E DJ  S C6  W HT
+  3   E H5  S H4  W HT  N HQ
+      note: Bad luck: East had the king. Still eight winners, and a second chance. East goes back to West's hearts. You still have the ♥A.
+  4   N D4  E D5  S DA  W D2
+      note: Now the diamonds. Your ace first, the high card from the short side.
+  5   S D3  W D8  N DK  E D9
+      note: Over to dummy's king and queen.
+  6   N DQ  E DJ  S D7  W DT
+      note: Both defenders follow three times: the diamonds split 3-3, and dummy's last one is a winner.
+  7   N D6  E C8  S C2  W S6
+      note: There's your ninth trick.
+  8   N CA  E C7  S C3  W CJ
+      note: Cash the rest of your winners: the ♣A,
+      ok: S
+  9   N S5  E S4  S SA  W ST
+      note: the ♠A,
+  10  S HA  W H8  N H7  E H6
+      note: and the ♥A. That's nine tricks.
+  11  S S8  W SJ  N S9  E S7
       note: Nothing left to win. Give up the rest.
-  11  E ST  S S8  W SK  N S9
-  12  W CJ  N C4  E CQ  S C9
-  13  E SJ  S C3  W CK  N C5
+  12  W H9  N C5  E CT  S C6
+  13  W CK  N C4  E CQ  S C9
       note: 9 tricks: 3NT made.
 
 play recap:
-  The plan: count eight winners on top, then look for the ninth. Try the
-  diamonds first, because that chance costs nothing. When they don't split,
-  lead a spade toward dummy's queen.
+  The plan: count eight winners on top, then look for the ninth. You had two
+  chances: dummy's ♠Q, and a 3-3 diamond split. Try the spades first. If the
+  queen loses, you still have the diamonds. Trying the diamonds first gives
+  the defenders a diamond trick whenever they don't split, and you still
+  need the spade finesse.
 
   Leading toward the queen wins whenever West has the king: West must play
-  before dummy. Leading the queen from dummy would not work: whoever has the
-  king would simply cover it. Here the king was with West. If East had held
-  it, the queen would have lost, and you would have gone down one.
+  before dummy. Here East had it, so the queen lost, but the diamonds came
+  home. Two chances are better than one, as long as you take them in the
+  right order.

@@ -59,15 +59,15 @@ play:
       note: Cash the diamonds. Dummy's jack first, the high card from the short side.
   8   N D4  E DT  S DQ  W D8
       note: Over to your queen.
-  9   S D5  W S7  N C8  E HT
-      note: Both opponents followed to three diamonds, so your last one wins too.
-  10  S HA  W H2  N H4  E HJ
-      note: Now the hearts.
-  11  S H3  W H5  N HK  E HQ
-      note: That's nine tricks.
-  12  N CT  E CK  S CA  W S9
-      note: Lead the ♣10 through East. The king has to cover, and your ace wins.
-  13  S H9  W H8  N H7  E C9
+  9   S D5  W S7  N H4  E C9
+      note: Both opponents followed to three diamonds, so your last one wins too. Dummy lets go of a heart and keeps both clubs.
+  10  S CA  W H2  N C8  E CK
+      note: Now your ♣A. East's king falls, so dummy's ♣10 is a winner.
+  11  S H3  W H5  N HK  E HT
+      note: Over to dummy's ♥K.
+  12  N CT  E HJ  S H9  W H8
+      note: That's ten tricks.
+  13  N H7  E HQ  S HA  W S9
       note: 11 tricks: 3NT made with two overtricks.
 
 play recap:

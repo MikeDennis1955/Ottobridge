@@ -38,30 +38,29 @@ planning:
   remind: You need 9 tricks. Count the obvious winners in each suit: spades, hearts, diamonds, clubs.
   remind: Where can the ninth trick come from? Which hand should lead that suit, and how will you get there?
 play:
-  1   W HQ  N H4  E H3  S HA
-      note: Eight obvious winners. The ninth can come from diamonds: if East has the king, lead the queen, jack and ten from dummy, and the king is trapped. Win in your hand, and keep dummy's ♥K and ♠A as ways across.
-  2   S S4  W S7  N SA  E S2
-      note: Over to dummy with the ♠A.
-  3   N DQ  E D7  S D4*  W D2
+  1   W HQ  N HK  E H3  S H2
+      note: Eight obvious winners. The ninth can come from diamonds: if East has the king, lead the queen, jack and ten from dummy, and the king is trapped. Win with dummy's ♥K and start on the diamonds straight away. Your ♥A still stops the suit, and dummy keeps the ♠A as a way back.
+  2   N DQ  E D7  S D4*  W D2
       note: Lead the ♦Q from dummy.
       D4 key: Let the queen run. If East has the king, the queen wins and you're still in dummy.
       D4 not DA: Did you mean to win your own queen? Let it run: if East has the king, the queen wins and you can lead again from dummy.
-  4   N DJ  E D8  S D5*  W D3
+  3   N DJ  E D8  S D5*  W D3
       note: The queen won. Now the jack, the same way.
       D5 key: Let it run again. East's king is still trapped.
       D5 not DA: Did you notice East may still have the king? Let the jack run.
-  5   N DT  E DK  S DA  W D6
+  4   N DT  E DK  S DA  W D6
       note: Now the ten. East has only the king left and has to play it, and your ace wins. Dummy's nine is a winner.
-  6   S H2  W HJ  N HK  E H5
-      note: Over to dummy's ♥K to cash the nine.
-  7   N D9  E S5  S C3  W H7
+  5   S S4  W S7  N SA  E S2
+      note: Over to dummy's ♠A to cash the nine.
+  6   N D9  E S5  S C3  W H7
       note: The fourth diamond.
-  8   N C2  E C6  S CA  W C4
-  9   S SK  W SQ  N S3  E S8
+  7   N C2  E C6  S CA  W C4
+  8   S SK  W SQ  N S3  E S8
+  9   S HA  W H9  N H4  E H5
       note: That's nine tricks.
   10  S H8  W HT  N H6  E ST
       note: Nothing left to win. Give up the rest.
-  11  W H9  N C5  E SJ  S C7
+  11  W HJ  N C5  E SJ  S C7
   12  W CK  N C9  E CT  S C8
   13  W CQ  N S6  E CJ  S S9
       note: 9 tricks: 3NT made.
@@ -73,6 +72,7 @@ play recap:
   Leading the queen, then the jack, kept you in dummy each time they won.
   You could lead honors because you held the cards in between: the queen,
   jack, ten and nine together. When East had only the king left, it had to
-  fall under your ace, and dummy's nine was good. You needed the ♥K to get
-  back to it. If West had held the king, you would have made only three
+  fall under your ace, and dummy's nine was good. Winning the first trick
+  with dummy's ♥K let you start the diamonds at once, and kept the ♠A to get
+  back to the nine. If West had held the king, you would have made only three
   diamond tricks and gone down one.

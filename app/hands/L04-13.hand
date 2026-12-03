@@ -1,5 +1,5 @@
 # Lesson 4, new exercise: a double finesse with AQT opposite 632. The ten loses to West's jack; the queen wins against East's king.
-title: Ten first, then the queen
+title: Lead from dummy twice
 id: L04-13
 type: exercise
 lesson: 4
@@ -79,3 +79,7 @@ play recap:
   finesse: three times out of four, East has at least one of the missing
   honors. If West had held both, you would have lost two diamonds and gone
   down, and that would just have been bad luck.
+
+  Finessing the ten first is good technique, but it matters only when East
+  holds both the king and the jack: then you lose no diamond at all, for an
+  overtrick.

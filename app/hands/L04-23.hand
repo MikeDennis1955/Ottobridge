@@ -42,34 +42,37 @@ planning:
   remind: You can afford three losers in 4♠. Count the obvious losers suit by suit in your own hand: spades, hearts, diamonds, clubs.
   remind: Dummy's ♦K is safe if West leads diamonds or you lead toward it. Which opponent would you rather not have on lead?
 play:
-  1   W CK  N C7  E C2  S CA
-      note: Four losers, one too many. Dummy's ♦K can score if West has the ace, as long as East never gets in to lead a diamond through it. Win the ♣A and draw trumps.
-  2   S SA  W S9  N S2  E S3
-  3   S SK  W ST  N S5  E S4
+  1   W CK  N C7  E C2  S C3*
+      note: Four losers, one too many. Dummy's ♦K can score if West has the ace, as long as East never gets in to lead a diamond through it.
+      C3 key: Duck, smoothly. You have a club to lose anyway, so lose it now, before the defenders work out where their tricks are. Keep the ace for the second round.
+      C3 not CA: Did you think about ducking? You'll lose a club sooner or later. Lose it now, while the defenders are still feeling their way.
+  2   W CQ  N C8  E C5  S CA
+      note: West continues clubs. Win the ace and draw trumps.
+  3   S SA  W S9  N S2  E S3
+  4   S SK  W ST  N S5  E S4
       note: Both opponents followed twice, so trumps are drawn.
-  4   S S7  W C4  N S8  E C5
+  5   S S7  W C4  N S8  E C6
       note: Over to dummy with a spade, to lead hearts from there.
-  5   N H4  E H3  S HT*  W HQ
+  6   N H4  E H3  S HT*  W HQ
       note: Lead a heart from dummy.
       HT key: Finesse the ten. If East has the queen, it wins. If West has it, West wins, but West can't hurt dummy's ♦K.
       HT not *: Did you think about which way to finesse? If you lose a heart to East, East leads a diamond through dummy's king, and you may lose two diamonds. Finesse the ten: if it loses, it loses to West.
-  6   W CQ  N C8  E C6  S C3
-      note: The finesse lost, but to the safe hand. West cashes the club loser.
   7   W H8  N HA  E H2  S H5
-      note: West can't lead a diamond without giving dummy's king a trick.
+      note: The finesse lost, but to the safe hand. West can't lead a diamond without giving dummy's king a trick.
   8   N HJ  E D2  S H9  W H6
   9   N H7  E D8  S HK  W CT
   10  S SQ  W D3  N S6  E D9
-  11  S SJ  W D7  N C9  E DT
+  11  S SJ  W D7  N C9  E CJ
   12  S D4  W DQ  N DK  E DJ
       note: Lead a diamond toward dummy's king. West has the ace, so the king scores.
-  13  N D5  E CJ  S D6  W DA
+  13  N D5  E DT  S D6  W DA
       note: 10 tricks: 4♠ made.
 
 play recap:
   The plan: you counted four losers, one too many. Dummy's ♦K could score if
   West held the ace, but only if East never got in to lead a diamond through
-  it.
+  it. You ducked the first club, losing the trick you had to lose anyway
+  before the defenders could see their way.
 
   With AJ74 opposite KT95 you could finesse either way for the ♥Q. You chose
   the way that would lose, if at all, to West. It did lose, but West couldn't

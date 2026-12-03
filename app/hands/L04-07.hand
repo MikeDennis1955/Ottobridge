@@ -53,16 +53,17 @@ play:
       note: Lead another spade toward your hand.
       ST key: Same again: East played low, so play the ten (or jack). If East has the king, it wins.
       ST not SA: Did you think about finessing again? If East has the king, your ten wins.
-  7   S SA  W S8  N S6  E SK
-      note: The ten won. Now the ace, and East's king falls.
-  8   S SJ  W H9  N C2  E C6
+  7   S H4*  W H9  N HA  E H7
+      note: The ten won, so East has the king.
+      H4 key: Back to dummy with the ♥A, to lead toward your hand once more. East's king is trapped, however many spades East has.
+      H4 not SA: Did you notice East is marked with the king? The ace drops it only if East has no more spades. Go back to dummy and lead toward your hand again: then the king can't escape.
+  8   N S6  E SK  S SA  W S8
+      note: Lead toward your hand a third time. If East still had the king guarded, it would be trapped. Here it falls under the ace.
+  9   S SJ  W H8  N C2  E C6
       note: Your last spade is a winner too.
-  9   S DA  W D9  N D5  E DJ
-      note: Cash your ♦A.
-      ok: H
-  10  S H4  W H8  N HA  E H7
-      note: And dummy's ♥A. That's nine tricks.
-  11  N C4  E C9  S CK  W CA
+  10  S DA  W D9  N D5  E DJ
+      note: And your ♦A. That's nine tricks.
+  11  S CK  W CA  N C4  E C9
       note: Nothing left to win. Give up the rest.
   12  W DT  N C5  E CT  S C3
   13  W C8  N CJ  E CQ  S C7
@@ -76,4 +77,6 @@ play recap:
   you get your three spade tricks whenever East has the king or the queen,
   about three times out of four. The first finesse lost, which is fine: you
   still needed to be in dummy again for the second, so you kept the
-  diamonds and the ♥A as ways across.
+  diamonds and the ♥A as ways across. After the second finesse won, you
+  went back to dummy a third time rather than cash the ace: the king was
+  trapped however many spades East held.

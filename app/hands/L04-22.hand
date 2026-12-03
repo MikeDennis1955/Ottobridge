@@ -44,7 +44,7 @@ planning:
   remind: Dummy has the ace, queen and jack of clubs, and you have one club. How could the queen help you?
 play:
   1   W DK  N D2  E D3  S D4*
-      note: Four losers, one too many. Dummy's clubs can help: after the ace, lead the queen. If East covers with the king, ruff it, and dummy's jack is a winner. If East plays low, throw a loser on the queen. Either way, a loser goes, as long as East has the king.
+      note: Four losers, one too many. Dummy's clubs can help: after the ace, lead the queen. If East covers with the king, ruff it, and dummy's jack is a winner. If East plays low, throw a loser on the queen. Either way, a loser goes, as long as East has the king. Keep your ♥4: it may be your way back to dummy.
       D4 key: Duck. You have to lose two diamonds anyway, so lose one now and keep your ace to stop the suit.
       D4 not DA: Did you think about ducking? You'll lose two diamonds either way. Losing one now keeps your ace for later.
   2   W DQ  N D5  E D7  S DA
@@ -55,19 +55,20 @@ play:
       note: Both opponents followed twice, so trumps are drawn.
   5   S C3  W C2  N CA  E C4
       note: Over to dummy's ♣A.
-  6   N CQ  E C6  S D9*  W C5
-      note: Lead the ♣Q.
-      D9 key: East played low, so throw your losing diamond. If East has the king, the queen wins.
-      D9 not *: Did you think about throwing a loser? If East has the king, the queen wins, and you've thrown a loser for nothing. If West has it, you've only swapped one loser for another.
-  7   N CJ  E CK  S H4  W C8
-      note: The queen won. Now the jack: East covers with the king, and you ruff.
-  8   S SA  W S9  N S3  E S4
+  6   N CQ  E CK  S HJ*  W C5
+      note: Lead the ♣Q. East covers with the king.
+      HJ key: Ruff high, with the jack (or the queen), and keep your ♥4. It's your way back to dummy for the ♣J.
+      HJ not H4: Did you think about how you'll get back to dummy? Ruff with the 4, and dummy's ♣J is stranded. Ruff high, then lead the 4 to dummy.
+  7   S H4  W D6  N H6  E C7
+      note: Back to dummy with your little trump.
+  8   N CJ  E C6  S D9  W C8
+      note: Dummy's jack is a winner now. Throw your losing diamond.
+  9   N S3  E S4  S SA  W S9
       note: Now give up your two spade losers.
-  9   S S2  W SQ  N S6  E ST
-  10  W SK  N S7  E SJ  S S5
-  11  W DJ  N D8  E DT  S HJ
+  10  S S2  W SQ  N S6  E ST
+  11  W SK  N S7  E SJ  S S5
+  12  W DJ  N D8  E DT  S HQ
       note: The rest are yours.
-  12  S HQ  W D6  N H6  E C7
   13  S S8  W CT  N H7  E C9
       note: 10 tricks: 4♥ made.
 
@@ -78,6 +79,7 @@ play recap:
   This is a ruffing finesse. You led the queen toward your hand, where you
   had no clubs left. If East had covered with the king, you would have
   ruffed it, and dummy's jack would have taken your diamond loser instead.
-  East played low, so you threw the diamond at once. It works whenever East
-  has the king. If West had held it, the queen would have lost, and you
+  East covered, so you ruffed high, keeping your ♥4 as a way back to
+  dummy, and threw the diamond on the jack. Had East played low, you would
+  have thrown the diamond at once. It works whenever East has the king. If West had held it, the queen would have lost, and you
   would have lost four tricks: down one.

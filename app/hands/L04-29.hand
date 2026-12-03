@@ -1,4 +1,4 @@
-# Lesson 4, batch 2: two finesses, one needed. ♠AQ in hand (finesse against East) and ♦AQ in dummy (finesse against West). The spade finesse loses; the diamond finesse wins.
+# Lesson 4, batch 2: three chances, one needed. Duck a club first, test the clubs (4-2), then the diamond finesse wins and the spade finesse loses.
 title: Two chances
 id: L04-29
 type: exercise
@@ -10,10 +10,10 @@ dealer: S
 vulnerable: NS
 
 deal:            # spades  hearts  diamonds  clubs
-  N  64     AQ83   AQ5    8742
-  E  7532   62     JT82   T95
+  N  64     AQ83   AQ5    7542
+  E  75832  62     JT82   T9
   S  AQ     KJ975  764    AK3
-  W  KJT98  T4     K93    QJ6
+  W  KJT9   T4     K93    QJ86
 
 auction:
   S 1H     = 13+ points, at least four hearts
@@ -38,44 +38,47 @@ planning:
   spades: 1 = The queen, unless East has the king and you lead toward your ace-queen from dummy.
   hearts: 0 = Nine hearts with the ace, king, queen and jack.
   diamonds: 2 = Dummy's ace takes care of one. Dummy's queen takes care of another if West has the king and you lead toward the ace-queen.
-  clubs: 1 = Your third club.
+  clubs: 1 = Your third club. Dummy has four, so if they split 3-3, dummy's last club takes care of a loser.
   remind: You can afford three losers in 4♥. Count the obvious losers suit by suit in your own hand: spades, hearts, diamonds, clubs.
-  remind: You have two finesses, and you need only one of them to work. Which hand leads each one?
+  remind: You have three chances for a tenth trick. Which can you try first, without giving anything up?
 play:
-  1   W CQ  N C2  E C5  S CA
-      note: Four losers, one too many. Two finesses can each save a trick: the ♠Q if East has the king, and the ♦Q if West has the king. You need only one of them.
-  2   S H5  W H4  N HA  E H2
-      note: Draw trumps. Dummy's ace and queen first, the high cards from the short side. That leaves you in dummy, ready to lead a spade.
-  3   N HQ  E H6  S H7  W HT
-      note: Trumps are drawn, and you're in dummy.
-  4   N S4  E S2  S SQ*  W SK
-      note: You're in dummy, so start with the spade finesse: lead toward your ace-queen.
-      SQ key: East played low, so finesse the queen. If East has the king, it wins.
-      SQ not SA: Did you think about the finesse? East has played, so if East has the king, your queen wins. With the ace, the queen is sure to lose later.
-  5   W CJ  N C4  E C9  S CK
-      note: The spade finesse lost, but you have a second chance.
+  1   W CQ  N C2  E C9  S C3*
+      note: Four losers, one too many. Three chances to save one: a 3-3 club split, the ♦Q if West has the king, and the ♠Q if East has the king.
+      C3 key: Duck. You have a club to lose anyway, so lose it now. Then you can test the clubs later and still have your ace and king.
+      C3 not CA: Did you think about ducking? You'll lose a club sooner or later. Lose it now, and you keep control of the suit while you find out how it splits.
+  2   W CJ  N C4  E CT  S CA
+      note: Now win the ace.
+  3   S H5  W H4  N HA  E H2
+      note: Draw trumps. Dummy's ace and queen first, the high cards from the short side.
+  4   N HQ  E H6  S H7  W HT
+      note: Trumps are drawn.
+  5   N C5  E S2  S CK  W C6
+      note: Test the clubs: it costs nothing. East shows out, so West still has a club higher than dummy's. No luck there.
   6   S D4  W D3  N DQ*  E D2
-      note: Lead a diamond toward dummy's ace-queen.
+      note: You're in your hand, so try the diamond finesse next: lead toward dummy's ace-queen.
       DQ key: West played low, so finesse the queen. If West has the king, it wins.
-      DQ not DA: Did you think about the second finesse? West has played, so if West has the king, the queen wins.
+      DQ not DA: Did you think about the finesse? West has played, so if West has the king, the queen wins.
   7   N DA  E D8  S D6  W D9
-      note: The queen won. Cash the ace.
-  8   N D5  E DT  S D7  W DK
-      note: Your third diamond is a loser.
-  9   W SJ  N S6  E S3  S SA
-  10  S C3  W C6  N C7  E CT
-      note: And your third club.
-  11  E S7  S H9  W S8  N C8
+      note: The queen won, so the contract is safe. Cash the ace.
+  8   N S4  E S3  S SQ*  W SK
+      note: You're in dummy, so you can try the spade finesse too, for an overtrick.
+      SQ key: East played low, so finesse the queen. If East has the king, it wins.
+      SQ not SA: Did you think about the finesse? The contract is safe whatever happens, and if East has the king, you make an extra trick.
+  9   W DK  N D5  E DT  S D7
+      note: The spade finesse lost. West cashes the ♦K.
+  10  W C8  N C7  E S5  S H9
       note: The rest are yours.
-  12  S HK  W ST  N H3  E S5
-  13  S HJ  W S9  N H8  E DJ
+  11  S SA  W S9  N S6  E S7
+  12  S HK  W ST  N H3  E S8
+  13  S HJ  W SJ  N H8  E DJ
       note: 10 tricks: 4♥ made.
 
 play recap:
-  The plan: four losers, one too many, and two finesses that could each
-  save a trick. You needed only one of them to work.
+  The plan: four losers, one too many, and three chances to save one. You
+  ducked the first club, losing the trick you had to lose anyway, so you
+  could test the clubs later without giving up control.
 
-  The spade finesse lost: West had the king. But you still had the diamond
-  finesse, and it won, because West had that king too. With two finesses,
-  you lose only when both fail, about one time in four. Each finesse leads
-  toward the ace-queen, from whichever hand is opposite it.
+  Try the free chance first: the clubs didn't split, but testing them cost
+  nothing. Then the diamond finesse, which won, because West had the king.
+  The spade finesse lost, but by then it was only for an overtrick. With two
+  finesses as well as the clubs, you lose only when everything fails.
