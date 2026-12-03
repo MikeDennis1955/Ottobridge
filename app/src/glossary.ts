@@ -87,6 +87,7 @@ export const GLOSSARY: GlossEntry[] = [
   { term: 'Short side first', def: 'When cashing winners in a suit held in both hands, play the high cards from the shorter holding first, so you finish in the hand with the length and don\'t block the suit.', see: ['Long hand', 'Unblock'] },
   { term: 'Side suit', def: 'Any suit other than trumps.', see: ['Trumps'] },
   { term: 'Singleton', def: 'Exactly one card in a suit.', see: ['Doubleton', 'Void'] },
+  { term: 'Sluff', def: 'Slang for a discard: to sluff a card is to throw it away when you can\'t follow suit. You\'ll most often hear it in "ruff and sluff."', see: ['Discard', 'Ruff and sluff'] },
   { term: 'Slam', def: 'A contract at the six level (small slam, 12 tricks) or seven level (grand slam, all 13 tricks). Slams earn large bonuses.', see: ['Game', 'Blackwood'] },
   { term: 'Spot card', def: 'Any card below the honors, from the 2 to the 9. High spots (9s and 8s) can matter more than you\'d think.', see: ['Honor'] },
   { term: 'Stayman', def: 'A 2C response to a 1NT opening (3C over 2NT) asking opener whether they hold a four-card major. Opener answers 2H, 2S, or 2D with no major.', see: ['Convention', 'Major'] },
