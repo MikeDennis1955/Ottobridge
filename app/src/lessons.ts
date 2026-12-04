@@ -681,6 +681,76 @@ export const LESSONS: Lesson[] = [
       ] },
     ],
   },
+  {
+    n: 12, title: 'Managing Trumps 2',
+    practiceIntro: [
+      { h: 'The practice hands' },
+      'You are declarer in every practice hand, playing from South with partner\'s hand as dummy. When dummy comes down, the table pauses and asks you to count your losers. Then ask the question this lesson is about: is there a good reason not to draw trumps right away?',
+      'Sometimes there is, and sometimes there isn\'t. A few hands are here to remind you that drawing trumps is still the default, so don\'t learn “never draw trumps” from this set. The three hands from the lesson text are among them. The last hand, the long game from the lesson text, is a stretch: take your time over it.',
+    ],
+    intro: [
+      'This lesson continues the discussion from the previous one. By the order in which we discussed things there, you may have inferred that drawing trumps right away is usually correct, and so it is. Drawing trumps is the default plan in a trump contract: it should always be considered, and only postponed for a good reason.',
+      'This lesson is a tour of some of those good reasons. In each example below, declarer has a job that must be done before the opponents\' trumps are drawn, or while they are being drawn. None of this argues against drawing trumps. It argues for counting your losers, and asking what else needs doing, before you start.',
+    ],
+    concepts: [
+      { id: '12.1', name: 'Drawing trumps is still the default',
+        part: 'The default, and the exceptions',
+        quote: 'Drawing trumps is the default plan: always consider it, and postpone it only for a good reason.',
+        text: [
+          'In Managing Trumps 1 we drew trumps first whenever dummy\'s trumps had no other job, whenever we feared a ruff, and whenever we had trumps to spare. That hasn\'t changed. Before you postpone drawing trumps, you should be able to name the job that can\'t wait. In this lesson the jobs are:',
+          { list: [
+            'getting rid of a loser before the opponents get the lead,',
+            'using dummy\'s trumps as entries, to reach dummy when you need to be there,',
+            'setting up dummy\'s long suit, which also needs dummy\'s trumps as entries.',
+          ] },
+          'If you can\'t name a job like that, draw trumps. A few of the practice hands look like exceptions and aren\'t.',
+        ] },
+      { id: '12.2', name: 'Discard a loser before you give up the lead',
+        part: 'First things first',
+        quote: 'Sometimes there are things that have to be done before you approach the trump suit.',
+        text: [
+          'Sometimes there are things that have to be done before you approach the trump suit. Consider this hand:',
+          { pre: 'Dummy (North)\n  ♠ A K 7\n  ♥ J 9 2\n  ♦ K J T 7\n  ♣ K Q 6\n\nYou (South)\n  ♠ 4\n  ♥ T 5\n  ♦ Q 9 8 6 5 2\n  ♣ A 9 7 4' },
+          'Contract: 5♦. Opening lead: the ♣J.',
+          'Good thing West didn\'t lead a heart, as the opponents could have cashed two hearts immediately and then sat back to set the contract with the trump ace. As we size up potential losers, there appear to be two in hearts, the fourth round of clubs, and the trump ace. (You can ruff the third round of hearts.) The good news is that you rate to make this contract on the club lead, unless you lead trumps at trick 2. One of those heart losers can be discarded on the second spade winner, and the fourth club can certainly be ruffed in dummy if necessary.',
+          'However, if you attack trumps immediately, the opponents will win the ace of trumps and rectify the effects of their unlucky lead by cashing their heart winners at once. To foil this, cash the ♠A and ♠K right away and discard one of your heart losers before you lead trumps. After that, the hand is easy.',
+          'The pattern to look for: a trump suit that will give up the lead, a suit where the opponents can take tricks as soon as they get in, and a quick discard on dummy\'s winners. When you see all three, take the discard first.',
+        ] },
+      { id: '12.3', name: 'Trumps as entries',
+        part: 'Need a ride?',
+        quote: 'You will sometimes need entries to dummy in order to exploit possible positional advantages, such as taking finesses.',
+        text: [
+          'One of the challenges of dummy play is to think about how dummy and declarer\'s hands can best complement each other. You will sometimes need entries to dummy in order to exploit possible positional advantages, such as taking finesses. The technical word for managing your entries is “transportation”: the ability to use your high cards to control where the lead needs to be.',
+          { pre: 'Dummy (North)\n  ♠ K Q 5\n  ♥ 9 8 5\n  ♦ 7 6 3\n  ♣ J T 4 2\n\nYou (South)\n  ♠ A J 9 7 4 2\n  ♥ J T 2\n  ♦ A Q J\n  ♣ A' },
+          'Contract: 4♠. Opening lead: the ♥K.',
+          'This time the defense cashes their three heart winners right away and then gets out with a club to your ace, leaving you no room to lose anything more. What now? Counting losers, in addition to the three you\'ve already lost, there\'s only one potential loser, in diamonds. If East holds the ♦K, you can finesse against it twice by leading from dummy. But if you draw trumps immediately, you might not be able to return to dummy to lead diamonds twice.',
+          'The correct play is to lead the ♠A first and then a small spade to dummy\'s queen. If the opponents each had two trumps, this completes the drawing of trumps, but more often than not the suit won\'t break that way. Even if a trump is still out, lead a small diamond from dummy now, intending to finesse the queen. This could lose, of course, if West holds the ♦K, but it\'s your only realistic chance, and it\'s a 50-50 shot. Assuming the ♦Q wins, lead a third round of trumps to dummy\'s king, and then repeat the diamond finesse.',
+          'Note that if you draw three rounds of trumps before taking the diamond finesse, you\'ll only be able to finesse once, and will almost certainly lose the setting trick to the ♦K. Dummy\'s trumps were your only way back to dummy, so they had a job to do besides drawing trumps.',
+        ] },
+      { id: '12.4', name: 'Setting up dummy\'s long suit',
+        part: 'The long game',
+        quote: 'We\'re using dummy\'s trump suit as a stepping stone to establish and then cash long-suit winners in the dummy.',
+        text: [
+          'In the previous hand we wove the drawing of trumps together with another project: getting to dummy to take two finesses. This hand has a similar theme, except that here we\'re using dummy\'s trump suit as a stepping stone to establish and then cash long-suit winners in dummy.',
+          { pre: 'Dummy (North)\n  ♠ A 8 7 6 4 2\n  ♥ K Q J\n  ♦ 9 8 6\n  ♣ 7\n\nYou (South)\n  ♠ 5\n  ♥ A T 9 7 6 3 2\n  ♦ A 4 3 2\n  ♣ A' },
+          'Contract: 6♥. Opening lead: the ♦K. (See if you can solve the hand before reading on.)',
+          'After a spirited auction with the opponents bidding lots of clubs, you end up in 6♥. Your only losers are in diamonds, but there are two or maybe three of them: too many! How can we dispose of these diamonds?',
+          'The answer is to create extra winners in dummy\'s long spade suit. To do so, you\'ll need to lead spades from dummy, ruffing in your hand, several times, to exhaust the opponents\' spades. Then dummy\'s remaining two or three spades can be played to discard diamonds from your hand. This process is called “establishing” a side suit. As in the last hand, we interleave the drawing of trumps with the ruffing of spades.',
+          'So win the diamond lead with your ace, immediately lead to dummy\'s ♠A, and ruff a spade in your hand. Lead a trump to dummy and ruff a third spade. If both opponents have followed to three rounds of spades, dummy\'s last three spades are good. Use a second and, if necessary, a third round of trumps to draw the last of the opponents\' trumps, ending in dummy, and cash your spade winners to dump your losing diamonds. The rest are yours.',
+          'If, as is likely, the spades break 4-2 rather than 3-3, play a second round of trumps to dummy, ruff dummy\'s fourth spade high, and dummy\'s last two spades are established. Then lead a third trump to dummy to cash those winning spades. You\'ll still have one diamond loser, but you can afford it and still score up your slam. As with the previous hand, note that drawing even a single round of trumps before starting on the spades would likely leave you one entry short to establish dummy\'s spades and then use them.',
+        ] },
+    ],
+    outro: [
+      { h: 'Summary' },
+      'Drawing the opponents\' trumps early is generally a sound strategy: it\'s always embarrassing to watch the defenders use your trump suit to ruff your winners. So drawing trumps is the default. But your trumps have other uses too, and some of them can\'t wait. In this lesson:',
+      { list: [
+        '**First things first.** When the trump suit will give up the lead, and the opponents have tricks ready to cash when they get in, take your discard before you touch trumps.',
+        '**Trumps as entries.** When dummy has no other way in, dummy\'s trumps may be the entries you need, for a finesse, or to lead toward your honors. Use them for that job as you draw trumps, rather than spending them all at once.',
+        '**The long game.** Dummy\'s trumps can be the stepping stones for setting up and then cashing dummy\'s long suit. Start on the long suit before dummy\'s trumps are gone.',
+      ] },
+      'Together with the reasons from Managing Trumps 1 (ruffing losers in the short hand, and the cross-ruff), these are the main reasons to postpone drawing trumps. In every case, the question at trick 1 is the same: count your losers, then ask whether there is a job that has to be done before, or while, you draw trumps. If there isn\'t, draw them.',
+    ],
+  },
 ];
 
 // The full course, for the home page. A lesson is playable once it is in LESSONS and has hands.
@@ -697,7 +767,7 @@ export const CATALOG: CatalogEntry[] = [
   { n: 9, title: 'Jacoby Transfers', summary: 'Responding to 1NT or 2NT with a five-card major, so the no-trump opener plays the hand.', builds: [5, 8] },
   { n: 10, title: 'Preemptive Bidding' },
   { n: 11, title: 'Managing Trumps 1' },
-  { n: 12, title: 'Managing Trumps 2' },
+  { n: 12, title: 'Managing Trumps 2', summary: 'When to postpone drawing trumps: discarding a loser first, using dummy\'s trumps as entries, and setting up dummy\'s long suit.', builds: [3, 4, 11] },
 ];
 
 // --- Our system: the bidding agreements in force at each lesson (shown from the ☰ menu, and given to Ask Claude) ---

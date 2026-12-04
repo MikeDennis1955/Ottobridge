@@ -1,0 +1,85 @@
+# Lesson 12, the second lesson-text hand ("Need a ride?"): 4S after three heart tricks. Dummy's K-Q of trumps are the entries for two diamond finesses.
+title: Need a ride?
+id: L12-03
+type: exercise
+lesson: 12
+concepts: 12.3
+student: S
+board: 7
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KQ5     985     763     JT42
+  E  T63     63      K842    KQ73
+  S  AJ9742  JT2     AQJ     A
+  W  8       AKQ74   T95     9865
+
+auction:
+  S 1S*    = 13+ points, five or more spades
+     key: 17 points and six spades: open 1♠.
+     not 1NT: 1NT promises a balanced hand. With six spades and a singleton, show the spades.
+     not 2S: A 2♠ opening is a weak two: less than an opening hand. You have 17.
+     not *: 17 points and six spades. What's the opening bid?
+  W 2H     = An overcall: a good five-card heart suit
+  N 2S     = 6-9 points and three or more spades
+  E Pass   = Nothing to say
+  S 4S*    = Game
+     key: Your 17 plus partner's 6 to 9 is 23 to 26, and you have six spades. Bid game.
+     not 3S: Partner raised, and you have 17 and a six-card suit. Do you need partner's help to bid game?
+     not Pass: 17 points and a fit. Can your side have enough for game?
+     not *: 17 points, six spades, and partner raised. What's the final contract?
+  W Pass   = Nothing to say
+  N Pass   = Nothing to add
+  E Pass   = Nothing to say
+
+auction recap:
+  You opened 1♠ and West overcalled 2♥. Partner raised to 2♠, and with
+  17 points and six spades you bid game. You are declarer, because you
+  bid spades first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 3-4
+  spades: 0 = Nine trumps, with the A-K-Q.
+  hearts: 3 = Your J-T-2 opposite dummy's 9-8-5: West's overcall says he has the top hearts.
+  diamonds: 0-1 = Your A-Q-J opposite three small: the king is out. If East has it, you can finesse twice, leading from dummy each time.
+  clubs: 0 = Your singleton ace.
+  remind: In 4♠ you can afford three losers.
+  remind: How many ways do you have to get to dummy?
+
+play:
+  1   W HK  N H5  E H3  S H2
+      note: West leads his hearts.
+  2   W HQ  N H8  E H6  S HT
+  3   W HA  N H9  E C3  S HJ
+      note: Three heart tricks for the defense.
+  4   W C5  N C2  E C7  S CA
+      note: West gets out with a club. You can't afford to lose another trick. If East has the ♦K, you can finesse against it twice, but you must lead diamonds from dummy both times. Dummy's only ways in are the ♠K and ♠Q, so don't spend them both drawing trumps.
+      pause
+  5   S SA  W S8  N S5  E S3
+      note: Cash the ♠A first...
+  6   S S2  W D5  N SQ  E S6
+      note: ...then a small spade to dummy's queen. West shows out, so East still has a trump.
+  7   N D3*  E D2  S DQ  W D9
+      note: Leave East's trump out for now, and take the diamond finesse while you're in dummy. The queen wins.
+      D3 key: Take the finesse while you're in dummy. You'll need the ♠K to come back for a second one.
+      D3 not SK: Drawing East's last trump now uses up dummy's last way in. How will you get back to finesse a second time?
+      D3 not *: You're in dummy, and you need to be here to finesse. What's your plan for the diamonds?
+  8   S S4  W C6  N SK  E ST
+      note: Now draw East's last trump with dummy's king. That puts you back in dummy.
+  9   N D6  E D4  S DJ  W DT
+      note: Repeat the finesse. The jack wins too.
+  10  S DA  W H4  N D7  E D8
+      note: Cash the ♦A.
+  11  S SJ  W H7  N C4  E CQ
+      note: The rest are trumps.
+  12  S S9  W C8  N CT  E DK
+  13  S S7  W C9  N CJ  E CK
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  The plan: use dummy's two trump honors as ways in, one for each
+  diamond finesse.
+
+  Drawing three rounds of trumps first would have left you in dummy only
+  once, and the ♦K would have taken the setting trick. Weaving the
+  finesses in between the rounds of trumps let you finesse twice.
