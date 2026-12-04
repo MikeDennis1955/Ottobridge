@@ -1,0 +1,94 @@
+# Lesson 12: set up dummy's long diamonds. Dummy's only entry outside diamonds is the SK (plus a low trump once trumps are gone), so start the diamonds at trick 2. Diamonds 4-2: two ruffs.
+title: Five diamonds in dummy
+id: L12-05
+type: exercise
+lesson: 12
+concepts: 12.4
+student: S
+board: 11
+
+deal:            # spades  hearts  diamonds  clubs
+  N  K72     852     AK643   52
+  E  T6      974     JT82    AKJ8
+  S  AQJ984  AJ3     75      T4
+  W  53      KQT6    Q9      Q9763
+
+auction:
+  S 1S*    = 13+ points, five or more spades
+     key: 12 points and six spades: 12 + 6 + 3 = 21 by the Rule of 20, so open 1♠.
+     not Pass: 12 points and a six-card suit. Add your two longest suits to your points: is it 20?
+     not 2S: A 2♠ opening is a weak two. With 12 points and a good suit, open at the one level.
+     not *: 12 points and six spades. What's the opening bid?
+  W Pass   = Nothing to say
+  N 2D     = 10+ points and five or more diamonds
+  E Pass   = Nothing to say
+  S 2S*    = Six spades, a minimum opening
+     key: Rebidding your suit shows six. With a minimum, that's all you need to say.
+     not 2NT: 2NT shows a balanced hand. With six spades, tell partner about them.
+     not 3D: You have only two diamonds. What can you tell partner about your spades?
+     not *: Partner's 2♦ is forcing. What does your hand have that you haven't shown yet?
+  W Pass   = Nothing to say
+  N 4S     = Game: three spades and 10 points
+  E Pass   = Nothing to say
+  S Pass*  = Partner has chosen the contract
+     key: Partner bid game. Pass.
+     not *: Partner bid game. Anything new to say?
+  W Pass   = Nothing to say
+
+auction recap:
+  You opened 1♠ and partner showed diamonds. Your 2♠ promised six
+  spades, and partner, with three-card support and 10 points, bid game.
+  You are declarer, because you bid spades first, and so West will lead
+  to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 4
+  spades: 0 = Nine trumps, with the A-K-Q-J.
+  hearts: 2 = Your A-J-3 opposite dummy's 8-5-2: the ace wins, and West's lead says he has the K-Q.
+  diamonds: 0 = Dummy's A-K cover your two. Dummy's long diamonds can make extra tricks if you set them up.
+  clubs: 2 = Your T-4 opposite dummy's 5-2.
+  remind: In 4♠ you can afford three losers.
+  remind: Dummy has five diamonds. How could they help, and how will you get back to dummy to use them?
+
+play:
+  1   W HK  N H2  E H4  S HA
+      note: Four losers, one too many. Dummy's diamonds can help: ruff them until the opponents have none left, and dummy's last diamond will be a winner. But you need ways back to dummy, and apart from the diamonds dummy has only the ♠K. Start the diamonds now, before dummy's trumps are gone.
+      pause
+  2   S D5*  W D9  N DA  E D2
+      note: Over to the ♦A...
+      D5 key: Start on dummy's diamonds right away, while dummy still has the ♠K.
+      D5 not S: You'll need dummy's ♠K to get back to dummy. Is drawing trumps the most urgent job?
+      D5 not *: Dummy's diamonds are your source of an extra trick. What can you start on right away?
+  3   N DK  E D8  S D7  W DQ
+      note: ...and the ♦K. West's queen falls.
+  4   N D6  E DT  S SJ*  W C3
+      note: Ruff the third diamond high: West has none left and could overruff a small trump.
+      SJ key: West is out of diamonds. Ruff high so he can't overruff.
+      SJ not S4: West has no diamonds left. What happens if he has a trump higher than your 4?
+      SJ not *: West has no diamonds left. Ruff high enough that he can't overruff.
+  5   S SA  W S5  N S2  E S6
+      note: Now draw trumps...
+  6   S S8  W S3  N SK  E ST
+      note: ...ending in dummy with the king. That was the last trump out.
+  7   N D4  E DJ  S S9  W C6
+      note: Ruff dummy's fourth diamond. East's last one falls: dummy's ♦3 is a winner.
+  8   S S4  W C7  N S7  E H7
+      note: The opponents have no trumps left, so your ♠4 gets you to dummy's ♠7.
+  9   N D3  E H9  S C4  W C9
+      note: Cash the last diamond and throw away a club.
+  10  N C5  E CA  S CT  W CQ
+      note: Now give up the tricks you have to lose.
+  11  E CK  S SQ  W H6  N C2
+      note: Ruff East's club.
+  12  S HJ  W HQ  N H5  E CJ
+  13  W HT  N H8  E C8  S H3
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  The plan: set up dummy's long diamonds, using the ♠K and then the ♠7 as
+  ways back to dummy.
+
+  The diamonds broke 4-2, so you ruffed twice before the last one was
+  good. Drawing trumps first, with dummy's king, would have left you no
+  way back to dummy to cash it.

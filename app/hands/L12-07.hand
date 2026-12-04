@@ -1,0 +1,86 @@
+# Lesson 12: throw two hearts on dummy's clubs before taking the trump finesse. The finesse loses; taking it first lets West cash hearts.
+title: A finesse that can wait
+id: L12-07
+type: exercise
+lesson: 12
+concepts: 12.2
+student: S
+board: 15
+
+deal:            # spades  hearts  diamonds  clubs
+  N  743     86      T92     AKQ54
+  E  62      KJT3    A543    732
+  S  AQJ985  752     KQJ     6
+  W  KT      AQ94    876     JT98
+
+auction:
+  S 1S*    = 13+ points, five or more spades
+     key: 13 points and six spades: open 1♠.
+     not 2S: A 2♠ opening is a weak two: less than an opening hand. You have 13.
+     not *: 13 points and six spades. What's the opening bid?
+  W Pass   = Nothing to say
+  N 2S     = 6-9 points and three or more spades
+  E Pass   = Nothing to say
+  S 3S*    = Inviting game
+     key: 13 points, plus 2 for the singleton, is 15, with a six-card suit. If partner has the top of his range, game is good: invite.
+     not 4S: A fair shot too, with a six-card suit and a singleton. We'd invite: if partner has 6, game is a stretch.
+     not Pass: 15 points with your singleton, and a six-card suit. If partner has the top of his range, you belong in game. How can you ask?
+     not *: Partner has 6 to 9. How can you ask whether he has the top of his range?
+  W Pass   = Nothing to say
+  N 4S     = Accepting: 9 points, the top of his range
+  E Pass   = Nothing to say
+  S Pass*  = Partner has accepted
+     key: Partner accepted the invitation. Pass.
+     not *: Partner has accepted your invitation. Anything more to say?
+  W Pass   = Nothing to say
+
+auction recap:
+  You opened 1♠ and partner raised to 2♠. You invited with 3♠, and
+  partner, with 9 points, accepted. You are declarer, because you bid
+  spades first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 3-4
+  spades: 0-1 = Your A-Q-J-9-8-5 opposite dummy's 7-4-3: the king is out. A finesse wins if West has it.
+  hearts: 2 = Your 7-5-2 opposite dummy's 8-6: the A-K are out. Dummy can ruff the third round.
+  diamonds: 1 = Your K-Q-J: the ace is out.
+  clubs: 0 = Your singleton opposite dummy's A-K-Q-5-4. Dummy's ♣K-Q are spare winners.
+  remind: In 4♠ you can afford three losers.
+  remind: What happens if the spade finesse loses?
+
+play:
+  1   W CJ  N CA  E C2  S C6
+      note: Three or four losers: two hearts, the ♦A, and the ♠K if the finesse loses. You're in dummy, so you could take the spade finesse now. But if it loses, West can cash heart tricks. Throw your hearts on dummy's ♣K-Q first; then the finesse is a free try.
+      pause
+  2   N CK*  E C3  S H2  W C8
+      note: Throw a heart on the ♣K...
+      CK key: Take your discards first. Then a losing finesse can't cost you the contract.
+      CK not S: If the spade finesse loses, West can take heart tricks before you discard. What can you do first?
+      CK not *: Dummy's ♣K-Q are ready to take two of your hearts. Why wait?
+  3   N CQ  E C7  S H5  W C9
+      note: ...and another on the ♣Q.
+  4   N S3  E S2  S SQ  W SK
+      note: Now take the spade finesse. It loses, but your hearts are safe.
+  5   W HA  N H6  E H3  S H7
+      note: West cashes the ♥A, the only heart trick the defense gets.
+  6   W D6  N D2  E DA  S DJ
+      note: East wins the ♦A.
+  7   E D3  S DQ  W D7  N D9
+  8   S SA  W ST  N S4  E S6
+      note: Draw the last trumps.
+  9   S DK  W D8  N DT  E D4
+      note: The rest are yours.
+  10  S SJ  W H4  N S7  E D5
+  11  S S9  W H9  N C4  E HT
+  12  S S8  W CT  N C5  E HJ
+  13  S S5  W HQ  N H8  E HK
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  The plan: throw two hearts on dummy's clubs, then take the spade
+  finesse.
+
+  The finesse lost, but by then you had already got rid of the hearts.
+  Taking the finesse first would have let West cash the ♥A and lead a
+  heart to East: two heart tricks, the ♠K and the ♦A, down one.

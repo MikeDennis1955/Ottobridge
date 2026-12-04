@@ -1,0 +1,90 @@
+# Lesson 12: the same dummy as L12-02, but now the trump ace is missing and the defense has two heart tricks ready. Discard a heart on the DQ before leading trumps.
+title: Missing the ace
+id: L12-09
+type: exercise
+lesson: 12
+concepts: 12.2
+student: S
+board: 20
+
+deal:            # spades  hearts  diamonds  clubs
+  N  8642    A75     AKQ     763
+  E  A73     96      T9642   A84
+  S  KQJT5   843     83      KQJ
+  W  9       KQJT2   J75     T952
+
+auction:
+  W Pass   = Nothing to say
+  N 1C     = 13+ points; with three in each minor, open 1♣
+  E Pass   = Nothing to say
+  S 1S*    = 6+ points and four or more spades
+     key: Show your five spades at the one level.
+     not 1NT: 1NT denies a four-card major. Show your spades.
+     not 2S: A jump would show a very strong hand. 1♠ is forcing: partner will bid again.
+     not *: 12 points and five spades. What's your response?
+  W Pass   = Nothing to say
+  N 2S     = Four spades, a minimum opening
+  E Pass   = Nothing to say
+  S 4S*    = Game
+     key: Partner has 13 or 14, and you have 12: about 25, and a spade fit. Bid game.
+     not 3S: Partner has at least 13, and you have 12. Do you need to ask?
+     not Pass: Partner opened and you have 12. Add it up!
+     not *: Partner has 13-14 and four spades. You have 12. What's the final contract?
+  W Pass   = Nothing to say
+  N Pass   = Nothing to add
+  E Pass   = Nothing to say
+
+auction recap:
+  Partner opened 1♣, with three cards in each minor. You showed your
+  spades, partner raised with four, and with 12 points you bid game. You
+  are declarer, because you bid spades first, and so West will lead to
+  the first trick.
+
+planning:
+  trumps out: 4
+  losers: 4
+  spades: 1 = The ace is out.
+  hearts: 2 = Your 8-4-3 opposite dummy's A-7-5: once the ace is gone, the defense has the next two.
+  diamonds: 0 = Dummy's A-K-Q cover your two, and the ♦Q is a spare winner.
+  clubs: 1 = Your K-Q-J: the ace is out.
+  remind: In 4♠ you can afford three losers.
+  remind: What will the defense cash when they win the ♠A?
+
+play:
+  1   W HK  N HA  E H6  S H3
+      note: Four losers: the ♠A, two hearts and the ♣A. Dummy's ♦Q can take a heart, but look at the trumps: the ace is missing this time. If you lead trumps now, the defense wins the ace and cashes two hearts, with the ♣A still to come. So take your discard first.
+      pause
+  2   N DA*  E D2  S D3  W D5
+      note: Cash the ♦A...
+      DA key: Take your discard before you give up the lead in trumps.
+      DA not S: The defense has the ♠A. When they win it, what will they cash?
+      DA not *: The defense has two heart tricks ready the moment they get in. What can you do first?
+  3   N DK  E D4  S D8  W D7
+      note: ...the ♦K...
+  4   N DQ  E D6  S H4  W DJ
+      note: ...and throw a heart on the ♦Q. An opponent with only two diamonds could have ruffed this, but leading trumps first was sure to fail. Both followed.
+  5   N S2  E S3  S SK  W S9
+      note: Now lead trumps. Your king wins.
+  6   S SQ  W H2  N S4  E SA
+      note: East wins the ♠A.
+  7   E C4  S CJ  W C2  N C3
+      note: East switches to clubs. Your jack wins.
+  8   S SJ  W C5  N S6  E S7
+      note: Draw East's last trump.
+  9   S CK  W C9  N C6  E CA
+      note: Force out the ♣A.
+  10  E C8  S CQ  W CT  N C7
+  11  S H8  W HT  N H5  E H9
+      note: Give up your last heart.
+  12  W HJ  N H7  E D9  S S5
+      note: Ruff West's heart. The last trump is yours.
+  13  S ST  W HQ  N S8  E DT
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  The plan: throw a heart on dummy's ♦Q, then lead trumps.
+
+  You may have met this dummy before. Then you held all the top trumps,
+  and drawing them first was right. This time the ♠A was missing:
+  leading trumps would give the defense the lead with two hearts ready
+  to cash. One card changed, and so did the right order.

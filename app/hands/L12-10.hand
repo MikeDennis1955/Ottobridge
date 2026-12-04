@@ -1,0 +1,95 @@
+# Lesson 12, the third lesson-text hand ("The long game"), the stretch hand: 6H, set up dummy's spades using dummy's three trump honors as entries. Spades 4-2.
+title: The long game
+id: L12-10
+type: exercise
+lesson: 12
+concepts: 12.4
+student: S
+board: 22
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A87642  KQJ     986     7
+  E  KQJ9    54      T5      K6432
+  S  5       AT97632 A432    A
+  W  T3      8       KQJ7    QJT985
+
+auction:
+  E Pass   = Nothing to say
+  S 1H*    = 13+ points, five or more hearts
+     key: 12 points and seven hearts: 12 + 7 + 4 = 23 by the Rule of 20. Open 1♥.
+     not 3H: A preempt shows a weak hand. With 12 points and two aces outside, open at the one level.
+     not Pass: Add your two longest suits to your points: 12 + 7 + 4 = 23. Open!
+     not *: 12 points and seven hearts. What's the opening bid?
+  W 3C     = Preemptive: a long club suit, weak
+  N 3S     = Five or more spades, forcing
+  E 5C     = Raising the preempt: taking away your bidding room
+  S 5H*    = Seven hearts: we'd rather play than defend
+     key: Seven hearts and partner has values. Don't let them buy it in 5♣: bid 5♥.
+     not Pass: Your side has the values, and you have seven hearts. Do you want to let East play 5♣?
+     not X: A fair shot too: they may be going down. We'd bid 5♥ with seven trumps.
+     not *: You have seven hearts. Bid them!
+  W Pass   = Nothing to say
+  N 6H     = Slam: three top hearts, the ♠A, and a singleton club
+  E Pass   = Nothing to say
+  S Pass*  = Partner has chosen the contract
+     key: Partner, with great heart support, went on to slam. Pass.
+     not *: Partner has bid slam. Anything to add?
+  W Pass   = Nothing to say
+
+auction recap:
+  You opened 1♥, and the opponents bid lots of clubs. Partner showed
+  spades, and after East jumped to 5♣ you bid your hearts again. Partner,
+  with the K-Q-J of hearts, the ♠A and a singleton club, bid the slam.
+  You are declarer, because you bid hearts first, and so West will lead
+  to the first trick.
+
+planning:
+  trumps out: 3
+  losers: 3
+  spades: 0 = Your singleton opposite dummy's A-8-7-6-4-2.
+  hearts: 0 = Ten trumps, with the A-K-Q-J.
+  diamonds: 3 = Your A-4-3-2 opposite dummy's 9-8-6: the K-Q-J are out.
+  clubs: 0 = Your singleton ace.
+  remind: In 6♥ you can afford one loser.
+  remind: Dummy has six spades, and the opponents have six. How could dummy's spades help?
+
+play:
+  1   W DK  N D6  E D5  S DA
+      note: Three diamond losers, and you can afford one. Dummy's spades are the answer: ruff them until the opponents have none, and dummy's last spades will take care of your diamonds. That takes several trips to dummy, and dummy's only ways in are the ♠A and the ♥K-Q-J. Start on the spades right away.
+      pause
+  2   S S5*  W S3  N SA  E S9
+      note: Lead to dummy's ♠A...
+      S5 key: Start on the spades at once. You'll need every one of dummy's ways in.
+      S5 not H: Drawing even one round of trumps uses up one of dummy's ways in. You'll need them all for the spades. What can you start first?
+      S5 not *: Dummy's spades are the key to the hand. What can you start right away?
+  3   N S2  E SJ  S H2  W ST
+      note: ...and ruff a spade.
+  4   S H3  W H8  N HJ  E H4
+      note: Back to dummy with a trump.
+  5   N S4  E SQ  S H6  W C5
+      note: Ruff another spade. West shows out: the spades break 4-2, so one more ruff is needed.
+  6   S H7  W C8  N HQ  E H5
+      note: Back to dummy with another trump. That draws the last of them.
+  7   N S6  E SK  S HA*  W C9
+      note: Ruff the fourth spade high. Dummy's last two spades are winners now.
+      HA key: Ruff high: there's no need to risk anything.
+      HA not *: Ruff this spade. Your high trumps are all safe now.
+  8   S H9  W CT  N HK  E C2
+      note: Your last trip to dummy, with the ♥K.
+  9   N S8  E C3  S D2  W D7
+      note: Throw a diamond...
+  10  N S7  E C4  S D3  W DJ
+      note: ...and another.
+  11  N D9  E DT  S D4  W DQ
+      note: Now give up your last diamond loser.
+  12  W CJ  N C7  E C6  S CA
+  13  S HT  W CQ  N D8  E CK
+      note: 12 tricks: 6♥ made.
+
+play recap:
+  The plan: set up dummy's spades by ruffing them, using dummy's ♠A and
+  three trump honors as the ways in.
+
+  The spades broke 4-2, so you needed three ruffs, and every one of
+  dummy's entries. Drawing even one round of trumps first would have
+  left you one trip short. A hard hand: well done if you saw it.
