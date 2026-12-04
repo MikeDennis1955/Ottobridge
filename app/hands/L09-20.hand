@@ -1,0 +1,83 @@
+# Lesson 9: Lesson 5's deal with five spades and 9 points, bid again with transfers. Transfer, then 2NT; partner, with three spades and a maximum, bids 4♠.
+title: Five spades: partner says yes
+id: L09-20
+type: exercise
+lesson: 9
+concepts: 9.6
+student: S
+board: 20
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KT6     J95     AQJ92   AQ
+  E  AJ75    Q843    T87     K9
+  S  Q9842   A6      K63     652
+  W  3       KT72    54      JT8743
+
+auction:
+  W Pass
+  N 1NT    = 15-17 points, balanced
+  E Pass
+  S 2H*    = Transfer: 5+ spades. Please bid 2♠
+     key: Five spades: transfer first.
+     not 2C: With five spades, transfer. Stayman is for four-card majors.
+     not 2S: 2♠ isn't a transfer. Bid the suit below your spades.
+     not *: You have five spades. Which bid shows them?
+  W Pass
+  N 2S     = Accepting the transfer
+  E Pass
+  S 2NT*   = Exactly five spades, 8-9 points: inviting game
+     key: Five spades and 9 points: invite with 2NT. Partner now knows your shape and strength, and chooses.
+     not 3S: Raising spades shows six. You have five.
+     not 3NT: 3NT is for 10 or more. With 9, invite, and let partner decide.
+     not Pass: With 9 points opposite 15-17, game is possible. Invite.
+     not *: Five spades and 9 points. Which bid invites game?
+  W Pass
+  N 4S     = A maximum, and three spades
+     key: North has 17, a maximum, and three spades: eight together. He accepts the invitation in spades.
+  E Pass
+  S Pass*  = Partner has chosen
+     key: Partner chose game in spades. You've told your story.
+     not *: Partner accepted your invitation in spades. Anything to add?
+  W Pass
+
+auction recap:
+  Your 2NT showed exactly five spades and 8-9 points. North, with three
+  spades and a maximum, chose 4♠. This is the deal from Lesson 5 where you
+  used Stayman and then 2♠ and played 4♠ yourself. Now North plays it, with
+  the strong hand hidden. North is declarer, because North bid spades first,
+  and so East will lead to the first trick.
+
+play:
+  1   E DT  S D3  W D4  N DJ
+      note: East leads the ♦10. Declarer's jack wins.
+  2   N D2  E D7  S DK  W D5
+      note: Declarer's plan: draw trumps, then use the diamonds to get rid of dummy's clubs. First, a diamond to dummy's king.
+  3   S S2  W S3  N SK  E S5
+      note: Lead a trump from dummy toward the K-10. Declarer tries the king, and it wins.
+  4   N ST  E S7  S S4  W H2
+      note: Now the 10. East plays low, so declarer lets it run, and it wins. West is out of trumps.
+  5   N S6  E SJ  S SQ  W C3
+      note: A trump to dummy's queen. East's jack falls.
+  6   S S9  W C4  N H5  E SA
+      note: Drive out the ♠A.
+  7   E HQ  S H6  W H7  N H9
+      note: East switches to hearts. The queen wins.
+  8   E H8  S HA  W HT  N HJ
+      note: Dummy's ace wins the next heart.
+  9   S C6  W C7  N CA  E C9
+      note: Over to declarer's ♣A.
+  10  N DA  E D8  S D6  W C8
+      note: Now the diamonds.
+  11  N DQ  E H3  S C2  W CT
+      note: Dummy throws a club.
+  12  N D9  E H4  S C5  W CJ
+      note: And another.
+  13  N CQ  E CK  S S8  W HK
+      note: East covers with the ♣K, and dummy ruffs. 11 tricks: 4♠ made with an overtrick.
+
+play recap:
+  Declarer's plan: draw trumps, then run the diamonds so dummy can throw
+  its losing clubs. The defense took only the ♠A and a heart.
+
+  4♠ made with an overtrick. With three spades and a maximum, North chose the spade game;
+  your 2NT gave him the facts he needed.

@@ -1,0 +1,76 @@
+# Lesson 9: Lesson 5's Exercise 2 deal, bid again with transfers. Five spades and 8 points: transfer, then 2NT. Partner has a minimum and two spades, and passes.
+title: Five spades, an invitation
+id: L09-12
+type: exercise
+lesson: 9
+concepts: 9.6
+student: S
+board: 12
+
+deal:            # spades  hearts  diamonds  clubs
+  N  K3      AQT     A984    QT95
+  E  85      KJ974   Q76     K62
+  S  QJ974   5       KJ5     J873
+  W  AT62    8632    T32     A4
+
+auction:
+  W Pass
+  N 1NT    = 15-17 points, balanced
+  E Pass
+  S 2H*    = Transfer: 5+ spades. Please bid 2♠
+     key: Five spades: start with a transfer, whatever your strength. You'll describe the rest of your hand next time.
+     not 2C: With five spades, transfer. Stayman is for four-card majors.
+     not 2S: 2♠ would show spades in the old system. Now you transfer with 2♥, so that partner plays the hand.
+     not 2NT: 2NT says nothing about your five spades. Partner may have three.
+     not *: You have five spades. Which bid shows them now?
+  W Pass
+  N 2S     = Accepting the transfer
+  E Pass
+  S 2NT*   = Exactly five spades, 8-9 points: inviting game
+     key: Five spades and 8 points: an invitation. 2NT says "five spades, 8-9 points." Partner chooses: pass or 3NT with two spades, 3♠ or 4♠ with three.
+     not Pass: Partner has 15-17 and you have 8: game is possible. Invite.
+     not 3S: Raising spades would show six. You have five.
+     not 3NT: With 8 points, game is only possible if partner has a maximum. Invite, and let partner decide.
+     not *: Five spades and 8-9 points. Which bid invites, and tells partner you have exactly five?
+  W Pass
+  N Pass   = Minimum, and only two spades
+     key: North has a minimum, 15, and only two spades, so he passes 2NT.
+  E Pass
+
+auction recap:
+  You transferred, then bid 2NT: five spades, 8-9 points, an invitation.
+  North had only two spades and a minimum 15, so he passed. This is the
+  same deal as your Exercise 2 in Lesson 5, where you showed the same hand
+  with Stayman and then 2♠. Transfers get there more directly. North is
+  declarer, because North bid no-trump first, and so East will lead to the
+  first trick.
+
+play:
+  1   E H7  S H5  W H2  N HT
+  2   N SK  E S5  S S4  W SA
+      note: Declarer drives out the ♠A to set up dummy's spades.
+  3   W CA  N C5  E C2  S C3
+  4   W H8  N HQ  E HK  S S7
+  5   E HJ  S C7  W H3  N HA
+  6   N D4  E D6  S DJ  W D2
+      note: The jack wins, and dummy is on lead to use its spades.
+  7   S SQ  W S2  N S3  E S8
+      note: Run dummy's spades while dummy has the lead.
+  8   S SJ  W S6  N C9  E H4
+      note: And the last good spade.
+  9   S CJ  W C4  N CT  E CK
+      note: Lead a club to set up a club trick.
+  10  E H9  S C8  W H6  N D8
+  11  E DQ  S D5  W D3  N DA
+  12  N CQ  E C6  S S9  W ST
+      note: Cash the good ♣Q.
+  13  N D9  E D7  S DK  W DT
+      note: 8 tricks: 2NT made.
+
+play recap:
+  Declarer's plan: knock out the ♠A early to set up dummy's long spades,
+  then cash them.
+
+  2NT made exactly. With North's minimum and no spade fit, 3NT would have
+  gone down. Your 2NT described your hand, and North made the right call
+  with the extra information.

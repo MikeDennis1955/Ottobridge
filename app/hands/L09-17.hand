@@ -1,0 +1,76 @@
+# Lesson 9: five hearts, four clubs and game values. Transfer, then 3NT: the clubs don't matter. Partner, with two hearts, passes.
+title: Five hearts and four clubs: 3NT
+id: L09-17
+type: exercise
+lesson: 9
+concepts: 9.5
+student: S
+board: 17
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KJ6     74      AQ95    KQ83
+  E  Q9872   63      J82     A75
+  S  A4      AQ852   73      J964
+  W  T53     KJT9    KT64    T2
+
+auction:
+  N 1NT    = 15-17 points, balanced
+  E Pass
+  S 2D*    = Transfer: 5+ hearts. Please bid 2♥
+     key: Five hearts: transfer first, even with a good hand.
+     not 3H: Transfer first, so that partner plays the hand.
+     not 2C: With five hearts, transfer. Stayman is for four-card majors.
+     not *: You have five hearts. Which bid shows them?
+  W Pass
+  N 2H     = Accepting the transfer
+  E Pass
+  S 3NT*   = Exactly five hearts, 10+ points: you choose the game
+     key: Five hearts and enough for game. Your clubs don't matter: you only want to play 4♥ or 3NT. Bid 3NT, and partner will correct to 4♥ with three hearts.
+     not 3C: You could show your clubs, but why? You'll never want to play in clubs. 3NT offers the choice that matters: 4♥ or 3NT.
+     not 4H: Partner may have only two hearts. 3NT lets partner choose.
+     not 2NT: 2NT invites, with 8-9 points. You have 11: enough for game.
+     not *: Five hearts and game values. Which bid says "game, and you choose"?
+  W Pass
+  N Pass   = Only two hearts: 3NT it is
+     key: North has two hearts, so she passes 3NT.
+  E Pass
+
+auction recap:
+  Your 2♦ showed five or more hearts; then 3NT said "exactly five, and
+  enough for game: you choose." North, with only two hearts, passed. North is declarer, because
+  North bid no-trump first, and so East will lead to the first trick.
+
+play:
+  1   E S7  S S4  W ST  N SJ
+      note: East leads the ♠7, fourth from his longest suit. Declarer's jack wins.
+  2   N CK  E C5  S C4  W C2
+      note: Declarer's plan: knock out the ♣A to set up the clubs, keeping the ♠A in dummy and the ♠K in hand as stoppers.
+  3   N CQ  E CA  S C6  W CT
+      note: East takes the ♣A.
+  4   E S2  S SA  W S3  N S6
+      note: East keeps on with spades. Dummy's ace wins.
+  5   S D7  W D4  N DQ  E D2
+      note: While in dummy, lead a diamond toward declarer's A-Q. The queen wins: West has the king.
+  6   N H4  E H3  S HQ  W HK
+      note: While declarer still has every suit under control, try the heart finesse for an extra trick. West has the king.
+  7   W HJ  N H7  E H6  S HA
+      note: West leads another heart. Dummy's ace wins.
+  8   S CJ  W S5  N C3  E C7
+      note: Now cash the clubs.
+  9   S C9  W D6  N C8  E S8
+  10  S H8  W H9  N D5  E D8
+      note: Give up a heart. West will win his hearts, then have to lead into declarer's ♦A.
+  11  W HT  N D9  E S9  S H2
+      note: West cashes his last heart.
+  12  W DK  N DA  E DJ  S D3
+      note: West has to lead into declarer's ♦A.
+  13  N SK  E SQ  S H5  W DT
+      note: 9 tricks: 3NT made.
+
+play recap:
+  Declarer's plan: knock out the ♣A, keeping a spade stopper in each hand,
+  and try for extra tricks by leading toward the A-Q of diamonds and the
+  A-Q of hearts. The diamond finesse worked; the heart finesse didn't.
+
+  3NT made. With only two hearts, partner passed your 3NT, and no-trump was
+  the right game.

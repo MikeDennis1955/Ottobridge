@@ -1,0 +1,92 @@
+# Lesson 9: partner transfers and invites with six spades (3♠); you have a maximum and three spades, so you bid 4♠ and play it.
+title: Partner invites: say yes
+id: L09-06
+type: exercise
+lesson: 9
+concepts: 9.4
+student: S
+board: 6
+
+deal:            # spades  hearts  diamonds  clubs
+  N  QJ9752  K4      853     Q6
+  E  6       JT976   Q4      KT875
+  S  K84     AQ5     KJ72    A93
+  W  AT3     832     AT96    J42
+
+auction:
+  E Pass
+  S 1NT*   = 15-17 points, balanced
+     key: 17 HCP and a balanced hand: 1NT.
+     not *: Count your points: 17, and no short suit. What's the opening for a balanced 15-17?
+  W Pass
+  N 2H     = Transfer: 5+ spades. Please bid 2♠
+  E Pass
+  S 2S*    = Accepting the transfer
+     key: 2♥ is a transfer to spades. Bid 2♠, whatever you hold.
+     not Pass: 2♥ doesn't mean hearts. Partner has spades and wants you to bid them.
+     not 3S: You have a good hand and three spades, but partner might be very weak. Just accept the transfer; partner will tell you more.
+     not *: 2♥ is a transfer. Which suit is partner asking you to bid?
+  W Pass
+  N 3S     = Six spades, 8-9 points: inviting game
+  E Pass
+  S 4S*    = A maximum: yes to game
+     key: Partner has six spades and 8-9 points. You have 17, a maximum, and three spades: nine trumps and about 25 points together. Accept.
+     not Pass: Partner is inviting, and you have a maximum, 17. Do you have enough to accept?
+     not 3NT: Partner has six spades and you have three. That's nine trumps: play in the major.
+     not *: Partner showed six spades and 8-9 points. You have 17 and three spades. Game or not?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Partner's 2♥ showed five or more spades. After your 2♠, her raise to 3♠
+  showed six spades and an invitation, 8-9 points. With a maximum and three
+  spades, you accepted. You are declarer, because you bid spades first, and
+  so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 2-4
+  spades: 1 = Dummy's long spades are missing the ace. Your king covers the rest.
+  hearts: 0 = Dummy's K-4 opposite your A-Q-5: all winners.
+  diamonds: 1-2 = Dummy's three small diamonds opposite your K-J: the ace and queen are out.
+  clubs: 0-1 = Dummy's Q-6 opposite your ace: the king is out.
+  remind: Dummy has more trumps than you this time, so count the losers in dummy's hand.
+  remind: In 4♠ you can afford three losers.
+
+play:
+  1   W H8  N H4  E H9  S HQ
+      note: West leads the ♥8. Win in hand with the queen, keeping dummy's king.
+  2   S S4*  W S3  N SQ  E S6
+      note: The plan: drive out the ♠A and draw trumps, then lead diamonds toward your K-J.
+      S4 key: Start on trumps. You must lose the ace, so knock it out now, while you still control every suit.
+      S4 not D2: The diamonds can wait. Draw trumps first, so the opponents can't ruff your winners.
+  3   N S2  E H6  S SK  W SA
+      note: East shows out, so West has the ace and the 10. West takes the ace.
+  4   W H3  N HK  E H7  S H5
+      note: West exits with a heart. Dummy's king wins.
+  5   N SJ  E HT  S S8  W ST
+      note: Draw West's last trump. Lead the jack: the 5 would lose to the 10.
+  6   N D3  E D4  S DJ  W DA
+      note: Now lead a diamond toward your K-J. West takes the ace.
+  7   W C2  N C6  E CK  S CA
+      note: West tries a club. East's king falls to your ace, so dummy's queen is now high.
+  8   S HA  W H2  N D5  E HJ
+      note: Cash your last heart. Dummy throws a diamond.
+  9   S DK  W D6  N D8  E DQ
+      note: The king, and East's queen falls.
+  10  S D2  W D9  N S7  E C5
+      note: Ruff your diamond in dummy.
+  11  N CQ  E C7  S C3  W C4
+      note: Dummy's ♣Q is a winner now.
+  12  N S9  E C8  S D7  W DT
+      note: Dummy's last two trumps take the last two tricks.
+  13  N S5  E CT  S C9  W CJ
+      note: 11 tricks: 4♠ made with an overtrick.
+
+play recap:
+  The plan: knock out the ♠A and draw trumps, then lead diamonds toward your
+  K-J. You lost only the two aces.
+
+  4♠ made with an overtrick. Partner's 3♠ asked you to bid game with a
+  maximum, and your 17 points and three spades said yes.

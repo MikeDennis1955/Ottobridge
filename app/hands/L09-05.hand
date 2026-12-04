@@ -1,0 +1,73 @@
+# Lesson 9: a plain Stayman hand. Four hearts and game values: 2♣, then 4♥ when partner shows hearts.
+title: Four hearts: still Stayman
+id: L09-05
+type: exercise
+lesson: 9
+concepts: 9.3
+student: S
+board: 5
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJ4     KQ73    A85     Q92
+  E  T873    65      QJ92    AK8
+  S  K62     AJ94    K73     J54
+  W  Q95     T82     T64     T763
+
+auction:
+  N 1NT    = 15-17 points, balanced
+  E Pass
+  S 2C*    = Stayman: do you have a 4-card major?
+     key: 12 points and four hearts: ask for a major with Stayman. A transfer would promise five hearts.
+     not 2D: 2♦ is now a transfer, promising five hearts. You have four.
+     not 3NT: You have a four-card major. Ask first: if partner has four hearts too, 4♥ is usually the better game.
+     not *: You have four hearts and enough for game. Which bid asks partner about her majors?
+  W Pass
+  N 2H     = Four hearts
+  E Pass
+  S 4H*    = Game in hearts
+     key: Partner has four hearts too: eight trumps. With 12 points opposite 15-17, bid the game.
+     not 3H: 3♥ would invite, with 8-9 points. You have 12: enough for game opposite any 1NT.
+     not 3NT: You've found a 4-4 heart fit. Play in the major.
+     not *: Partner has four hearts, and you have 12 points. Which game?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  With four hearts, not five, you used Stayman, and partner's 2♥ found
+  the 4-4 fit. North is declarer, because she bid hearts first, and so East
+  will lead to the first trick.
+
+play:
+  1   E CA  S C4  W C3  N C2
+      note: East leads the ♣A, from the ace and king.
+  2   E DQ  S D3  W D4  N DA
+      note: East switches to the ♦Q, top of a sequence. Declarer wins the ace.
+  3   N HK  E H5  S H4  W H2
+      note: Declarer's plan: draw trumps, then try the spade finesse and give up a diamond and a club.
+  4   N HQ  E H6  S H9  W H8
+      note: Keep drawing trumps.
+  5   N H3  E D2  S HA  W HT
+      note: The last trump falls, and dummy is on lead.
+  6   S S2  W S5  N SJ  E S3
+      note: Lead a spade toward declarer's A-J. The jack wins: West has the queen.
+  7   N SA  E S7  S S6  W S9
+  8   N S4  E S8  S SK  W SQ
+      note: West's queen falls under dummy's king.
+  9   S DK  W D6  N D5  E D9
+      note: Dummy's ♦K.
+  10  S D7  W DT  N D8  E DJ
+      note: Give up the diamond trick that must be lost.
+  11  E CK  S C5  W C7  N C9
+      note: East takes the ♣K.
+  12  E C8  S CJ  W CT  N CQ
+      note: Declarer's ♣Q wins.
+  13  N H7  E ST  S HJ  W C6
+      note: 10 tricks: 4♥ made.
+
+play recap:
+  The plan: draw trumps, take the spade finesse, and give up a diamond and
+  two clubs. The spade finesse worked, so declarer lost just three tricks.
+
+  4♥ made. Stayman found the 4-4 heart fit; transfers are for five-card
+  suits.

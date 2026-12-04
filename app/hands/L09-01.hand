@@ -1,0 +1,73 @@
+# Lesson 9 Example: why transfer? 4♥ makes when the 1NT opener declares, and fails when responder declares (a spade lead through North's king).
+title: Who should declare?
+id: L09-01
+type: example
+lesson: 9
+concepts: 9.1
+student: S
+board: 1
+
+deal:            # spades  hearts  diamonds  clubs
+  N  K5      Q84     AQ73    KJ62
+  E  AQ62    A3      9652    A98
+  S  873     KJ9752  K4      Q5
+  W  JT94    T6      JT8     T743
+
+auction:
+  N 1NT    = 15-17 points, balanced
+  E Pass
+  S 2D     = Transfer: 5+ hearts. Please bid 2♥
+     key: South has six hearts and enough for game. Before this lesson, South would simply have bid 4♥. Instead she bids 2♦, a transfer: it asks North to bid hearts.
+  W Pass
+  N 2H     = Accepting the transfer
+     key: North does as he's told. He says "Transfer" to the opponents, then bids 2♥.
+  E Pass
+  S 4H     = Six hearts and game values
+     key: Now South bids the game. Hearts are trumps, just as if she had bid 4♥ herself, but North bid hearts first, so North is declarer.
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  The contract is 4♥, the same contract South could have bid directly. The
+  difference is who plays it. North bid hearts first, so North is declarer,
+  East makes the opening lead, and South, the weaker hand, goes down as dummy.
+
+play:
+  1   E D2  S D4  W DT  N DQ
+      note: East leads a low diamond. Dummy comes down, and North's hand stays hidden. Look at East's spades: the ace and queen sit over North's king, but East can't lead a spade without giving North's king a trick.
+  2   N H4  E H3  S HK  W H6
+      note: North's plan: knock out the ♥A and draw trumps, then drive out the ♣A. North leads toward dummy's K-J.
+  3   S H2  W HT  N HQ  E HA
+      note: East takes the ♥A. All the trumps are out now.
+  4   E D6  S DK  W D8  N D3
+      note: East doesn't want to lead spades from his A-Q, so he tries another diamond.
+  5   S C5  W C3  N CK  E CA
+      note: Now North drives out the ♣A.
+  6   E C9  S CQ  W C4  N C2
+      note: East has nothing safe to lead. Dummy's ♣Q wins.
+  7   S H5  W C7  N H8  E S2
+      note: Over to North with a trump.
+  8   N DA  E D5  S S3  W DJ
+      note: North cashes the ♦A, and dummy throws a spade.
+  9   N CJ  E C8  S S7  W CT
+      note: And the ♣J. Dummy throws another spade.
+  10  N D7  E D9  S H7  W S4
+      note: Dummy ruffs the last diamond.
+  11  S H9  W S9  N C6  E S6
+  12  S HJ  W ST  N S5  E SQ
+  13  S S8  W SJ  N SK  E SA
+      note: East takes the last trick with the ♠A. 10 tricks: 4♥ made.
+
+play recap:
+  4♥ made: the defense took only three aces. North's ♠K was never in
+  danger, because the opening lead came from East, the hand holding the
+  ace and queen. East could never lead spades without giving the king a
+  trick.
+
+  Now imagine South had bid 4♥ directly and played it. West would make the
+  opening lead, a spade (the ♠J, top of a sequence), through North's king.
+  Then East takes the ♠Q and ♠A, and with the ♥A and ♣A the defense has four
+  tricks: down one. Same contract, same cards, but a different declarer. That
+  is the point of transfers: the no-trump opener, with the high cards that
+  need protecting, plays the hand.

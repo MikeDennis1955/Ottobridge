@@ -1,0 +1,82 @@
+# Lesson 9: five hearts and game values. Transfer, then 3NT, and partner (two hearts) passes.
+title: Five hearts and a game: 3NT
+id: L09-13
+type: exercise
+lesson: 9
+concepts: 9.5
+student: S
+board: 13
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AQ6     K5      KJ84    Q973
+  E  JT73    T82     952     A82
+  S  K82     QJ974   A63     J5
+  W  954     A63     QT7     KT64
+
+auction:
+  N 1NT    = 15-17 points, balanced
+  E Pass
+  S 2D*    = Transfer: 5+ hearts. Please bid 2♥
+     key: Five hearts: transfer first. Your 11 points will come into the picture with your next bid.
+     not 4H: You have only five hearts. Partner may have two. Transfer, then let partner choose the game.
+     not 3NT: You have five hearts. Partner may have three, and then 4♥ is often better. Transfer first.
+     not 2C: Stayman is for four-card majors. With five hearts, transfer.
+     not *: You have five hearts. Which bid shows them?
+  W Pass
+  N 2H     = Accepting the transfer
+  E Pass
+  S 3NT*   = Exactly five hearts, 10+ points: you choose the game
+     key: Exactly five hearts and enough for game. 3NT asks partner to choose: pass with two hearts, 4♥ with three or more.
+     not 4H: Partner may have only two hearts. 3NT lets partner choose.
+     not 2NT: 2NT would invite, with 8-9 points. You have 11: enough for game opposite any 1NT.
+     not 3H: Raising hearts would show six. You have five.
+     not *: Five hearts and 11 points. Which bid says "game, and you choose"?
+  W Pass
+  N Pass   = Only two hearts: 3NT it is
+     key: North has two hearts, so 3NT.
+  E Pass
+
+auction recap:
+  Your 2♦ showed five or more hearts; then 3NT said "exactly five, and
+  enough for game: you choose." North had only two hearts, so she passed.
+  North is declarer, because she bid no-trump first, and so East will lead
+  to the first trick.
+
+play:
+  1   E SJ  S S2  W S4  N SQ
+      note: East leads the ♠J, top of a sequence. Declarer's queen wins.
+  2   N HK  E H2  S H4  W H3
+      note: Declarer's plan: set up dummy's hearts. The king first, the high card from the short side.
+  3   N H5  E H8  S HQ  W HA
+      note: West takes the ♥A on the second round.
+  4   W S9  N S6  E S3  S SK
+      note: West returns partner's suit. Dummy's king wins.
+  5   S HJ  W H6  N C3  E HT
+      note: Cash one heart. East's ten falls, so dummy's hearts are all good.
+  6   S D3*  W D7  N DJ  E D2
+      note: Dummy's hearts can wait: the ♦A is a way back to them. First, lead a diamond toward declarer's K-J. The jack wins: West has the queen.
+      D3 key: The hearts aren't going anywhere while dummy has the ♦A. Try the diamonds first. If you run the hearts now, declarer must throw away diamonds to keep a club stopper.
+      D3 not H9: Dummy's hearts will keep: the ♦A is your way back. Is there more work to do first?
+  7   N SA  E S7  S S8  W S5
+      note: Cash the ♠A.
+  8   N D4  E D5  S DA  W DT
+      note: Back to dummy's ♦A.
+  9   S H9  W C4  N C7  E C2
+      note: Now cash the hearts. Declarer throws clubs.
+  10  S H7  W C6  N C9  E C8
+  11  S D6  W DQ  N DK  E D9
+      note: Over to declarer's ♦K. West's queen falls.
+  12  N D8  E ST  S C5  W CT
+      note: And the ♦8 is good.
+  13  N CQ  E CA  S CJ  W CK
+      note: 11 tricks: 3NT made with two overtricks.
+
+play recap:
+  Declarer's plan: knock out the ♥A to set up dummy's hearts. Then, with
+  the ♦A as a way back to dummy, try the diamond finesse before cashing the
+  hearts. Running the hearts first would force declarer to throw diamonds
+  to keep a club stopper.
+
+  3NT made with two overtricks. With only two hearts in North's hand, 3NT
+  was the right game. Your 3NT bid let North decide, and North knew the
+  answer.

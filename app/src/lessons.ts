@@ -59,7 +59,7 @@ export const LESSONS: Lesson[] = [
     n: 2, title: 'Intro to Bidding', date: '17 May 2021',
     practiceIntro: ['This lesson is about bidding, so the practice hands focus on the auction: you make every call for your side. When the bidding ends, you\'re welcome to follow the play as well, playing the cards yourself or pressing Autoplay to watch. Or press Claim to skip straight to the result.'],
     intro: [
-      { note: '**Note:** This lesson\'s bidding is a first, simplified system. Later lessons change some of it: in Lesson 8 an opening bid of 1♥ or 1♠ will promise five cards, not four, and in Lesson 9 opening bids at the two level take on a new meaning. For now, bid as this lesson says.' },
+      { note: '**Note:** This lesson\'s bidding is a first, simplified system. Later lessons change some of it: in Lesson 8 an opening bid of 1♥ or 1♠ will promise five cards, not four, and in Lesson 10 opening bids at the two level take on a new meaning. For now, bid as this lesson says.' },
     ],
     concepts: [
       { id: '2.1', name: 'Hand evaluation: counting points',
@@ -593,6 +593,94 @@ export const LESSONS: Lesson[] = [
       ] },
     ],
   },
+  {
+    n: 9, title: 'Jacoby Transfers',
+    practiceIntro: [
+      { h: 'The practice hands' },
+      'The practice hands come in two kinds, and you sit South in both:',
+      { list: [
+        '**Partner opens 1NT (or 2NT), and you respond.** You choose between a transfer, Stayman and a no-trump raise, and then make responder\'s second bid. Partner, the no-trump opener, ends up as declarer: that is the whole point. You watch the play from dummy\'s seat, or press Claim to skip to the result.',
+        '**You open 1NT (or 2NT), and partner transfers.** You accept the transfer, decide what to do over partner\'s second bid, and then play the hand yourself.',
+      ] },
+      'A few hands bring back Stayman and the plain no-trump raises, so you keep choosing the right tool for the hand.',
+    ],
+    intro: [
+      { h: 'Why transfer?' },
+      'No-trump openings give responder a great deal of information. This includes 2NT openings and sequences like 2♣–Pass–2♦–Pass–2NT, which show a balanced hand a bit stronger than a basic 2NT opening, say 23-24 HCP. With a narrow point range and the promise of a balanced hand, responder can picture a narrow range of final contracts. We have already met Stayman as one tool for deciding between no-trump and a major suit. (Minor-suit contracts are less attractive, because game in a minor needs 11 tricks.)',
+      'But Stayman will sometimes leave responder as declarer, and that costs us in two ways. The no-trump opener usually has much the stronger hand, and it is better to hide those high cards from the defense than to show them in dummy. And a balanced hand with high cards spread around will often gain a trick when the opening lead comes up to it, as declarer, rather than through it, as dummy. We want no-trump auctions that make the no-trump opener the declarer as often as possible.',
+    ],
+    concepts: [
+      { id: '9.1', name: 'The transfer',
+        part: 'How transfers work',
+        quote: 'Respond in the suit just below your major: 2D with hearts, 2H with spades.',
+        text: [
+          'When partner opens 1NT and you have a major suit of five or more cards, respond in the suit just below your major: 2D with hearts, 2H with spades. The same applies over 2NT, one level higher. Your bid shows 5+ cards in the target suit and asks opener to bid that suit. Opener must do so. Now opener will play the contract, whether it ends in the major or in no-trump.',
+          'Responder should remember that opener\'s acceptance promises nothing new: opener still has the two or more cards that the no-trump opening guaranteed, and is simply following instructions. At the table, opener tells the opponents about the convention by saying “Transfer” right after partner\'s bid.',
+          'That is the whole convention, but its effects are important. Here are some examples. Transfer bids are marked with an asterisk; in the practice hands, tap any call to see what it means.',
+        ] },
+      { id: '9.2', name: 'Weak hands: transfer, then pass',
+        quote: 'This is how responder handles a weak hand with a long major.',
+        text: [
+          '**1.**',
+          { auction: ['1NT', 'P', '2D*', 'P', '2H', 'P', 'P', 'P'] },
+          'This is how responder handles a weak hand with a long major. Before, we bid 2H (or 2S) directly to play, and opener passed. The result is the same, except that the no-trump hand stays hidden. Note that we have given up 2D as a weak hand with long diamonds, just as we gave up 2C when it became Stayman. For now, with a weak hand and long diamonds, simply pass 1NT.',
+        ] },
+      { id: '9.3', name: 'Stayman is still with us',
+        quote: 'Most of the time, though, responder now has one or both 4-card majors, not five or more.',
+        text: [
+          '**2.**',
+          { auction: ['1NT', 'P', '2C'] },
+          'Stayman is still in use. Most of the time, though, responder now has one or both 4-card majors, not five or more, since with five or more responder will usually prefer to transfer. And with no major at all, the old no-trump raises still apply: 2NT with 8-9, 3NT with 10 or more.',
+        ] },
+      { id: '9.4', name: 'Six cards: invite with 3, or bid game',
+        part: 'Responder\'s second bid',
+        quote: 'Responder shows a 6-card spade suit and invitational values (8-9 points).',
+        text: [
+          '**3.**',
+          { auction: ['1NT', 'P', '2H*', 'P', '2S', 'P', '3S'] },
+          'Responder shows a 6-card spade suit and invitational values (8-9 points). With a game-going hand, she would bid game after the transfer (4S over 2S), so opener still plays the hand. With less, she would pass 2S, fairly sure there is no game. She knows her side has at least eight spades, so spades are probably safer than no-trump. Opener passes 3S with a minimum and bids 4S with a maximum.',
+        ] },
+      { id: '9.5', name: 'Five cards and game values: 3NT',
+        quote: '3NT is only a suggestion: responder asks opener to choose between game in hearts and game in no-trump.',
+        text: [
+          '**4.**',
+          { auction: ['1NT', 'P', '2D*', 'P', '2H', 'P', '3NT', 'P', 'P', 'P'] },
+          'What does this auction tell us? Responder has exactly five hearts and at least 10 points. With more than five hearts, responder would have raised hearts; with fewer than 10 points, responder would have passed or invited rather than bidding game. And 3NT is only a suggestion: responder asks opener to choose between game in hearts and game in no-trump. With two hearts, opener passes 3NT. With three hearts, and certainly with four, opener will usually prefer 4H.',
+        ] },
+      { id: '9.6', name: 'Five cards and an invitation: 2NT',
+        quote: 'Responder shows exactly five spades and 8-9 HCP. Opener now has two choices to make.',
+        text: [
+          '**5.**',
+          { auction: ['1NT', 'P', '2H*', 'P', '2S', 'P', '2NT'] },
+          'Responder shows exactly five spades and 8-9 HCP. Opener now has two choices to make. With only two spades, he accepts the invitation with 3NT (a maximum) or passes 2NT (a minimum). With three or more spades, he declines with 3S or accepts with 4S. Note that 3S shows no interest in game: opener has simply decided that spades will play better than no-trump, and that the combined points fall short of game.',
+        ] },
+      { id: '9.7', name: 'A new suit: forcing to game',
+        quote: 'The new suit is natural and forces to game.',
+        text: [
+          '**6.**',
+          { auction: ['1NT', 'P', '2H*', 'P', '2S', 'P', '3D'] },
+          'Responder promises enough for game, and maybe more. The new suit is natural and forces to game, and may be the start of a slam search. With decent spade support (three or more), opener should bid 3S; otherwise, 3NT.',
+        ] },
+      { id: '9.8', name: 'Transfers over 2NT',
+        part: 'After a 2NT opening',
+        quote: 'Because the bidding starts higher, there is less room to tell invitational hands from game-forcing ones.',
+        text: [
+          '**7.**',
+          { auction: ['2NT', 'P', '3H*', 'P', '3S', 'P', '4S'] },
+          'For completeness, here is an auction starting with 2NT. Because the bidding starts higher, there is less room to tell invitational hands from game-forcing ones, but the suit-length meanings are the same. Here responder shows six spades and something like 4-8 points, enough for a good shot at game opposite a 2NT opener.',
+        ] },
+    ],
+    outro: [
+      { fold: 'Responding to 1NT, with transfers', text: [
+        '**Pass:** 7 or fewer points and no 5-card major (with long diamonds too, for now).',
+        '**2♣, Stayman:** 8+ points and one or both 4-card majors.',
+        '**2♦ or 2♥, a transfer:** 5+ cards in the next suit up, any strength. After opener accepts:',
+        'Pass: weak. 2NT: exactly five, 8-9 points, invitational. 3 of the major: six, 8-9, invitational. 3NT: exactly five, 10+, opener chooses the game. 4 of the major: six, 10+. A new suit: natural, forcing to game.',
+        '**2NT:** 8-9, balanced, no 4-card major. **3NT:** 10+, balanced, no 4-card major.',
+        'Over 2NT, the same tools one level higher: 3♣ Stayman, 3♦ and 3♥ transfers.',
+      ] },
+    ],
+  },
 ];
 
 // The full course, for the home page. A lesson is playable once it is in LESSONS and has hands.
@@ -606,10 +694,10 @@ export const CATALOG: CatalogEntry[] = [
   { n: 6, title: 'Opening Leads', summary: 'Choosing the first card on defense: reading the auction, partner\'s suit, sequences, and leads against no-trump and suit contracts.', builds: [2, 5] },
   { n: 7, title: 'Competitive Bidding', summary: 'Bidding after the opponents open: overcalls, the 1NT overcall, takeout doubles, and how high to compete by counting your trumps.', builds: [2, 6] },
   { n: 8, title: 'Five-Card Majors', summary: 'Opening 1♥ or 1♠ promises five cards: what changes for opening bids, responses and opener\'s rebids.', builds: [2, 5] },
-  { n: 9, title: 'Preemptive Bidding' },
-  { n: 10, title: 'Managing Trumps 1' },
-  { n: 11, title: 'Managing Trumps 2' },
-  { n: 12, title: 'Jacoby Transfers' },
+  { n: 9, title: 'Jacoby Transfers', summary: 'Responding to 1NT or 2NT with a five-card major, so the no-trump opener plays the hand.', builds: [5, 8] },
+  { n: 10, title: 'Preemptive Bidding' },
+  { n: 11, title: 'Managing Trumps 1' },
+  { n: 12, title: 'Managing Trumps 2' },
 ];
 
 // --- Our system: the bidding agreements in force at each lesson (shown from the ☰ menu, and given to Ask Claude) ---
@@ -622,15 +710,17 @@ export const SYSTEM: SysItem[] = [
   { from: 8, head: 'Opening one of a suit', text: ['13+ points. 1♥ or 1♠ promises 5+ cards.', '1♣ or 1♦ usually shows 4+ cards, but may be only 3 when you have no 5-card major and no 4-card minor. With three in each minor, open 1♣.', 'With two 4-card suits, open the lower-ranking. With two 5-card suits, open the higher-ranking. Otherwise open the longer suit.'] },
   { from: 8, head: 'Responding to one of a suit', text: ['Under 6 points, pass.', '6-9 points and 3+ card support for partner\'s major: raise to 2.', 'Over a minor, show a 4-card major first: 6+ points, bid it at the 1 level (with both majors, 1♥ first).', '6-9 points, 4+ (prefer 5) card support for partner\'s minor and no major to show: raise to 2.', 'An opening hand or better and 4+ card support: jump raise to 3, forcing to game.', '6-9 HCP, balanced, no 4-card major to show, poor support: 1NT.', '10+ points and a 5-card lower-ranking suit: bid it at the 2 level.', '12-14 HCP, balanced, no good support: 2NT.'] },
   { from: 8, head: 'Opener\'s second bid', text: ['Rebidding your own suit usually shows 6+ cards.', 'Raise partner\'s major response with 4-card support.', 'A balanced minimum (13-14): 1NT.', 'A second suit: bid it if it ranks below your first suit, or at the 1 level.'] },
-  { from: 2, until: 9, head: 'Opening two of a suit', text: '22+ points and at least a 5-card suit. Partner must respond, usually with 2NT.' },
+  { from: 2, until: 10, head: 'Opening two of a suit', text: '22+ points and at least a 5-card suit. Partner must respond, usually with 2NT.' },
   { from: 2, until: 8, head: 'Responding to one of a suit', text: ['Under 6 points, pass.', '6-9 points and 3+ card support: raise to 2.', 'An opening hand or better and 4+ card support: jump raise to 3, forcing to game.', '6-9 HCP, balanced, poor support: 1NT.', '6+ points and a 4-card higher-ranking suit: bid it at the 1 level.', '10+ points and a 5-card lower-ranking suit: bid it at the 2 level.', '12-14 HCP, balanced, no good support: 2NT.'] },
   { from: 2, until: 5, head: 'Responding to 1NT and 2NT', text: 'Over 1NT: 8-9 balanced, raise to 2NT; 10-14 balanced, raise to 3NT. Over 2NT: under 4 HCP pass; 4+ HCP raise to 3NT.' },
   { from: 2, head: 'How high to bid', text: 'About 25 combined points for a game in 3NT, 4♥ or 4♠.' },
   { from: 5, head: 'Stayman', text: ['Over 1NT, 2♣ asks opener for a 4-card major: 8+ HCP and at least one 4- or 5-card major.', 'Opener bids 2♥ (also with both majors), 2♠, or 2♦ with no major.', 'Over 2NT, 3♣ is Stayman (4+ HCP).'] },
-  { from: 5, until: 12, head: 'Other responses to 1NT', text: ['2♦, 2♥ or 2♠: fewer than 8 points and a 5- or 6-card suit; opener must pass.', '2NT: 8-9, balanced, no 4-card major.', '3NT: 10-14, balanced, no 4-card major.', '3♥ or 3♠: 8-9 points and a 6-card major, inviting game.', '4♥ or 4♠: 6+ cards, usually 10+ points; opener must pass.'] },
+  { from: 5, until: 9, head: 'Other responses to 1NT', text: ['2♦, 2♥ or 2♠: fewer than 8 points and a 5- or 6-card suit; opener must pass.', '2NT: 8-9, balanced, no 4-card major.', '3NT: 10-14, balanced, no 4-card major.', '3♥ or 3♠: 8-9 points and a 6-card major, inviting game.', '4♥ or 4♠: 6+ cards, usually 10+ points; opener must pass.'] },
   { from: 7, head: 'Overcalls', text: ['A suit overcall: about 10+ points and a good 5+ card suit (spades can be a little weaker).', '1NT overcall: 15-17 balanced, with a stopper in their suit.', 'Raising an overcall: the fit matters more than points; with 4-card support, raise with as few as 5 or 6.'] },
   { from: 7, head: 'Takeout doubles', text: ['Double of an opening suit bid: opening values and support for the unbid suits (ideally 4 cards in an unbid major), or a very strong hand (17+) with its own suit, bid next.', 'Partner must bid if the next player passes: a simple bid shows 0-9 HCP, a jump 10-12, a cue-bid of their suit 13+.', 'The doubler then passes a minimum: don\'t tell the story twice.'] },
   { from: 7, head: 'How high to compete', text: 'Count your trumps together: with 8, compete to the 2-level; with 9, to the 3-level.' },
+  { from: 9, head: 'Jacoby transfers', text: ['Over 1NT, 2♦ shows 5+ hearts and 2♥ shows 5+ spades, any strength. Opener must bid the next suit up.', 'Then responder passes (weak), bids 2NT (five cards, 8-9), raises to 3 (six cards, 8-9), bids 3NT (five cards, 10+; opener chooses), raises to 4 (six cards, 10+), or bids a new suit (natural, forcing to game).', 'Over 2NT, 3♦ and 3♥ are transfers the same way.'] },
+  { from: 9, head: 'Other responses to 1NT', text: ['Pass: 7 or fewer points with no 5-card major, including a weak hand with long diamonds.', '2NT: 8-9, balanced, no 4-card major.', '3NT: 10-14, balanced, no 4-card major.'] },
 ];
 /** The agreements in force for a hand from lesson n. */
 export function systemFor(n: number): SysItem[] { return SYSTEM.filter(x => x.from <= n && (x.until === undefined || n < x.until)); }

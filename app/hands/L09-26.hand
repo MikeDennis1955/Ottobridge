@@ -1,0 +1,93 @@
+# Lesson 9: partner transfers to spades and invites with 2NT. A minimum with three spades: 3♠.
+title: Partner invites: a minimum, three spades
+id: L09-26
+type: exercise
+lesson: 9
+concepts: 9.6
+student: S
+board: 26
+
+deal:            # spades  hearts  diamonds  clubs
+  N  Q9763   K5      J84     K73
+  E  AT8     QJ92    965     AT8
+  S  KJ5     A8      KQ73    Q962
+  W  42      T7643   AT2     J54
+
+auction:
+  E Pass
+  S 1NT*   = 15-17 points, balanced
+     key: 15 HCP and a balanced hand: 1NT.
+     not 1D: A balanced 15 opens 1NT.
+     not *: 15 HCP, balanced. What's the opening bid?
+  W Pass
+  N 2H     = Transfer: 5+ spades. Please bid 2♠
+  E Pass
+  S 2S*    = Accepting the transfer
+     key: 2♥ is a transfer. Bid 2♠.
+     not 2H: Bid partner's suit, not the one she named.
+     not *: 2♥ is a transfer. Which suit is partner asking you to bid?
+  W Pass
+  N 2NT    = Exactly five spades, 8-9 points: inviting game
+  E Pass
+  S 3S*    = A minimum, with three spades
+     key: You have a minimum, 15, so decline. With three spades there are eight together: play in spades. 3♠.
+     not Pass: With three spades you have an eight-card fit. Spades will play better than no-trump.
+     not 4S: The fit is there, but you have only 15. Partner asked you to bid game with a maximum.
+     not 3NT: 3NT accepts the invitation. You have a minimum.
+     not *: Partner showed five spades and 8-9 points. You have 15 and three spades. Which call?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Partner's 2♥ showed five or more spades, and 2NT said "exactly five, 8-9
+  points: an invitation." With three spades and a minimum, you chose 3♠.
+  You are declarer, because you bid spades first, and so West will lead to
+  the first trick.
+
+planning:
+  trumps out: 5
+  losers: 3-4
+  spades: 1 = Dummy's Q-9-7-6-3 opposite your K-J-5: the ace is out.
+  hearts: 0 = Dummy's K-5 opposite your A-8.
+  diamonds: 1 = Dummy's J-8-4 opposite your K-Q-7-3: the ace is out.
+  clubs: 1-2 = Dummy's K-7-3 opposite your Q-9-6-2: the ace, jack and ten are out.
+  remind: Dummy has more trumps than you, so count the losers in dummy's hand.
+  remind: In 3♠ you can afford four losers.
+
+play:
+  1   W H4  N H5  E HJ  S HA
+      note: West leads the ♥4, fourth from his longest suit. East plays the jack, third hand high, and your ace wins. Dummy keeps the king.
+  2   S SK*  W S2  N S3  E SA
+      note: The plan: knock out the ♠A and draw trumps, then set up the clubs and diamonds.
+      SK key: Start on trumps. The ace must be lost, so let's get on with it, while you still control the hearts.
+      SK not D3: Draw trumps first, so the opponents can't ruff your winners.
+  3   E CA  S C2  W C4  N C3
+      note: East cashes the ♣A.
+  4   E D9  S D3  W D2  N DJ
+      note: East switches to a diamond. West ducks, and dummy's jack wins.
+  5   N SQ  E S8  S S5  W S4
+      note: Now draw trumps.
+  6   N S9  E ST  S SJ  W H3
+      note: East's ten falls under your jack, and the trumps are all gone.
+  7   S CQ  W C5  N C7  E C8
+      note: Now the clubs. Your queen wins.
+  8   S DK  W DT  N D4  E D5
+      note: The ♦K. West ducks again.
+  9   S C9  W CJ  N CK  E CT
+      note: Over to dummy's ♣K.
+  10  N HK  E H2  S H8  W H6
+      note: Cash the ♥K.
+  11  N D8  E D6  S D7  W DA
+      note: Lead a diamond to drive out the ace.
+  12  W HT  N S6  E H9  S C6
+      note: Dummy ruffs the heart.
+  13  N S7  E HQ  S DQ  W H7
+      note: 10 tricks: 3♠ made with an overtrick.
+
+play recap:
+  The plan: knock out the ♠A and draw trumps, then set up your clubs and
+  diamonds. The defense took the ♠A, the ♣A and the ♦A.
+
+  3♠ made with an overtrick. With a minimum and three spades, 3♠ was the
+  right call.

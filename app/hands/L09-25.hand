@@ -1,0 +1,72 @@
+# Lesson 9: a garden-variety Stayman auction. Four spades and game values: 2♣; partner has no major (2♦), so you bid 3NT.
+title: Stayman, and no fit
+id: L09-25
+type: exercise
+lesson: 9
+concepts: 9.3
+student: S
+board: 25
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KQ6     A84     KJ75    Q92
+  E  T85     T76     A9862   JT
+  S  AJ74    Q93     Q4      K863
+  W  932     KJ52    T3      A754
+
+auction:
+  N 1NT    = 15-17 points, balanced
+  E Pass
+  S 2C*    = Stayman: do you have a 4-card major?
+     key: Four spades and 12 points: Stayman, looking for a 4-4 spade fit.
+     not 2H: 2♥ is a transfer, promising five spades. You have four.
+     not 3NT: You have a four-card major. Ask first: if partner has four spades too, 4♠ is usually better.
+     not *: You have four spades and enough for game. Which bid asks about partner's majors?
+  W Pass
+  N 2D     = No 4-card major
+  E Pass
+  S 3NT*   = Game in no-trump
+     key: No spade fit, and 12 points opposite 15-17 is enough for game. 3NT.
+     not 2S: 2♠ would show five spades and 8-9 points. You have four spades and 12.
+     not 2NT: 2NT invites, with 8-9 points. You have 12: bid the game.
+     not *: Partner has no four-card major. You have 12 points. Which game?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Your 2♣ asked for a major, and 2♦ said "no four-card major", so you
+  settled in 3NT. North is declarer, because North bid no-trump first, and
+  so East will lead to the first trick.
+
+play:
+  1   E D6  S D4  W DT  N DJ
+      note: East leads the ♦6, fourth from his longest suit. Declarer's jack wins.
+  2   N SK  E S5  S S4  W S2
+      note: Declarer's plan: take the four spade tricks, then set up the clubs. Spades first: the king and queen from the short side.
+  3   N SQ  E S8  S S7  W S3
+  4   N S6  E ST  S SA  W S9
+      note: Over to dummy's ace.
+  5   S SJ  W H2  N H4  E H6
+      note: The ♠J is the fourth spade trick.
+  6   S C3  W C4  N CQ  E CT
+      note: Now the clubs. Lead toward declarer's queen. West ducks, and the queen wins.
+  7   N C9  E CJ  S CK  W CA
+      note: West takes the ♣A.
+  8   W D3  N D5  E DA  S DQ
+      note: West returns partner's diamond. East takes the ace.
+  9   E D9  S H3  W C7  N DK
+      note: Declarer's ♦K wins.
+  10  N C2  E H7  S C8  W C5
+      note: Dummy's ♣8 is a winner.
+  11  S H9  W H5  N HA  E HT
+      note: And the ♥A is the ninth trick.
+  12  N H8  E D8  S HQ  W HK
+  13  W HJ  N D7  E D2  S C6
+      note: 9 tricks: 3NT made.
+
+play recap:
+  Declarer's plan: cash four spades, then knock out the ♣A. Nine tricks:
+  four spades, two diamonds, two clubs and the ♥A.
+
+  3NT made. Stayman asked the question; the answer was no, and 3NT was
+  the right game.
