@@ -1,0 +1,76 @@
+# Lesson 4, new exercise (reworked 2026-12-03 for Mike's order rule): two chances for the ninth trick, a spade toward the king (East has the ace) and a 3-3 diamond split. Dummy's ♣A is its only side entry, so lead the spade from dummy first. Cashing the diamonds first strands you in your hand: down one.
+title: First things first
+id: L04-05
+type: exercise
+lesson: 4
+concepts: 4.4
+student: S
+board: 63
+dealer: S
+vulnerable: NS
+
+deal:            # spades  hearts  diamonds  clubs
+  N  732    76       AK7    A9543
+  E  A64    T985432  32     6
+  S  K95    AKQJ     Q864   82
+  W  QJT8   -        JT95   KQJT7
+
+auction:
+  S 1NT    = 15-17 points, balanced
+     not *: 15 points and a balanced hand: what does the lesson open?
+  W Pass
+  N 3NT    = 10+ points: game
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You opened 1NT and partner raised to game. You are declarer, because you
+  bid no-trump first, and so West will lead to the first trick.
+
+planning:
+  winners: 8-10
+  spades: 0-1 = Your king, if East has the ace and you lead toward it from dummy.
+  hearts: 4 = The ace, king, queen and jack.
+  diamonds: 3-4 = Dummy's ace and king, and your queen. A fourth if they split 3-3.
+  clubs: 1 = Dummy's ace.
+  remind: You need 9 tricks. Count the obvious winners in each suit: spades, hearts, diamonds, clubs.
+  remind: You have two chances for a ninth trick. Which hand has to lead spades, and how many ways do you have to get there?
+play:
+  1   W CQ  N C3  E C6  S C2*
+      note: Eight obvious winners. The ninth can come from a spade led toward your king, or from a 3-3 diamond split.
+      C2 key: Hold up. West has a lot of clubs. Duck once, and East may have none left to lead back if East gets in.
+      C2 not *: Did you think about holding up? Win now, and if East gets in with the ♠A, East can lead a club to West's winners.
+  2   W CJ  N CA  E H2  S C8
+      note: East shows out, so East has no clubs left. Win dummy's ace. It's dummy's last way in outside diamonds.
+  3   N S2  E S4  S SK*  W S8
+      note: You're in dummy, so lead a spade toward your king now. If you cash the diamonds first and they don't split, you end in your hand with no way back to dummy.
+      SK key: East played low, so play the king. If East has the ace, the king wins.
+      SK not *: Did you think about the king? East has already played, so if East has the ace, your king wins now.
+  4   S D4  W D5  N DA  E D2
+      note: The king won: that's nine tricks. Now cash them. Dummy's ace and king first, the high cards from the short side.
+  5   N DK  E D3  S D6  W D9
+  6   N D7  E H3  S DQ  W DT
+      note: East shows out: the diamonds didn't split. Lucky you didn't need them.
+  7   S HA  W ST  N H6  E H4
+      note: Now the hearts.
+  8   S HK  W C7  N H7  E H5
+  9   S HQ  W CT  N C4  E H8
+  10  S HJ  W SJ  N C5  E H9
+      note: That's nine tricks.
+  11  S D8  W DJ  N C9  E HT
+      note: Nothing left to win. Give up the rest.
+  12  W CK  N S3  E S6  S S5
+  13  W SQ  N S7  E SA  S S9
+      note: 9 tricks: 3NT made.
+
+play recap:
+  The plan: eight obvious winners and two chances for the ninth: a spade led
+  toward your king, and a 3-3 diamond split.
+
+  The order mattered. The spade had to be led from dummy, and dummy's only
+  way in outside diamonds was the ♣A. Cash the diamonds first (dummy's ace
+  and king, then over to your queen) and when they don't split you're stuck
+  in your hand: lead a spade from there and East's ace beats your king. Down
+  one. Lead the spade first, and if the king had lost, you'd still have had
+  the diamonds to try.

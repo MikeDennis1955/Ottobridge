@@ -1,0 +1,79 @@
+# Lesson 4, batch 2 (reworked 2026-12-03 for Mike's order rule): two chances for one loser, a spade finesse (West has the king) and a 3-3 club split. Dummy's ♣A is its only entry, so set up the clubs first. Taking the spade finesse first uses the ♣A, and when it loses, the long club is stranded: down one.
+title: Two chances, one way in
+id: L04-29
+type: exercise
+lesson: 4
+concepts: 4.7, 3.5
+student: S
+board: 111
+dealer: S
+vulnerable: NS
+
+deal:            # spades  hearts  diamonds  clubs
+  N  J6     9864   J94    A874
+  E  5432   T2     KQT2   T96
+  S  AQ     AKJ75  A73    K52
+  W  KT987  Q3     865    QJ3
+
+auction:
+  S 1H     = 13+ points, at least four hearts
+     not *: 21 points and five hearts: open your long suit at the one level.
+  W Pass
+  N 2H     = 6-9 points, 3+ hearts
+  E Pass
+  S 4H     = Game
+     not *: You have 21 points, and partner has at least 6: enough for game.
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  You opened 1♥ and partner raised to 2♥. With 21 points, you bid game. You
+  are declarer, because you bid hearts first, and so West will lead to the
+  first trick.
+
+planning:
+  trumps out: 4
+  losers: 4
+  spades: 1 = The queen, unless West has the king and you lead toward your ace-queen from dummy.
+  hearts: 0 = Nine hearts with the ace, king and jack.
+  diamonds: 2 = Your ace takes care of one.
+  clubs: 1 = Your third club. If they split 3-3, dummy's fourth club takes care of another loser.
+  remind: You can afford three losers in 4♥. Count the obvious losers suit by suit in your own hand: spades, hearts, diamonds, clubs.
+  remind: Both chances need dummy. How many ways do you have to get there?
+play:
+  1   W D8  N D4  E DT  S DA
+      note: Four losers, one too many. Two chances to save one: a spade finesse, or a long club in dummy if they split 3-3. Both need dummy, and dummy's only way in is the ♣A. Win the ♦A and draw trumps.
+  2   S HA  W H3  N H4  E H2
+  3   S HK  W HQ  N H6  E HT
+      note: With nine trumps, cash the ace and king. The queen falls, and trumps are drawn.
+  4   S C2  W C3  N C4*  E C6
+      note: Now the clubs. You have a club to lose anyway.
+      C4 key: Duck, and keep dummy's ace. Lose the club you have to lose now. Later your king and dummy's ace will tell you if the clubs split 3-3, and you'll end in dummy.
+      C4 not CA: Did you think about keeping the ace? It's dummy's only way in. Duck this round, and the ace will be there to get you to dummy's long club when you need it.
+  5   E DK  S D3  W D5  N D9
+      note: East cashes two diamonds. That's three tricks for the defenders, so you can't lose another.
+  6   E DQ  S D7  W D6  N DJ
+  7   E CT  S CK  W CJ  N C7
+      note: East leads a club, and your king wins.
+  8   S C5  W CQ  N CA  E C9
+      note: Over to dummy's ace. Both opponents follow: the clubs split 3-3, and dummy's last club is a winner.
+  9   N C8  E D2  S SQ  W S7
+      note: Throw your spade loser. You don't need the spade finesse now.
+  10  N S6  E S2  S SA  W S8
+      note: The rest are yours.
+  11  S HJ  W S9  N H8  E S3
+  12  S H7  W ST  N H9  E S4
+  13  N SJ  E S5  S H5  W SK
+      note: 10 tricks: 4♥ made.
+
+play recap:
+  The plan: four losers, one too many, and two chances to save one: the
+  spade finesse, and a long club in dummy if the clubs split 3-3.
+
+  The order mattered, because both chances needed dummy, and dummy had only
+  one way in: the ♣A. You played the clubs first, ducking the round you had
+  to lose, so the ace was still there to finish in dummy and cash the fourth
+  club. The spade finesse would have lost here: West had the king. Take it
+  first, using the ♣A to get there, and when it loses, dummy's long club is
+  stranded with no way to reach it. Down one.

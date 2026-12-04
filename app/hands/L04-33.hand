@@ -1,0 +1,83 @@
+# Lesson 4, batch 3 (Mike's example, 2026-12-04): AT753 opposite KQ8 in trumps. Lead low to the king, then the queen; West shows out, so East's jack is marked and you finesse the ten. Cashing the ace first costs a trick.
+title: Which honor first?
+id: L04-33
+type: exercise
+lesson: 4
+concepts: 4.1
+student: S
+board: 119
+dealer: S
+vulnerable: both
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KQ8    932    J754   K82
+  E  J964   765    T2     A654
+  S  AT753  AK4    KQ6    Q3
+  W  2      QJT8   A983   JT97
+
+auction:
+  S 1S     = 13+ points, at least four spades
+     not *: 18 points and five spades: open your long suit at the one level.
+  W Pass
+  N 2S     = 6-9 points, 3+ spades
+  E Pass
+  S 4S     = Game
+     not *: You have 19 points counting your doubleton, and partner has at least 6: enough for game.
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  You opened 1♠ and partner raised to 2♠. With 19 points counting
+  distribution, you bid game. You are declarer, because you bid spades
+  first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 3
+  spades: 0 = The ace, king and queen. The jack falls if they split 3-2.
+  hearts: 1 = Your small heart.
+  diamonds: 1 = The ace.
+  clubs: 1 = The ace. Your queen and dummy's king make one trick between them.
+  remind: You can afford three losers in 4♠. Count the obvious losers suit by suit in your own hand: spades, hearts, diamonds, clubs.
+  remind: You can't afford to lose a trump. Which spade honor should you play first?
+play:
+  1   W HQ  N H2  E H5  S H4*
+      note: Three losers, as long as you don't lose a trump.
+      H4 key: Duck. You have a heart to lose anyway, so lose it now.
+      H4 not HA: Did you think about ducking? You'll lose a heart sooner or later. Lose it now, and keep your ace and king for later.
+  2   W HJ  N H3  E H6  S HA
+      note: Now win, and draw trumps.
+  3   S S3*  W S2  N SK  E S4
+      note: Five trumps are out, missing the jack.
+      S3 key: Lead low to dummy's king, and then the queen: the high cards from the short side first. Your ace and ten stay behind East. If West shows out, East's jack is trapped.
+      S3 not SA: Did you think about the order? Play dummy's king and queen first, and keep your ace and ten behind East. Then if West shows out, you can finesse East's jack.
+  4   N SQ  E S6  S S5  W C7
+      note: West shows out, so East started with four trumps, including the jack. That's why you kept your ace-ten: it sits behind East.
+  5   N S8  E S9  S ST*  W D3
+      note: Lead the ♠8 from dummy.
+      ST key: East played the nine, so finesse the ten. East's jack is marked.
+      ST not SA: Did you notice East still has the jack? The ace won't drop it. Finesse the ten, and the ace takes the jack next.
+  6   S SA  W C9  N C2  E SJ
+      note: The ace drops East's jack. Trumps are drawn, and you haven't lost one.
+  7   S DK  W DA  N D4  E D2
+      note: Now drive out the ♦A.
+  8   W HT  N H9  E H7  S HK
+  9   S DQ  W D8  N D5  E DT
+  10  S D6  W D9  N DJ  E C4
+  11  N CK  E CA  S C3  W CT
+      note: Lead toward your ♣Q: the king or queen will win a trick.
+  12  E C6  S CQ  W CJ  N C8
+  13  S S7  W H8  N D7  E C5
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  The plan: three losers, as long as you didn't lose a trump. With the ace,
+  king and queen, the only danger was four trumps to the jack in one hand.
+
+  Playing the honors in the right order covered it. You led low to the king
+  and then cashed the queen, the high cards from the short side, keeping your
+  ace-ten behind East. When West showed out, East was marked with the jack,
+  and you finessed the ten. Cash the ace first, and you can't trap East's
+  jack: it wins a trick, and you're down one. If West had held four to the
+  jack, nothing would have worked: your ace-ten can only trap East.
