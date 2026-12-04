@@ -1,0 +1,76 @@
+# Lesson 6, batch 2 (2026-11-28): Mike's top-of-nothing example from the Lesson 6 addendum (2026-11-29), as a hand. East deals, so board 26.
+title: Your example: top of nothing
+id: L06-26
+type: exercise
+lesson: 6
+concepts: 6.10
+student: S
+board: 26
+
+deal:            # spades  hearts  diamonds  clubs
+  N  96     AJ2    T654    QJ74
+  E  AK74   83     A873    K96
+  S  QT5    9764   KJ9     AT3
+  W  J832   KQT5   Q2      852
+
+auction:
+  E 1D     = 13+ points, 4+ diamonds
+  S Pass   = Not enough to bid
+  W 1H     = 6+ points, 4+ hearts
+  N Pass   = Nothing to say
+  E 1S     = Four spades too
+  S Pass   = Nothing to say
+  W 2S     = 6-9 points, four spades
+  N Pass   = Nothing to say
+  E Pass   = A minimum: no game
+  S Pass   = Nothing to add
+
+auction recap:
+  East opened 1♦ and West responded 1♥. East showed four spades, and West's
+  raise to 2♠ ended the auction. East is declarer, because East bid spades
+  first, and so you, South, will lead to the first trick.
+
+lead planning:
+  declarer: 13-18 = East opened and bid 1♠ without jumping: about 13 to 18.
+  dummy: 6-9 = West's raise to 2♠ showed 6 to 9.
+  partner: 3-11 = 40, minus your 10, East's 13 to 18 and West's 6 to 9, leaves 3 to 11.
+  remind: Look at each of your suits. Which can you lead from without giving anything away?
+
+play:
+  1   S H9*  W HT  N HA  E H3
+      H9 key: No lead is appealing. You have a good chance of a trump trick as long as you don't lead trumps, your diamonds sit nicely behind declarer, and no club card looks right. Lead the ♥9, top of nothing. It's not an interesting lead, but it is likely to avoid a mistake.
+      H9 not H: Right suit! But with no honor in the suit, lead a high spot card, the 9. A low card suggests an honor, and tells partner it's safe to return the suit.
+      H9 not S: A trump lead could cost your ♠Q its trick. Which suit can you lead without giving anything away?
+      H9 not D: Your ♦K-J-9 sits behind declarer, who bid diamonds. Leading them gives that away. Which suit can you lead without giving anything away?
+      H9 not CA: Cashing the ♣A builds nothing, and leaves declarer's king to win later. Which suit can you lead without giving anything away?
+      H9 not C: Leading away from your ♣A can hand declarer a trick with the king. Which suit can you lead without giving anything away?
+      note: Partner wins the ♥A.
+  2   N CQ  E CK  S CA  W C2
+      note: Partner switches to the ♣Q, top of his sequence, through declarer's king. You win the ace...
+  3   S C3  W C5  N CJ  E C6
+      note: ...and return a low club. Partner's jack wins.
+  4   N C7  E C9  S CT  W C8
+      note: Partner's last club, and your 10 beats declarer's 9: four tricks.
+  5   S H7  W HQ  N H2  E H8
+      note: You get out passively with another heart, and dummy's queen wins.
+  6   W S2  N S6  E SA  S S5
+      note: Declarer draws trumps.
+  7   E SK  S ST  W S3  N S9
+      note: After two rounds, your ♠Q is the highest trump left.
+  8   E D3  S DK  W D2  N D4
+      note: Declarer leads a diamond toward dummy's queen. Take your king now: dummy has only two diamonds, and declarer could ruff the rest later.
+  9   S SQ  W S8  N HJ  E S4
+      note: Cash your ♠Q: six tricks, down one.
+  10  S H6  W HK  N D5  E D7
+      note: Declarer takes the rest.
+  11  W H5  N C4  E S7  S H4
+  12  E DA  S D9  W DQ  N D6
+  13  E D8  S DJ  W SJ  N DT
+
+play recap:
+  No lead looked appealing: a trump could cost your ♠Q its trick, a diamond
+  would give away your well-placed K-J-9, and no club card looked right. The
+  ♥9 gave nothing away. Partner switched to clubs, the defense took three
+  club tricks, and your ♠Q and ♦K came good later: down one. Lead a spade, a
+  diamond or a club instead, and declarer makes 2♠. Top of nothing isn't
+  exciting, but on hands like this it avoids the mistake.

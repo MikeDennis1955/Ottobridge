@@ -1,0 +1,72 @@
+# Lesson 6, batch 2 (2026-11-28): top of nothing (notes follow Mike's Lesson 6 addendum, 2026-11-29). No attractive lead against 4H; lead the 8 from 852.
+title: Top of nothing: no lead looks good
+id: L06-21
+type: exercise
+lesson: 6
+concepts: 6.10, 6.7
+student: S
+board: 21
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A87    42     KQ74    T874
+  E  QJ6    AQT98  T96     KJ
+  S  KT4    73     852     Q9632
+  W  9532   KJ65   AJ3     A5
+
+auction:
+  N Pass   = Not enough to open
+  E 1H     = 13+ points, 4+ hearts
+  S Pass   = Not enough to bid
+  W 3H     = An opening hand or better with 4+ hearts: game is on
+  N Pass   = Nothing to say
+  E 4H     = Game in hearts
+  S Pass   = Nothing to add
+  W Pass   = Done
+  N Pass   = Nothing to add
+
+auction recap:
+  East opened 1♥ and West's jump to 3♥ showed an opening hand with four or
+  more hearts, so East bid the game. East is declarer, and so you, South,
+  will lead to the first trick.
+
+lead planning:
+  declarer: 13-18 = East opened, and bid game opposite a game-forcing raise: 13 or more.
+  dummy: 13-18 = West's jump raise showed an opening hand or better.
+  partner: 0-9 = 40, minus your 5, and the opponents' 26 or more, leaves at most 9.
+  remind: Look at each of your suits. Which can you lead from without giving anything away?
+
+play:
+  1   S D8*  W D3  N DQ  E D6
+      D8 key: No suit looks attractive. A spade or a club leads away from an honor, and could hand declarer a trick. Your diamonds have no honor, so lead a high spot card: the 8, top of nothing. It's not an interesting lead, but it gives nothing away, and it tells partner you have nothing to offer in diamonds.
+      D8 not D: Right suit! But with no honor in the suit, lead a high spot card, the 8. A low card suggests an honor, and tells partner it's safe to return the suit.
+      D8 not S: Leading away from your ♠K can hand declarer a trick. Which suit can you lead without giving anything away?
+      D8 not C: Leading away from your ♣Q can hand declarer a trick. Which suit can you lead without giving anything away?
+      D8 not H: Trumps can wait. Which side suit can you lead without giving anything away?
+      note: Partner's queen wins.
+  2   N H4  E H8  S H3  W H5
+      note: Your high diamond said you have nothing to offer there, so partner doesn't return the suit. He stays passive too, and gets out with a trump. Let declarer break the suits herself.
+  3   E HA  S H7  W H6  N H2
+      note: Declarer draws trumps.
+  4   E SQ  S S4  W S2  N SA
+      note: Declarer has to start spades herself. Partner wins the ace...
+  5   N S8  E SJ  S SK  W S3
+      note: ...and returns a spade to your king: three tricks.
+  6   S D5  W DJ  N DK  E D9
+      note: Another passive diamond. Dummy's jack loses to partner's king: down one.
+  7   N D7  E DT  S D2  W DA
+  8   W CA  N C4  E CJ  S C2
+  9   W C5  N C7  E CK  S C3
+  10  E S6  S ST  W S5  N S7
+      note: Your ♠10 is the last spade: down two.
+  11  S C6  W HJ  N C8  E H9
+  12  W S9  N D4  E HT  S C9
+  13  E HQ  S CQ  W HK  N CT
+
+play recap:
+  Every suit was unattractive, so you led the one with nothing to lose. Your
+  ♦8 gave nothing away, partner stayed passive as well, and declarer had to
+  play spades and diamonds herself: she lost two of each, and the ♠10 at the
+  end made it down two. Lead a spade or a club, away from your king or
+  queen, and declarer gets a trick she couldn't get on her own: 4♥ makes.
+  Top of nothing is rarely exciting, but when no lead looks good, it lets
+  declarer do the work.
