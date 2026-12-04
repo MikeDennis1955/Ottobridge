@@ -50,31 +50,32 @@ play:
       note: The plan: take the diamonds, then knock out the ♣A to set up your clubs.
       DA key: Nine diamonds between you: cash the ace and hope the king falls. Nine never!
       DA not D2: With nine cards, play for the king to drop. Cash the ace first.
-  3   S D2  W D6  N DQ  E C2
-      note: The king fell! Now a diamond to dummy's queen.
+  3   S D2  W D9  N DQ  E C2
+      note: The king fell! Now a diamond to dummy's queen. West splits his 10-9, so he will still make a diamond trick.
   4   N C4  E C6  S CJ  W CA
       note: You're in dummy, so lead a club toward your K-J. West takes the ace.
-  5   W SA  N S5  E S3  S S4
-      note: West cashes the ♠A.
-  6   W DT  N D5  E H3  S DJ
-      note: West leads a diamond, and your jack wins.
-  7   S CK  W CT  N C8  E C7
-      note: Cash the ♣K. West's 10 falls.
-  8   S SK  W S2  N S9  E S7
-      note: And the ♠K.
-  9   S C5  W S6  N CQ  E C9
-      note: Over to dummy's ♣Q.
-  10  N SQ  E S8  S SJ  W H7
-      note: Dummy's ♠Q is good too.
-  11  N D8  E H5  S D7  W D9
-      note: West's ♦9 wins.
-  12  W HA  N H6  E H9  S H8
+  5   W HA  N H6  E H3  S H8
       note: West cashes the ♥A.
-  13  W HT  N HK  E ST  S C3
-      note: 9 tricks: 2NT made with an overtrick.
+  6   W HT  N HK  E H5  S C3
+      note: West leads another heart, to dummy's king.
+  7   N SQ  E S3  S S4  W SA
+      note: Lead the ♠Q to drive out the ace. West takes it.
+  8   W S6  N S5  E S7  S SJ
+      note: Your ♠J wins.
+  9   S CK  W CT  N C8  E C7
+      note: Cash the ♣K. West's 10 falls.
+  10  S DJ  W D6  N D5  E S8
+      note: And the ♦J.
+  11  S SK  W S2  N S9  E ST
+      note: And the ♠K.
+  12  S C5  W H7  N CQ  E C9
+      note: Over to dummy's ♣Q.
+  13  N D8  E H9  S D7  W DT
+      note: West's ♦10 takes the last trick. 9 tricks: 2NT made with an overtrick.
 
 play recap:
   The plan: take the diamonds, playing for the king to fall, then knock out
-  the ♣A. You made two hearts, three diamonds, two clubs and two spades.
+  the ♣A and the ♠A. You made two hearts, three diamonds, two clubs and two
+  spades.
 
   2NT made with an overtrick.

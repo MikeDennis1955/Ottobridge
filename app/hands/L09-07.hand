@@ -9,9 +9,9 @@ board: 7
 
 deal:            # spades  hearts  diamonds  clubs
   N  83      KJ742   A93     Q85
-  E  A975    Q8      Q762    KJ9
+  E  A975    T8      Q762    KJ9
   S  KQ      A96     KJ84    A732
-  W  JT642   T53     T5      T64
+  W  JT642   Q53     T5      T64
 
 auction:
   S 1NT*   = 15-17 points, balanced
@@ -56,35 +56,37 @@ play:
   1   W SJ  N S3  E S9  S SQ
       note: West leads the ♠J. East plays low, and your queen wins.
   2   S HA*  W H3  N H2  E H8
-      note: The plan: draw trumps, then use the diamonds and ruff your last diamond in dummy.
+      note: The plan: draw trumps, then take your diamonds.
       HA key: Start drawing trumps. With the ace first, you can see what falls before you choose how to go on.
       HA not D4: The diamonds can wait. Draw trumps first, so the opponents can't ruff your winners.
-  3   S H6  W H5  N HK  E HQ
-      note: East's queen falls under the king.
-  4   N HJ  E S7  S H9  W HT
-      note: Draw West's last trump.
-  5   N D3  E D2  S DJ  W D5
-      note: Lead a diamond toward your K-J. The jack wins: East must have the queen.
-  6   S D4  W DT  N DA  E D6
-      note: Now a low diamond to dummy's ace.
-  7   N D9  E D7  S DK  W S2
-      note: Back to your king. West shows out.
-  8   S D8  W S4  N H4  E DQ
-      note: Ruff your last diamond in dummy. East's queen takes nothing.
-  9   N C5  E C9  S CA  W C4
+  3   S H6  W H5  N HJ*  E HT
+      note: Eight trumps, missing the queen: eight ever, nine never. Lead toward dummy's K-J and finesse the jack. It wins: West has the queen.
+      HJ key: With eight trumps, finesse for the queen: play the jack. If West has the queen, it wins.
+      HJ not HK: Eight ever, nine never. With eight trumps, finesse the jack rather than play for the queen to drop.
+  4   N HK  E D2  S H9  W HQ
+      note: The king draws West's queen. The trumps are all gone.
+  5   N DA  E D6  S D4  W D5
+      note: Now the diamonds: dummy's ace first.
+  6   N D3  E D7  S DJ  W DT
+      note: Then lead toward your K-J. East plays low, so finesse the jack. It wins: East has the queen.
+  7   S DK  W S2  N D9  E DQ
+      note: The king drops East's queen.
+  8   S D8  W S4  N S8  E S5
+      note: Your last diamond is good. Dummy throws a spade.
+  9   S SK  W S6  N C5  E SA
+      note: Drive out the ♠A.
+  10  E S7  S C2  W ST  N H4
+      note: East leads a spade. Dummy ruffs.
+  11  N C8  E C9  S CA  W C4
       note: Back to your ♣A.
-  10  S C2  W C6  N CQ  E CK
+  12  S C7  W C6  N CQ  E CK
       note: Lead toward dummy's ♣Q. East has the king.
-  11  E SA  S SK  W S6  N S8
-      note: East takes the ♠A.
-  12  E CJ  S C7  W CT  N C8
-      note: And a club.
-  13  E S5  S C3  W ST  N H7
-      note: Dummy ruffs the last trick. 10 tricks: 4♥ made.
+  13  E CJ  S C3  W CT  N H7
+      note: Dummy ruffs the last club. 11 tricks: 4♥ made with an overtrick.
 
 play recap:
-  The plan: draw trumps, then take your diamonds, ruffing the last one in
-  dummy. You lost the ♠A and two clubs.
+  The plan: draw trumps, then take your diamonds. Both finesses worked,
+  for trumps and for diamonds, so you lost only the ♠A and a club.
 
-  4♥ made. Partner's 3NT let you choose the game, and with three hearts
-  you chose the eight-card fit.
+  4♥ made with an overtrick. Partner's 3NT let you choose the game, and
+  with three hearts you chose the eight-card fit.

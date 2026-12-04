@@ -52,29 +52,32 @@ play:
       note: East leads the ♦10. Declarer's jack wins.
   2   N D2  E D7  S DK  W D5
       note: Declarer's plan: draw trumps, then use the diamonds to get rid of dummy's clubs. First, a diamond to dummy's king.
-  3   S S2  W S3  N ST  E S5
-      note: Lead a trump from dummy toward the K-10. The 10 wins: East has the jack.
-  4   N SK  E SA  S S4  W H2
-      note: East takes the ace.
-  5   E D8  S D6  W C3  N DQ
-  6   N S6  E S7  S S9  W H7
-      note: Draw the rest of the trumps.
-  7   S SQ  W C4  N H5  E SJ
-      note: East's jack falls.
-  8   S C2  W C7  N CA  E C9
-      note: Over to the ♣A.
-  9   N DA  E H3  S C5  W C8
-      note: Now the diamonds: dummy throws its clubs.
-  10  N D9  E H4  S C6  W CT
-  11  N CQ  E CK  S S8  W CJ
-      note: Dummy ruffs East's king.
-  12  S HA  W HT  N H9  E H8
-  13  S H6  W HK  N HJ  E HQ
-      note: West's ♥K takes the last trick. 11 tricks: 4♠ made with an overtrick.
+  3   S S2  W S3  N SK  E S5
+      note: Lead a trump from dummy toward the K-10. Declarer tries the king, and it wins.
+  4   N ST  E S7  S S4  W H2
+      note: Now the 10. East plays low, so declarer lets it run, and it wins. West is out of trumps.
+  5   N S6  E SJ  S SQ  W C3
+      note: A trump to dummy's queen. East's jack falls.
+  6   S S9  W C4  N H5  E SA
+      note: Drive out the ♠A.
+  7   E HQ  S H6  W H7  N H9
+      note: East switches to hearts. The queen wins.
+  8   E H8  S HA  W HT  N HJ
+      note: Dummy's ace wins the next heart.
+  9   S C6  W C7  N CA  E C9
+      note: Over to declarer's ♣A.
+  10  N DA  E D8  S D6  W C8
+      note: Now the diamonds.
+  11  N DQ  E H3  S C2  W CT
+      note: Dummy throws a club.
+  12  N D9  E H4  S C5  W CJ
+      note: And another.
+  13  N CQ  E CK  S S8  W HK
+      note: East covers with the ♣K, and dummy ruffs. 11 tricks: 4♠ made with an overtrick.
 
 play recap:
   Declarer's plan: draw trumps, then run the diamonds so dummy can throw
   its losing clubs. The defense took only the ♠A and a heart.
 
-  4♠ made with an overtrick. With three spades and a maximum, North chose
-  the spade game; your 2NT gave him the facts he needed.
+  4♠ made with an overtrick. With three spades and a maximum, North chose the spade game;
+  your 2NT gave him the facts he needed.

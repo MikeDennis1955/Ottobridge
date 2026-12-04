@@ -53,36 +53,37 @@ planning:
 play:
   1   W HJ  N H2  E H3  S HQ
       note: West leads the ♥J, top of a sequence. Your queen wins.
-  2   S DJ*  W D2  N D4  E D5
-      note: The plan: take the diamond finesse, then cash your winners.
-      DJ key: Lead the jack toward dummy's A-Q. If West has the king, the jack wins, and you can repeat the finesse.
+  2   S DJ*  W DK  N DA  E D5
+      note: The plan: try the diamonds, then cash your winners. West covers the jack with the king, and dummy's ace wins.
+      DJ key: Lead the jack toward dummy's A-Q. If West has the king, the diamonds will give you three or four tricks.
       DJ not D3: Lead the jack. If West plays low, it stays in your hand and you can lead toward the A-Q again.
-  3   S D7  W D9  N DQ  E D6
-      note: The jack won, so West has the king. Lead toward the A-Q again. The queen wins.
-  4   N SA  E S5  S S4  W S2
-      note: Cash dummy's ♠A.
-  5   N DA  E DT  S D3  W DK
-      note: The ♦A drops West's king.
-  6   N D8  E C3  S C2  W H4
-      note: And dummy's last diamond is good.
-  7   N SJ  E S7  S SK  W S8
-      note: Over to your ♠K.
-  8   S CA  W C5  N C7  E C4
+  3   N SA  E S5  S S4  W S2
+      note: Cash the ♠A.
+  4   N DQ  E D6  S D3  W D2
+      note: Now the ♦Q.
+  5   N D8  E DT  S D7  W D9
+      note: West's cover promoted East's 10, which wins this trick.
+  6   E CJ  S CQ  W CK  N C7
+      note: East switches to a club. West takes your queen with the king.
+  7   W HT  N H8  E H7  S HA
+      note: West leads another heart. Your ace wins.
+  8   S CA  W C5  N S3  E C3
       note: Cash the ♣A.
-  9   S CQ  W C6  N S3  E CJ
-      note: Lead the ♣Q. West ducks, and it wins.
-  10  S HA  W H6  N H8  E H7
-      note: Cash the ♥A.
-  11  S C9  W CT  N S6  E H9
+  9   S C9  W C6  N D4  E C4
+      note: And the ♣9 is good too.
+  10  S C8  W CT  N S6  E S7
       note: West's ♣10 wins.
-  12  W CK  N S9  E ST  S C8
-      note: And the ♣K.
-  13  W HT  N HK  E SQ  S H5
-      note: Dummy's ♥K takes the last trick. 11 tricks: 3NT made with two overtricks.
+  11  W H6  N HK  E H9  S H5
+      note: Dummy's ♥K wins.
+  12  N SJ  E ST  S SK  W S8
+      note: Over to your ♠K.
+  13  S C2  W H4  N S9  E SQ
+      note: Your last club is good. 10 tricks: 3NT made with an overtrick.
 
 play recap:
-  The plan: take the diamond finesse twice, then cash your winners. West
-  had the ♦K, so the diamonds gave you four tricks.
+  The plan: try the diamonds, then cash your winners. West covered your
+  jack with the king, which made a diamond trick for East's 10, but you
+  still had plenty: two spades, three hearts, two diamonds and three
+  clubs.
 
-  3NT made with two overtricks. With only two spades, no-trump was your
-  game.
+  3NT made with an overtrick. With only two spades, no-trump was your game.

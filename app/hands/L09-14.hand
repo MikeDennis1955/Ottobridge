@@ -1,5 +1,5 @@
-# Lesson 9: partner transfers, then invites with six hearts (3♥). With a minimum, you pass.
-title: Partner invites: say no
+# Lesson 9: partner transfers, then bids game in hearts. Six hearts and a little shape make a game hand, even with 9 HCP.
+title: Partner transfers, then bids game
 id: L09-14
 type: exercise
 lesson: 9
@@ -26,20 +26,20 @@ auction:
      key: 2♦ is a transfer. Bid 2♥.
      not *: 2♦ is a transfer. Which suit is partner asking you to bid?
   W Pass
-  N 3H     = Six hearts, 8-9 points: inviting game
+  N 4H     = Six or more hearts, enough for game
   E Pass
-  S Pass*  = A minimum: no game
-     key: Partner has six hearts and 8-9 points. You have 15, a minimum. Together you have about 23 or 24: decline, and play 3♥.
-     not 4H: You have the fit, but only 15 points. Partner is asking you to bid game with a maximum. Is 15 a maximum?
+  S Pass*  = Partner has placed the contract
+     key: Partner has six or more hearts and chose game. Her 9 HCP plus a sixth heart and two doubletons make a game hand. Your job is done.
      not 3NT: Partner has six hearts. With nine trumps together, hearts will play better than no-trump.
-     not *: Partner showed six hearts and 8-9 points. You have 15. Game or not?
+     not *: Partner transferred, then bid game in hearts. Anything more to say?
   W Pass
 
 auction recap:
-  Partner's 2♦ showed five or more hearts, and her raise to 3♥ showed six,
-  with 8-9 points: an invitation. With a minimum 15 you declined. You are
-  declarer, because you bid hearts first, and so West will lead to the
-  first trick.
+  Partner's 2♦ showed five or more hearts, and her jump to 4♥ showed six or
+  more, with enough for game. She has only 9 HCP, but six hearts and two
+  doubletons are worth a point or two more. Transferring first means you play
+  the hand. You are declarer, because you bid hearts first, and so West will
+  lead to the first trick.
 
 planning:
   trumps out: 4
@@ -49,7 +49,7 @@ planning:
   diamonds: 0 = Dummy's K-5 opposite your A-Q-7-2.
   clubs: 1-2 = Dummy's K-8-3 opposite your Q-6-5-4: the ace and jack are out.
   remind: Dummy has more trumps than you, so count the losers in dummy's hand.
-  remind: In 3♥ you can afford four losers.
+  remind: In 4♥ you can afford three losers.
 
 play:
   1   W S3  N S4  E ST  S SA
@@ -78,11 +78,11 @@ play:
   12  S C5  W C9  N H7  E CJ
       note: And ruff your club in dummy.
   13  N H9  E SJ  S C6  W S8
-      note: 10 tricks: 3♥ made with an overtrick.
+      note: 10 tricks: 4♥ made.
 
 play recap:
   The plan: knock out the ♥A, then take your diamonds and ruff in dummy.
   The defense took the ♥A, the ♠K and the ♣A.
 
-  3♥ made with an overtrick. With a minimum opposite an invitation,
-  passing is the right call.
+  4♥ made. Partner's long hearts and short spades and diamonds made up for
+  her modest point count.

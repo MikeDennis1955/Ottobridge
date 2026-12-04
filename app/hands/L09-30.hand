@@ -59,10 +59,10 @@ play:
       note: East switches to a spade. Your queen loses to West's king.
   4   W SJ  N S7  E S4  S SA
       note: West leads another spade, and your ace wins.
-  5   S H8  W H6  N H7  E H2
-      note: Now draw trumps. The 8 holds.
-  6   S H3  W HT  N HJ  E D3
-      note: Over to dummy's jack. The trumps are all gone, and you're in dummy.
+  5   S H8  W H6  N HJ  E H2
+      note: Now draw trumps. Dummy's jack wins.
+  6   N HQ  E D3  S H3  W HT
+      note: And the queen draws West's last trump. You're in dummy.
   7   N D8*  E D9  S DJ  W D4
       note: Lead a diamond toward your A-K-J. The jack wins: East has the queen.
       D8 key: You're in dummy, so use the chance: lead toward your A-K-J, and finesse the jack.
@@ -77,7 +77,7 @@ play:
       note: Drive out the ♣A.
   12  E S9  S C4  W S6  N H9
       note: Dummy ruffs the spade.
-  13  N HQ  E C6  S C7  W CT
+  13  N H7  E C6  S C7  W CT
       note: 10 tricks: 3♥ made with an overtrick.
 
 play recap:

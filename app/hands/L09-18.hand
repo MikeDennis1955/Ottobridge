@@ -41,45 +41,49 @@ auction recap:
   first trick.
 
 planning:
-  winners: 8-9
+  winners: 8-10
   spades: 2-3 = Your K-J-5 opposite dummy's A-8-3: the ace and king, and the jack if East has the queen.
   hearts: 2 = Your A-7 opposite dummy's K-10-9-5-2: the ace and king for now.
   diamonds: 3 = Your K-Q-8-4 opposite dummy's J-7-3: three tricks once the ace is gone.
-  clubs: 1 = West led a club. Dummy's king or your queen will win one trick.
+  clubs: 1-2 = West led a club. Dummy's king and your Q-9 will win one or two tricks.
   remind: In 3NT you need nine tricks.
 
 play:
-  1   W C8  N C4  E C7  S CQ
-      note: West leads the ♣8, fourth from his longest suit. Your queen wins.
+  1   W C8  N C4  E C7  S C9*
+      note: West leads the ♣8, fourth from his longest suit. Your 9 wins.
+      C9 key: Win as cheaply as you can. The 9 wins this trick, and your queen is still there to stop the clubs later.
+      C9 not CQ: The 9 will win the trick. Keep the queen: with Q-6-2 left you still have a club stopper.
   2   S HA*  W H3  N H2  E H4
-      note: The plan: knock out the ♦A, then take your spades, hearts and diamonds.
+      note: The plan: set up dummy's hearts and knock out the ♦A, then take your winners.
       HA key: Cash the ace first, the high card from the short side, so the hearts aren't blocked.
       HA not H7: Play the ace from the short side first. Then dummy's king is still there as a way to reach dummy.
-  3   S DK*  W D6  N D3  E DA
-      note: Now drive out the ♦A.
-      DK key: Knock out the ♦A while you still have the clubs stopped. Then the K-Q-J give you three tricks.
-      DK not S5: The spades can wait: those tricks are yours anyway. Set up the diamonds first.
-  4   E D9  S D4  W DT  N DJ
-      note: East returns a diamond. Dummy's jack wins.
-  5   N HK  E H6  S H7  W HJ
-      note: Cash dummy's ♥K.
-  6   N SA  E S7  S S5  W S2
-  7   N S8  E S9  S SJ  W S4
-      note: Lead a spade toward your K-J. East plays low, and the jack wins.
-  8   S DQ  W S6  N D7  E D2
-  9   S SK  W ST  N S3  E SQ
-      note: East's queen falls.
-  10  S D8  W CT  N H5  E D5
-      note: Your last diamond is a winner. That's nine tricks.
-  11  S C2  W CA  N CK  E C3
-      note: West takes the rest.
-  12  W HQ  N H9  E H8  S C6
-  13  W CJ  N HT  E C5  S C9
-      note: 9 tricks: 3NT made.
+  3   S H7  W HJ  N HK  E H6
+      note: Now a heart to dummy's king.
+  4   N S3  E S7  S SJ  W S2
+      note: While in dummy, lead a spade toward your K-J. East plays low, and the jack wins.
+  5   S DK  W D6  N D3  E DA
+      note: Drive out the ♦A.
+  6   E C5  S C2  W CT  N CK
+      note: East returns partner's suit. Dummy's king wins.
+  7   N SA  E S9  S S5  W S4
+      note: Cash the ♠A.
+  8   N HT  E H8  S D4  W HQ
+      note: Lead the ♥10 to drive out the queen. Dummy's last two hearts are now good.
+  9   W CA  N H5  E C3  S C6
+      note: West cashes the ♣A.
+  10  W ST  N S8  E SQ  S SK
+      note: Your ♠K wins, and East's queen falls.
+  11  S DQ  W DT  N D7  E D2
+      note: Now the diamonds.
+  12  S CQ  W CJ  N H9  E D5
+      note: Your ♣Q is good.
+  13  S D8  W S6  N DJ  E D9
+      note: 10 tricks: 3NT made with an overtrick.
 
 play recap:
-  The plan: knock out the ♦A while clubs were still stopped, then cash
-  your winners. You made three spades (with the finesse), two hearts,
-  three diamonds and a club.
+  The plan: set up dummy's hearts and knock out the ♦A, keeping a club
+  stopper in each hand. Winning the first trick with the 9 kept your queen
+  as a second stopper.
 
-  3NT made. With only two hearts, no-trump was the right game.
+  3NT made with an overtrick. With only two hearts, no-trump was the right
+  game.

@@ -58,26 +58,27 @@ play:
       H3 not D2: The diamonds can wait. Draw trumps first, so the opponents can't ruff your winners.
   3   W S9  N S8  E SK  S S4
       note: The defense takes a spade.
-  4   E D7  S DK  W DA  N D3
-      note: East switches to a diamond, and West takes the ace.
-  5   W S7  N H4  E S5  S SJ
-      note: Dummy ruffs the third spade.
-  6   N HQ  E H8  S H9  W C3
-      note: Keep drawing trumps. West shows out.
-  7   N HT  E HJ  S HK  W C4
+  4   E D7  S D2*  W DA  N D3
+      note: East switches to a diamond. Second hand low: West takes the ace.
+      D2 key: Second hand low. Your K-Q will both win later, and playing low takes care of the missing ♦10 too.
+      D2 not DK: Second hand low. If West has the ace, your king and queen still make two tricks later, and you don't have to worry about the ♦10.
+  5   W CT  N C5  E CA  S C6
+      note: West switches to a club. East takes the ace.
+  6   E CJ  S C7  W C3  N CK
+      note: Dummy's king wins the club return.
+  7   N HQ  E H8  S H9  W C4
+      note: Back to trumps. West shows out.
+  8   N HT  E HJ  S HK  W D5
       note: East's last trump falls.
-  8   S DQ  W D5  N D9  E D4
+  9   S DK  W D6  N D9  E D4
       note: Now the diamonds. They are all winners now that the ace is gone.
-  9   S D8  W D6  N DJ  E C2
-      note: Over to dummy's jack.
-  10  N C5  E C9  S CQ  W C8
-      note: Lead a club toward your queen. East has the ace, so the queen wins.
-  11  S D2  W DT  N H5  E CJ
-      note: Dummy ruffs your last diamond.
-  12  N CK  E CA  S C6  W CT
-      note: Dummy's ♣K drives out the ace.
-  13  E S3  S C7  W S6  N H7
-      note: Dummy ruffs the last spade. 9 tricks: 2♥ made with an overtrick.
+  10  S DQ  W DT  N DJ  E C2
+  11  S CQ  W C8  N H4  E C9
+      note: Cash the ♣Q. Dummy has only trumps left.
+  12  N H7  E S3  S D8  W S6
+      note: Dummy's trumps take the last two tricks.
+  13  N H5  E S5  S SJ  W S7
+      note: 9 tricks: 2♥ made with an overtrick.
 
 play recap:
   The plan: draw trumps, then take your diamond and club winners. The

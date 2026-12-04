@@ -56,8 +56,8 @@ planning:
   remind: In 3♠ you can afford four losers.
 
 play:
-  1   W H4  N H5  E H9  S HA
-      note: West leads the ♥4, fourth from his longest suit. Your ace wins, and dummy keeps the king.
+  1   W H4  N H5  E HJ  S HA
+      note: West leads the ♥4, fourth from his longest suit. East plays the jack, third hand high, and your ace wins. Dummy keeps the king.
   2   S SK*  W S2  N S3  E SA
       note: The plan: knock out the ♠A and draw trumps, then set up the clubs and diamonds.
       SK key: Start on trumps. The ace must be lost, so let's get on with it, while you still control the hearts.
@@ -80,7 +80,7 @@ play:
       note: Cash the ♥K.
   11  N D8  E D6  S D7  W DA
       note: Lead a diamond to drive out the ace.
-  12  W HT  N S6  E HJ  S C6
+  12  W HT  N S6  E H9  S C6
       note: Dummy ruffs the heart.
   13  N S7  E HQ  S DQ  W H7
       note: 10 tricks: 3♠ made with an overtrick.

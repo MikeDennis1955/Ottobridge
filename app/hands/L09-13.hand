@@ -50,26 +50,33 @@ play:
   3   N H5  E H8  S HQ  W HA
       note: West takes the ♥A on the second round.
   4   W S9  N S6  E S3  S SK
-      note: West returns partner's suit. Dummy's king wins, and dummy is on lead with good hearts.
+      note: West returns partner's suit. Dummy's king wins.
   5   S HJ  W H6  N C3  E HT
-      note: Cash dummy's hearts. East's ten falls.
-  6   S H9  W C4  N C7  E S7
-  7   S H7  W C6  N D4  E C2
-  8   S DA  W D7  N D8  E D2
-      note: Dummy's ♦A, then over to declarer's king.
-  9   S D3  W DT  N DK  E D5
-  10  N SA  E ST  S S8  W S5
+      note: Cash one heart. East's ten falls, so dummy's hearts are all good.
+  6   S D3*  W D7  N DJ  E D2
+      note: Dummy's hearts can wait: the ♦A is a way back to them. First, lead a diamond toward declarer's K-J. The jack wins: West has the queen.
+      D3 key: The hearts aren't going anywhere while dummy has the ♦A. Try the diamonds first. If you run the hearts now, declarer must throw away diamonds to keep a club stopper.
+      D3 not H9: Dummy's hearts will keep: the ♦A is your way back. Is there more work to do first?
+  7   N SA  E S7  S S8  W S5
       note: Cash the ♠A.
-  11  N DJ  E D9  S D6  W DQ
-      note: West's ♦Q wins.
-  12  W CK  N C9  E C8  S C5
-      note: The defense takes the last two tricks in clubs.
-  13  W CT  N CQ  E CA  S CJ
-      note: 9 tricks: 3NT made.
+  8   N D4  E D5  S DA  W DT
+      note: Back to dummy's ♦A.
+  9   S H9  W C4  N C7  E C2
+      note: Now cash the hearts. Declarer throws clubs.
+  10  S H7  W C6  N C9  E C8
+  11  S D6  W DQ  N DK  E D9
+      note: Over to declarer's ♦K. West's queen falls.
+  12  N D8  E ST  S C5  W CT
+      note: And the ♦8 is good.
+  13  N CQ  E CA  S CJ  W CK
+      note: 11 tricks: 3NT made with two overtricks.
 
 play recap:
-  Declarer's plan: knock out the ♥A to set up dummy's hearts, keeping the
-  ♠K in dummy as the way back to them.
+  Declarer's plan: knock out the ♥A to set up dummy's hearts. Then, with
+  the ♦A as a way back to dummy, try the diamond finesse before cashing the
+  hearts. Running the hearts first would force declarer to throw diamonds
+  to keep a club stopper.
 
-  3NT made. With only two hearts in North's hand, 3NT was the right game.
-  Your 3NT bid let North decide, and North knew the answer.
+  3NT made with two overtricks. With only two hearts in North's hand, 3NT
+  was the right game. Your 3NT bid let North decide, and North knew the
+  answer.
