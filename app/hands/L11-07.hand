@@ -1,0 +1,94 @@
+# Lesson 11: Mike's problem 3. Cross-ruff 6C: cash the spade ace-king and the heart ace first, then ruff hearts in dummy and diamonds in hand, low trumps early and high ones late. No trump leads.
+title: Back and forth
+id: L11-07
+type: exercise
+lesson: 11
+concepts: 11.3
+student: S
+board: 7
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A986    4       J754    KQT3
+  E  J54     QJT6    T632    54
+  S  K32     A7532   -       AJ962
+  W  QT7     K98     AKQ98   87
+
+auction:
+  S 1H     = 13+ points, at least five hearts
+     not *: 12 points and two five-card suits. By the Rule of 20 (12 + 5 + 5), that's an opening bid. With two five-card suits, open the higher.
+  W 2D     = An overcall: 10+ points and a good diamond suit
+  N 2S     = 10+ points, four or more spades
+  E Pass
+  S 3C     = My second suit: at least five clubs
+     key: Show your second suit. Partner may fit it.
+     not 2NT: With a void in their suit, no-trump is the last place you want to play. Show your clubs.
+     not 3S: Partner may have only four spades. Show your clubs first.
+     not *: You have five hearts and five clubs. What does partner not know yet?
+  W Pass
+  N 4C     = Four clubs, and game values
+  E Pass
+  S 6C     = Small slam
+     key: Count tricks, not points. A void in their suit, a fit in clubs, and partner short in hearts: your trumps can score one by one in both hands.
+     not 5C: A fair shot too, and a safe one. But partner has club support and spade values, and you have a void in their suit. This hand is worth a slam.
+     not *: Partner has four clubs and game values. Your void in diamonds makes your hand much stronger. How high?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  You opened 1♥ and West overcalled 2♦. Partner showed spades, you showed
+  clubs, and partner raised them to game. With a void in West's suit, you
+  went for the slam. You are declarer, because you bid clubs first, and so
+  West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  winners: 12
+  spades: 2 = Ace and king.
+  hearts: 5 = The ace, and four ruffs in dummy: your four small hearts.
+  diamonds: 4 = Ruffs in your hand: West's lead, and dummy's three other diamonds.
+  clubs: 1 = Your last trump, the ace.
+  remind: You need 12 tricks in 6♣. Count winners this time: every trump that ruffs separately is a trick.
+  remind: Before you start ruffing back and forth, are there winners you should cash first?
+
+play:
+  1   W DA  N D4  E D2  S C2
+      note: West leads the ♦A. Ruff it with a low trump.
+  2   S S2*  W S7  N SA  E S4
+      note: The plan: cash your side winners first, the two spades and the ♥A, then ruff hearts in dummy and diamonds in hand.
+      S2 key: Cash the side-suit winners first. While you ruff back and forth, the defenders get to throw cards away, and they would throw spades.
+      S2 not H2: Not yet. Cash your spade winners first. While you ruff back and forth, the defenders will throw away their spades, and then they can ruff your ace and king.
+      S2 not H3: Not yet. Cash your spade winners first. While you ruff back and forth, the defenders will throw away their spades, and then they can ruff your ace and king.
+      S2 not C6: No trumps! Your plan needs every trump to ruff separately. A round of trumps takes one from each hand, and you're a trick short.
+      S2 not C9: No trumps! Your plan needs every trump to ruff separately. A round of trumps takes one from each hand, and you're a trick short.
+  3   N S6  E S5  S SK  W ST
+      note: And the king.
+  4   S HA  W H8  N H4  E H6
+      note: And the ♥A. Now the cross-ruff.
+  5   S H2  W H9  N C3  E HT
+      note: Ruff a heart in dummy. Use the 3: on the early rounds, both defenders still have hearts, so a low trump is safe.
+  6   N D5  E D3  S C6  W D8
+      note: Ruff a diamond in hand, low again.
+  7   S H3  W HK  N CT  E HJ
+      note: Third round of hearts: the ten.
+  8   N D7  E D6  S C9  W D9
+  9   S H5  W DQ  N CQ  E HQ
+      note: Fourth round. West is out of hearts now, so ruff high. Your low trumps are gone already: that's why you used them first.
+  10  N DJ  E DT  S CJ  W DK
+      note: Ruff dummy's last diamond with the jack. West's king falls.
+  11  S H7  W SQ  N CK  E SJ
+      note: Ruff your last heart with the king.
+  12  N S9  E C4  S S3  W C7
+      note: Dummy's last spade was always a loser. East ruffs, and West has only trumps left.
+  13  W C8  N S8  E C5  S CA
+      note: 12 tricks: 6♣ made.
+
+play recap:
+  The plan: cash the spade ace-king and the ♥A, then ruff back and forth:
+  hearts in dummy, diamonds in your hand. Twelve tricks: three side winners
+  and nine trumps, each scoring by itself.
+
+  Three things made it work. You cashed your side winners first, before the
+  defenders could throw their spades away. You never led a trump: every
+  trump was needed to ruff. And you ruffed low early and high late, when a
+  defender could be out of the suit.

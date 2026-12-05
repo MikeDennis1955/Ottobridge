@@ -681,6 +681,83 @@ export const LESSONS: Lesson[] = [
       ] },
     ],
   },
+  {
+    n: 11, title: 'Managing Trumps 1',
+    practiceIntro: [
+      { h: 'The practice hands' },
+      'You declare every hand from the South seat. After dummy comes down, the planning pause asks you to count: your losers, or on cross-ruff hands your winners. Then decide what dummy\'s trumps are for before you touch the trump suit.',
+      'Some hands want trumps drawn at once, some want ruffs first, and a few are cross-ruffs. They are mixed together on purpose: the skill is telling them apart. Three of the four problems above are among the hands.',
+    ],
+    intro: [
+      'Beginning players tend to think of no-trump contracts as scarier than trump contracts, especially after their first experience of watching helplessly as the opponents cash tricks in a long suit they\'ve established. But for all the security that the trump suit provides, no-trump contracts are, in principle, easier to play. The goal is clear: establish and cash the necessary winners before the opponents can establish their own suit. In contrast, a trump suit provides a real security blanket, but at the cost of substantially more options about how to approach the hand. This lesson and the next will focus on how to think about a trump contract, and this especially means how to manage the trump suit.',
+    ],
+    concepts: [
+      { id: '11.1', name: 'Draw those trumps!',
+        part: 'Draw those trumps!',
+        quote: 'The most common approach will be to immediately try to draw out the opponents\' trumps so as to eliminate the chance they will score cheap ruff tricks.',
+        text: [
+          'After you\'ve seen the opening lead and the dummy, your first task is to count your losers, and if that number exceeds your allowable losers, determine how to reduce your losers. The most common approach will be to immediately try to draw out the opponents\' trumps so as to eliminate the chance they will score cheap ruff tricks by ruffing in on a side suit. This is the default position (“Millions of people are walking barefoot down Broadway because they neglected to draw trumps.”), but the exceptions are numerous enough that I don\'t want you to draw trumps reflexively without thinking through the problem. Always consider drawing trumps first, and postpone it only for a good reason. In general, you should set about extracting the opponents\' trumps under any of the following conditions:',
+          { list: [
+            'You don\'t need dummy\'s trumps for another purpose (e.g., trumping losers in your hand, transportation).',
+            'You have a legitimate fear of losing a ruff to the opponents if you don\'t draw trumps first.',
+            'You have so many trumps between you, typically 9 or more, that you can afford to draw trumps and still have enough trump power in the combined hands to accomplish the rest of your plan.',
+          ] },
+          'And keep count as you draw: know how many trumps the opponents started with, and keep going until they have none, or only one that is higher than any of yours.',
+          'Here are two play problems in which drawing trumps first is the correct line. As usual, you will be declaring as South.',
+          { sub: 'Problem 1a' },
+          { pre: 'North: ♠ KJ4    ♥ AJT53  ♦ Q7   ♣ J75\nSouth: ♠ AQ762  ♥ KQ2    ♦ J9   ♣ A82\n\nContract: 4♠. Opening lead: ♦K' },
+          { fold: 'Answer', text: [
+            'This is a very simple hand. Your initial analysis is that you likely have no losers in spades or hearts, 2 losers in diamonds that the opponents look like they will cash, and 2 losers in clubs. The good news is that after the opponents cash their diamond winners, you will be in control and can discard your club losers on dummy\'s long hearts. With no apparent need to defer drawing trumps, your plan, once you get in, will be to draw trumps, then run dummy\'s hearts to discard your club losers.',
+            'The only potential issue is to make sure you play the major suits correctly so that you don\'t strand yourself in the wrong hand. So draw trumps by playing the K and J from dummy and returning to hand to win the A and, if necessary, the Q. Then when you play the hearts, play the K and Q from your hand before leading to dummy\'s A.',
+          ] },
+          { sub: 'Problem 1b' },
+          { pre: 'North: ♠ 6     ♥ KJ984  ♦ T632  ♣ T74\nSouth: ♠ J752  ♥ Q7632  ♦ A54   ♣ A\n\nContract: 3♥. Opening lead: ♣K' },
+          { fold: 'Answer', text: [
+            'There is a loser in hearts and almost certainly 2 losers in diamonds. There are likely 4 spade losers in your hand, but dummy\'s singleton spade will allow you to ruff away 3 of those. So do you need to start ruffing spades immediately after winning the A of clubs? No: you can expect to draw the opponents\' trumps in 2 rounds and still have 3 trumps in dummy to take care of those spades. Your best approach is to lead a trump at trick 2 and finish drawing the trumps before tackling the spades.',
+            'If an opponent shows out on the first round of trumps, you might need to re-jig your plan: draw all of the trumps before working on spades, or else come up a trick short at the end.',
+          ] },
+        ] },
+      { id: '11.2', name: 'Ruff losers in the short hand',
+        part: 'Not so fast!',
+        quote: 'Probably the most common reason to delay drawing trumps is to use some of the trumps in the hand with the fewest of them (typically the dummy) to take care of losers in declarer\'s hand by ruffing them.',
+        text: [
+          'Probably the most common reason to delay drawing trumps is to use some of the trumps in the hand with the fewest of them (typically the dummy) to take care of losers in declarer\'s hand by ruffing them. In this case, drawing trumps immediately would tend to reduce the number of trumps in dummy needed to cover those losers. You may need to delay drawing trumps until you\'ve addressed that issue.',
+          'Note that the extra tricks come from ruffs in the short hand. Ruffing in the long hand (usually yours) scores a trump you were going to win anyway.',
+          { sub: 'Problem 2' },
+          { pre: 'North: ♠ K96     ♥ QJ52  ♦ 4     ♣ J8764\nSouth: ♠ AQJ732  ♥ K84   ♦ AT7   ♣ 9\n\nContract: 4♠. Opening lead: ♣K' },
+          { fold: 'Answer', text: [
+            'When we count losers, there are none in spades, 1 in hearts, 1 in clubs, and 2 in diamonds. But lo! The diamond losers in your hand can be trumped in dummy, as long as you don\'t draw trumps prematurely. The plan is to win your A of diamonds when you get a chance, then ruff a diamond in dummy, ruff a club back to your hand, and then ruff your last diamond in dummy. Only then is it safe to draw trumps.',
+            'Note that the opponents might try to foil that plan by leading trumps whenever they get the lead. Each trump lead takes one of dummy\'s trumps, so start ruffing as soon as you can. If the defenders manage to lead trumps twice before you can ruff, your plan to ruff two diamond losers is foiled, and you will have to hope for an extra winner in dummy in either hearts or clubs.',
+          ] },
+        ] },
+      { id: '11.3', name: 'The cross-ruff',
+        part: 'Back and forth',
+        quote: 'Cash your side suit winners, if any, before embarking on your cross-ruff.',
+        text: [
+          'One of the more satisfying plays accessible to a beginning player is the cross-ruff: using complementary shortness in the two hands to ruff back and forth, scoring all of your trumps separately.',
+          'A word of caution: cash your side suit winners, if any, before embarking on your cross-ruff. Otherwise, the opponents may be able to discard their cards in that side suit while you\'re cross-ruffing and then control the hand with their own trumps at the end, turning those side suit winners into losers. Here\'s a fun example:',
+          { sub: 'Problem 3' },
+          { pre: 'North: ♠ A986  ♥ 4      ♦ J754  ♣ KQT3\nSouth: ♠ K32   ♥ A7532  ♦ –     ♣ AJ962\n\nContract: 6♣. Opening lead: ♦A' },
+          { fold: 'Answer', text: [
+            'This is a perfect cross-ruff hand. Unless the side suits split horribly, you should be good for 12 tricks by ruffing hearts in dummy and diamonds in your hand. Together with the A and K of spades and the A of hearts, that comes to 12 tricks. But in order to do that safely you need to cash the A and K of spades before starting the cross-ruff. Otherwise the opponents will discard their spades as you trump back and forth while holding onto their own trumps, and take the last 2 or 3 tricks with some combination of trumps and side-suit winners.',
+            'Note also that you will fail in 6♣ if you draw even a single round of trumps before embarking on the cross-ruff, because your plan depends on winning 9 separate trump tricks and 3 side-suit winners.',
+            'Another mistake to avoid is to trump the early rounds of the side suits with high cards to avoid being overtrumped. This is obvious if you think about it: the risk of getting overtrumped increases as you play more rounds of the side suit. Use your small trumps in both hands early, saving the high ones for when an opponent is very likely to be out of the suit.',
+          ] },
+        ] },
+    ],
+    outro: [
+      { h: 'Summary' },
+      { list: [
+        'Count your losers first, and know how many you can afford.',
+        'Drawing trumps is the default. Do it at once when dummy\'s trumps have no other job, when you fear a ruff, or when you have enough trumps to draw them and still do the rest of your plan.',
+        'Count the trumps as they fall. Stop when the opponents have none left, or only a winner.',
+        'When dummy\'s trumps are needed to ruff your losers, ruff first and draw trumps afterward. Only ruffs in the short hand gain tricks.',
+        'Ruff low while both defenders still follow, and high once one of them may be out.',
+        'In a cross-ruff, cash your side winners first and don\'t lead trumps: every trump is needed to ruff by itself.',
+      ] },
+      'The next lesson looks at other good reasons to wait before drawing trumps.',
+    ],
+  },
 ];
 
 // The full course, for the home page. A lesson is playable once it is in LESSONS and has hands.
@@ -696,7 +773,7 @@ export const CATALOG: CatalogEntry[] = [
   { n: 8, title: 'Five-Card Majors', summary: 'Opening 1♥ or 1♠ promises five cards: what changes for opening bids, responses and opener\'s rebids.', builds: [2, 5] },
   { n: 9, title: 'Jacoby Transfers', summary: 'Responding to 1NT or 2NT with a five-card major, so the no-trump opener plays the hand.', builds: [5, 8] },
   { n: 10, title: 'Preemptive Bidding' },
-  { n: 11, title: 'Managing Trumps 1' },
+  { n: 11, title: 'Managing Trumps 1', summary: 'When to draw trumps, when to ruff losers in the short hand first, and the cross-ruff.', builds: [3, 4] },
   { n: 12, title: 'Managing Trumps 2' },
 ];
 
