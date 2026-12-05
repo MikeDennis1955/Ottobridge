@@ -1,0 +1,87 @@
+# Lesson 7, Mike's Exercise 2 (2026-11-28). South's cards are Mike's. The 1NT overcall, then knock out the ace while hearts are still stopped.
+title: Your Exercise 2: the 1NT overcall
+id: L07-02
+type: exercise
+lesson: 7
+concepts: 7.5
+student: S
+board: 2
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A54    874    853     KQJ9
+  E  KJ72   KQ965  A2      T3
+  S  Q98    AJT    KQ976   A4
+  W  T63    32     JT4     87652
+
+auction:
+  E 1H     = 13+ points, 4+ hearts
+  S 1NT*   = 15-17 points, balanced, hearts stopped
+     key: A 1NT opening, with East's hearts well stopped by your A-J-10. Overcall 1NT, just as you would have opened it.
+     not X: A takeout double promises support for the unbid suits, especially spades. With a balanced 16 and hearts stopped, which bid describes your hand?
+     not 2D: Your diamonds are fine, but this is a 1NT hand with hearts well stopped. Is there one bid that says all that at once?
+     not Pass: 16 points is plenty to bid. Which bid shows a balanced 15-17 with hearts stopped?
+     not *: Your hand would have opened 1NT. Can you bid it now?
+  W Pass   = Nothing to say
+  N 3NT    = 10+ points: enough for game
+  E Pass   = Nothing to add
+  S Pass   = Happy with game
+  W Pass   = Nothing to add
+
+auction recap:
+  East opened 1♥ and you overcalled 1NT: 15 to 17 points, balanced, with
+  hearts stopped. Partner treated it just like a 1NT opening and, with 10
+  points, raised to game. You are declarer, because you bid no-trump
+  first, and so West will lead to the first trick.
+
+  Note who holds the points. East opened, so with your 16 and partner's 10
+  or so, West has a point or two at most. Any missing high card is almost
+  surely with East.
+
+planning:
+  winners: 9-11
+  spades: 1 = The ace.
+  hearts: 1-2 = The ace. Your jack can win later too.
+  diamonds: 3-4 = Three once the ace is knocked out; four if the jack and ten fall.
+  clubs: 4 = The ace, then the king, queen and jack.
+  remind: You need 9 tricks. Count the obvious winners in each suit.
+  remind: East opened 1♥. Which suit will the defenders attack, and which ace must you knock out?
+
+play:
+  1   W H3   N H4   E HQ   S HA
+      note: West leads his partner's suit. East plays the queen and you win the ace. Your ♥J and ♥T still guard hearts behind East's king.
+  2   S DK   W D4   N D3   E DA
+      note: Count first: the ♠A, the ♥A, four clubs, and three or four diamonds once their ace is gone. Knock out the ♦A now, while you still have hearts stopped.
+  3   E HK   S HT   W H2   N H7
+      note: East goes after his hearts.
+  4   E D2   S DQ   W DJ   N D5
+      note: East sees your ♥J would beat his next heart, and gets out with a diamond instead.
+  5   S D9   W DT   N D8   E H5
+      note: Keep going with diamonds. West's ♦T wins, but now your last two diamonds are winners.
+  6   W C5   N C9   E C3   S CA*
+      CA key: The high card from the short side. Now dummy's K, Q and J can all win later, and nothing gets stuck.
+      CA not C4: That works here only with care: your ♣A would be left alone, and would have to win a trick of dummy's. Win now with the high card from the short side.
+      note: West has no hearts left, so he tries a club. Win with your ♣A, the high card from the short side, so the clubs don't get stuck: now dummy's K, Q and J can all win later.
+  7   S D7   W S3   N H8   E H6
+      note: Cash your diamond winners.
+  8   S D6   W S6   N S4   E H9
+      note: Keep going: your last diamond.
+  9   S HJ   W C2   N S5   E S2
+      note: Your ♥J is now the top heart.
+  10  S C4   W C6   N CJ   E CT
+      note: Over to dummy's clubs.
+  11  N CK   E S7   S S8   W C7
+      note: And the ♣K.
+  12  N CQ   E SJ   S S9   W C8
+      note: Then the ♣Q.
+  13  N SA   E SK   S SQ   W ST
+      note: And dummy's ♠A takes the last trick: 10 tricks.
+
+play recap:
+  The plan: knock out the ♦A first, while your hearts are still stopped,
+  then take your winners. West's ♦T took a second diamond trick, but by
+  then the defense had no hearts left to run. Winning the club with your ace
+  kept the clubs flowing. 3NT made with an overtrick.
+
+  The 1NT overcall did two jobs: it showed partner a 1NT opening in one
+  bid, and it promised that East's hearts were stopped, so partner could
+  raise to game.

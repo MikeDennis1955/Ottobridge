@@ -1,0 +1,86 @@
+# Lesson 7, new hand (2026-11-29). North deals and passes. Overcall, partner raises, they compete to 2S: nine trumps, so bid 3H.
+title: Nine trumps: compete to the 3-level
+id: L07-21
+type: exercise
+lesson: 7
+concepts: 7.1, 7.3, 7.4
+student: S
+board: 21
+
+deal:            # spades  hearts  diamonds  clubs
+  N  T65    942     KQJ9    652
+  E  QJ8    K7      874     AKT43
+  S  943    AQJT63  A62     J
+  W  AK72   85      T53     Q987
+
+auction:
+  N Pass   = Not enough to open
+  E 1C     = 13+ points, 3+ clubs
+  S 1H*    = 10+ points, a good 5+ card suit
+     key: A-Q-J-10-6-3 is a fine suit, and 12 points are plenty to overcall at the 1-level.
+     not Pass: You'd have opened this hand. Does East's opening stop you from showing a fine six-card suit?
+     not X: A takeout double asks partner to choose among the other suits, spades included. You have only three. What's the simple bid?
+     not 2H: Jump overcalls aren't part of our system yet. What's the simple overcall?
+     not *: With a good six-card suit, the simplest bid is the best one.
+  W 1S     = 6+ points, 4+ spades
+  N 2H     = 6-9 points, 3+ hearts
+  E 2S     = 3 spades: competing
+  S 3H*    = Nine trumps: compete to the 3-level
+     key: Count your trumps: six hearts and the three partner's raise promised make nine. Nine trumps say compete to the 3-level.
+     not Pass: Partner's raise promised three hearts, and you have six. How high does the lesson say you can compete with nine?
+     not 4H: Partner's raise showed only 6 to 9, and you have 12. Nine trumps say the 3-level, not game.
+     not X: You have nine trumps and no spade tricks. Wouldn't you rather play in hearts?
+     not *: Six hearts plus partner's three is nine. How high does nine say to compete?
+  W Pass   = Nothing more to say
+  N Pass   = Nothing more to say
+  E Pass   = Nothing more to say
+
+auction recap:
+  Partner passed and East opened 1♣. You overcalled 1♥, West bid spades,
+  partner raised hearts, and East supported spades. With nine hearts
+  between you, you went on to 3♥. You are declarer, because you bid hearts
+  first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 4-5
+  spades: 3 = Three small spades opposite three small.
+  hearts: 0-1 = The king is missing. If East holds it, a finesse will win.
+  diamonds: 0 = Your ace and dummy's king, queen and jack.
+  clubs: 1 = A singleton jack.
+  remind: You can afford four losers in 3♥. Count them suit by suit in your own hand.
+  remind: East opened. Who is likely to hold the ♥K?
+
+play:
+  1   W SA   N S5   E S8   S S3
+      note: West starts on spades, the suit his side bid.
+  2   W SK   N S6   E SJ   S S4
+  3   W S7   N ST   E SQ   S S9
+      note: East wins the third spade.
+  4   E CA   S CJ   W C7   N C2
+      note: That's four tricks for the defense. You can't afford another.
+  5   E CK   S H3   W C8   N C5
+      note: You ruff the second club.
+  6   S DA   W D3   N D9   E D4
+      note: You want to be in dummy to lead a heart toward your hand. Cash the ♦A first, the high card from the shorter side, then cross over.
+  7   S D6   W D5   N DJ   E D7
+      note: Over to dummy.
+  8   N H9*  E H7   S H6   W H5
+      H9 key: Lead a heart from dummy, toward your A-Q-J. East opened, so he probably holds the king. If he plays low, let the 9 run.
+      H9 not D: Diamonds can wait. You need to lose no more tricks. East opened, so he probably holds the ♥K. How can you trap it?
+      note: The 9 wins: East has the king.
+  9   N H4   E HK   S HA   W H8
+      note: Lead another heart. East's king falls under your ace.
+  10  S D2   W DT   N DQ   E D8
+  11  N DK   E C3   S HT   W S2
+  12  S HQ   W C9   N H2   E C4
+  13  S HJ   W CQ   N C6   E CT
+      note: 9 tricks: 3♥ made.
+
+play recap:
+  The plan: lose the three spades and a club, then finesse East for the
+  ♥K by leading toward your hand from dummy.
+
+  The bigger moment came in the auction. With nine hearts, you competed
+  to 3♥ instead of letting East play 2♠, which would have made. Nine
+  trumps: the 3-level.

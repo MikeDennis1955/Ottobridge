@@ -1,0 +1,84 @@
+# Lesson 7, new hand (2026-11-29). East deals; East and South pass. Partner doubles 1H, you answer 1S, West rebids 2H: with nine spades, compete to 2S.
+title: Answer, then compete again
+id: L07-14
+type: exercise
+lesson: 7
+concepts: 7.8, 7.4
+student: S
+board: 14
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A764   T7      A752    AK7
+  E  T3     865     KQT93   T52
+  S  KQJ92  Q4      64      9864
+  W  85     AKJ932  J8      QJ3
+
+auction:
+  E Pass   = Not enough to open
+  S Pass   = Not enough to open
+  W 1H     = 13+ points, 4+ hearts
+  N X      = Takeout double: opening values, support for the unbid suits
+  E Pass   = Nothing to say
+  S 1S*    = 0-9 points, 4+ spades
+     key: Partner's double asks you to pick a suit, and you have five good spades. With 8 points, the simple answer is right.
+     not 2S: A jump shows 10 to 12. You have 8. What's the simple answer?
+     not Pass: East passed, so only you can answer partner's double. Which suit will you pick?
+     not *: Partner asked you to pick a suit. Which one do you like best?
+  W 2H     = Extra hearts
+  N Pass   = A minimum double: nothing extra
+  E Pass   = Nothing to say
+  S 2S*    = Nine trumps: compete to the 2-level
+     key: Count your trumps: partner's double promised four spades, and you have five. Nine trumps say you can compete to the 3-level, so 2♠ is easy.
+     not Pass: Partner's double promised four spades, and you have five. That's nine. Should West get 2♥ cheaply?
+     not 3S: Partner passed, so her double was a minimum. You don't need to jump to compete. What's the cheapest spade bid?
+     not *: Count your trumps: five plus partner's four. How high can nine take you?
+  W Pass   = Nothing more to say
+  N Pass   = Nothing more to say
+  E Pass   = Nothing more to say
+
+auction recap:
+  You passed, West opened 1♥ and partner doubled. You answered 1♠, and
+  West rebid his hearts. Partner, with a minimum double, passed, but your
+  side had nine spades, so you bid 2♠. You are declarer, because you bid
+  spades first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 4
+  spades: 0 = The king, queen and jack, and dummy's ace.
+  hearts: 2 = The ace and king are missing.
+  diamonds: 1 = Dummy's ace wins one. Your other diamond is a loser.
+  clubs: 1 = Dummy's ace and king win two, and dummy can ruff your fourth.
+  remind: You can afford five losers in 2♠. Count them suit by suit in your own hand.
+  remind: How many trumps are out?
+
+play:
+  1   W HA   N H7   E H5   S H4
+      note: West leads his top hearts.
+  2   W HK   N HT   E H6   S HQ
+  3   W CQ   N CK   E C2   S C4
+      note: West switches to clubs. Dummy wins.
+  4   N SA   E S3   S S2   W S5
+      note: Draw trumps.
+  5   N S7   E ST   S SJ   W S8
+      note: Their trumps are gone.
+  6   S C9   W C3   N C7   E CT
+      note: You have a club to lose, so lose it now, while dummy still has the ace.
+  7   E DK   S D4   W D8   N DA
+  8   N CA   E C5   S C6   W CJ
+  9   N D7   E D3   S D6   W DJ
+      note: Give up the diamond.
+  10  W HJ   N S4   E H8   S C8
+      note: Dummy ruffs.
+  11  N D5   E D9   S S9   W H2
+      note: You ruff a diamond.
+  12  S SK   W H3   N S6   E DT
+  13  S SQ   W H9   N D2   E DQ
+      note: 9 tricks: 2♠ made with an overtrick.
+
+play recap:
+  The plan: draw trumps, give up a club and a diamond early, and use your
+  trumps for ruffs.
+
+  The key moment was the second bid. Partner had nothing extra and passed,
+  but nine trumps between you meant you shouldn't let West play 2♥.

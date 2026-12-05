@@ -1,0 +1,83 @@
+# Lesson 7, new hand (2026-11-30). East deals. A 2-level overcall needs a good suit; partner raises with three, and nine trumps play happily at the 3-level.
+title: A good suit for the 2-level
+id: L07-26
+type: exercise
+lesson: 7
+concepts: 7.1, 7.3, 7.4
+student: S
+board: 26
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJ8    972     8654    A82
+  E  K653   AQJ84   JT      J9
+  S  72     65      AK3     KQT643
+  W  QT94   KT3     Q972    75
+
+auction:
+  E 1H     = 13+ points, 4+ hearts
+  S 2C*    = 10+ points, a good 5+ card suit
+     key: Twelve points and K-Q-10-6-4-3: plenty for an overcall, even at the 2-level. The higher you have to bid, the better your suit should be, and this one is good.
+     not Pass: You'd have opened this hand. With six good clubs, is there a reason to stay out?
+     not X: A takeout double asks partner to pick a suit, spades included, and you have only two spades. What's the simple bid?
+     not 3C: Jump overcalls aren't part of our system yet. What's the simple overcall?
+     not *: With a good six-card suit, the simplest bid is the best one.
+  W 2H     = 6-9 points, 3+ hearts
+  N 3C     = 3+ clubs: nine trumps, compete to the 3-level
+  E Pass   = A minimum: nothing more to say
+  S Pass*  = Partner has competed for you
+     key: Partner's raise has already taken your side to the 3-level, which is where nine trumps belong. Your hand isn't worth more.
+     not 4C: Partner's raise to 3♣ was competing, not inviting. You have nothing extra beyond your overcall. Do you need to bid again?
+     not 3NT: East opened 1♥ and West raised. With two small hearts, how would you stop them running the suit?
+     not *: Partner has competed to the 3-level for you. Is there anything new to say?
+  W Pass   = Nothing more to say
+
+auction recap:
+  East opened 1♥ and you overcalled 2♣ with a good six-card suit. West
+  raised hearts, and partner, with three clubs, competed to 3♣: your six and
+  her three make nine. You are declarer, because you bid clubs first, and
+  so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 4
+  spades: 1 = Dummy has the ace. Your second spade is a loser.
+  hearts: 2 = Two small hearts. The ace and king are out.
+  diamonds: 1 = The ace and king, but your third diamond is a loser.
+  clubs: 0 = The king, queen and ten, and dummy's ace.
+  remind: You can afford four losers in 3♣. Count them suit by suit in your own hand.
+  remind: How many trumps are out?
+
+play:
+  1   W H3   N H2   E H8   S H5
+      note: West leads his partner's suit. East wins.
+  2   E HA   S H6   W HT   N H7
+  3   E HQ   S C3   W HK   N H9
+      note: You ruff the third heart.
+  4   S CK   W C5   N C2   E C9
+      note: Draw trumps.
+  5   S CQ   W C7   N C8   E CJ
+      note: Their trumps are gone.
+  6   S DA   W D2   N D4   E DT
+  7   S DK   W D7   N D5   E DJ
+  8   S D3*  W D9   N D6   E S3
+      D3 key: Before you try the spades, test the diamonds. If they split 3-3, dummy's last diamond becomes a winner for your spade loser. It costs nothing: you had to lose a diamond anyway.
+      D3 not S: The spade finesse can wait. First give up your diamond: if they split 3-3, dummy's last diamond takes care of a spade loser.
+      note: East shows out, so dummy's diamond won't be a winner. West's ♦9 wins.
+  9   W DQ   N D8   E H4   S C4
+      note: You ruff.
+  10  S S7   W S4   N SJ   E SK
+      note: Now lead toward dummy's A-J. If West holds the ♠K, the jack wins. Here East has it.
+  11  E HJ   S C6   W S9   N S8
+      note: You ruff, and the rest are yours.
+  12  S S2   W ST   N SA   E S5
+  13  N CA   E S6   S CT   W SQ
+      note: 9 tricks: 3♣ made.
+
+play recap:
+  The plan: draw trumps, take your top diamonds, test whether the
+  diamonds split 3-3, and then try the spade finesse. Neither worked
+  today, but both cost nothing. You lost two hearts, a diamond and the
+  ♠K.
+
+  The auction was the point. A good suit made the 2-level overcall safe,
+  and partner's raise took your nine trumps to the 3-level.

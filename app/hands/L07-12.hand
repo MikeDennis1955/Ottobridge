@@ -1,0 +1,80 @@
+# Lesson 7, Mike's Exercise 7 (2026-11-28). South's cards are Mike's; West deals, so no passes in front. Answering partner's double with 10+: jump.
+title: Your Exercise 7: jump to show 10 or more
+id: L07-12
+type: exercise
+lesson: 7
+concepts: 7.8
+student: S
+board: 12
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A652   Q9      KJ7     QJ64
+  E  T9     JT2     T9862   A52
+  S  KJ874  864     AQ4     T7
+  W  Q3     AK753   53      K983
+
+auction:
+  W 1H     = 13+ points, 4+ hearts
+  N X      = Takeout double: opening values, support for the unbid suits
+  E Pass   = Nothing to say
+  S 2S*    = A jump: 10-12 points, 4+ spades
+     key: With 10 points and five spades, jump to 2♠. A simple 1♠ would show 0 to 9, and partner would expect very little. Your jump says your side has most of the points.
+     not 1S: 1♠ shows 0 to 9 points, and partner might hold that little. With 10 and five spades, how can you tell her you have a good hand?
+     not 4S: Game is possible, but partner may have a minimum double. A jump to 2♠ shows your good hand and lets her decide.
+     not 2H: Bidding their suit, the cue-bid, shows 13 or more. With 10, which bid shows your hand?
+     not Pass: Partner's double asks you to bid, and you're delighted to: five spades and 10 points. How can you show that?
+     not *: Partner asked you to pick a suit. With five spades and 10 points, how can you show a good hand?
+  W Pass   = Nothing more to say
+  N Pass   = A minimum double: nothing extra
+  E Pass   = Nothing to say
+
+auction recap:
+  West opened 1♥ and partner doubled for takeout. Your jump to 2♠ showed 10
+  to 12 points, and partner, with a minimum double, passed. You are
+  declarer, because you bid spades first, and so West will lead to the
+  first trick.
+
+planning:
+  trumps out: 4
+  losers: 4-5
+  spades: 0-1 = Nine trumps missing the queen: cash the ace and king, and the queen will usually fall.
+  hearts: 2 = The ace and king. Your third heart can be ruffed in dummy.
+  diamonds: 0 = The ace and queen, and dummy's king.
+  clubs: 2 = The ace and king are missing.
+  remind: You can afford five losers in 2♠. Count them suit by suit in your own hand.
+  remind: How many trumps are out?
+
+play:
+  1   W HA   N H9   E H2   S H4
+  2   W HK   N HQ   E HT   S H6
+      note: West takes his two hearts. Dummy is out of hearts now, so a third heart would be ruffed.
+  3   W D5   N D7   E D8   S DQ
+      note: West switches to a diamond, and your queen wins.
+  4   S S4   W S3   N SA   E S9
+      note: Draw trumps. Start with dummy's ace, the high card from the short side.
+  5   N S2   E ST   S SK   W SQ
+      note: Back to your king, and West's queen falls. All their trumps are gone.
+  6   S H8   W H3   N S5   E HJ
+      note: Now ruff your last heart in dummy.
+  7   N CQ   E C2   S C7   W CK
+      note: Your two club losers are left. Give them up now.
+  8   W D3   N DJ   E D6   S D4
+      note: West gets out with a diamond, and dummy's jack wins.
+  9   N CJ   E CA   S CT   W C3
+      note: Now give up the second club.
+  10  E C5   S S7   W C8   N C4
+      note: You ruff East's club.
+  11  S DA   W H5   N DK   E D2
+      note: Cash your ♦A. Dummy's king has to go under it.
+  12  S SJ   W H7   N S6   E D9
+      note: Your last two trumps are winners.
+  13  S S8   W C9   N C6   E DT
+      note: 9 tricks: 2♠ made with an overtrick.
+
+play recap:
+  The plan: draw trumps, ruff your third heart in dummy, and give up the two
+  clubs. You lost just two hearts and two clubs: nine tricks.
+
+  The jump to 2♠ told partner you had 10 to 12 points, not the 0 to 9 a
+  simple 1♠ would show. With a minimum double, she passed, and 2♠ was just
+  right.

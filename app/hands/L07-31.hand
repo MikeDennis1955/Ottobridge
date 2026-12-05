@@ -1,0 +1,78 @@
+# Lesson 7, new hand (2026-11-30). South deals; three passes, then East opens 1S. A good six-card suit is worth a 2-level overcall, and here you get to lead it yourself.
+title: Overcall with a suit you want led
+id: L07-31
+type: exercise
+lesson: 7
+concepts: 7.1
+student: S
+board: 31
+
+deal:            # spades  hearts  diamonds  clubs
+  N  752    AQ852   4       AT76
+  E  AQT86  KJ      K83     J85
+  S  43     743     AQJT97  K3
+  W  KJ9    T96     652     Q942
+
+auction:
+  S Pass   = Not enough to open
+  W Pass   = Not enough to open
+  N Pass   = Not enough to open
+  E 1S     = 13+ points, 4+ spades
+  S 2D*    = 10+ points, a good 5+ card suit
+     key: Ten points and A-Q-J-10-9-7: a fine suit for the 2-level. If you end up defending, partner will know what to lead.
+     not Pass: You have 10 points and a beautiful six-card suit. Is there a reason to stay out?
+     not X: A takeout double asks partner to pick a suit, hearts included. You have three small hearts. What's the simple bid?
+     not 3D: Jump overcalls aren't part of our system yet. What's the simple overcall?
+     not *: With a good six-card suit, the simplest bid is the best one.
+  W 2S     = 6-9 points, 3+ spades
+  N Pass   = Only one diamond: nothing to add
+  E Pass   = A minimum: happy in 2♠
+  S Pass   = Your suit is shown, and partner has passed
+
+auction recap:
+  Everyone passed until East opened 1♠ in fourth seat. You overcalled 2♦,
+  West raised spades, and the bidding died there. East is declarer, and so
+  you, South, will lead to the first trick.
+
+lead planning:
+  declarer: 13-15 = East opened, then passed West's raise: a minimum.
+  dummy: 6-9 = West passed, then made a single raise.
+  partner: 6-11 = Partner passed in third seat: 11 at most. 40, minus your 10, East's 13 to 15 and West's 6 to 9, leaves 6 to 11.
+  remind: You overcalled diamonds.
+
+play:
+  1   S H7*  W H6   N HA   E HJ
+      H7 key: A quiet start: top of three small. Your diamonds can wait. East opened, so he likely holds the ♦K, and if partner gets in and leads a diamond through him, your A-Q-J sit over it.
+      H7 not H: Right suit! From three small, lead the top one.
+      H7 not D: Diamonds are your suit, but there's no hurry. East opened, so he likely holds the ♦K. If partner leads a diamond through him later, it's trapped. Is there a quiet start?
+      H7 not C: Leading away from your king against a suit contract can give declarer a trick. Is there a quiet lead?
+      H7 not S: A trump lead could cost: your small trumps may be useful for ruffing. Is there another quiet lead?
+      note: Partner wins the ♥A.
+  2   N D4   E D3   S D9   W D2
+      note: Partner switches to her singleton diamond, through declarer. Your 9 wins.
+  3   S DA   W D5   N H2   E D8
+      note: Cash the ♦A. Partner discards rather than ruff your winner.
+  4   S D7   W D6   N S2   E DK
+      note: Now a diamond for partner to ruff.
+  5   N C6   E C5   S CK   W C2
+      note: Partner leads a low club, and your king wins.
+  6   S C3   W C4   N CA   E C8
+      note: Back to partner's ♣A.
+  7   N C7   E CJ   S S3   W C9
+      note: And you ruff a club. That's seven tricks for the defense.
+  8   S H4   W H9   N HQ   E HK
+      note: A diamond would be ruffed, so get out with a heart.
+  9   E SA   S S4   W S9   N S5
+  10  E SQ   S H3   W SJ   N S7
+  11  E S8   S DT   W SK   N H5
+  12  W HT   N H8   E ST   S DJ
+  13  E S6   S DQ   W CQ   N CT
+      note: Down two.
+
+play recap:
+  Declarer's plan: draw trumps and take his tricks. But the defense struck
+  first: the ♥A, two diamonds, a diamond ruff for partner, two clubs and
+  a club ruff for you. 2♠ went down two.
+
+  Your overcall started it all. When partner got in, she knew which suit
+  to lead through declarer's king.

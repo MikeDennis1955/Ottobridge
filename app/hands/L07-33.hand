@@ -1,0 +1,83 @@
+# Lesson 7, new hand (2026-11-30). North deals and passes. You overcall 1H; partner stays silent, so there's no fit to compete with: let them play 2C, and lead your suit.
+title: No fit, so let them play
+id: L07-33
+type: exercise
+lesson: 7
+concepts: 7.1, 7.4
+student: S
+board: 33
+
+deal:            # spades  hearts  diamonds  clubs
+  N  QJ5    T5      JT83    KT82
+  E  T7     KJ      A954    AJ943
+  S  K984   AQ984   K7      75
+  W  A632   7632    Q62     Q6
+
+auction:
+  N Pass   = Not enough to open
+  E 1C     = 13+ points, 3+ clubs
+  S 1H*    = 10+ points, a good 5+ card suit
+     key: Twelve points and A-Q-9-8-4: a good suit for a 1-level overcall, and one you'd like partner to lead.
+     not Pass: You'd have opened this hand. Does East's opening stop you from showing your hearts?
+     not X: A double asks partner to pick a suit, diamonds included, and you have only two. What's the simple bid?
+     not *: With a good five-card heart suit, the simplest bid is the best one.
+  W 1S     = 6+ points, 4+ spades
+  N Pass   = Nothing to say
+  E 2C     = A minimum, with long clubs
+  S Pass*  = No fit, so no reason to compete
+     key: Partner passed your overcall, so she probably doesn't have three hearts. Without a fit, there's no reason to push. Let East play 2♣.
+     not 2H: Partner didn't raise, so she probably has fewer than three hearts. Count your trumps: what do you actually know about your fit?
+     not X: Partner has shown nothing, and a double now would ask her to choose a suit. What fit do you know about?
+     not *: Partner was silent. Do you know of a fit to compete with?
+  W Pass   = Nothing more to say
+  N Pass   = Nothing to say
+
+auction recap:
+  Partner passed, East opened 1♣, and you overcalled 1♥. West bid spades,
+  partner passed, and East rebid his clubs. With no sign of a fit from
+  partner, you let him play there. East is declarer, and so you, South,
+  will lead to the first trick.
+
+lead planning:
+  declarer: 13-15 = East opened and rebid his clubs: a minimum.
+  dummy: 6-10 = West bid 1♠, then passed 2♣.
+  partner: 3-9 = Partner passed twice. 40, minus your 12, East's 13 to 15 and West's 6 to 10, leaves 3 to 9.
+  remind: You overcalled hearts.
+
+play:
+  1   S HA*  W H2   N HT   E HJ
+      HA key: Your own suit, headed by the ace-queen. Cash the ace and look at dummy.
+      HA not H: Right suit! From A-Q, start with the ace so it isn't lost.
+      HA not S: West bid spades, and you hold four of them. Which suit did you bid?
+      HA not D: Leading from K-7 can hand declarer a trick. Which suit did you bid?
+      HA not C: A trump lead is quiet, but you have a good suit of your own. Why not lead it?
+      note: Your ace wins. East's jack falls.
+  2   S HQ   W H3   N H5   E HK
+      note: Your ♥Q forces out the king.
+  3   E CA   S C5   W C6   N C2
+      note: Declarer draws trumps.
+  4   E C4   S C7   W CQ   N CK
+      note: Partner's ♣K wins.
+  5   N DJ   E D4   S D7   W DQ
+  6   W SA   N S5   E S7   S S4
+  7   W S6   N SJ   E ST   S S8
+      note: Partner's ♠J wins.
+  8   N DT   E D5   S DK   W D2
+      note: Your ♦K wins.
+  9   S H9   W H6   N D3   E C3
+      note: Declarer ruffs.
+  10  E CJ   S H4   W S2   N C8
+  11  E DA   S H8   W D6   N D8
+  12  E D9   S S9   W S3   N CT
+  13  N SQ   E C9   S SK   W H7
+      note: 8 tricks: 2♣ made.
+
+play recap:
+  Declarer's plan: draw trumps and take his top cards. The defense took
+  five tricks: the ♥A, the ♣K, the ♠J, the ♦K and the ♠K. 2♣ made
+  exactly.
+
+  The key moment was your pass. Partner had shown nothing, so you had no
+  known fit to compete with. As it happens, 2♥ would have made this time,
+  but with only seven hearts between you, passing is the sound bet most of
+  the time.

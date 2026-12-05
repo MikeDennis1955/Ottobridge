@@ -1,0 +1,83 @@
+# Lesson 7, Mike's Exercise 4 (2026-11-28). South's cards are Mike's. South doubles; East-West outbid us and make it. Eight trumps: don't bid on.
+title: Your Exercise 4: a takeout double, not quite perfect
+id: L07-06
+type: exercise
+lesson: 7
+concepts: 7.6, 7.7, 7.4
+student: S
+board: 6
+
+deal:            # spades  hearts  diamonds  clubs
+  N  953    QJ72   QJT     752
+  E  AT4    K84    A9842   K6
+  S  KJ7    A965   75      AJ94
+  W  Q862   T3     K63     QT83
+
+auction:
+  E 1D     = 13+ points, 4+ diamonds
+  S X*     = Takeout double: opening values, support for the unbid suits
+     key: Opening values, two small diamonds, and support for the other three suits. Not perfect, as you'd prefer four spades, but good enough.
+     not 1H: An overcall needs a five-card suit, and you have four hearts. Which call shows support for every unbid suit?
+     not 1NT: A 1NT overcall promises 15 to 17 and diamonds stopped. You have 13 and two small diamonds.
+     not Pass: 13 points and support for every suit but diamonds. Is there a call that shows that?
+     not *: You'd have opened this hand, and you can play in any suit but diamonds. Which call says so?
+  W 2D     = 6-9 points, 3+ diamonds
+  N 2H     = 4+ hearts and some values (not forced, as West bid)
+  E 3D     = Competing: extra diamond length
+  S Pass*  = Eight trumps, and your hand is already described
+     key: Partner's 2♥ promised four hearts, and you have four: eight trumps, so let them have the 3-level. Besides, your double already told your story.
+     not 3H: Count your trumps: four plus partner's four is eight. And your double has already described your hand. How high does eight trumps say to go?
+     not *: Eight trumps, and your double already told your story. Let partner decide.
+  W Pass   = Nothing to add
+  N Pass   = Nothing more to say
+
+auction recap:
+  East opened 1♦ and you doubled for takeout. West raised diamonds, and
+  partner, who didn't have to bid after that, showed her hearts. East
+  pushed on to 3♦, and with eight hearts between you, you let him have it.
+  East is declarer, and so you, South, will lead to the first trick.
+
+lead planning:
+  declarer: 13-17 = East opened 1♦ and then competed alone: 13 or more, and no more than about 17.
+  dummy: 6-9 = West's single raise showed 6 to 9.
+  partner: 1-8 = 40, minus your 13, East's 13 to 17 and West's 6 to 9, leaves 1 to 8.
+  remind: Partner bid hearts.
+
+play:
+  1   S HA*  W H3  N H2  E H4
+      HA key: Partner's suit. Against a suit contract, don't lead away from an ace: lead the ace itself.
+      HA not H: Right suit! But against a suit contract, don't lead away from your ace. Lead the ace itself.
+      HA not S: Partner bid hearts. Lead her suit unless you have a solid reason not to.
+      HA not D: A trump isn't silly, but partner bid hearts. Lead her suit unless you have a solid reason not to.
+      HA not C: Leading away from your ace against a suit contract can cost. Partner bid hearts.
+      note: Your ace wins.
+  2   S H5   W HT  N HJ  E HK
+      note: Another heart, toward partner. Declarer's king wins.
+  3   E DA   S D5  W D3  N DT
+      note: Declarer draws trumps.
+  4   E D9   S D7  W DK  N DJ
+  5   W CQ   N C2  E C6  S CA
+      note: A club from dummy, and you win the ace.
+  6   S H9   W D6   N H7   E H8
+      note: Another heart is safe: dummy ruffs, but declarer's last heart was a loser dummy could always ruff. A club or a spade could give declarer a trick.
+  7   W CT   N C5   E CK   S C4
+  8   E D8   S H6   W S2   N DQ
+      note: Partner's ♦Q wins a trick.
+  9   N HQ   E D2   S S7   W C3
+      note: Declarer ruffs.
+  10  E SA   S SJ   W S6   N S3
+  11  E ST   S SK   W S8   N S5
+      note: Your ♠K wins.
+  12  S C9   W C8   N C7   E D4
+      note: You have only clubs left, and declarer ruffs.
+  13  E S4   S CJ   W SQ   N S9
+      note: 9 tricks: 3♦ made.
+
+play recap:
+  This time 3♦ made: the defense took the ♥A, the ♣A, the ♠K and partner's
+  ♦Q, but there was no fifth trick to be had. That happens. Partner's 3♥
+  would have gone down three, so passing was still right.
+
+  The double did its job: it brought partner into the auction to show her
+  hearts, and gave you the lead you wanted. Then, with eight hearts between
+  you, you let them have the 3-level.
