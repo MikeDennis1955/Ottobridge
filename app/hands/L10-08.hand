@@ -1,0 +1,62 @@
+# Lesson 10: partner opens 3C and South has 15 HCP, all queens, jacks and kings with no aces. Pass. 3C goes down one; 3NT would have been worse.
+title: Points that don't help partner
+id: L10-08
+type: exercise
+lesson: 10
+concepts: 10.4
+student: S
+board: 8
+
+deal:            # spades  hearts  diamonds  clubs
+  N  74      83       95       KQJT976
+  E  932     AK2      T742     A32
+  S  KQJ5    QJ64     KQJ3     5
+  W  AT86    T975     A86      84
+
+auction:
+  W Pass   = Not enough to open
+  N 3C     = A preempt: a strong 7-card club suit, little outside
+     key: Partner opens 3♣: seven good clubs and not much else.
+  E Pass
+  S Pass*  = No game: too many queens and jacks
+     key: 15 HCP, but not one ace. Partner's clubs are missing the ace, and she has no way to reach them once it's gone. Your queens and jacks need time to become winners, and the defense will take their aces first. Pass.
+     not 3NT: 15 HCP looks like plenty, but where are your tricks? Partner's clubs are missing the ace, and you have no ace anywhere. Count your aces and kings, not just your points.
+     not 3D: Rule number one works both ways: partner has described her hand. A new suit asks her to bid again. Do you want that?
+     not 5C: With one club and no aces, where will the tricks come from?
+     not *: 15 HCP, but no aces and a singleton club. How useful is this hand to partner?
+  W Pass
+
+auction recap:
+  Partner opened 3♣. You had 15 HCP, but no aces, and your queens and
+  jacks would be slow to take tricks. You passed. Partner is declarer, and
+  so East will lead to the first trick.
+
+play:
+  1   E HA  S H4  W H9  N H3
+      note: East leads the ♥A, the ace from his ace-king.
+  2   E HK  S H6  W H5  N H8
+  3   E S2  S SK  W SA  N S4
+      note: West takes the ♠A.
+  4   W DA  N D5  E D2  S D3
+      note: And the ♦A.
+  5   W ST  N S7  E S3  S SJ
+      note: Dummy's ♠J wins. Declarer's plan: drive out the ♣A, then use dummy's spades and diamonds.
+  6   S C5  W C4  N C6  E CA
+      note: A club from dummy. East takes his ace: that's the defense's fifth trick.
+  7   E DT  S DJ  W D6  N D9
+  8   S DK  W D8  N C7  E D4
+      note: Dummy's ♦K wins, and declarer throws a club.
+  9   N CK  E C2  S S5  W C8
+      note: Now the trumps.
+  10  N CQ  E C3  S HJ  W S6
+  11  N CJ  E H2  S SQ  W H7
+  12  N CT  E D7  S HQ  W S8
+  13  N C9  E S9  S DQ  W HT
+      note: 8 tricks: down one.
+
+play recap:
+  The defense took two hearts, two aces and the ♣A: down one, minus 50.
+
+  Your 15 HCP made only four slow tricks for partner. In 3NT the defense
+  would have taken their hearts and aces first, and your queens and jacks
+  would never have had time to score.

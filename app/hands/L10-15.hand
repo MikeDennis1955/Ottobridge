@@ -1,0 +1,67 @@
+# Lesson 10, Mike's Exercise 8 (South's cards AQJT954 J53 - 874): South opens 3S, partner bids 4D. Pass: rule number one. 4D goes down one; 3S would have gone down two.
+title: Partner bids your void
+id: L10-15
+type: exercise
+lesson: 10
+concepts: 10.6
+student: S
+board: 15
+
+deal:            # spades  hearts  diamonds  clubs
+  N  -       KQ7      AQJ98643  Q2
+  E  32      A82      T72      AKT53
+  S  AQJT954  J53     -        874
+  W  K876    T964     K5       J96
+
+auction:
+  S 3S*    = A preempt: a strong 7-card spade suit, little outside
+     key: Seven spades headed by the A-Q-J-10, and not much else.
+     not 1S: Only 7 HCP, plus your shape. Partner would expect a real opening hand.
+     not 2S: A weak two shows six cards. You have seven.
+     not 4S: An opening four-bid shows an eight-card suit. You have seven.
+     not *: Seven good spades and little outside. How high should you preempt?
+  W Pass   = 7 HCP
+  N 4D     = To play: eight diamonds, no spades
+     key: Partner has heard your preempt and prefers to play in her own long suit.
+  E Pass
+  S Pass*  = Rule number one: don't argue
+     key: Very unhappy, but partner heard your preempt and decided that diamonds was a better spot. Don't argue.
+     not 4S: Partner knows you have seven spades: you told her with 3♠. She still chose diamonds. Rule number one?
+     not *: You've told your story with 3♠, and partner has chosen the contract. Rule number one?
+  W Pass
+
+auction recap:
+  You opened 3♠, and partner, with eight diamonds and no spades, chose to
+  play in diamonds. You passed: rule number one. Partner is declarer, and
+  so East will lead to the first trick.
+
+play:
+  1   E CA  S C4  W C6  N C2
+      note: East leads the ♣A, the ace from his ace-king.
+  2   E CK  S C7  W C9  N CQ
+  3   E S3  S SA  W S6  N H7
+      note: Dummy's ♠A is the only way to reach dummy, so declarer takes it and throws a heart.
+  4   S H3  W H4  N HK  E HA
+      note: While she's in dummy, declarer leads a heart toward her K-Q. East takes the ace.
+  5   E C3  S C8  W CJ  N D3
+      note: Declarer ruffs.
+  6   N DA  E D2  S S5  W D5
+      note: Now the trumps.
+  7   N DQ  E D7  S S9  W DK
+      note: West takes his king.
+  8   W H9  N HQ  E H8  S H5
+  9   N DJ  E DT  S ST  W H6
+      note: That's all the trumps. Partner's diamonds take the rest.
+  10  N D9  E S2  S SQ  W S7
+  11  N D8  E H2  S SJ  W S8
+  12  N D6  E C5  S S4  W HT
+  13  N D4  E CT  S HJ  W SK
+      note: 9 tricks: down one.
+
+play recap:
+  Partner lost two clubs, the ♥A and the ♦K: down one.
+
+  3♠ would have done worse: with partner's void, your spades would have
+  lost two tricks to West's K-8-7-6, and down two. More to the point, once
+  you've preempted, partner is the captain. She knew about your spades and
+  chose diamonds.

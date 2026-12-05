@@ -1,0 +1,70 @@
+# Lesson 10: partner opens 3D, East overcalls 3S, West raises to 4S. South leads the DA (ace from ace-doubleton in partner's suit), then the D6; partner's third diamond promotes South's trump ten.
+title: Partner preempts: lead the suit
+id: L10-21
+type: exercise
+lesson: 10
+concepts: 10.4
+student: S
+board: 21
+
+deal:            # spades  hearts  diamonds  clubs
+  N  5       T85      KQJ9874  T3
+  E  KQJ984  AK       53       A97
+  S  AT3     Q964     A6       J842
+  W  762     J732     T2       KQ65
+
+auction:
+  N 3D     = A preempt: a strong 7-card diamond suit, little outside
+  E 3S     = An overcall at the 3-level: a good suit and a good hand
+  S Pass*  = No game for your side, and no fit
+     key: 11 HCP, but only two diamonds and no long suit of your own. Partner's preempt promised little outside diamonds, so game is far away. Pass.
+     not 3NT: Partner has seven diamonds, but little else. Where would nine tricks come from? And what would you do about spades?
+     not 4D: A raise helps the preempt along when you have four-card support and a weak hand. You have two diamonds and 11 HCP.
+     not X: Partner's preempt promised little, so you'd be doubling all on your own. Do you have the spades for that?
+     not *: Partner preempted, and the opponents came in. Do you have a fit, or a game?
+  W 4S     = Game: three spades opposite a strong overcall
+  N Pass   = Rule number one
+  E Pass
+  S Pass
+
+auction recap:
+  Partner opened 3♦ and East overcalled 3♠. You passed, with no fit and no
+  game, and West raised to 4♠. East is declarer, and so you, South, will
+  lead to the first trick.
+
+lead planning:
+  declarer: 15-19 = East overcalled at the 3-level: a good suit and a good hand.
+  dummy: 5-9 = West raised to game opposite a strong overcall.
+  partner: 5-9 = Partner's preempt showed a strong suit and little else.
+  remind: Partner has shown a strong diamond suit. Lead it.
+
+play:
+  1   S DA*  W D2  N D4  E D3
+      DA key: Partner's suit. From ace-doubleton, cash the ace first, then lead the small one to partner.
+      DA not D6: Right suit! From ace-doubleton, cash the ace first so it isn't wasted, then lead the six to partner.
+      DA not S: Leading from A-10-x of trumps may cost you a trump trick. Partner asked for a diamond lead when he opened 3♦.
+      DA not H: Partner asked for a diamond lead when he opened 3♦. Why look elsewhere?
+      DA not C: Partner asked for a diamond lead when he opened 3♦. Why look elsewhere?
+      note: Your ace wins.
+  2   S D6  W DT  N DJ  E D5
+      note: Now your other diamond. Partner wins the jack.
+  3   N DK  E S4  S ST  W S2
+      note: Partner leads a third diamond. East ruffs low, and you overruff with your ♠10.
+  4   S SA  W S6  N S5  E S8
+      note: Your ♠A is the defense's fourth trick: down one.
+  5   S S3  W S7  N C3  E S9
+  6   E CA  S C2  W C5  N CT
+  7   E SK  S H4  W H2  N H5
+  8   E HA  S H6  W H3  N H8
+  9   E SQ  S C4  W C6  N D7
+  10  E HK  S H9  W H7  N HT
+  11  E SJ  S C8  W HJ  N D8
+  12  E C9  S CJ  W CQ  N D9
+  13  W CK  N DQ  E C7  S HQ
+
+play recap:
+  The defense took two diamonds, a trump overruff and your ♠A: down one.
+
+  Partner's preempt told you what to lead. Cashing the ♦A and then leading
+  the six to partner set up the third round, when East had to ruff and you
+  could overruff.

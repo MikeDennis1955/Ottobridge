@@ -1,0 +1,82 @@
+# Lesson 10: a weak jump overcall after the opponents have bid twice (1C-P-1H-2S); North raises to 3S with three trumps.
+title: Jump in the middle of their auction
+id: L10-16
+type: exercise
+lesson: 10
+concepts: 10.11
+student: S
+board: 16
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A84     9732     K92      KT5
+  E  2       AQJT8    T764     763
+  S  KQT976  4        A53      J82
+  W  J53     K65      QJ8      AQ94
+
+auction:
+  W 1C     = 13+ points, 3+ clubs
+  N Pass   = 10 HCP, nothing to bid
+  E 1H     = 6+ points, 4+ hearts
+  S 2S*    = A weak jump overcall: a good 6-card suit, less than an opening hand
+     key: Six good spades and 10 HCP. The opponents have found each other, but they haven't found a fit yet. A jump to 2♠ takes away their room to look.
+     not 1S: A simple overcall is fine with a good hand. With six good spades and a weak one, which bid makes life harder for the opponents?
+     not Pass: Six good spades: you're well placed to get in the opponents' way. What does a jump overcall show?
+     not 3S: A 3-level preempt shows a seven-card suit. You have six.
+     not *: Six good spades and less than an opening hand. How do you get in their way?
+  W Pass   = A minimum opening, and no fit for hearts yet
+  N 3S     = Three spades: nine trumps, compete to the 3-level
+     key: Partner has three spades, so you have nine together: she competes to the 3-level, which also takes away more of the opponents' room.
+  E Pass   = No room left to show his hearts again
+  S Pass*  = Done
+     key: Rule number one. Partner's raise was to compete, not to invite game.
+     not 4S: You've already described your hand. Partner raised to compete. Rule number one?
+     not *: You've already told your story. What's rule number one?
+  W Pass
+
+auction recap:
+  West opened 1♣ and East responded 1♥. Your jump to 2♠ showed six good
+  spades and a weak hand, and partner raised to 3♠ with three. You are
+  declarer, because you bid spades first, and so West will lead to the
+  first trick.
+
+planning:
+  trumps out: 4
+  losers: 3-6
+  spades: 0-1 = Nine trumps, missing the jack.
+  hearts: 1 = Your single heart.
+  diamonds: 1 = Your ace and dummy's king. The third round is a loser.
+  clubs: 1-3 = Your J-8-2 opposite dummy's K-10-5. West opened 1♣, so the ace and queen are probably with him.
+  remind: You can afford four losers in 3♠. Count them suit by suit in your own hand.
+
+play:
+  1   W H5  N H2  E HT  S H4
+      note: West leads partner's suit. East wins the ten.
+  2   E HA  S S6  W H6  N H3
+      note: You ruff the second heart.
+  3   S S7  W S3  N SA  E S2
+      note: The plan: draw trumps, then lead twice toward dummy's K-10 of clubs. Dummy's ace first, the high card from the short side.
+  4   N S4  E H8  S SK  W S5
+      note: East shows out.
+  5   S SQ  W SJ  N S8  E D4
+      note: West's jack falls: that's all the trumps.
+  6   S C2  W C4  N CT  E C3
+      note: West opened 1♣, so he probably has the ace and queen. Lead toward dummy and play the 10: East can't beat it.
+  7   N D2  E D6  S DA  W D8
+      note: Back to your hand to lead clubs again.
+  8   S C8  W C9  N CK  E C6
+      note: Again toward dummy. The king wins.
+  9   N DK  E D7  S D3  W DJ
+  10  N D9  E DT  S D5  W DQ
+      note: West takes his diamond.
+  11  W CA  N C5  E C7  S CJ
+  12  W HK  N H9  E HJ  S ST
+  13  S S9  W CQ  N H7  E HQ
+      note: 10 tricks: 3♠ made with an overtrick.
+
+play recap:
+  You lost a heart, a diamond and a club. Leading twice toward dummy's
+  K-10 of clubs held the club losers to one, because West had both the
+  ace and queen.
+
+  3♠ made with an overtrick. East-West had 20 HCP, but your jump to 2♠
+  came before they could find out how well their hands fit.

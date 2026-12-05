@@ -17,7 +17,7 @@ deal:            # spades  hearts  diamonds  clubs
 
 auction:
   E Pass
-  S 2NT*   = 21-22 points, balanced
+  S 2NT*   = 21-23 points, balanced
      key: 21 points and a balanced hand: open 2NT.
      not 1NT: 1NT shows 15-17. You have 21.
      not *: 21 points and balanced: open 2NT.

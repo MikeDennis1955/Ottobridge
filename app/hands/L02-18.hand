@@ -1,4 +1,4 @@
-# Lesson 2, new hand: a 3NT opening (23-25, balanced).
+# Lesson 2, new hand: a 3NT opening (24-26, balanced).
 title: Open 3NT with 24
 id: L02-18
 type: exercise
@@ -17,18 +17,18 @@ deal:            # spades  hearts  diamonds  clubs
 
 auction:
   E Pass
-  S 3NT*   = 23-25 points, balanced
+  S 3NT*   = 24-26 points, balanced
      key: 24 HCP and balanced: open 3NT.
-     not 2NT: 2NT shows 21-22. Did you count 24?
-     not 2D: A two-bid needs a five-card suit. With a balanced 23-25, open 3NT.
+     not 2NT: 2NT shows 21-23. Did you count 24?
+     not 2D: A two-bid needs a five-card suit. With a balanced 24-26, open 3NT.
      not 1D: With 24 points, a one-bid might be passed out. Which opening shows your hand in one go?
-     not *: With a balanced 23-25, open 3NT.
+     not *: With a balanced 24-26, open 3NT.
   W Pass
   N Pass   = 2 points: nothing to add
   E Pass
 
 auction recap:
-  3NT describes a balanced 23-25 in a single bid. Partner has only 2
+  3NT describes a balanced 24-26 in a single bid. Partner has only 2
   points, so he passes. You are declarer, because you bid no-trump first,
   and so West will lead to the first trick.
 

@@ -1,0 +1,65 @@
+# Lesson 10: partner opens 3S and South has three aces and a king. Raise to game (aces and kings, the counterpart of L10-08).
+title: Aces and kings: raise to game
+id: L10-12
+type: exercise
+lesson: 10
+concepts: 10.4
+student: S
+board: 12
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KQJT976  52      T3       84
+  E  42      T93      Q54      AJT62
+  S  A3      A874     AK62     Q95
+  W  85      KQJ6     J987     K73
+
+auction:
+  W Pass   = Not enough to open
+  N 3S     = A preempt: a strong 7-card spade suit, little outside
+  E Pass
+  S 4S*    = Game: aces and kings fill partner's hand
+     key: Three aces and a king. Your ♠A makes partner's spades solid: seven tricks. Your ♥A, ♦A and ♦K add three more. Count tricks, not points: that's ten.
+     not Pass: Count the tricks. Partner's spades, with your ace, should run: seven tricks. How many more do you have?
+     not 3NT: A fair shot too. But 4♠ is safer: in spades, partner's trumps protect against a long suit the defense might run in no-trump.
+     not *: Partner's seven spades plus your aces and kings. How many tricks is that?
+  W Pass
+  N Pass   = Rule number one
+  E Pass
+
+auction recap:
+  Partner opened 3♠. Your three aces and a king were just what she needed:
+  your ♠A filled her suit, and your other aces were sure tricks. Partner is
+  declarer, and so East will lead to the first trick.
+
+play:
+  1   E HT  S HA  W H6  N H2
+      note: East leads the ♥10. Dummy's ace wins.
+  2   S SA  W S5  N S6  E S2
+      note: Declarer's plan: draw trumps, then give up a heart and two clubs. The ace first, the high card from the short side.
+  3   S S3  W S8  N SK  E S4
+      note: That's all the trumps.
+  4   N H5  E H3  S H4  W HJ
+      note: Declarer gives up her heart loser.
+  5   W HK  N S7  E H9  S H7
+      note: She ruffs the next heart.
+  6   N C4  E C2  S CQ  W CK
+      note: Now a club toward dummy's queen. West has the king.
+  7   W HQ  N S9  E D4  S H8
+  8   N C8  E CA  S C5  W C3
+      note: She gives up her second club loser.
+  9   E CJ  S C9  W C7  N ST
+  10  N D3  E D5  S DA  W D7
+      note: Over to dummy's diamonds.
+  11  S DK  W D8  N DT  E DQ
+  12  S D6  W DJ  N SJ  E C6
+  13  N SQ  E CT  S D2  W D9
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  Declarer lost a heart and two clubs. Your four high cards were worth
+  four tricks: the ♠A filled partner's suit, and the red aces and ♦K took
+  tricks of their own.
+
+  4♠ made. Compare a hand with as many points in queens and jacks: those
+  cards need time to become winners, and partner's preempt can't give
+  them that time.

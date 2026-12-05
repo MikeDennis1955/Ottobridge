@@ -1,0 +1,76 @@
+# Lesson 10: a weak jump overcall. East opens 1D, South jumps to 2S, North raises to 3S (nine trumps), and South makes it.
+title: Preempting after they open
+id: L10-06
+type: exercise
+lesson: 10
+concepts: 10.11
+student: S
+board: 6
+
+deal:            # spades  hearts  diamonds  clubs
+  N  974     AQ85     QJ3      A72
+  E  A63     K92      AK974    Q5
+  S  KQJT85  T43      82       K3
+  W  2       J76      T65      JT9864
+
+auction:
+  E 1D     = 13+ points, 3+ diamonds
+  S 2S*    = A weak jump overcall: a good 6-card suit, less than an opening hand
+     key: A jump overcall works just like a weak two: six good spades and less than an opening hand. It takes away the opponents' one- and two-level bids.
+     not 1S: A simple overcall shows about 10+ points and a good suit. You have 9 and six strong spades. Which bid makes life harder for the opponents?
+     not Pass: Six strong spades, and you know the opponents have the stronger hands. Can you make their auction harder?
+     not 3S: A 3-level preempt shows a seven-card suit. You have six.
+     not *: Six good spades, under an opening hand, and they opened. What's the preemptive bid?
+  W Pass   = Only 5 HCP
+  N 3S     = Nine trumps: compete to the 3-level
+     key: Partner has three spades: nine trumps together, so she raises to the 3-level. Her raise is preemptive too: with your weak hand opposite her 13, there's no game, but there's no reason to let East-West in cheaply either.
+  E Pass   = No safe bid at the 4-level
+  S Pass*  = Done
+     key: Rule number one: once you've preempted, you're done. Partner's raise asks nothing.
+     not 4S: Partner raised to compete, not to invite. You've already shown your hand. Rule number one?
+     not *: You've already described your hand with 2♠. Rule number one?
+  W Pass
+
+auction recap:
+  East opened 1♦, and your jump to 2♠ showed six good spades and a weak
+  hand. Partner raised to 3♠ with three trumps. You are declarer, because
+  you bid spades first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 4-6
+  spades: 1 = The ace is out.
+  hearts: 1-2 = Your 10-4-3 opposite dummy's A-Q-8-5. If East has the king, it's two losers.
+  diamonds: 2 = Two small, and East opened diamonds: the ace and king are probably both over dummy's Q-J.
+  clubs: 0-1 = Your K-3 opposite dummy's ace.
+  remind: You can afford four losers in 3♠. Count them suit by suit in your own hand.
+
+play:
+  1   W DT  N D3  E DK  S D2
+      note: West leads the ♦10, partner's suit. East wins the king.
+  2   E DA  S D8  W D5  N DJ
+  3   E SA  S S5  W S2  N S4
+      note: East cashes the ♠A.
+  4   E D9  S C3  W D6  N DQ
+      note: Dummy's ♦Q wins, and you throw your low club on it.
+  5   N S9  E S3  S S8  W C4
+      note: The plan: draw trumps, then lead toward dummy's A-Q of hearts.
+  6   N S7  E S6  S ST  W H6
+      note: That's all the trumps.
+  7   S HT  W H7  N H5  E HK
+      note: Lead toward dummy's A-Q. If West has the king, it's trapped. Here East has it.
+  8   E D7  S SJ  W C6  N C2
+      note: You ruff East's diamond.
+  9   S H4  W HJ  N HQ  E H2
+  10  N HA  E H9  S H3  W C8
+  11  N CA  E C5  S CK  W C9
+  12  N H8  E D4  S SQ  W CT
+  13  S SK  W CJ  N C7  E CQ
+      note: 9 tricks: 3♠ made.
+
+play recap:
+  You lost two diamonds, the ♠A and the ♥K. 3♠ made.
+
+  East-West had 21 HCP and could have made a partscore in diamonds or
+  no-trump. Your 2♠ took away their room, and partner's raise took away
+  even more.
