@@ -1,0 +1,85 @@
+# Lesson 11: draw trumps because you fear a ruff. West leads a singleton diamond; East has the heart ace as an entry. Hearts before trumps lets East win and give West a ruff.
+title: A singleton lead
+id: L11-03
+type: exercise
+lesson: 11
+concepts: 11.1
+student: S
+board: 3
+
+deal:            # spades  hearts  diamonds  clubs
+  N  J53     KQJ     9752    K63
+  E  62      AT3     QJT63   JT8
+  S  AKQ84   974     AK4     75
+  W  T97     8652    8       AQ942
+
+auction:
+  S 1S     = 13+ points, at least five spades
+     not *: 16 points and five spades: open 1♠.
+  W Pass
+  N 2S     = 6-9 points, 3+ spades
+  E Pass
+  S 3S     = Inviting game
+     key: 16 points opposite 6-9: game if partner is at the top. Invite with 3♠.
+     not 4S: A fair shot too. But partner could have 6, and then 4♠ is too high. 3♠ asks partner to bid game with a maximum.
+     not Pass: You have 16 points. Opposite partner's 8 or 9, that's game. Invite with 3♠.
+     not *: Partner has 6-9 points. You have 16. Is game possible?
+  W Pass
+  N 4S     = A maximum: accepting
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  Partner raised your 1♠ to 2♠, and you invited with 3♠. With 10 points,
+  the top of his range, partner accepted. You are declarer, because you
+  bid spades first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 4
+  spades: 0 = Ace, king and queen.
+  hearts: 1 = The ace. Dummy's king, queen and jack will take care of the rest.
+  diamonds: 1 = Ace and king, then your 4.
+  clubs: 2 = Dummy's king might win one, but count two for now.
+  remind: You can afford three losers in 4♠. Count them suit by suit in your own hand.
+  remind: West led the ♦8, and you have seven diamonds between you. A lead like that is often a singleton.
+
+play:
+  1   W D8  N D2  E DT  S DA
+      note: West leads the ♦8. East plays the ten, and you win the ace.
+  2   S SA*  W S7  N S3  E S2
+      note: The plan: draw trumps, then knock out the ♥A. Start with the ace.
+      SA key: Draw trumps now. If the ♦8 is a singleton, West is waiting to ruff. Take his trumps away first.
+      SA not H4: The hearts can wait. If West's ♦8 is a singleton, East will win the ♥A and give him a diamond ruff. Take West's trumps away first.
+      SA not H7: The hearts can wait. If West's ♦8 is a singleton, East will win the ♥A and give him a diamond ruff. Take West's trumps away first.
+      SA not H9: The hearts can wait. If West's ♦8 is a singleton, East will win the ♥A and give him a diamond ruff. Take West's trumps away first.
+  3   S SK  W S9  N S5  E S6
+      note: Keep drawing.
+  4   S SQ  W ST  N SJ  E D3
+      note: East shows out: West had three trumps. Now he has none.
+  5   S H4  W H2  N HK  E HA
+      note: Trumps are drawn. Now knock out the ♥A. Lead toward dummy's honors.
+  6   E CJ  S C5  W C2  N CK
+      note: East can't give West a ruff any more. He switches to a club, and dummy's king wins.
+  7   N HQ  E H3  S H7  W H5
+      note: Cash the hearts.
+  8   N HJ  E HT  S H9  W H6
+  9   N D5  E D6  S DK  W C4
+      note: West was void in diamonds: the ♦8 was a singleton.
+  10  S D4  W H8  N D7  E DJ
+      note: Your last diamond is a loser. Lose it now.
+  11  E CT  S C7  W CQ  N C6
+  12  W CA  N C3  E C8  S S4
+      note: Ruff the ♣A.
+  13  S S8  W C9  N D9  E DQ
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  The plan: draw trumps first, then knock out the ♥A. You had three losers:
+  the ♥A, a diamond and a club.
+
+  West's ♦8 was a singleton, and East held the ♥A. Play hearts before
+  trumps, and East wins the ace and leads a diamond for West to ruff. That's
+  a fourth loser. Drawing trumps first took West's trumps away before East
+  could get in.

@@ -1,0 +1,94 @@
+# Lesson 11: draw trumps even though you must lose the lead to the trump ace. Dummy's diamonds give two discards, but East is short in diamonds: cash them before trumps and East ruffs.
+title: Knock out the ace first
+id: L11-04
+type: exercise
+lesson: 11
+concepts: 11.1
+student: S
+board: 4
+
+deal:            # spades  hearts  diamonds  clubs
+  N  863     K52     AKQJ    942
+  E  A72     QT87    T9      KT75
+  S  KQJT9   943     82      AJ3
+  W  54      AJ6     76543   Q86
+
+auction:
+  W Pass
+  N 1D     = 13+ points, usually four or more diamonds
+  E Pass
+  S 1S     = 6+ points, four or more spades
+     not *: 11 points and five spades: show your suit.
+  W Pass
+  N 1NT    = A balanced minimum, 13-14
+  E Pass
+  S 3S     = Five spades and game values: partner chooses
+     key: 11 points opposite 13-14 is enough for game. Jump to 3♠ to show five spades and let partner choose between 3NT and 4♠.
+     not 2S: Partner has 13-14, and you have 11: that's game. 2♠ would let partner pass.
+     not 4S: Not unreasonable, but partner might have only two spades. 3♠ shows five and lets partner choose.
+     not *: You have 11 points and partner has 13-14. Is there a game?
+  W Pass
+  N 4S     = Three spades: the 5-3 fit
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  Partner opened 1♦ and rebid 1NT, a balanced minimum. Your jump to 3♠
+  showed five spades and game values, and partner, with three spades,
+  chose 4♠. You are declarer, because you bid spades first, and so West
+  will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 5
+  spades: 1 = The ace is missing.
+  hearts: 2 = Dummy's king is one trick at most.
+  diamonds: 0 = Dummy's ace and king cover your two.
+  clubs: 2 = The ace, and nothing else.
+  remind: You can afford three losers in 4♠. Count them suit by suit in your own hand.
+  remind: Dummy's diamonds can take two discards. What must you do first?
+
+play:
+  1   W C6  N C2  E CK  S CA
+      note: West leads a club. East's king forces out your ace.
+  2   S SK*  W S4  N S3  E SA
+      note: The plan: knock out the ♠A and draw trumps, then throw two losers on dummy's diamonds.
+      SK key: Draw trumps, even though you must give up the lead to the ace. The diamonds are only safe once the defenders have no trumps left.
+      SK not D2: The diamonds are your plan, but seven are out. If one defender has only two, he ruffs the third round. Knock out the ♠A and draw trumps first.
+      SK not D8: The diamonds are your plan, but seven are out. If one defender has only two, he ruffs the third round. Knock out the ♠A and draw trumps first.
+  3   E CT  S CJ  W CQ  N C4
+      note: East returns West's suit. West's queen wins.
+  4   W HA  N H2  E H7  S H3
+      note: West cashes the ♥A.
+  5   W D7  N DJ  E D9  S D2
+      note: West gets out with a diamond. Dummy wins.
+  6   N S8*  E S2  S S9  W S5
+      note: Back to the trumps. Three are still out.
+      S8 key: Keep drawing. The defenders still have three trumps.
+      S8 not DA: Not yet. The defenders still have three trumps, and one of them may be short in diamonds. Finish drawing trumps first.
+      S8 not DK: Not yet. The defenders still have three trumps, and one of them may be short in diamonds. Finish drawing trumps first.
+      S8 not DQ: Not yet. The defenders still have three trumps, and one of them may be short in diamonds. Finish drawing trumps first.
+  7   S SQ  W D3  N S6  E S7
+      note: West shows out, and East's last trump falls. Trumps are drawn.
+  8   S H9  W H6  N HK  E H8
+      note: Over to dummy's ♥K.
+  9   N DA  E DT  S D8  W D4
+      note: East's ten falls: he had only two diamonds. Good thing his trumps are gone.
+  10  N DK  E C5  S C3  W D5
+      note: Throw a club.
+  11  N DQ  E C7  S H4  W D6
+      note: And a heart.
+  12  N C9  E HT  S ST  W C8
+      note: Ruff your way back to hand.
+  13  S SJ  W HJ  N H5  E HQ
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  The plan: knock out the ♠A and draw trumps, then throw two losers on
+  dummy's diamonds. You lost only the ♠A, a club and a heart.
+
+  It feels wrong to give up the lead straight away, but the trump ace was
+  always going to win a trick. Losing it early is free. Losing a diamond
+  ruff is not: East had only two diamonds, and he would have ruffed the third
+  round if he still had a trump.
