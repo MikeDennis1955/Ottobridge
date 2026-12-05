@@ -1,0 +1,76 @@
+# Lesson 10: 11 HCP and a good six-card suit is too good for a weak two. Open 1S; partner raises, and 2S makes.
+title: Too good for a weak two
+id: L10-22
+type: exercise
+lesson: 10
+concepts: 10.2, 10.7
+student: S
+board: 22
+
+deal:            # spades  hearts  diamonds  clubs
+  N  T85     K963     Q54      KJ5
+  E  7       J82      AKT76    T643
+  S  AKJ963  Q4       J83      72
+  W  Q42     AT75     92       AQ98
+
+auction:
+  E Pass   = 8 HCP: not enough to open
+  S 1S*    = 13+ points, 5+ spades
+     key: Six good spades and 11 HCP, 13 counting your two doubletons. That's an opening bid. A hand with 11 HCP and a good six-card suit should prefer to open at the one level.
+     not 2S: Six good spades, yes, but 11 HCP is too much for a weak two. Partner would expect 5 to 10 and might miss a game.
+     not Pass: 11 HCP and six good spades: count your doubletons too. Is that an opening bid?
+     not *: Six good spades and 11 HCP. Is this a weak two, or an opening bid?
+  W Pass   = 12 HCP, but no good bid over 1♠
+  N 2S     = 6-9 points, 3+ spades
+  E Pass
+  S Pass*  = A minimum: no game
+     key: Partner has 6 to 9 and three spades. With your minimum opening, game is out of reach.
+     not 3S: You have a minimum opening and partner has 6 to 9. Is there a game?
+     not 4S: You have a minimum opening and partner has 6 to 9. Together that's about 20.
+     not *: Partner raised. With a minimum opening, what now?
+  W Pass
+
+auction recap:
+  You opened 1♠: with 11 HCP and a good six-card suit, your hand was too
+  good for a weak two. Partner raised to 2♠. You are declarer, and so West
+  will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 4-8
+  spades: 0-1 = Nine trumps, missing the queen.
+  hearts: 1-2 = Your Q-4 opposite dummy's K-9-6-3: the ace is out.
+  diamonds: 2-3 = Your J-8-3 opposite dummy's Q-5-4: the ace and king are out.
+  clubs: 1-2 = Two small opposite dummy's K-J-5.
+  remind: You can afford six losers in 2♠. Count them suit by suit in your own hand.
+
+play:
+  1   W D9  N D4  E DT  S D3
+      note: West leads the ♦9. East wins the 10.
+  2   E DA  S D8  W D2  N D5
+  3   E D7  S DJ  W S2  N DQ
+      note: West ruffs the third diamond.
+  4   W HA  N H3  E H2  S H4
+  5   W H5  N H6  E HJ  S HQ
+      note: Your queen wins.
+  6   S SA  W S4  N S5  E S7
+      note: The plan: draw trumps, then lead toward dummy's K-J of clubs.
+  7   S SK  W SQ  N S8  E C3
+      note: West's queen falls: that's all the trumps.
+  8   S C2  W C8  N CJ  E C4
+      note: Lead toward dummy's K-J and play the jack. If West has the queen, it wins.
+  9   N HK  E H8  S C7  W H7
+      note: Dummy's ♥K is a winner. You throw your last club on it.
+  10  N C5  E C6  S S3  W C9
+      note: You ruff dummy's club, and your trumps take the rest.
+  11  S SJ  W HT  N ST  E D6
+  12  S S9  W CQ  N H9  E CT
+  13  S S6  W CA  N CK  E DK
+      note: 9 tricks: 2♠ made with an overtrick.
+
+play recap:
+  You lost three diamonds and the ♥A. 2♠ made with an overtrick.
+
+  With 11 HCP and a good six-card suit, your hand was an opening bid, not
+  a weak two. Partner raised, and you stopped in a partscore with your
+  minimum. A weak two would have told partner the wrong story.

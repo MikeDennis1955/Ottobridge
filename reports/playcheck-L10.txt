@@ -1,0 +1,60 @@
+L10-01: 3NT by S. DD par 9 tricks, scripted 9 (+0).
+
+L10-02: 4H by S. DD par 10 tricks, scripted 10 (+0).
+  GIFT trick 8: W CK (+1)   [note: You ruff West's club.]
+  SLIP trick 8: S H5 (-1)   [note: You ruff West's club.]
+
+L10-03: 3D by S. DD par 8 tricks, scripted 8 (-1).
+
+L10-04: 4S by N. DD par 11 tricks, scripted 12 (+2).
+  LEAD trick 1: E HQ (+1)   [note: East leads the ♥Q, top of his sequence. Dummy's ace wins.]
+  SLIP trick 2: S SK (-1)   [note: Declarer's plan: draw trumps, then run the diamonds. She starts with dummy's king, the high card from the short side.]
+  SLIP trick 3: N SJ (-1)   [note: West shows out, so East has the ♠Q. Declarer leads toward her A-J and plays the jack.]
+  GIFT trick 3: E S9 (+2)   [note: West shows out, so East has the ♠Q. Declarer leads toward her A-J and plays the jack.]
+
+L10-05: 4S by N. DD par 10 tricks, scripted 10 (+0).
+  SLIP trick 4: N H4 (-1)   [note: Over to dummy's ♥Q, so the diamonds can be led from dummy.]
+  GIFT trick 9: E C6 (+1)
+
+L10-06: 3S by S. DD par 9 tricks, scripted 9 (+0).
+
+L10-07: 4S by S. DD par 10 tricks, scripted 10 (+0).
+
+L10-08: 3C by N. DD par 8 tricks, scripted 8 (-1).
+
+L10-09: 5H by E. DD par 13 tricks, scripted 13 (+2).
+
+L10-10: 2S by S. DD par 8 tricks, scripted 9 (+1).
+  LEAD trick 1: W C7 (+1)   [note: West leads a club. East's king beats your queen.]
+
+L10-11: 4H by S. DD par 11 tricks, scripted 11 (+1).
+
+L10-12: 4S by N. DD par 10 tricks, scripted 10 (+0).
+
+L10-13: 2H by N. DD par 8 tricks, scripted 8 (+0).
+  SLIP trick 4: N HQ (-1)   [note: Declarer's plan: drive out the ♥A, draw trumps, then use dummy's diamonds and clubs.]
+  GIFT trick 7: E H8 (+1)
+
+L10-14: 4S by E. DD par 9 tricks, scripted 9 (-1).
+
+L10-15: 4D by N. DD par 9 tricks, scripted 9 (-1).
+
+L10-16: 3S by S. DD par 10 tricks, scripted 10 (+1).
+
+L10-17: 4H by S. DD par 11 tricks, scripted 11 (+1).
+
+L10-18: 4H by E. DD par 9 tricks, scripted 9 (-1).
+
+L10-19: 4S by S. DD par 10 tricks, scripted 10 (+0).
+
+L10-20: 4S by E. DD par 12 tricks, scripted 12 (+2).
+
+L10-21: 4S by E. DD par 9 tricks, scripted 9 (-1).
+
+L10-22: 2S by S. DD par 8 tricks, scripted 9 (+1).
+  SLIP trick 1: S D3 (-1)   [note: West leads the ♦9. East wins the 10.]
+  GIFT trick 3: E D7 (+1)   [note: West ruffs the third diamond.]
+  GIFT trick 8: W C8 (+1)   [note: Lead toward dummy's K-J and play the jack. If West has the queen, it wins.]
+
+L10-23: 3NT by N. DD par 9 tricks, scripted 9 (+0).
+
