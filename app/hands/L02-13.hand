@@ -16,16 +16,16 @@ deal:            # spades  hearts  diamonds  clubs
   W  AT9    52     QJ97   J873
 
 auction:
-  N 2NT    = 21-22 points, balanced
+  N 2NT    = 21-23 points, balanced
   E Pass
   S Pass*  = Fewer than 4 points
-     key: 3 HCP. Opposite 21-22, your side has 25 at most, and usually less. Pass.
+     key: 3 HCP. Opposite 21-23, your side has 26 at most, and usually less. Pass.
      not 3NT: Did you count 3? A raise to 3NT needs 4 or more.
      not *: With fewer than 4 points opposite 2NT, the lesson says pass.
   W Pass
 
 auction recap:
-  Partner's 2NT showed 21-22 points and a balanced hand. With fewer than 4
+  Partner's 2NT showed 21-23 points and a balanced hand. With fewer than 4
   points, your side is very likely short of the 25 needed for game, so you
   pass. North is declarer, because he bid no-trump first, and so East will
   lead to the first trick.

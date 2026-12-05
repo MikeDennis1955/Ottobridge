@@ -15,10 +15,10 @@ deal:            # spades  hearts  diamonds  clubs
 
 auction:
   E Pass
-  S 2NT*   = 21-22 points, balanced
+  S 2NT*   = 21-23 points, balanced
      key: 22 HCP and a balanced hand: 2NT.
      not 1NT: 1NT shows 15-17. You have 22.
-     not 2C: In our system, open 2NT with a balanced 21-22.
+     not 2C: In our system, open 2NT with a balanced 21-23.
      not *: 22 HCP, balanced. What's the opening bid?
   W Pass
   N 3D     = Transfer: 5+ hearts. Please bid 3♥

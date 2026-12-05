@@ -14,9 +14,9 @@ deal:            # spades  hearts  diamonds  clubs
   W  QJT87   3       Q95     T832
 
 auction:
-  S 2NT*   = 21-22 points, balanced
+  S 2NT*   = 21-23 points, balanced
      key: 22 HCP and a balanced hand: 2NT.
-     not 2C: A two-bid shows a five-card suit. Balanced with 21-22, open 2NT.
+     not 2C: A two-bid shows a five-card suit. Balanced with 21-23, open 2NT.
      not 1NT: 1NT shows 15-17. You have 22.
      not *: 22 HCP, balanced. What's the opening bid?
   W Pass
@@ -38,7 +38,7 @@ auction:
 auction recap:
   Over 2NT, transfers work one level higher: 3♦ showed five or more hearts.
   Partner's raise to 4♥ showed six, and enough values for game opposite
-  your 21-22. You are declarer, because you bid hearts first, and so West
+  your 21-23. You are declarer, because you bid hearts first, and so West
   will lead to the first trick.
 
 planning:

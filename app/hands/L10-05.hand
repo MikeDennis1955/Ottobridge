@@ -24,13 +24,13 @@ auction:
      not 2NT: Partner's 2♣ is the start of a description, not the end. Which bid gives her room to tell you more?
      not *: Partner's 2♣ is forcing, but says nothing about clubs. Which bid lets her describe her hand?
   W Pass
-  N 2NT    = Balanced, 23-24 HCP
-     key: Partner's 2NT shows a balanced 23-24.
+  N 2NT    = Balanced, 22-23 HCP
+     key: Partner's 2NT shows a balanced 22-23.
   E Pass
   S 3C*    = Stayman: do you have a 4-card major?
-     key: Partner has 23-24 and you have 4: that's enough for game. Your four spades make Stayman the right tool, just as it was over 1NT or 2NT. Partner's 2NT opening and this 2♣-then-2NT both promise a balanced hand.
+     key: Partner has 22-23 and you have 4: that's enough for game. Your four spades make Stayman the right tool, just as it was over 1NT or 2NT. Partner's 2NT opening and this 2♣-then-2NT both promise a balanced hand.
      not 3NT: A fair shot too, but you have four spades. Is there a tool that finds out whether partner has four as well?
-     not Pass: 4 HCP isn't much, but partner has 23-24. Together that's about 27: enough for game.
+     not Pass: 4 HCP isn't much, but partner has 22-23. Together that's about 27: enough for game.
      not *: You have four spades and enough for game. Which bid asks partner about her majors?
   W Pass
   N 3S     = Four spades
@@ -46,7 +46,7 @@ auction:
 
 auction recap:
   Partner's 2♣ showed a big hand, and your 2♦ waited to hear more. Her 2NT
-  showed a balanced 23-24, and from there you bid just as you would over a
+  showed a balanced 22-23, and from there you bid just as you would over a
   2NT opening: Stayman found the 4-4 spade fit. Partner is declarer, because
   she bid spades first, and so East will lead to the first trick.
 

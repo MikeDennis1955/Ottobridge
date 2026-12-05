@@ -16,11 +16,11 @@ deal:            # spades  hearts  diamonds  clubs
   W  T84    Q6     A9832  T43
 
 auction:
-  N 2NT    = 21-22 points, balanced
+  N 2NT    = 21-23 points, balanced
   E Pass
   S 3C*    = Stayman: do you have a 4-card major?
-     key: Over 2NT, 3♣ is Stayman. You need only 4 points, because partner has 21-22.
-     not Pass: 6 points opposite 21-22 makes 27-28: plenty for game.
+     key: Over 2NT, 3♣ is Stayman. You need only 4 points, because partner has 21-23.
+     not Pass: 6 points opposite 21-23 makes 27-29: plenty for game.
      not 3NT: You have four spades. Ask with 3♣ first.
   W Pass
   N 3S     = Four spades, not four hearts
@@ -34,7 +34,7 @@ auction:
   E Pass
 
 auction recap:
-  Partner's 2NT showed 21-22, so with your 6 you knew there was a game.
+  Partner's 2NT showed 21-23, so with your 6 you knew there was a game.
   Stayman works over 2NT exactly as over 1NT, one level higher. Partner had
   four spades, so you bid 4♠. North is declarer, because North bid spades
   first, and so East will lead to the first trick.
