@@ -114,7 +114,7 @@ export const LESSONS: Lesson[] = [
             'With 10+ pts and a 5-card lower-ranking suit, respond 2 of that suit.',
             'With 12-14 HCP, a balanced hand and no good support for partner\'s suit, respond 2NT.',
           ] },
-          'The practice hands include all the hands from the original exercises for this section (partner opens 1♣, or partner opens 1♠, and you respond).',
+          'In the practice hands for this section, partner opens 1♣ or 1♠, and you choose the response.',
         ] },
       { id: '2.4', name: 'Responding to 1NT and 2NT',
         quote: 'With 8-9 points and a balanced hand, raise to 2NT. With 10+ points and a balanced hand, raise to 3NT.',
