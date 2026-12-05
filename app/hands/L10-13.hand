@@ -1,0 +1,59 @@
+# Lesson 10: partner opens a weak 2H and South, with 12 HCP and a singleton heart, passes. 2H makes; there's no game.
+title: An opening hand, but pass
+id: L10-13
+type: exercise
+lesson: 10
+concepts: 10.7
+student: S
+board: 13
+
+deal:            # spades  hearts  diamonds  clubs
+  N  85      KQT963   J84      T5
+  E  KT96    A82      T97      K94
+  S  AJ74    4        KQ65     Q873
+  W  Q32     J75      A32      AJ62
+
+auction:
+  N 2H     = A weak two: a decent 6-card heart suit, less than an opening hand
+  E Pass   = 10 HCP: not enough to come in at the 3-level
+  S Pass*  = No game, and no fit
+     key: 12 HCP, but a singleton heart. Partner has 5 to 10 HCP, so even opposite her best hand you're short of game, and you have no fit to help her hearts. Pass, and let her play a contract she has chosen.
+     not 2NT: 2NT asks partner for a feature, looking for game. Even if she has one, is there enough for game with your singleton heart?
+     not 2S: A new suit asks partner to bid again, but she has told you about her hand already. Where will the tricks for a higher contract come from?
+     not 3NT: Partner has 5 to 10 HCP and her hearts need entries. With your singleton heart, can you reach them?
+     not *: Partner has six hearts and 5 to 10 HCP. You have 12 and a singleton heart. Is there a game?
+  W Pass   = 12 HCP, but nothing safe to bid
+
+auction recap:
+  Partner's weak 2♥ showed six hearts and 5 to 10 HCP. With a singleton
+  heart and no game in sight, you passed. Partner is declarer, and so East
+  will lead to the first trick.
+
+play:
+  1   E DT  S DK  W DA  N D4
+      note: East leads the ♦10. West takes dummy's king with his ace.
+  2   W CA  N C5  E C4  S C3
+  3   W SQ  N S5  E S6  S SA
+      note: Dummy's ♠A wins.
+  4   S H4  W H5  N HQ  E HA
+      note: Declarer's plan: drive out the ♥A, draw trumps, then use dummy's diamonds and clubs.
+  5   E SK  S S4  W S2  N S8
+  6   E CK  S C7  W C2  N CT
+  7   E H8  S D5  W H7  N HT
+  8   N HK  E H2  S D6  W HJ
+      note: That's all the trumps.
+  9   N DJ  E D7  S DQ  W D2
+      note: Over to dummy's ♦Q.
+  10  S CQ  W C6  N D8  E C9
+      note: Dummy's ♣Q is a winner now. Declarer throws a diamond.
+  11  S SJ  W S3  N H3  E S9
+      note: Declarer ruffs, to get back to her hand.
+  12  N H9  E D9  S S7  W D3
+  13  N H6  E ST  S C8  W CJ
+      note: 8 tricks: 2♥ made.
+
+play recap:
+  Partner lost a diamond, two clubs, a spade and the ♥A: 2♥ made.
+
+  Your 12 HCP helped partner take eight tricks. But there were no more to
+  be had: with your singleton heart, no game was close.

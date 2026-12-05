@@ -1,0 +1,73 @@
+# Lesson 10, Mike's Exercise 2 (South's cards KQT863 QT7 J83 Q): a solid weak two. Everyone passes; 2S makes with an overtrick.
+title: A textbook weak two
+id: L10-10
+type: exercise
+lesson: 10
+concepts: 10.7
+student: S
+board: 10
+
+deal:            # spades  hearts  diamonds  clubs
+  N  74      A962     K95      T643
+  E  952     KJ8      T764     AK5
+  S  KQT863  QT7      J83      Q
+  W  AJ      543      AQ2      J9872
+
+auction:
+  E Pass   = 11 HCP: not quite an opening bid
+  S 2S*    = A weak two: a decent 6-card spade suit, less than an opening hand
+     key: Six spades headed by the K-Q-10, and 10 HCP, several of them in side-suit queens and jacks. That's a solid weak two. The side-suit queens and jacks are just annoying.
+     not 1S: Your 10 HCP include a lot of loose queens and jacks. That's not an opening bid. Is there a bid for a good six-card suit and a weak hand?
+     not Pass: Six good spades and 10 HCP: just right for a weak two.
+     not 3S: A 3-level preempt shows a seven-card suit. You have six.
+     not *: Six good spades and less than an opening bid. What does that open?
+  W Pass   = 12 HCP, but a ragged club suit and nothing safe to bid at the 3-level
+  N Pass   = 7 HCP: no game in sight
+  E Pass   = Nothing to add
+
+auction recap:
+  You opened a weak 2♠, and nobody else had a good bid. You are declarer,
+  and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 4-7
+  spades: 1-2 = Your K-Q-10 opposite dummy's 7-4: the ace and jack are out.
+  hearts: 1-2 = Your Q-10-7 opposite dummy's ace. The king and jack are out.
+  diamonds: 1-2 = Your J-8-3 opposite dummy's K-9-5. The ace and queen are out.
+  clubs: 1 = Your single queen.
+  remind: You can afford six losers in 2♠. Count them suit by suit in your own hand.
+
+play:
+  1   W C7  N C3  E CK  S CQ
+      note: West leads a club. East's king beats your queen.
+  2   E S2  S SK  W SA  N S4
+      note: East switches to a trump. West takes his ace.
+  3   W DA  N D5  E D4  S D3
+      note: West cashes the ♦A.
+  4   W CJ  N C4  E C5  S S3
+      note: You ruff West's club.
+  5   S SQ  W SJ  N S7  E S5
+      note: The plan: draw trumps, then lead toward dummy's ♥A and ♦K. West's jack falls.
+  6   S ST  W D2  N H2  E S9
+      note: That's all the trumps.
+  7   S HQ  W H3  N H6  E HK
+      note: Lead the ♥Q. If West has the king, you lose no heart at all. East has it.
+  8   E CA  S S6  W C2  N C6
+      note: You ruff another club.
+  9   S HT  W H4  N HA  E H8
+  10  N DK  E D6  S D8  W DQ
+      note: Dummy's ♦K wins: West's ace is gone.
+  11  N CT  E D7  S H7  W C8
+      note: Dummy's ♣10 is a winner now. You throw a heart.
+  12  N H9  E HJ  S S8  W H5
+      note: You ruff a heart.
+  13  S DJ  W C9  N D9  E DT
+      note: 9 tricks: 2♠ made with an overtrick.
+
+play recap:
+  You lost a club, a trump, a diamond and the ♥K: 2♠ made with an overtrick.
+
+  A weak two shows a decent six-card suit and less than an opening hand.
+  Your loose queens and jacks made this a weak two, not a one-level
+  opening.

@@ -1,0 +1,84 @@
+# Lesson 10, Mike's Exercise 9 (South's cards): 2D waiting over 2C, then Stayman after 2C-2D-2NT finds the 4-4 spade fit.
+title: Partner opens 2♣
+id: L10-05
+type: exercise
+lesson: 10
+concepts: 10.9, 10.10
+student: S
+board: 5
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AK93    AK4      AQ5      K82
+  E  Q764    T9       J98      QT63
+  S  JT85    Q75      T7       J975
+  W  2       J8632    K6432    A4
+
+auction:
+  N 2C     = Strong and artificial: 22+ points. Forcing
+     key: Partner opens 2♣: a very strong hand, 22 or more. It says nothing about clubs.
+  E Pass
+  S 2D*    = Waiting: nothing to say yet
+     key: 2♦ is the waiting bid. It says nothing about diamonds, and nothing about strength: it just gives partner room to describe her hand.
+     not Pass: Partner's 2♣ is forcing. You must bid, however weak you are.
+     not 3C: Did you think about raising clubs? Partner's 2♣ says nothing about clubs. It just shows a big hand.
+     not 2NT: Partner's 2♣ is the start of a description, not the end. Which bid gives her room to tell you more?
+     not *: Partner's 2♣ is forcing, but says nothing about clubs. Which bid lets her describe her hand?
+  W Pass
+  N 2NT    = Balanced, 23-24 HCP
+     key: Partner's 2NT shows a balanced 23-24.
+  E Pass
+  S 3C*    = Stayman: do you have a 4-card major?
+     key: Partner has 23-24 and you have 4: that's enough for game. Your four spades make Stayman the right tool, just as it was over 1NT or 2NT. Partner's 2NT opening and this 2♣-then-2NT both promise a balanced hand.
+     not 3NT: A fair shot too, but you have four spades. Is there a tool that finds out whether partner has four as well?
+     not Pass: 4 HCP isn't much, but partner has 23-24. Together that's about 27: enough for game.
+     not *: You have four spades and enough for game. Which bid asks partner about her majors?
+  W Pass
+  N 3S     = Four spades
+  E Pass
+  S 4S*    = Game in the 4-4 fit
+     key: You've found eight spades. Bid the game.
+     not 3NT: Partner has four spades and you have four. Isn't the major fit the better game?
+     not Pass: 3♠ isn't the end of it: you and partner have 27 or so together. Is there a game?
+     not *: You've found your 4-4 spade fit. What's the game?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Partner's 2♣ showed a big hand, and your 2♦ waited to hear more. Her 2NT
+  showed a balanced 23-24, and from there you bid just as you would over a
+  2NT opening: Stayman found the 4-4 spade fit. Partner is declarer, because
+  she bid spades first, and so East will lead to the first trick.
+
+play:
+  1   E HT  S H5  W H3  N HA
+      note: East leads the ♥10. Declarer wins the ace.
+  2   N SA  E S4  S S5  W S2
+      note: Declarer's plan: draw trumps, take the diamond finesse, ruff a diamond in dummy, and lead toward the ♣K.
+  3   N SK  E S6  S S8  W D2
+      note: West shows out, so East still has the Q-7. Declarer leaves them for now: the queen is a winner anyway.
+  4   N H4  E H9  S HQ  W H8
+      note: Over to dummy's ♥Q, so the diamonds can be led from dummy.
+  5   S DT  W D3  N DQ  E D8
+      note: Lead toward the A-Q and play the queen. It wins, because West has the king.
+  6   N DA  E D9  S D7  W D4
+  7   N D5  E DJ  S ST  W D6
+      note: Dummy ruffs the third diamond with the ten, too high for East to overruff.
+  8   S C5  W C4  N CK  E C3
+      note: Now a club toward the king. West has the ace and can't stop the king from winning.
+  9   N HK  E C6  S H7  W H6
+  10  N S3  E S7  S SJ  W H2
+      note: Dummy's ♠J wins.
+  11  S CJ  W CA  N C2  E CT
+  12  W DK  N S9  E SQ  S C7
+      note: East takes his ♠Q.
+  13  E CQ  S C9  W HJ  N C8
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  Declarer lost a spade and two clubs. The diamond finesse worked, and a
+  ruff in dummy took care of the third diamond.
+
+  4♠ made: ten tricks, where 3NT had only nine. The diamond ruff was the
+  extra trick. Stayman works after 2♣–2♦–2NT just as it does over a 2NT
+  opening.

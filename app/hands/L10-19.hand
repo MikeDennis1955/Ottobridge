@@ -1,0 +1,88 @@
+# Lesson 10, Mike's Exercise 10 (South's cards AQT3 KQ7 AK53 AJ): open 2C, rebid 2NT (23-24); partner uses Stayman and finds the 4-4 spade fit.
+title: You open 2♣
+id: L10-19
+type: exercise
+lesson: 10
+concepts: 10.9, 10.10
+student: S
+board: 19
+
+deal:            # spades  hearts  diamonds  clubs
+  N  K872    J83      T92      Q74
+  E  5       A542     764      T8532
+  S  AQT3    KQ7      AK53     AJ
+  W  J964    T96      QJ8      K96
+
+auction:
+  S 2C*    = Strong and artificial: 22+ points. Forcing
+     key: 23 HCP and a balanced hand. Too strong for 2NT (21-22). Open 2♣, and rebid 2NT to show 23-24.
+     not 2NT: 2NT shows 21-22. You have 23. Which opening lets you show more?
+     not 1D: A one-level opening can be passed out, and you have 23 HCP. Which opening is forcing?
+     not 3NT: That's a big leap, and it leaves partner no room to look for a major fit. Is there a forcing opening that keeps the auction low?
+     not *: 23 HCP, balanced. What's the strong opening in our system?
+  W Pass
+  N 2D     = Waiting: nothing to say yet
+  E Pass
+  S 2NT*   = Balanced, 23-24 HCP
+     key: 2♣ then 2NT shows a balanced 23-24. Partner can pass with nothing at all; otherwise she uses the same tools as over a 2NT opening.
+     not 3NT: 2NT says it all: a balanced 23-24. Partner can then use Stayman or a transfer. Why leap past them?
+     not 2S: A suit bid shows a long suit. You have a balanced hand. Which rebid says so?
+     not *: You have a balanced 23. What's the rebid for that?
+  W Pass
+  N 3C     = Stayman: do you have a 4-card major?
+  E Pass
+  S 3S*    = Four spades
+     key: Partner's 3♣ is Stayman, just as over a 2NT opening. Show your four spades.
+     not 3D: You have four spades. 3♦ would deny a major.
+     not 3NT: Partner asked a question. Do you have a four-card major?
+     not *: Partner's 3♣ is Stayman. What's your answer?
+  W Pass
+  N 4S     = Game in the 4-4 fit
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You opened 2♣ and rebid 2NT to show a balanced 23-24. Partner used
+  Stayman and found your four spades. You are declarer, because you bid
+  spades first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 2-4
+  spades: 0-1 = Your A-Q-10-3 opposite dummy's K-8-7-2: the jack is out.
+  hearts: 1 = Your K-Q-7 opposite dummy's J-8-3: just the ace.
+  diamonds: 1-2 = Your A-K-5-3 opposite dummy's 10-9-2.
+  clubs: 0-1 = Your A-J opposite dummy's Q-7-4: the king is out.
+  remind: You can afford three losers in 4♠. Count them suit by suit in your own hand.
+
+play:
+  1   W DQ  N D2  E D4  S DK
+      note: West leads the ♦Q. Your king wins.
+  2   S SA  W S4  N S2  E S5
+      note: The plan: draw trumps, then use dummy's ♣Q and a club ruff.
+  3   S SQ  W S6  N S7  E H2
+      note: East shows out, so West has the jack.
+  4   S CA  W C6  N C4  E C2
+      note: Cash the ♣A, then lead the jack toward dummy's queen.
+  5   S CJ  W C9  N C7  E C3
+      note: West doesn't cover, so your jack wins.
+  6   S ST  W SJ  N SK  E H4
+      note: Now draw West's jack.
+  7   N CQ  E C5  S S3  W CK
+      note: Dummy's ♣Q forces out the king, and you ruff.
+  8   S DA  W D8  N D9  E D6
+  9   S HK  W H6  N H3  E HA
+      note: Drive out the ♥A.
+  10  E CT  S D3  W H9  N S8
+      note: East leads a club, and dummy ruffs.
+  11  N HJ  E H5  S H7  W HT
+  12  N H8  E D7  S HQ  W S9
+  13  W DJ  N DT  E C8  S D5
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  You lost the ♥A, a trump to West's last spade, and a diamond: 4♠ made.
+
+  2♣ then 2NT showed your balanced 23-24, and partner bid just as she would
+  over a 2NT opening: Stayman found the 4-4 spade fit.
