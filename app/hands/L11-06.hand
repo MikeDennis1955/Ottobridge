@@ -1,0 +1,84 @@
+# Managing Trumps 1: one loser to ruff. Cash the diamond ace-king and ruff the third diamond in dummy before drawing trumps; three rounds of trumps would leave dummy with none.
+title: A job for dummy's trumps
+id: L11-06
+type: exercise
+lesson: 11
+concepts: 11.2
+student: S
+board: 6
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A72     942     72      KQ853
+  E  964     73      QJT3    AJT9
+  S  853     AKQJ8   AK5     72
+  W  KQJT    T65     9864    64
+
+auction:
+  E Pass
+  S 1H     = 13+ points, at least five hearts
+     not *: 17 points and five hearts: open 1♥.
+  W Pass
+  N 2H     = 6-9 points, 3+ hearts
+  E Pass
+  S 4H     = Game
+     key: 17 points opposite 6-9, with a fit: that's game.
+     not 3H: Partner would pass with 6 or 7, and even then game has a good chance. With 17, bid it.
+     not *: Partner has 6-9 points and a heart fit. You have 17. How high?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Partner raised your 1♥ to 2♥, and with 17 points you bid game. You are
+  declarer, because you bid hearts first, and so West will lead to the
+  first trick.
+
+planning:
+  trumps out: 5
+  losers: 4
+  spades: 2 = Dummy's ace covers one of your three.
+  hearts: 0 = Ace, king, queen, jack.
+  diamonds: 1 = Ace and king, then the 5.
+  clubs: 1 = The ace is missing. Dummy's king-queen take care of the other.
+  remind: You can afford three losers in 4♥. Count them suit by suit in your own hand.
+  remind: Dummy has only two diamonds, and three trumps.
+
+play:
+  1   W SK  N SA  E S4  S S3
+      note: West leads the king of spades. Win dummy's ace.
+  2   N D2  E D3  S DA  W D4
+      note: The plan: cash your diamond ace and king, then ruff your third diamond in dummy. Draw trumps after that.
+  3   S DK  W D6  N D7  E DT
+      note: Dummy is out of diamonds now.
+  4   S D5*  W D8  N H2  E DJ
+      note: Ruff it.
+      D5 key: Ruff your diamond loser now, while dummy still has trumps.
+      D5 not HA: Not so fast! Five trumps are out, so it takes three rounds to draw them, and dummy has only three. Ruff your diamond first.
+      D5 not HK: Not so fast! Five trumps are out, so it takes three rounds to draw them, and dummy has only three. Ruff your diamond first.
+      D5 not HQ: Not so fast! Five trumps are out, so it takes three rounds to draw them, and dummy has only three. Ruff your diamond first.
+      D5 not HJ: Not so fast! Five trumps are out, so it takes three rounds to draw them, and dummy has only three. Ruff your diamond first.
+      D5 not H8: Not so fast! Five trumps are out, so it takes three rounds to draw them, and dummy has only three. Ruff your diamond first.
+  5   N H4  E H3  S HA  W H5
+      note: Dummy's job is done. Now draw trumps.
+  6   S HK  W H6  N H9  E H7
+  7   S HQ  W HT  N S2  E S6
+      note: West's ten falls. Trumps are drawn.
+  8   S C7  W C4  N CQ  E CA
+      note: Lead a club toward dummy's king-queen to knock out the ace.
+  9   E DQ  S H8  W D9  N C3
+      note: Ruff East's diamond.
+  10  S S8  W ST  N S7  E S9
+      note: Give up your spade losers.
+  11  W SQ  N C5  E C9  S S5
+  12  W SJ  N C8  E CT  S HJ
+  13  S C2  W C6  N CK  E CJ
+      note: Dummy's ♣K wins the last trick. 10 tricks: 4♥ made.
+
+play recap:
+  The plan: ruff your third diamond in dummy, then draw trumps. You lost two
+  spades and a club.
+
+  Five trumps were out, and dummy had only three. Draw trumps first, and
+  dummy's three trumps fall on your three rounds: then your ♦5 is a loser
+  too, and you go down. Dummy's trumps had a job to do, so they had to do
+  it first.
