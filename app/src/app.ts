@@ -372,7 +372,7 @@ function renderHome() {
     parts.push(`<div class="welcome"><h1>Welcome</h1><p>Each lesson has a short reading and a set of hands to bid and play. Start with Lesson 1, or jump to any lesson you like.</p><p><b>About the practice hands.</b> Every hand in Ottobridge is scripted. You choose your own bids and plays, and dummy's plays when you are declarer. If your choice matches the script, fine. If it does the same job, such as a touching card, the script's card is played without comment. If our analysis says it would go wrong, we explain why and show the script's choice.</p><p><b>Demonstrations.</b> A few hands carry a yellow <span class="demotag">Demo</span> badge on the table. Those play themselves: press Autoplay to watch, or step through with Next. They pause at the moment that matters.</p><p>New here? We recommend the <b>Orientation Tour</b> first: a one-minute look at the table and the menu.</p><button class="btn primary" id="welcometour">Take the Orientation Tour</button></div>`);
   }
   for (const m of MENUS) {
-    parts.push(`<section class="menu"><h2 class="homeh">${esc(m.title)}</h2><details class="mgoal"><summary>What you'll master</summary><p>${esc(m.goal)}</p></details>`);
+    parts.push(`<section class="menu"><h2 class="homeh">${esc(m.title)}</h2>${m.topics ? `<p class="muted">${esc(m.goal)}</p>` : `<details class="mgoal"><summary>What you'll master</summary><p>${esc(m.goal)}</p></details>`}`);
     if (m.lessons.length || m.planned?.length) {
       parts.push('<div class="lessonlist">');
       for (const n of m.lessons) {
