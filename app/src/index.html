@@ -397,6 +397,8 @@ body.student nav.handlist { display: none; }
 .lt { display: grid; min-width: 0; }
 .lp { font-size: 13px; color: var(--muted); text-align: right; }
 .lrow.soon { cursor: default; opacity: .55; }
+body.student .lrow { grid-template-columns: minmax(0, 1fr) auto; }
+body.student .lrow .ln { display: none; }
 .lrow.soon .ln { background: var(--bg); color: var(--muted); }
 .lend { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 4px 16px 16px; margin: 18px 0; }
 .lstart { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 14px 0; }
@@ -422,6 +424,7 @@ body.student nav.handlist { display: none; }
 #tour .row .muted { margin-right: auto; }
 .tourhi { position: relative; z-index: 50; outline: 3px solid var(--accent) !important; outline-offset: 3px; border-radius: 8px; }
 @media (max-width: 600px) { #crumbs { order: 3; flex-basis: 100%; } .lrow { grid-template-columns: 36px minmax(0, 1fr); } .lp { grid-column: 2; text-align: left; } }
+@media (max-width: 600px) { body.student .lrow { grid-template-columns: minmax(0, 1fr); } body.student .lp { grid-column: 1; } }
 .catwrap { margin-top: 10px; }
 .catwrap .lbl { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted, #777); margin-bottom: 4px; }
 ul.catalogue { list-style: none; padding: 0; margin: 4px 0 0; }

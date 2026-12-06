@@ -282,7 +282,7 @@ function printHand() {
     result = `<h2>Result</h2><p><b>${c.level}${c.strain === 'NT' ? 'NT' : suitSpan(c.strain)}${c.doubled ? ' ' + c.doubled : ''} by ${SEAT_NAME[c.declarer]}, ${res}.</b> Declarer's side took ${t} of 13 tricks.</p>${scoreHTML(L)}`;
   }
   const lesson = lessonMeta(s.lesson);
-  $('#printsheet').innerHTML = `<div class="phead"><div class="pbrand">Ottobridge</div><div>Lesson ${s.lesson}${lesson ? `: ${esc(lesson.title)}` : ''} · Hand ${k + 1} of ${set.length}</div></div>
+  $('#printsheet').innerHTML = `<div class="phead"><div class="pbrand">Ottobridge</div><div>${esc(lname(s.lesson))} · Hand ${k + 1} of ${set.length}</div></div>
     <h1>${prose(s.title)}</h1>
     <p class="pmeta">Dealer ${SEAT_NAME[s.dealer]} · ${VUL_SHORT[s.vulnerable]}</p>
     <div class="pdeal">${handBox('N')}${handBox('W')}<div class="pcomp"></div>${handBox('E')}${handBox('S')}</div>
@@ -363,6 +363,9 @@ function resumeGet(): { lesson: number; id: string } | null { try { return JSON.
 function furthest(): number { return Number(lsGet('furthest') || 0); }
 function markOpened(n: number) { if (n > furthest()) lsSet('furthest', String(n)); }
 const lessonMeta = (n: number) => CATALOG.find(c => c.n === n);
+// Students see lesson titles only; lesson numbers are for us (Reviewer mode).
+const lname = (n: number) => S.mode === 'review' ? `Lesson ${n}: ${lessonMeta(n)?.title ?? ''}` : (lessonMeta(n)?.title ?? `Lesson ${n}`);
+const lshort = (n: number) => S.mode === 'review' ? `Lesson ${n}` : (lessonMeta(n)?.title ?? `Lesson ${n}`);
 const lessonReady = (n: number) => !!LESSONS.find(l => l.n === n) && setOf(n).length > 0;
 
 function renderHome() {
@@ -372,9 +375,9 @@ function renderHome() {
   const parts: string[] = ['<div class="lpage">'];
   if (ri >= 0) {
     const set = setOf(r!.lesson), pos = set.findIndex(x => x.i === ri);
-    parts.push(`<button class="continue" id="cont"><span class="lbl">Continue</span><b>Lesson ${r!.lesson}, hand ${pos + 1} of ${set.length}</b><span>${prose(S.hands[ri].script!.title)}</span></button>`);
+    parts.push(`<button class="continue" id="cont"><span class="lbl">Continue</span><b>${esc(lshort(r!.lesson))}, hand ${pos + 1} of ${set.length}</b><span>${prose(S.hands[ri].script!.title)}</span></button>`);
   } else {
-    parts.push(`<div class="welcome"><h1>Welcome</h1><p>Each lesson has a short reading and a set of hands to bid and play. Start with Lesson 1, or jump to any lesson you like.</p><p><b>About the practice hands.</b> Every hand in Ottobridge is scripted. You choose your own bids and plays, and dummy's plays when you are declarer. If your choice matches the script, fine. If it does the same job, such as a touching card, the script's card is played without comment. If our analysis says it would go wrong, we explain why and show the script's choice.</p><p><b>Demonstrations.</b> A few hands carry a yellow <span class="demotag">Demo</span> badge on the table. Those play themselves: press Autoplay to watch, or step through with Next. They pause at the moment that matters.</p><p>New here? We recommend the <b>Orientation Tour</b> first: a one-minute look at the table and the menu.</p><button class="btn primary" id="welcometour">Take the Orientation Tour</button></div>`);
+    parts.push(`<div class="welcome"><h1>Welcome</h1><p>Each lesson has a short reading and a set of hands to bid and play. Start with the first lesson, or jump to any lesson you like.</p><p><b>About the practice hands.</b> Every hand in Ottobridge is scripted. You choose your own bids and plays, and dummy's plays when you are declarer. If your choice matches the script, fine. If it does the same job, such as a touching card, the script's card is played without comment. If our analysis says it would go wrong, we explain why and show the script's choice.</p><p><b>Demonstrations.</b> A few hands carry a yellow <span class="demotag">Demo</span> badge on the table. Those play themselves: press Autoplay to watch, or step through with Next. They pause at the moment that matters.</p><p>New here? We recommend the <b>Orientation Tour</b> first: a one-minute look at the table and the menu.</p><button class="btn primary" id="welcometour">Take the Orientation Tour</button></div>`);
   }
   for (const m of MENUS) {
     parts.push(`<section class="menu"><h2 class="homeh">${esc(m.title)}</h2>${m.topics ? `<p class="muted">${esc(m.goal)}</p>` : `<details class="mgoal"><summary>What you'll master</summary><p>${esc(m.goal)}</p></details>`}`);
@@ -406,10 +409,10 @@ function renderLesson() {
   const set = setOf(les.n), pr = lessonDone(les.n);
   const nextUp = set.find(x => !progGet(x.h.script!.id)) ?? set[0];
   const practiceBtn = set.length ? `<button class="btn primary big" data-go="${nextUp.i}">${pr.done === 0 ? `Practice this lesson: ${set.length} hand${set.length > 1 ? 's' : ''}` : pr.done < pr.total ? `Continue: hand ${set.findIndex(x => x === nextUp) + 1} of ${set.length}` : 'Play the hands again'}</button>` : '';
-  const parts: string[] = [`<h1>Lesson ${les.n}: ${esc(les.title)}</h1>`];
+  const parts: string[] = [`<h1>${esc(lname(les.n))}</h1>`];
   if (les.date) parts.push(`<div class="muted small">${esc(les.date)}</div>`);
   const unread = (lessonMeta(les.n)?.builds ?? []).filter(n => !lsGet('opened:' + n));
-  if (unread.length) parts.push(`<aside class="lnote">This lesson builds on ${unread.map(n => `<button class="linkbtn" data-lesson="${n}">Lesson ${n} (${esc(lessonMeta(n)?.title ?? '')})</button>`).join(' and ')}. You're welcome to carry on, or start there first.</aside>`);
+  if (unread.length) parts.push(`<aside class="lnote">This lesson builds on ${unread.map(n => `<button class="linkbtn" data-lesson="${n}">${esc(lname(n))}</button>`).join(' and ')}. You're welcome to carry on, or start there first.</aside>`);
   if (set.length && !les.concepts.some(c => c.practice)) parts.push(`<div class="lstart">${practiceBtn}<span class="muted small">${pr.done ? `${pr.done} of ${pr.total} played` : 'Read on first, or start now. The lesson text is always one tap away at the table.'}</span></div>`);
   if (les.intro.length) parts.push(les.introFold ? `<details class="lintro"><summary>${esc(les.introFold)}</summary>${blocksHTML(les.intro)}</details>` : `<div class="lprose">${blocksHTML(les.intro)}</div>`);
   if (les.body) parts.push(`<section class="lconcept">${blocksHTML(les.body)}</section>`);
@@ -443,10 +446,10 @@ function renderWrap() {
     return hs.length ? `<tr><td>${bidSyms(c.name)}</td><td>${ps.length} of ${hs.length} hands played${total ? ` · ${right} of ${total} choices right` : ''}</td></tr>` : '';
   }).join('');
   const retry = set.filter(x => { const p = progGet(x.h.script!.id); return p && p.total && p.right < p.total; });
-  const nextL = CATALOG.find(c => c.n > S.lesson && lessonReady(c.n));
-  el.innerHTML = `<div class="lpage"><h1>Lesson ${les.n} complete</h1><p>Here's how it went, topic by topic.</p><table class="wrapt">${rows}</table>`
+  const order = MENUS.flatMap(m => m.lessons), nextL = order.slice(order.indexOf(S.lesson) + 1).map(n => lessonMeta(n)!).find(c => c && lessonReady(c.n));
+  el.innerHTML = `<div class="lpage"><h1>${esc(lname(les.n))}: complete</h1><p>Here's how it went, topic by topic.</p><table class="wrapt">${rows}</table>`
     + (retry.length ? `<h3>Worth another try</h3><div class="lhands">${retry.map(x => `<button class="lhand" data-go="${x.i}"><b>${prose(x.h.script!.title)}</b><span class="pdone">${progGet(x.h.script!.id)!.right}/${progGet(x.h.script!.id)!.total}</span></button>`).join('')}</div>` : '')
-    + `<div class="row wraprow">${nextL ? `<button class="btn primary" data-lesson="${nextL.n}">Next: Lesson ${nextL.n}, ${esc(nextL.title)}</button>` : ''}<button class="btn" id="tohome">Back to your lessons</button></div></div>`;
+    + `<div class="row wraprow">${nextL ? `<button class="btn primary" data-lesson="${nextL.n}">Next: ${esc(lname(nextL.n))}</button>` : ''}<button class="btn" id="tohome">Back to your lessons</button></div></div>`;
   el.querySelectorAll<HTMLButtonElement>('[data-go]').forEach(b => b.onclick = () => playHand(Number(b.dataset.go)));
   el.querySelectorAll<HTMLButtonElement>('[data-lesson]').forEach(b => b.onclick = () => openLesson(Number(b.dataset.lesson)));
   $('#tohome').onclick = goHome;
@@ -516,7 +519,7 @@ function renderSetbar() {
   const on = S.mode === 'student' && S.view === 'hand';
   bar.hidden = !on; if (!on) return;
   const set = setOf(S.lesson), k = set.findIndex(x => x.i === S.cur);
-  bar.innerHTML = `<span class="setpos">Lesson ${S.lesson} · Hand ${k + 1} of ${set.length}</span><span class="dots">${set.map((x, j) => `<button class="sdot${j === k ? ' cur' : ''}${progGet(x.h.script!.id) ? ' done' : ''}" data-go="${x.i}" aria-label="Hand ${j + 1}${progGet(x.h.script!.id) ? ', played' : ''}" title="${esc(x.h.script!.title)}"></button>`).join('')}</span><button class="btn ghost sm" id="notesbtn">Lesson notes</button>`;
+  bar.innerHTML = `<span class="setpos">${esc(lshort(S.lesson))} · Hand ${k + 1} of ${set.length}</span><span class="dots">${set.map((x, j) => `<button class="sdot${j === k ? ' cur' : ''}${progGet(x.h.script!.id) ? ' done' : ''}" data-go="${x.i}" aria-label="Hand ${j + 1}${progGet(x.h.script!.id) ? ', played' : ''}" title="${esc(x.h.script!.title)}"></button>`).join('')}</span><button class="btn ghost sm" id="notesbtn">Lesson notes</button>`;
   bar.querySelectorAll<HTMLButtonElement>('[data-go]').forEach(b => b.onclick = () => playHand(Number(b.dataset.go)));
   $('#notesbtn').onclick = () => openNotes();
 }
@@ -527,7 +530,7 @@ function openNotes() {
   const les = LESSONS.find(l => l.n === L.script!.lesson);
   const cs = L.script.concepts.map(id => conceptOf(L.script!.lesson, id)).filter(Boolean) as Concept[];
   const d = $('#notesdrawer');
-  d.innerHTML = `<div class="ndhead"><b>Lesson ${L.script.lesson} notes</b><button class="btn ghost sm" id="ndclose" aria-label="Close">✕</button></div><div class="lpage">${cs.map(c => `<h3>${bidSyms(c.name)}</h3>${blocksHTML(c.text)}`).join('') || (les ? blocksHTML(les.intro) : '')}</div><button class="linkbtn" id="ndfull">Open the whole lesson</button>`;
+  d.innerHTML = `<div class="ndhead"><b>${S.mode === 'review' ? `Lesson ${L.script.lesson} notes` : 'Lesson notes'}</b><button class="btn ghost sm" id="ndclose" aria-label="Close">✕</button></div><div class="lpage">${cs.map(c => `<h3>${bidSyms(c.name)}</h3>${blocksHTML(c.text)}`).join('') || (les ? blocksHTML(les.intro) : '')}</div><button class="linkbtn" id="ndfull">Open the whole lesson</button>`;
   d.hidden = false; d.classList.add('open');
   $('#ndclose').onclick = closeNotes;
   $('#ndfull').onclick = () => { closeNotes(); openLesson(L.script!.lesson, cs[0]?.id); };
@@ -536,7 +539,7 @@ function openNotes() {
 function openSystem() {
   const n = Math.max(2, (S.view === 'home' ? resumeGet()?.lesson : S.lesson) || 2); // the lesson in front of the student (on the home page, the last one worked on), not how far they've got
   const d = $('#notesdrawer');
-  d.innerHTML = `<div class="ndhead"><b>Our system: Lesson ${n}</b><button class="btn ghost sm" id="ndclose" aria-label="Close">✕</button></div><div class="lpage"><p class="muted small">What our bids mean at this point in the course. Some of this changes in later lessons.</p>${systemFor(n).map(x => `<h3>${bidSyms(x.head)}</h3>${Array.isArray(x.text) ? `<ul>${x.text.map(y => `<li>${bidSyms(y)}</li>`).join('')}</ul>` : `<p>${bidSyms(x.text)}</p>`}`).join('')}</div>`;
+  d.innerHTML = `<div class="ndhead"><b>Our system: ${esc(lshort(n))}</b><button class="btn ghost sm" id="ndclose" aria-label="Close">✕</button></div><div class="lpage"><p class="muted small">What our bids mean at this point in the course. Some of this changes in later lessons.</p>${systemFor(n).map(x => `<h3>${bidSyms(x.head)}</h3>${Array.isArray(x.text) ? `<ul>${x.text.map(y => `<li>${bidSyms(y)}</li>`).join('')}</ul>` : `<p>${bidSyms(x.text)}</p>`}`).join('')}</div>`;
   d.hidden = false; d.classList.add('open');
   $('#ndclose').onclick = closeNotes;
 }
@@ -561,7 +564,7 @@ function renderCrumbs() {
   if (S.mode !== 'student') { el.innerHTML = ''; return; }
   const L = S.hands[S.cur];
   const bits = [`<button class="crumb" id="cr-home">Lessons</button>`];
-  if (S.view !== 'home' && S.view !== 'glossary' && S.view !== 'scoring') bits.push(`<button class="crumb" id="cr-les">Lesson ${S.lesson}${S.view === 'lesson' ? `: ${esc(lessonMeta(S.lesson)?.title ?? '')}` : ''}</button>`);
+  if (S.view !== 'home' && S.view !== 'glossary' && S.view !== 'scoring') bits.push(`<button class="crumb" id="cr-les">${esc(S.view === 'lesson' ? lname(S.lesson) : lshort(S.lesson))}</button>`);
   if (S.view === 'hand' && L?.script) bits.push(`<span class="crumb cur">${prose(L.script.title)}</span>`);
   if (S.view === 'wrap') bits.push(`<span class="crumb cur">Wrap-up</span>`);
   if (S.view === 'scoring') bits.push(`<span class="crumb cur">Scoring</span>`);
@@ -1127,7 +1130,7 @@ function renderStudentCard(L: Loaded, pos: Pos) {
       : `You are ${SEAT_NAME[s.student]}. ${SEAT_NAME[s.dealer]} deals; ${VUL_TEXT[s.vulnerable]}. Press Next to start the auction. When it's your turn, you choose.`;
     const cid = s.concepts.includes(S.concept) ? S.concept : s.concepts[0];
     const con = cid ? conceptOf(s.lesson, cid) : undefined;
-    if (con) parts.push(`<div class="ccard"><div class="lbl">Lesson ${s.lesson} · ${bidSyms(con.name)}</div><p>“${bidSyms(con.quote)}”</p><button class="linkbtn" id="tolesson">Lesson notes</button></div>`);
+    if (con) parts.push(`<div class="ccard"><div class="lbl">${esc(lshort(s.lesson))} · ${bidSyms(con.name)}</div><p>“${bidSyms(con.quote)}”</p><button class="linkbtn" id="tolesson">Lesson notes</button></div>`);
     parts.push(`<div class="headline">${prose(s.title)}</div><p>${intro}</p>`);
   } else if (st.kind === 'call') {
     const a = s.auction[st.i];
@@ -1329,7 +1332,7 @@ function askPrompt(L: Loaded): string {
   const seats: Seat[] = ['N', 'E', 'S', 'W'];
   const seen = seats.filter(x => isVisible(L, pos, x));
   const lines: string[] = [];
-  lines.push(`I'm a beginning bridge student practicing on a scripted hand (${s.title.replace(/[*_]/g, '')}, Lesson ${s.lesson}). Please tutor me on it at a beginner's level, in plain words. Our bidding agreements at this stage of the course: ${systemFor(s.lesson).map(x => `${x.head}: ${([] as string[]).concat(x.text).join(' ')}`).join(' ')}`);
+  lines.push(`I'm a beginning bridge student practicing on a scripted hand (${s.title.replace(/[*_]/g, '')}, lesson "${lessonMeta(s.lesson)?.title ?? s.lesson}"). Please tutor me on it at a beginner's level, in plain words. Our bidding agreements at this stage of the course: ${systemFor(s.lesson).map(x => `${x.head}: ${([] as string[]).concat(x.text).join(' ')}`).join(' ')}`);
   lines.push(`Only use what I can see below. Don't guess at the hidden hands beyond what the bidding and the play so far show.`);
   lines.push('');
   lines.push(`I am ${SEAT_NAME[s.student]}. Dealer: ${SEAT_NAME[s.dealer]}. Vulnerable: ${s.vulnerable === 'none' ? 'none' : s.vulnerable}.`);
