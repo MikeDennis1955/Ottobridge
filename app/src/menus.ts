@@ -25,6 +25,6 @@ export const MENUS: Menu[] = [
     key: 'advanced', title: 'Advanced Topics',
     goal: 'For players comfortable with everything above. These lessons are not written yet; here is what we have in mind.',
     lessons: [],
-    topics: ['Limit raises and Jacoby 2NT', 'Double Trouble: negative, responsive and support doubles', 'The Compleat Notrump: Texas transfers and Smolen', 'Two-suited hands: Michaels, Unusual Notrump, Cappelletti', 'Artificial forcing bids: new minor forcing, fourth suit forcing', 'Advanced play: strip and throw-in, squeezes, trump coups'],
+    topics: ['Limit raises and Jacoby 2NT', 'Double Trouble: negative, responsive and support doubles', 'The Compleat Notrump: Texas transfers and Smolen', 'Two-suited hands: Michaels, Unusual Notrump, Cappelletti', 'Artificial forcing bids: new minor forcing, fourth suit forcing', 'Inverted minors', 'Lebensohl', 'Advanced play: strip and throw-in, squeezes, trump coups'],
   },
 ];
