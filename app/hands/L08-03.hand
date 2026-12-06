@@ -1,0 +1,72 @@
+# Lesson 8, Exercise 1 from the lesson text: AJ97 KQ3 KJ4 T72. Four spades, no five-card major, no four-card minor: open 1C.
+title: Four spades, but not 1♠
+id: L08-03
+type: exercise
+lesson: 8
+concepts: 8.2
+student: S
+board: 3
+
+deal:            # spades  hearts  diamonds  clubs
+  N  863     J74     Q85     KJ53
+  E  KT4     9652    AT7     Q64
+  S  AJ97    KQ3     KJ4     T72
+  W  Q52     AT8     9632    A98
+
+auction:
+  S 1C*    = 13+ points, 3+ clubs
+     key: 14 HCP, balanced, too weak for 1NT. Under our old rules you'd open 1♠, but that now shows five. With no four-card minor, open a three-card minor: with three in each, 1♣.
+     not 1S: 1♠ now promises five spades. You have four. What do you open with no five-card major?
+     not 1D: Close! With three cards in each minor, we open 1♣.
+     not 1NT: Did you count 15? 14 is one short of a 1NT opening.
+     not Pass: Did you count your points? 14 is enough to open.
+     not *: With no five-card major and no four-card minor, which suit do you open?
+  W Pass
+  N 1NT    = 6-9 points, balanced, no 4-card major
+  E Pass
+  S Pass*  = No game: at most 23
+     key: Partner showed 6-9 and no four-card major, so there's no spade fit. 14 plus 9 is 23 at most. Pass.
+     not 2S: Partner's 1NT denies four spades, and you have only four. Is there a fit to look for?
+     not 2NT: Did you add it up? 14 plus partner's 6-9 can't reach 25.
+     not *: Did you add it up? 14 plus 6-9 can't reach 25.
+  W Pass
+
+auction recap:
+  You opened your three-card club suit: 1♠ would have promised five.
+  Partner's 1NT showed 6-9 points and no four-card major, so there was no
+  spade fit, and no game. North is declarer, because he bid no-trump first,
+  and so East will lead to the first trick.
+
+play:
+  1   E H2  S HQ  W HA  N H4
+  2   W HT  N H7  E H5  S HK
+      note: West returns partner's suit. Dummy's king wins.
+  3   S DK  W D2  N D5  E DA
+      note: Declarer's plan: set up the diamonds and dummy's spades, and keep East, who has the long hearts, off lead. First drive out the ♦A.
+  4   E H9  S H3  W H8  N HJ
+      note: East's last heart is now a winner. Declarer must not let East in.
+  5   N S3  E S4  S S9  W SQ
+      note: A spade toward dummy's A-J-9. If West wins, that's fine: West has no hearts left to lead.
+  6   W D6  N D8  E DT  S DJ
+  7   S D4  W D9  N DQ  E D7
+      note: Back to declarer's ♦Q, to lead spades toward dummy again.
+  8   N S6  E ST  S SJ  W S2
+      note: Another spade toward dummy. The jack wins.
+  9   S SA  W S5  N S8  E SK
+      note: The ace drops East's king.
+  10  S S7  W D3  N C3  E C4
+      note: Dummy's last spade is a winner.
+  11  S C2  W C8  N CK  E C6
+      note: A club toward declarer's K-J. The king wins.
+  12  N C5  E CQ  S C7  W C9
+      note: Declarer gives up a club.
+  13  E H6  S CT  W CA  N CJ
+      note: East takes his heart at last. 8 tricks: 1NT made with an overtrick.
+
+play recap:
+  The plan: drive out the ♦A, then build spade tricks in dummy, always
+  letting West, not East, win a trick. East's long heart came in only at
+  the end.
+
+  1NT made with an overtrick. Without a five-card major, you opened 1♣,
+  and partner's 1NT showed there was no spade fit to find.

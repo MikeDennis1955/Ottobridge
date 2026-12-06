@@ -1,0 +1,80 @@
+# Lesson 7, new hand (2026-11-29). North deals and passes. The 1NT overcall: 15-17, balanced, with their suit stopped. Partner has a weak hand and passes.
+title: 1NT overcall with hearts stopped twice
+id: L07-17
+type: exercise
+lesson: 7
+concepts: 7.5
+student: S
+board: 17
+
+deal:            # spades  hearts  diamonds  clubs
+  N  T7     762     KT8     Q7654
+  E  AK96   KQ954   J7      J2
+  S  Q83    AJ83    AQ53    A8
+  W  J542   T       9642    KT93
+
+auction:
+  N Pass   = Not enough to open
+  E 1H     = 13+ points, 4+ hearts
+  S 1NT*   = 15-17 points, balanced, hearts stopped
+     key: Seventeen points, balanced, and A-J-8-3 in East's suit: exactly a 1NT overcall. If West leads a heart, it runs into your ace-jack.
+     not X: A takeout double asks partner to bid one of the other suits, and you have four of East's hearts. What bid shows a balanced 15 to 17 with their suit stopped?
+     not 2D: Your diamonds aren't long enough to overcall at the 2-level. With a balanced 17 and hearts well stopped, is there a better description?
+     not Pass: With 17 points you'd have opened 1NT. Does East's opening stop you from showing the same hand?
+     not *: Balanced, 17 points, and A-J in East's suit. What does the lesson say that shows?
+  W Pass   = Nothing to say
+  N Pass   = 5 points: not enough to raise
+  E Pass   = Nothing more to say
+
+auction recap:
+  Partner passed and East opened 1♥. Your 1NT overcall showed 15 to 17,
+  balanced, with hearts stopped. Partner, with only 5 points, passed, just
+  as she would over a 1NT opening. You are declarer, because you bid
+  no-trump first, and so West will lead to the first trick.
+
+planning:
+  winners: 6-8
+  spades: 0 = Only the queen, and the ace and king are missing.
+  hearts: 2 = The ace, and the jack too: West led the 10, and East's king and queen sit in front of your ace-jack.
+  diamonds: 3-4 = The ace, king and queen. A fourth if they split 3-3.
+  clubs: 1-2 = The ace. Dummy's queen wins if West holds the king.
+  remind: You need 7 tricks. Count the obvious winners in each suit.
+  remind: East opened 1♥. Who is likely to hold the missing high cards?
+
+play:
+  1   W HT   N H2   E H4   S HJ
+      note: West leads partner's suit. East plays low, and your jack wins.
+  2   S DA   W D2   N D8   E D7
+      note: Start on the diamonds.
+  3   S CA   W C3   N C4   E C2
+      note: Now the clubs: the ace first.
+  4   S C8   W C9   N CQ   E CJ
+      note: Lead toward dummy's queen. East opened, so he is more likely to hold the king, but it costs nothing to try. Here West plays low, and the queen wins.
+  5   N DK   E DJ   S D3   W D4
+      note: Dummy's ♦K. East's jack falls.
+  6   N DT*  E H5   S D5   W D6
+      DT key: Cash dummy's ♦10 now, while you're in dummy. The high card from the short side: then your ♦Q can win too.
+      DT not H: Look at the diamonds first: dummy's lone ♦10 will be stuck there once you leave. Can you cash it now?
+      DT not C: Look at the diamonds first: dummy's lone ♦10 will be stuck there once you leave. Can you cash it now?
+      DT not S: Look at the diamonds first: dummy's lone ♦10 will be stuck there once you leave. Can you cash it now?
+      note: Dummy's ♦10 wins, and the diamonds can't get stuck.
+  7   N H7   E H9   S HA   W S2
+      note: Back to your hand with the ♥A.
+  8   S DQ   W D9   N C5   E S6
+      note: Your ♦Q: that's eight tricks.
+  9   S H8   W S4   N H6   E HQ
+      note: Now you have to let them in.
+  10  E SA   S S3   W S5   N S7
+  11  E SK   S S8   W SJ   N ST
+  12  E HK   S H3   W CT   N C6
+  13  E S9   S SQ   W CK   N C7
+      note: Your ♠Q wins the last trick. 9 tricks: 1NT made with two overtricks.
+
+play recap:
+  The plan: take your tricks before giving up the lead: the two heart
+  winners, four diamonds and the ♣A, and try dummy's ♣Q. Cashing dummy's
+  ♦10 while you were there kept the diamonds from getting stuck.
+
+  The ♥10 lead ran into your A-J, just as the 1NT overcall had promised.
+  Without that stopper, the defenders could have taken a string of
+  hearts.

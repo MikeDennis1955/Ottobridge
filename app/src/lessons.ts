@@ -1,8 +1,8 @@
 // Lesson text for the student's lesson pages. Mike's text, verbatim from the lesson PDFs,
 // split at his own headings and assigned to the concept ids used in the .hand files.
 // Blocks: a plain string is a paragraph; {list: [...]} is a bullet list; {h: '...'} a small heading.
-export type Block = string | { list: string[] } | { h: string } | { sub: string } | { pre: string } | { auction: string[] } | { note: string } | { ol: string[] } | { aside: string; text: string[] }; // aside: a boxed sidebar in Mike's text // auction: calls in order, North deals
-export interface Concept { id: string; name: string; quote: string; text: Block[]; practice?: Block[] }
+export type Block = string | { list: string[] } | { h: string } | { sub: string } | { pre: string } | { auction: string[] } | { note: string } | { ol: string[] } | { aside: string; text: string[] } | { fold: string; text: string[] }; // aside: a boxed sidebar in Mike's text // auction: calls in order, North deals
+export interface Concept { id: string; name: string; quote: string; text: Block[]; practice?: Block[]; part?: string; partIntro?: Block[] } // part: a major heading that opens a group of concepts
 export interface Lesson { conceptsSub?: boolean; n: number; title: string; date?: string; introFold?: string; intro: Block[]; concepts: Concept[]; outro?: Block[]; practiceIntro?: Block[]; body?: Block[] } // practiceIntro: lead-in above the Practice button at the end
 
 export const LESSONS: Lesson[] = [
@@ -506,6 +506,189 @@ export const LESSONS: Lesson[] = [
         ] },
     ],
   },
+  {
+    n: 7, title: 'Competitive Bidding', date: '28 June 2021',
+    practiceIntro: [
+      { h: 'The practice hands' },
+      'In this lesson the opponents get into the auction too, so the hands come in two kinds:',
+      { list: [
+        '**Some you declare.** Your side wins the auction, you play the hand from South, and the planning pause before trick one works as before.',
+        '**Some you defend.** East-West win the auction, East is declarer, and you, South, make the opening lead, as in Lesson 6. After the lead the hand plays itself, stopping only when there is a card for you to choose.',
+      ] },
+      'Either way, the bidding is the main event. Watch especially for the moments when the opponents bid over your side and you must decide whether to bid again: count your trumps.',
+    ],
+    intro: [
+      'When the opponents open the bidding, our focus in the auction changes somewhat. The prospect of a game contract for our side, though certainly not eliminated, has become more remote, and so the interest is less about deciding whether our side has the high-card strength for a game contract and more about determining whether we have a suit fit with which we can compete. At the same time, bidding after the opponents have started the auction can help to guide a possible line of attack on defense, which is at least one strong possibility after they have started the auction. The guiding principles in whether or not to enter the auction focus less on total point-count and more on suit length and quality. Here are some general principles.',
+    ],
+    concepts: [
+      { id: '7.1', name: 'Overcalls: fewer points, a better suit',
+        part: 'General principles: suit and fit over points',
+        quote: 'You should have a somewhat better suit to “overcall”, i.e., enter the auction after the opponents have opened.',
+        text: [
+          'The high-card requirements for entering the auction are reduced, compared to opening the bidding. You could consider bidding over the opponents with as few as 10 points.',
+          'You should have a somewhat better suit to “overcall”, i.e., enter the auction after the opponents have opened. At least 5 cards long, and preferably with some good cards in the suit. This latter consideration should be eased up for major suits, especially spades, as your side has an advantage if you can compete in the higher-ranking suits.',
+          'When opening the bidding, you will typically open all hands with 13 HCP, but when overcalling, this imperative is less of a factor. You might well pass over the opponents\' opening bid with a directionless hand of 13 HCP or even more, although we will find a way below to bid some of those hands.',
+        ] },
+      { id: '7.2', name: 'When to pass',
+        quote: 'Don\'t try to get into the bidding in most cases with substantial length and/or strength in the opponents\' suit(s).',
+        text: [
+          'Don\'t try to get into the bidding in most cases with substantial length and/or strength in the opponents\' suit(s). This sounds like a hand in which neither side has a good fit, and plenty of reason to let the opponents overbid.',
+        ] },
+      { id: '7.3', name: 'Advancing an overcall',
+        quote: 'The key factor in competing further is how well your hand fits with partner.',
+        text: [
+          'The partner of the overcaller (sometimes called the “advancer”) should remember that the range of overcaller\'s strength is decreased by 3 points or so relative to the strength shown by an opening bid. As compared to responding to an opening bid, advancer should not feel pressured to “keep the bidding open” with every random 6- or 7-point hand. Instead, the key factor in competing further is how well your hand fits with partner. With a strong fit in partner\'s suit (4 cards or more), it can make sense to “advance” the bidding by raising partner with as few as 5 or 6 HCP, but a somewhat stronger hand without a good fit might pass.',
+        ] },
+      { id: '7.4', name: 'How high should we compete? (Count your trumps)',
+        quote: 'With 8 trumps together, be willing to compete to the 2-level; with 9, to the 3-level.',
+        text: [
+          'Once both sides are bidding, the question is less “how many points do we have?” and more “how many trumps do we have between us?” A handy guide: with 8 trumps together, be willing to compete to the 2-level; with 9, to the 3-level. With only 8, think twice before bidding at the 3-level, and let the opponents have the last word. To count, add what partner has promised to what you hold: an overcall promises 5 cards, and a takeout double (coming up later) usually promises 4 in an unbid major.',
+          'This guide has a name, the Law of Total Tricks (or just “the Law”), and there\'s a reason it works. You don\'t need the reason to use it, but if you\'re curious, open the box below.',
+          { fold: 'Why does this work? (more advanced)', text: [
+            'Picture both sides playing in their own best trump suit: we\'re in hearts, say, and they\'re in spades. Now add the tricks we\'d take in hearts to the tricks they\'d take in spades.',
+            'First surprise: moving the high cards around changes who takes how many, but hardly changes that total. Take their ace and our king in the same suit. If our king sits behind their ace (on its left), the king takes a trick for us, whether we\'re declaring or defending. If it sits in front of the ace, it\'s a loser for us either way, and the opponents gain that trick, again whether they\'re declaring or defending. A layout that\'s good for one side is bad for the other, so the total stays put.',
+            'Second surprise: players who\'ve studied thousands of deals find the total comes out very close to the total number of trumps. If we have 9 hearts and they have 8 spades, the two sides together will take about 17 tricks.',
+            'So suppose they bid 2S and we have 9 hearts. If they\'d take 8 tricks in spades, we should take about 9 in hearts, and 3H makes. If they\'d take 9, we\'d take about 8, so 3H goes down one, but they\'d have made 3S, and down one usually costs less than letting them make their contract. Either way, bidding 3H was right. With only 8 hearts, the arithmetic doesn\'t work out as well, which is why we\'re reluctant.',
+          ] },
+        ] },
+      { id: '7.5', name: 'Balanced, 15-17, their suit stopped',
+        part: 'The 1NT overcall',
+        partIntro: ['Some good hands don\'t fit the general principles above: a strong balanced hand, or an opening hand with no long suit of its own. Two special calls handle them. The first is the 1NT overcall.'],
+        quote: 'An overcall of 1NT shows the same general hand as an opening 1NT bid, with the proviso that you promise some strength in opener\'s suit.',
+        text: [
+          'An overcall of 1NT shows the same general hand as an opening 1NT bid, with the proviso that you promise some strength in opener\'s suit. After all, the opponents have already named a suit that is the most likely line of defensive attack against your possible NT contract, so you want to be able to keep them from running a bunch of tricks in that suit.',
+        ] },
+      { id: '7.6', name: 'What the double shows',
+        part: 'The takeout double',
+        quote: 'The double of an opening bid is used to show opening bid values and support for the other suits.',
+        text: [
+          'This is another conventional bid, i.e., a call that means something other than its nominal meaning. It is even more universally played than the Stayman convention we studied earlier, and pops up more often. We will motivate this convention with an example: assume that your right-hand opponent has dealt and opened 1H. What do you bid with this hand?',
+          { pre: 'S: KJ52\nH: 9\nD: AT74\nC: KQ86' },
+          'Nice hand! If RHO had passed, we would have cheerfully opened the hand, probably with 1C. But overcalling is unappealing. We have plenty of points to bid, but no clear direction, and especially no 5-card suit of our own. Notably, and canonically for our purposes, we have strong support in any of the other three suits than the one bid by RHO.',
+          'The solution for this hand type is to Double the opening 1H bid. The nominal purpose of the double is to express skepticism about the viability of the opponent\'s suggested contract with the hope of a big payday in defensive tricks. But that is extremely unlikely at the 1-level, both because you\'ll have to take a lot of tricks on defense to show a profit and because the opponents can cheaply escape to a more playable spot, forewarned that you hold a fistful of their proposed trump suit. So using the double to penalize the opponents at this level is almost entirely worthless. Instead, the double of an opening bid is used to show the hand type above, i.e., opening bid values and support for the other suits. Ideally, this “takeout double” promises 4-card support for any unbid major suit, although if you use it against a minor-suit opening, it could be based on 4 cards in one major and 3 cards in the other.',
+        ] },
+      { id: '7.7', name: 'Partner must bid; don\'t tell the story twice',
+        quote: 'If your left-hand opponent passes your double, partner is absolutely required to bid, even if (especially if) they have no points at all.',
+        text: [
+          'The name “takeout double” points to one very important aspect of the convention: if your left-hand opponent passes your double, partner is absolutely required to bid, even if (especially if) they have no points at all. Allowing the opponents to play a doubled contract at the one-level, especially when you don\'t have their trump suit, is likely to be a disastrous mistake. This in turn means that the doubler needs to tread very carefully in bidding more. For example, with the hand above and facing the following auction:',
+          { auction: ['', '1H', 'Dbl', 'P', '1S', '2H', '?'] },
+          'Be careful! It seems obvious to raise partner\'s suit, but in fact, you must pass. You forced partner to bid and suggested spades with your takeout double. Partner may have 0 HCP and maybe only a 3-card spade suit. Raising partner\'s spades would be an example of “telling the same story twice”, that is, you\'ve already described your hand quite accurately. If there\'s more to be done, it should be up to partner to compete further.',
+        ] },
+      { id: '7.8', name: 'Answering a takeout double',
+        quote: 'After your takeout double, any forced bid by partner shows only 0-9 HCP. With 10 or more HCP, partner should make a more aggressive bid.',
+        text: [
+          'After your takeout double, any forced bid by partner (forced if your LHO passes the double) shows only 0-9 HCP. With 10 or more HCP, partner should make a more aggressive bid, perhaps by jumping a level at her turn, e.g.:',
+          { auction: ['', '1H', 'Dbl', 'P', '2S'] },
+          'Even that is not forcing, just announcing that your side has most of the points and picking a suit based on your promise of support for the unbid spade suit. With the minimum takeout double we started with, it\'s a close call whether to bid again. On the one hand, your hand is better having heard your partner\'s enthusiasm, but again, you don\'t actually have much extra for your double. Both a (conservative) pass and an (aggressive) bid of 3S could be right.',
+          'It\'s not likely to come up, but for the doubler\'s partner to show a strong interest in game, that is, 13 or more points, they should “cue-bid”, i.e. bid the opponent\'s suit, to show a hand of opening strength or more. In this case, a bid of 2H from partner is how she could show such a strong hand. Note that this bid doesn\'t suggest playing in the opponent\'s heart suit, but rather shows an opening hand and usually confirms an interest in the unbid major, in this case spades.',
+        ] },
+      { id: '7.9', name: 'Double, then bid your own suit',
+        quote: 'A takeout double can also be used to show a very strong hand with its own suit.',
+        text: ['Note that a takeout double can also be used to show a very strong hand with its own suit, typically at least 17+ HCP and a decent 5-card or longer suit. The doubler shows this hand by bidding the suit at her next turn.'] },
+    ],
+  },
+  {
+    n: 8, title: 'Five-Card Majors', date: '5 July 2021',
+    practiceIntro: [
+      { h: 'The practice hands' },
+      'This lesson is about bidding, so the practice hands focus on the auction: you make every call for your side. Some hands you declare; in others partner declares and you watch from dummy\'s seat, or press Claim to skip to the result.',
+      'Three of the hands are old friends: deals from Lesson 2, bid again with five-card majors. Watch for what changes, and what doesn\'t.',
+      'Your six exercises from the lesson text are among the hands too.',
+    ],
+    intro: [
+      'With the pedagogical aim of keeping things as simple as possible (yes, I know...), our initial discussion of bidding made no effective distinction between major and minor suits. Our original chart of opening bids stated that an opening of 1 of a suit promised 4 or more cards in that suit. In fact, most bridge partnerships agree not to open major suits (hearts and spades) with fewer than five cards in the suit. There are two primary reasons to make this distinction.',
+      { ol: [
+        'Bidding a major suit takes up more room at the important one-level. In the constricted universe of our bidding language, space is at a premium, and it is a sound principle that bids which take up more bidding real estate should be more precise in what they are promising.',
+        'The differential scoring between minors and majors (20 points per trick vs 30 points per trick) makes game contracts substantially more attractive in the major suits. Thus our bidding system logically ought to provide more precise tools for uncovering the desirable 8+ card major-suit fit than minor-suit fits. More often than not, game-going hands with minor-suit fits will seek to play in no-trump.',
+      ] },
+      'In one sense, this is a small change: henceforth an opening bid of 1H or 1S promises a 5-card or longer suit, rather than the 4-card suit we originally stated. However, there are a number of implications for other opening bids as well as for responses and rebids. We\'ll take them in the order they come up in the auction.',
+    ],
+    concepts: [
+      { id: '8.1', name: '1H and 1S promise five cards',
+        part: 'Opening the bidding',
+        quote: 'In the major suits (hearts and spades) an opening bid promises 5 or more cards in the bid suit.',
+        text: [
+          'A bid of 1 of a suit still shows 13+ points. In the major suits (hearts and spades), an opening bid now promises 5 or more cards in the bid suit. The other guidelines are unchanged:',
+          { list: [
+            'With two long suits, prefer to open the longer under most circumstances.',
+            'With two 5-card suits, open the higher-ranking suit first.',
+          ] },
+          'Balanced hands with 15-17 HCP still open 1NT (21-22, 2NT; 23-25, 3NT), and a two-bid still shows 22+ points and at least a 5-card suit, forcing partner to respond.',
+        ] },
+      { id: '8.2', name: 'No five-card major? Open a minor',
+        quote: 'In the minor suits, an opening bid tends to promise 4 cards, but can be made with as few as 3 cards.',
+        text: [
+          'Occasionally you hold the 13+ points you need to open but without either a 5-card major or a 4-card minor. For example, you could hold a hand with 4 spades, 4 hearts, 3 clubs and 2 diamonds, with 13 or 14 HCP. We will open such hands in our 3-card minor suit, i.e., in this example we would open 1C. So an opening bid in a minor, while usually indicating a 4-card or longer suit, may sometimes be based on a 3-card suit.',
+          { list: [
+            'With two 4-card suits (now always including at least one minor), bid the lower-ranking one first.',
+            'With no 4-card minor, open your 3-card minor. With three cards in each minor, open 1C.',
+          ] },
+          'That last rule isn\'t universal: some players open the better of two 3-card minors. But opening 1C means a 1D opening almost always shows four or more diamonds.',
+          { pre: 'S: AJ97\nH: KQ3\nD: KJ4\nC: T72' },
+          'Under our previous agreement, we would have opened this hand 1S, but that would now show a 5-card suit. We don\'t have a 4-card minor and are too weak for 1NT (14 HCP), so we bid a 3-card minor: 1C.',
+        ] },
+      { id: '8.3', name: 'Raising a major with three',
+        part: 'Responding',
+        quote: 'Responder should feel more comfortable raising a major-suit opening with as little as 3-card support.',
+        text: [
+          'Responder should feel more comfortable raising a major-suit opening with as little as 3-card support. Partner has promised five, and your three make eight: a fit.',
+          { list: [
+            'With 6-9 points and at least 3-card support for partner\'s major suit, raise partner\'s bid to 2 of their suit.',
+            'With an opening hand or better and at least 4-card support, raise to 3 (forcing to game).',
+            'With 10+ points and a 5-card lower-ranking suit, respond 2 of that suit.',
+          ] },
+          'For example, partner opens 1H and you hold:',
+          { pre: 'S: KT532\nH: Q74\nD: 42\nC: Q95' },
+          'Previously, when partner might have held a 4-card heart suit, we would have been tempted to respond in our 5-card spade suit. But since we know partner has at least 5 hearts, support her suit: 2H.',
+          'And with a strong hand, you can afford to take your time. Partner opens 1H, and you hold:',
+          { pre: 'S: AQT5\nH: K5\nD: AJT753\nC: 3' },
+          'Respond 2D. With this much strength opposite an opening bid, you will have room at your next opportunity to bid spades, or to support hearts. Get this auction moving with a bid that at least hints at your strength.',
+        ] },
+      { id: '8.4', name: 'Over a minor, show your major',
+        quote: 'Responder should strain to respond to a minor-suit opening bid with a 4-card or longer major suit.',
+        text: [
+          'Conversely, responder should avoid raising opener\'s minor suit with fewer than 4 cards, or preferably 5. Opener may have only three.',
+          'Responder should strain to respond to a minor-suit opening bid with a 4-card or longer major suit. Responses of 1NT or a raise of opener\'s minor deny a 4-card major.',
+          { list: [
+            'With 6+ points and a 4+ card higher-ranking suit, respond 1 of that suit. With both majors, bid 1H first.',
+            'With 6-9 points and at least 4-card support (prefer 5) for partner\'s minor suit, and lacking a major suit to respond in, raise partner\'s bid to 2 of their suit.',
+            'With 6-9 HCP and a balanced hand without a 4-card major, and holding poor support for partner\'s suit, respond 1NT.',
+            'With 12-14 HCP and a balanced hand and no good support for partner\'s suit, respond 2NT.',
+          ] },
+          'For example, partner opens 1D and you hold:',
+          { pre: 'S: 7532\nH: Q75\nD: KQT7\nC: 65' },
+          'Respond 1S. It\'s tempting to raise partner\'s suit with such chunky support, but it\'s a minor. With likely just one bid for this hand, use it to show your 4-card major.',
+        ] },
+      { id: '8.5', name: 'Opener\'s second bid',
+        part: 'Opener\'s second bid',
+        quote: 'Opener\'s rebid of their original suit, especially a major, will usually show 6 or more cards in that suit.',
+        text: [
+          'Opener\'s rebid of their original suit, especially a major, will usually show 6 or more cards in that suit. A few other second bids come up in the practice hands:',
+          { list: [
+            'Raise partner\'s major response to 2 with 4-card support.',
+            'With a balanced minimum (13-14), rebid 1NT.',
+            'With a second suit, bid it, as long as it ranks below your first suit or can be bid at the 1 level.',
+          ] },
+          'For example, you open 1H and partner responds 1S. You hold:',
+          { pre: 'S: 7\nH: KQT92\nD: AT94\nC: Q87' },
+          'Rebid 2D. Partner\'s 1S response has somewhat taken the wind out of your sails, so put the brakes on with a modest rebid. 2D shows your second suit and is no stronger than 1NT; 1NT would promise a balanced hand, and a singleton spade isn\'t balanced.',
+          'And remember Stayman? You open 1NT and partner bids 2C. You hold:',
+          { pre: 'S: K76\nH: A76\nD: Q3\nC: AQJ74' },
+          'Rebid 2D. Partner\'s response doesn\'t show a club suit at all. Rather he is asking if you have a 4-card major. You do not, and 2D is the correct answer to that question.',
+        ] },
+    ],
+    outro: [
+      { fold: 'The revised bidding chart (Lessons 2, 5, 7, and 8 together)', text: [
+        '**Opening bids.** Balanced: 15-17 HCP, 1NT; 21-22, 2NT; 23-25, 3NT. Otherwise 1 of a suit with 13+ points: **a major promises 5+ cards; a minor usually 4, sometimes 3.** With two 4-card suits, bid the lower; with two long suits, the longer; with two 5-card suits, the higher. 2 of a suit: 22+ points and a 5+ card suit, forcing.',
+        '**Responding to 1 of a suit**, roughly in order of attractiveness: fewer than 6 points, pass. **6-9 and 3+ card support for partner\'s major: raise to 2.** **6-9 and 4+ (prefer 5) for partner\'s minor, with no major to bid: raise to 2.** An opening hand or better and 4+ card support: raise to 3, forcing. 6+ and a 4+ card higher-ranking suit: bid it at the 1 level. **6-9 HCP, balanced, no 4-card major to bid, poor support: 1NT.** 10+ and a 5-card lower-ranking suit: bid it at the 2 level. 12-14 HCP, balanced, no good support: 2NT.',
+        '**Responding to 1NT:** 7 or fewer points and no long suit, pass; 7 or fewer and a long suit other than clubs, 2 of it, to play. 8-9 balanced without a 4-card major, 2NT (invitational); 10+, 3NT. 8+ with one or both majors of 4 or 5 cards: 2C, Stayman.',
+        '**Responding to 2NT:** fewer than 4 HCP, pass; 4+ without a 4-card major, 3NT; 4+ and a 6-card major, 4 of the major; 4+ and one or both 4- or 5-card majors, 3C, Stayman.',
+        '**Responding to 2 of a suit:** you must bid at least once. Almost always 2NT, to give partner room. With 3+ card support and a smattering of high cards, raise. Bid your own suit only with a pretty good hand and a good suit.',
+        '**Competitive bidding.** Takeout double of an opening suit bid: opening values and support for the unbid suits (ideally 4 cards in an unbid major), or a very strong hand (17+) with a good suit of its own, bid next. If the next player passes, partner must bid: a simple bid, 0-9 HCP; a jump, 10-12; a cue-bid of their suit, 13+. With a minimum, the doubler then passes.',
+        'New in this lesson in bold.',
+      ] },
+    ],
+  },
 ];
 
 // The full course, for the home page. A lesson is playable once it is in LESSONS and has hands.
@@ -517,8 +700,8 @@ export const CATALOG: CatalogEntry[] = [
   { n: 4, title: 'Playing With Finesse', summary: 'Capturing an opponent\'s high card by leading toward your own, and knowing when not to.', builds: [3] },
   { n: 5, title: 'Responding to NT (Stayman)', summary: 'Finding a 4-4 major fit after partner opens 1NT or 2NT.', builds: [2] },
   { n: 6, title: 'Opening Leads', summary: 'Choosing the first card on defense: reading the auction, partner\'s suit, sequences, and leads against no-trump and suit contracts.', builds: [2, 5] },
-  { n: 7, title: 'Competitive Bidding' },
-  { n: 8, title: 'Five Card Majors' },
+  { n: 7, title: 'Competitive Bidding', summary: 'Bidding after the opponents open: overcalls, the 1NT overcall, takeout doubles, and how high to compete by counting your trumps.', builds: [2, 6] },
+  { n: 8, title: 'Five-Card Majors', summary: 'Opening 1♥ or 1♠ promises five cards: what changes for opening bids, responses and opener\'s rebids.', builds: [2, 5] },
   { n: 9, title: 'Preemptive Bidding' },
   { n: 10, title: 'Managing Trumps 1' },
   { n: 11, title: 'Managing Trumps 2' },
@@ -532,12 +715,18 @@ export const SYSTEM: SysItem[] = [
   { from: 2, head: 'Counting points', text: 'Ace 4, king 3, queen 2, jack 1. For a trump contract, add distribution points: doubleton 1, singleton 2, void 3.' },
   { from: 2, until: 8, head: 'Opening one of a suit', text: ['13+ points and at least 4 cards in the suit: four-card majors, Goren style.', 'With two 4-card suits, open the lower-ranking.', 'With two 5-card suits, open the higher-ranking.', 'Otherwise open the longer suit.'] },
   { from: 2, head: 'Opening no-trump (balanced hands)', text: '1NT 15-17 HCP. 2NT 21-22 HCP. 3NT 23-25 HCP.' },
+  { from: 8, head: 'Opening one of a suit', text: ['13+ points. 1♥ or 1♠ promises 5+ cards.', '1♣ or 1♦ usually shows 4+ cards, but may be only 3 when you have no 5-card major and no 4-card minor. With three in each minor, open 1♣.', 'With two 4-card suits, open the lower-ranking. With two 5-card suits, open the higher-ranking. Otherwise open the longer suit.'] },
+  { from: 8, head: 'Responding to one of a suit', text: ['Under 6 points, pass.', '6-9 points and 3+ card support for partner\'s major: raise to 2.', 'Over a minor, show a 4-card major first: 6+ points, bid it at the 1 level (with both majors, 1♥ first).', '6-9 points, 4+ (prefer 5) card support for partner\'s minor and no major to show: raise to 2.', 'An opening hand or better and 4+ card support: jump raise to 3, forcing to game.', '6-9 HCP, balanced, no 4-card major to show, poor support: 1NT.', '10+ points and a 5-card lower-ranking suit: bid it at the 2 level.', '12-14 HCP, balanced, no good support: 2NT.'] },
+  { from: 8, head: 'Opener\'s second bid', text: ['Rebidding your own suit usually shows 6+ cards.', 'Raise partner\'s major response with 4-card support.', 'A balanced minimum (13-14): 1NT.', 'A second suit: bid it if it ranks below your first suit, or at the 1 level.'] },
   { from: 2, until: 9, head: 'Opening two of a suit', text: '22+ points and at least a 5-card suit. Partner must respond, usually with 2NT.' },
-  { from: 2, head: 'Responding to one of a suit', text: ['Under 6 points, pass.', '6-9 points and 3+ card support: raise to 2.', 'An opening hand or better and 4+ card support: jump raise to 3, forcing to game.', '6-9 HCP, balanced, poor support: 1NT.', '6+ points and a 4-card higher-ranking suit: bid it at the 1 level.', '10+ points and a 5-card lower-ranking suit: bid it at the 2 level.', '12-14 HCP, balanced, no good support: 2NT.'] },
+  { from: 2, until: 8, head: 'Responding to one of a suit', text: ['Under 6 points, pass.', '6-9 points and 3+ card support: raise to 2.', 'An opening hand or better and 4+ card support: jump raise to 3, forcing to game.', '6-9 HCP, balanced, poor support: 1NT.', '6+ points and a 4-card higher-ranking suit: bid it at the 1 level.', '10+ points and a 5-card lower-ranking suit: bid it at the 2 level.', '12-14 HCP, balanced, no good support: 2NT.'] },
   { from: 2, until: 5, head: 'Responding to 1NT and 2NT', text: 'Over 1NT: 8-9 balanced, raise to 2NT; 10-14 balanced, raise to 3NT. Over 2NT: under 4 HCP pass; 4+ HCP raise to 3NT.' },
   { from: 2, head: 'How high to bid', text: 'About 25 combined points for a game in 3NT, 4♥ or 4♠.' },
   { from: 5, head: 'Stayman', text: ['Over 1NT, 2♣ asks opener for a 4-card major: 8+ HCP and at least one 4- or 5-card major.', 'Opener bids 2♥ (also with both majors), 2♠, or 2♦ with no major.', 'Over 2NT, 3♣ is Stayman (4+ HCP).'] },
   { from: 5, until: 12, head: 'Other responses to 1NT', text: ['2♦, 2♥ or 2♠: fewer than 8 points and a 5- or 6-card suit; opener must pass.', '2NT: 8-9, balanced, no 4-card major.', '3NT: 10-14, balanced, no 4-card major.', '3♥ or 3♠: 8-9 points and a 6-card major, inviting game.', '4♥ or 4♠: 6+ cards, usually 10+ points; opener must pass.'] },
+  { from: 7, head: 'Overcalls', text: ['A suit overcall: about 10+ points and a good 5+ card suit (spades can be a little weaker).', '1NT overcall: 15-17 balanced, with a stopper in their suit.', 'Raising an overcall: the fit matters more than points; with 4-card support, raise with as few as 5 or 6.'] },
+  { from: 7, head: 'Takeout doubles', text: ['Double of an opening suit bid: opening values and support for the unbid suits (ideally 4 cards in an unbid major), or a very strong hand (17+) with its own suit, bid next.', 'Partner must bid if the next player passes: a simple bid shows 0-9 HCP, a jump 10-12, a cue-bid of their suit 13+.', 'The doubler then passes a minimum: don\'t tell the story twice.'] },
+  { from: 7, head: 'How high to compete', text: 'Count your trumps together: with 8, compete to the 2-level; with 9, to the 3-level.' },
 ];
 /** The agreements in force for a hand from lesson n. */
 export function systemFor(n: number): SysItem[] { return SYSTEM.filter(x => x.from <= n && (x.until === undefined || n < x.until)); }

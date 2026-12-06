@@ -1,0 +1,82 @@
+# Lesson 7, new (2026-11-28). You open, West overcalls, partner raises, East competes. Six hearts plus partner's three: nine trumps, so bid 3H. Both 3H and 3C make.
+title: Nine trumps: compete to the 3-level
+id: L07-03
+type: exercise
+lesson: 7
+concepts: 7.4
+student: S
+board: 3
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KJ74   Q32     QJ965   3
+  E  Q832   8       K732    A852
+  S  5      AJT764  A84     K94
+  W  AT96   K95     T       QJT76
+
+auction:
+  S 1H*    = 13+ points, 4+ hearts
+     key: 12 high-card points plus 2 for the singleton makes 14. Open your six-card suit.
+     not Pass: 12 high-card points, plus 2 for your singleton and a six-card suit. Is that enough to open?
+     not *: You have an opening hand with six hearts. Which suit do you open?
+  W 2C     = 10+ points, a good 5+ card suit
+  N 2H     = 6-9 points, 3+ hearts
+  E 3C     = 3+ clubs: competing
+  S 3H*    = Nine trumps: compete to the 3-level
+     key: Count your trumps: your six plus the three partner's raise promised make nine. With nine, compete to the 3-level.
+     not Pass: Count your trumps: six in your hand, and partner's raise promised at least three. How high does the lesson say to compete with nine?
+     not 4H: Partner showed only 6 to 9 points, and you have a minimum. Nine trumps say the 3-level, not game.
+     not *: Six hearts plus partner's three is nine. How high does that let you compete?
+  W Pass   = Nothing more to say
+  N Pass   = Nothing more to say
+  E Pass   = Nothing more to say
+
+auction recap:
+  You opened 1♥ and West overcalled 2♣. Partner raised to 2♥ and East
+  raised clubs. With six hearts and partner's three, you had nine trumps, so
+  you competed to 3♥. You are declarer, because you bid hearts first, and
+  so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 3-4
+  spades: 1 = Your singleton.
+  hearts: 1 = Nine trumps missing the king: cash the ace and hope it falls. If not, you lose one.
+  diamonds: 0-1 = The ace, and dummy's queen and jack. The king is missing.
+  clubs: 1 = The ace is missing. Your other clubs can be ruffed in dummy.
+  remind: You can afford four losers in 3♥. Count them suit by suit in your own hand.
+  remind: West overcalled in clubs. Where are the missing high cards likely to be?
+
+play:
+  1   W DT   N DJ   E DK   S DA
+      note: West leads a singleton diamond, hoping for a ruff. Dummy's jack, East's king, and you win the ace.
+  2   S HA   W H5   N H2   E H8
+      note: Draw trumps quickly, before West can ruff. With nine trumps missing the king, cash the ace and hope the king falls.
+  3   S HJ   W HK   N H3   E S2
+      note: It didn't, so knock out West's king.
+  4   W SA   N S4   E S3   S S5
+      note: West cashes his ace.
+  5   W CQ   N C3   E CA   S C4
+      note: East overtakes with the ♣A...
+  6   E D7   S D4   W H9   N D5
+      note: ...and gives West his diamond ruff. That was the plan behind West's singleton lead.
+  7   W CJ   N HQ   E C2   S C9
+      note: Dummy ruffs, and now the opponents have no trumps left. The rest are yours.
+  8   N DQ   E D2   S D8   W S6
+      note: Dummy's ♦Q wins.
+  9   N D9   E D3   S H4   W S9
+      note: Ruff a diamond to get back to your hand.
+  10  S CK   W C6   N D6   E C5
+      note: Your ♣K is a winner.
+  11  S HT   W C7   N S7   E S8
+      note: And so are your trumps.
+  12  S H7   W ST   N SJ   E SQ
+      note: Your trumps are all winners now.
+  13  S H6   W CT   N SK   E C8
+      note: 9 tricks: 3♥ made.
+
+play recap:
+  The plan: draw trumps and lose just the ♥K, the ♠A and the ♣A. West's
+  diamond ruff was a fourth loser, but you could afford four.
+
+  The auction was the point. With nine hearts between you, you competed to
+  3♥ and made it. If you had passed, East-West would have made 3♣.

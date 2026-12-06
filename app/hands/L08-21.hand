@@ -1,0 +1,85 @@
+# Lesson 8, new hand: partner opens 1D; with four hearts and four spades and 9 points, bid 1H (up the line). Partner raises.
+title: Both majors: hearts first
+id: L08-21
+type: exercise
+lesson: 8
+concepts: 8.4
+student: S
+board: 21
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A83     KT74    KQ65    J8
+  E  T96     A85     AT3     9653
+  S  KJ75    Q963    84      K72
+  W  Q42     J2      J972    AQT4
+
+auction:
+  N 1D     = 13+ points, 3+ diamonds
+  E Pass
+  S 1H*    = 6+ points, 4+ hearts
+     key: 9 points and four cards in each major. Bid 1♥ first: if partner has four spades, she can still bid them at the one level.
+     not 1S: With both majors, start with hearts. Then partner can show spades at the one level, and you won't miss either fit.
+     not 1NT: 1NT denies a four-card major. You have two!
+     not 2D: A raise denies a four-card major. You have two.
+     not *: Over a minor, show a major. Which one first?
+  W Pass
+  N 2H     = 4-card support, a minimum
+  E Pass
+  S Pass*  = No game: about 22
+     key: Partner has four hearts and a minimum. You've found eight trumps, and 9 plus 13 or 14 is short of 25. Pass.
+     not 2S: You've found your heart fit. Why look for another?
+     not 3H: Did you add it up? 9 plus a minimum opening is about 22.
+     not *: Partner raised with a minimum. Is there a game?
+  W Pass
+
+auction recap:
+  With both majors, you started with hearts, and partner raised: an eight-
+  card fit at once. Had she had four spades instead, she could have bid
+  1♠. You are declarer, because you bid hearts first, and so West will
+  lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 4-8
+  spades: 0-1 = K-J-7-5 opposite dummy's A-8-3. The queen is out.
+  hearts: 1-2 = Q-9-6-3 opposite K-10-7-4. The ace and jack are out.
+  diamonds: 1 = Two small, opposite dummy's K-Q. The ace is out.
+  clubs: 2-3 = The king, opposite dummy's jack. The ace and queen are out.
+  remind: You can afford five losers in 2♥. Count them suit by suit in your own hand.
+  remind: West led a low diamond. Who is likely to have the ♦A?
+
+play:
+  1   W D2  N DQ*  E DA  S D4
+      DQ key: Play an honor. If West led away from the ace, the queen wins now; if East has it, the king is still there for later.
+      DQ not D5: A low diamond lets East win cheaply with the 10, and your K-Q can still be caught by the ace. Which card makes East pay with his ace?
+      DQ not D6: A low diamond lets East win cheaply with the 10, and your K-Q can still be caught by the ace. Which card makes East pay with his ace?
+      DQ not DK: Fine: the king and queen are the same here.
+      note: East takes the ace.
+  2   E DT  S D8  W D7  N DK
+      note: East returns his partner's suit. Dummy's king wins.
+  3   N H4  E H5  S HQ  W H2
+      note: The plan: draw trumps, then take your spades and the ♣K. A heart toward your queen. It wins.
+  4   S H3  W HJ  N HK  E HA
+      note: West's jack falls, and East takes the ace.
+  5   E C9  S C2  W CT  N C8
+  6   W CA  N CJ  E C3  S C7
+  7   W D9  N D5  E D3  S H6
+      note: You ruff.
+  8   S H9  W DJ  N H7  E H8
+      note: Draw the last trump.
+  9   S S5  W S2  N SA  E S6
+      note: Now the spades. Dummy's ace first.
+  10  N S3  E S9  S SK  W S4
+  11  S S7  W SQ  N S8  E ST
+      note: West's queen wins. Your ♠J is still there.
+  12  W C4  N D6  E C5  S CK
+      note: Your ♣K wins.
+  13  S SJ  W CQ  N HT  E C6
+      note: 8 tricks: 2♥ made.
+
+play recap:
+  The plan: draw trumps, then take your spades and the ♣K. You lost the
+  ♦A, the ♥A, two clubs and the ♠Q.
+
+  2♥ made. With both majors, you bid hearts first, and partner's raise
+  found the fit at once.

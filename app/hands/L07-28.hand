@@ -1,0 +1,83 @@
+# Lesson 7, new hand (2026-11-30). West deals. You overcall 1S over East's response, partner raises, East pushes to 3H. Eight trumps: let them have it.
+title: Eight trumps: let them have the 3-level
+id: L07-28
+type: exercise
+lesson: 7
+concepts: 7.1, 7.4
+student: S
+board: 28
+
+deal:            # spades  hearts  diamonds  clubs
+  N  854    J7      QT32    KQ96
+  E  T97    AQ852   754     A4
+  S  AK632  T4      K8      T852
+  W  QJ     K963    AJ96    J73
+
+auction:
+  W 1D     = 13+ points, 4+ diamonds
+  N Pass   = Not enough to bid
+  E 1H     = 6+ points, 4+ hearts
+  S 1S*    = 10+ points, a good 5+ card suit
+     key: Ten points and A-K-6-3-2: enough for a 1-level overcall, and a suit you'd like partner to lead.
+     not Pass: You have 10 points and a good five-card spade suit, and you can bid it at the 1-level. Why not?
+     not X: A takeout double of 1♥ would ask partner to choose among the unbid suits, clubs included. With a good spade suit, what's the simple bid?
+     not *: With a good five-card spade suit, the simplest bid is the best one.
+  W 2H     = 4 hearts, a minimum
+  N 2S     = 6-9 points, 3+ spades
+  E 3H     = Competing: five hearts
+  S Pass*  = Eight trumps: let them have the 3-level
+     key: Count your trumps: your five spades and partner's three make eight. With eight, compete to the 2-level and no higher.
+     not 3S: Partner's raise promised three spades, so you have eight between you. How high does the lesson say to compete with eight?
+     not X: You have no trump tricks to speak of. Count your trumps instead: how high does eight say to go?
+     not *: Five spades plus partner's three is eight. How high does eight say to compete?
+  W Pass   = Nothing more to say
+  N Pass   = Nothing more to say
+
+auction recap:
+  West opened 1♦, East responded 1♥, and you overcalled 1♠. West raised
+  hearts, partner raised spades, and East went on to 3♥. With eight spades
+  between you, you let him have it. East is declarer, and so you, South,
+  will lead to the first trick.
+
+lead planning:
+  declarer: 8-12 = East responded 1♥, then competed to 3♥ on his own: more than a bare minimum, but no try for game.
+  dummy: 13-15 = West opened, then made a single raise: a minimum.
+  partner: 6-9 = Partner passed, then raised your spades.
+  remind: You overcalled spades, and partner raised them.
+
+play:
+  1   S SA*  W SJ   N S4   E S7
+      SA key: Your side bid and raised spades, and you hold the ace and king. Lead the ace and look at dummy.
+      SA not S: Right suit! From A-K, lead the ace.
+      SA not H: A trump lead is seldom wrong, but your side has a fine suit of its own. Which suit did you and partner bid?
+      SA not D: Leading from K-8 can hand declarer a trick. Which suit did your side bid?
+      SA not C: Your clubs are weak, and your side has a suit of its own. Which suit did you and partner bid?
+      note: Your ace wins. West's jack falls.
+  2   S CT   W C3   N C6   E CA
+      note: Your ♠K will keep. Meanwhile you switch to clubs, through dummy's jack toward partner.
+  3   E HA   S H4   W H3   N H7
+      note: Declarer draws trumps.
+  4   E HQ   S HT   W H6   N HJ
+  5   E D7   S D8   W D9   N DT
+      note: Partner's ♦10 wins.
+  6   N CK   E C4   S C2   W C7
+      note: Partner cashes the ♣K...
+  7   N CQ   E H2   S C5   W CJ
+      note: ...but declarer ruffs the ♣Q.
+  8   E D5   S DK   W DA   N D2
+  9   W DJ   N DQ   E D4   S S2
+      note: Partner's ♦Q wins.
+  10  N S8   E S9   S SK   W SQ
+      note: Your ♠K takes the fifth trick for the defense.
+  11  S S6   W H9   N S5   E ST
+  12  W D6   N D3   E H5   S S3
+  13  E H8   S C8   W HK   N C9
+      note: Down one.
+
+play recap:
+  Declarer's plan: draw trumps and set up dummy's diamonds. But the
+  defense took five tricks: two spades, two diamonds and the ♣K. 3♥ went
+  down one.
+
+  The key moment was your pass. With eight spades you let East have the
+  3-level. 3♠ would have gone down one too.

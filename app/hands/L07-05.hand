@@ -1,0 +1,76 @@
+# Lesson 7, Mike's Exercise 3 (2026-11-28). South's cards are Mike's; North passes first so the board rotation stays real. A ratty suit: pass. Then ace from ace-doubleton for a ruff.
+title: Your Exercise 3: a ratty suit, so pass
+id: L07-05
+type: exercise
+lesson: 7
+concepts: 7.1, 7.2
+student: S
+board: 5
+
+deal:            # spades  hearts  diamonds  clubs
+  N  T843   974    Q3      KJ74
+  E  A76    KQ82   A95     832
+  S  KJ5    AT6    J8764   A6
+  W  Q92    J53    KT2     QT95
+
+auction:
+  N Pass   = Not enough to open
+  E 1H     = 13+ points, 4+ hearts
+  S Pass*  = A ratty suit: nothing to bid
+     key: You'd have opened 1♦ with the chance, but J-8-7-6-4 is too ratty to bid at the 2-level. And you certainly don't want partner leading it.
+     not 2D: Your diamonds are long but weak. A 2-level overcall wants a good suit, and you don't want to ask partner to lead this one.
+     not X: A takeout double promises support for the unbid suits, ideally four spades. Is your hand really that?
+     not 1NT: A 1NT overcall promises 15 to 17. You have 13.
+     not *: Your only long suit is weak. Is there a good reason to bid?
+  W 2H     = 6-9 points, 3+ hearts
+  N Pass   = Nothing to say
+  E Pass   = A minimum: happy in 2♥
+  S Pass   = Still nothing to say
+
+auction recap:
+  Partner passed, East opened 1♥, and with no good suit you passed too.
+  West raised to 2♥ and East, with a minimum, passed. East is declarer, and
+  so you, South, will lead to the first trick.
+
+lead planning:
+  declarer: 13-15 = East opened, then passed West's raise: a minimum, 13 to about 15.
+  dummy: 6-9 = West's single raise showed 6 to 9.
+  partner: 3-8 = 40, minus your 13, East's 13 to 15 and West's 6 to 9, leaves 3 to 8.
+  remind: Nobody on your side has bid, so there is no partner's suit to lead.
+  remind: Against a suit contract, a short suit can bring you a ruff.
+
+play:
+  1   S CA*  W C5  N C4  E C2
+      CA key: Ace from ace-doubleton: cash it, then lead your other club. If partner can win a club, he can give you a ruff.
+      CA not C6: Right suit! From ace-doubleton, cash the ace first and then lead the small one, so the ace isn't lost.
+      CA not D: Diamonds are your longest suit, but J-8-7-6-4 won't build tricks against a suit contract. Is there a short suit that could bring you a ruff?
+      CA not S: Leading away from your king-jack can hand declarer a trick. Is there a short suit that could bring you a ruff?
+      CA not H: A trump lead is quiet, but you can do better. Is there a short suit that could bring you a ruff?
+      note: Your ace wins.
+  2   S C6   W C9   N CJ   E C3
+      note: Now your other club. Partner's jack wins.
+  3   N C7   E C8   S H6   W CT
+      note: Partner returns a club, and you ruff.
+  4   S HA   W H3   N H4   E H2
+      note: Cash your ♥A.
+  5   S HT   W H5   N H7   E HQ
+      note: Another trump takes one away from dummy, so dummy can't ruff declarer's losers.
+  6   E HK   S D4   W HJ   N H9
+      note: Declarer draws partner's last trump.
+  7   E SA   S S5   W S2   N S3
+  8   E DA   S D6   W D2   N D3
+  9   E S7   S SJ   W SQ   N S4
+  10  W DK   N DQ   E D5   S D7
+  11  W S9   N S8   E S6   S SK
+      note: Your ♠K wins.
+  12  S DJ   W DT   N ST   E D9
+      note: And so does your ♦J: down one.
+  13  S D8   W CQ   N CK   E H8
+
+play recap:
+  The ♣A and then the ♣6 found partner's ♣J, and the club ruff was the
+  defense's third trick. With the ♥A, ♠K and ♦J, that made six: down one.
+
+  In the auction, your pass was right too. A 2♦ overcall on a ratty suit
+  would have pushed your side a level higher with nothing to show for it,
+  and told partner to lead a suit you didn't want led.

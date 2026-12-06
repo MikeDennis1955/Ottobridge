@@ -1,0 +1,75 @@
+# Lesson 8, the Lesson 2 deal L02-02 bid again with five-card majors. South can no longer open 1H with four; open 1C, and partner's 1H response finds the fit.
+title: Lesson 2 revisited: four hearts, open a minor
+id: L08-02
+type: exercise
+lesson: 8
+concepts: 8.2, 8.4
+student: S
+board: 2
+
+deal:            # spades  hearts  diamonds  clubs
+  N  853     KQ72    J632    K8
+  E  972     84      A98     AT632
+  S  QJ6     AT65    KQ5     Q94
+  W  AKT4    J93     T74     J75
+
+auction:
+  E Pass
+  S 1C*    = 13+ points, 3+ clubs
+     key: 14 HCP and balanced, too weak for 1NT. In Lesson 2 you opened 1♥, but 1♥ now promises five. With no five-card major and no four-card minor, open a three-card minor: with three in each, 1♣.
+     not 1H: 1♥ now promises five hearts. You have four. What do you open with no five-card major and no four-card minor?
+     not 1D: Close! With three cards in each minor, we open 1♣.
+     not 1NT: Did you count 15? 14 is one short of a 1NT opening.
+     not Pass: Did you count your points? 14 is enough to open.
+     not *: With no five-card major and no four-card minor, which suit do you open?
+  W Pass
+  N 1H     = 6+ points, 4+ hearts
+  E Pass
+  S 2H*    = 4-card support, a minimum
+     key: Partner's 1♥ shows four or more hearts, and you have four: eight trumps. Raise to 2♥ to show the fit and a minimum.
+     not 1NT: You have four hearts, and partner has at least four. Isn't that a fit worth showing?
+     not 3H: 14 plus partner's 6-9 or so is about 23, short of game. Why jump?
+     not 4H: 14 plus partner's 6-9 or so is about 23, short of game. Why jump?
+     not *: Partner showed four hearts, and you have four. How do you tell her?
+  W Pass
+  N Pass   = 9 points: no game
+  E Pass
+
+auction recap:
+  You met this deal in Lesson 2. Then, you opened 1♥ with four hearts, and
+  partner raised. Now 1♥ would promise five, so you open 1♣ instead, and
+  partner shows her hearts. You land in the same 2♥, but this time partner
+  bid hearts first, so she is declarer, and East will lead to the first
+  trick.
+
+play:
+  1   E S9  S S6  W ST  N S3
+  2   W SA  N S5  E S2  S SJ
+      note: West cashes his spades.
+  3   W SK  N S8  E S7  S SQ
+  4   W DT  N D2  E DA  S D5
+  5   E D9  S DK  W D4  N D3
+      note: East returns partner's suit. Dummy wins.
+  6   S H5  W H3  N HK  E H4
+      note: Declarer's plan: draw trumps, then lead toward the ♣K. Trumps first: the king and queen, keeping your ♥A-10 together.
+  7   N HQ  E H8  S H6  W H9
+  8   N H7  E C2  S HA  W HJ
+      note: Had West shown out on the second round, declarer could lead toward your ♥A-10 now. Instead East is out, and West's jack falls. Their trumps are gone.
+  9   S DQ  W D7  N D6  E D8
+      note: Your ♦Q wins. Declarer's ♦J is now a winner too.
+  10  S C4  W C5  N CK  E C3
+      note: A club from dummy, toward the king. East plays low, and the king wins.
+  11  N DJ  E C6  S C9  W C7
+      note: The ♦J.
+  12  N C8  E CA  S CQ  W CJ
+      note: Give up a club to the ace.
+  13  E CT  S HT  W S4  N H2
+      note: Dummy ruffs the last trick. 8 tricks: 2♥ made.
+
+play recap:
+  The plan: draw trumps, set up the diamonds, and lead toward the ♣K.
+  The defense took three spades and two aces.
+
+  2♥ made, the same result as in Lesson 2. With five-card majors, the
+  four-four heart fit still came to light, because partner showed her
+  hearts over your 1♣.

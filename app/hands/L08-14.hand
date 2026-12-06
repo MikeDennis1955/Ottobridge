@@ -1,0 +1,81 @@
+# Lesson 8, new hand: open 1H with five; partner's raise may be only three, but that's eight.
+title: Five hearts, partner raises
+id: L08-14
+type: exercise
+lesson: 8
+concepts: 8.1, 8.3
+student: S
+board: 14
+
+deal:            # spades  hearts  diamonds  clubs
+  N  Q853    A62     J74     Q85
+  E  J96     T7      A852    A943
+  S  A7      KQJ84   K93     J62
+  W  KT42    953     QT6     KT7
+
+auction:
+  E Pass
+  S 1H*    = 13+ points, 5+ hearts
+     key: 14 HCP and five good hearts: open 1♥.
+     not 1NT: 1NT shows 15-17. Did you count 14?
+     not Pass: Did you count your points? 14 is enough to open.
+     not *: With 14 points and five hearts, what do you open?
+  W Pass
+  N 2H     = 6-9 points, 3+ hearts
+  E Pass
+  S Pass*  = No game: at most 23
+     key: Partner may have only three hearts, but with your five that's eight trumps. 14 plus at most 9 is 23, short of game. Pass.
+     not 3H: Did you add it up? 14 plus 6-9 can't reach 25.
+     not 4H: Did you add it up? 14 plus 6-9 can't reach 25.
+     not *: Did you add it up? 14 plus 6-9 can't reach 25.
+  W Pass
+
+auction recap:
+  Your 1♥ promised five, so partner could raise with three: eight trumps
+  between you. With at most 23 points, you stopped in 2♥. You are
+  declarer, because you bid hearts first, and so West will lead to the
+  first trick.
+
+planning:
+  trumps out: 5
+  losers: 4-6
+  spades: 1 = The ace wins, but your seven is a loser.
+  hearts: 0 = K-Q-J-8-4 and dummy's ace.
+  diamonds: 1-2 = The king, opposite dummy's jack. The ace and queen are out.
+  clubs: 2-3 = The jack, opposite dummy's queen. The ace and king are out.
+  remind: You can afford five losers in 2♥. Count them suit by suit in your own hand.
+
+play:
+  1   W S2  N S3  E SJ  S SA
+      note: Your ace wins.
+  2   S H4  W H3  N HA  E H7
+      note: The plan: draw trumps, then lead toward dummy's ♠Q and your ♦K. Start trumps with dummy's ace, the high card from the short side.
+  3   N H2  E HT  S HK  W H5
+  4   S HQ  W H9  N H6  E S6
+      note: West's last trump falls.
+  5   S S7*  W S4  N SQ  E S9
+      S7 key: Lead toward dummy's queen. If West has the king, he has to play before dummy, and the queen wins.
+      S7 not D: The diamonds can wait. Is there a trick to win in spades first?
+      S7 not C: The clubs can wait. Is there a trick to win in spades first?
+      note: A spade toward dummy's queen. West plays low, and the queen wins.
+  6   N D4  E D2  S DK  W D6
+      note: Now a diamond toward your king. East plays low, and the king wins.
+  7   S D3  W DT  N DJ  E DA
+      note: Give up a diamond.
+  8   E D5  S D9  W DQ  N D7
+  9   W SK  N S5  E C3  S H8
+      note: You ruff.
+  10  S C2  W C7  N CQ  E CA
+      note: A club toward dummy's queen. East takes the ace.
+  11  E C4  S C6  W CT  N C5
+  12  W ST  N S8  E D8  S HJ
+      note: You ruff again.
+  13  S CJ  W CK  N C8  E C9
+      note: 8 tricks: 2♥ made.
+
+play recap:
+  The plan: draw trumps, then lead toward your honors: dummy's ♠Q and
+  your ♦K both won tricks. You lost two diamonds and three clubs.
+
+  2♥ made. Partner's raise might have held only three hearts, but with
+  your five that's eight trumps.

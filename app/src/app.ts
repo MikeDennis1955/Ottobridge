@@ -350,7 +350,7 @@ const bidSyms = (t: string) => prose(t).replace(/\b([1-7])([CDHS])\b/g, (_, n, s
   .replace(/\[\[scoring\|(.+?)\]\]/g, '<button class="linkbtn" data-page="scoring">$1</button>') // link to the Scoring page
   .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
 function blocksHTML(bs: Block[]) {
-  return bs.map(b => typeof b === 'string' ? `<p>${bidSyms(b)}</p>` : 'list' in b ? `<ul>${b.list.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ul>` : 'aside' in b ? `<aside class="laside"><div class="lasidet">${esc(b.aside)}</div>${b.text.map(x => `<p>${bidSyms(x)}</p>`).join('')}</aside>` : 'ol' in b ? `<ol>${b.ol.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ol>` : 'sub' in b ? `<h4>${esc(b.sub)}</h4>` : 'note' in b ? `<aside class="lnote">${bidSyms(b.note)}</aside>` : 'pre' in b ? `<pre class="lpre">${bidSyms(b.pre)}</pre>` : 'auction' in b ? ((a: string[]) => `<table class="lauc"><tr><th>West</th><th>North</th><th>East</th><th>South</th></tr>${Array.from({ length: Math.ceil(a.length / 4) }, (_, r) => `<tr>${[0, 1, 2, 3].map(c => `<td>${a[r * 4 + c] ? bidSyms(a[r * 4 + c]) : ''}</td>`).join('')}</tr>`).join('')}</table>`)(['', ...b.auction]) : `<h3>${esc(b.h)}</h3>`).join('');
+  return bs.map(b => typeof b === 'string' ? `<p>${bidSyms(b)}</p>` : 'list' in b ? `<ul>${b.list.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ul>` : 'fold' in b ? `<details class="lfold"><summary>${esc(b.fold)}</summary>${b.text.map(x => `<p>${bidSyms(x)}</p>`).join('')}</details>` : 'aside' in b ? `<aside class="laside"><div class="lasidet">${esc(b.aside)}</div>${b.text.map(x => `<p>${bidSyms(x)}</p>`).join('')}</aside>` : 'ol' in b ? `<ol>${b.ol.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ol>` : 'sub' in b ? `<h4>${esc(b.sub)}</h4>` : 'note' in b ? `<aside class="lnote">${bidSyms(b.note)}</aside>` : 'pre' in b ? `<pre class="lpre">${bidSyms(b.pre)}</pre>` : 'auction' in b ? ((a: string[]) => `<table class="lauc"><tr><th>West</th><th>North</th><th>East</th><th>South</th></tr>${Array.from({ length: Math.ceil(a.length / 4) }, (_, r) => `<tr>${[0, 1, 2, 3].map(c => `<td>${a[r * 4 + c] ? bidSyms(a[r * 4 + c]) : ''}</td>`).join('')}</tr>`).join('')}</table>`)(['', ...b.auction]) : `<h3>${esc(b.h)}</h3>`).join('');
 }
 function conceptOf(lesson: number, id: string): Concept | undefined { // a hand may also be tagged with an earlier lesson's concept (e.g. 3.5, entries)
   return LESSONS.find(l => l.n === lesson)?.concepts.find(c => c.id === id) ?? LESSONS.flatMap(l => l.concepts).find(c => c.id === id);
@@ -405,10 +405,17 @@ function renderLesson() {
   else for (const c of les.concepts) {
     // a topic with its own lead-in (Lesson 1's demonstrations) keeps its hand button in the text
     const own = c.practice ? handsFor(les.n, c.id) : [];
+    if (c.part) parts.push(`<div class="lpart"><h2>${bidSyms(c.part)}</h2>${c.partIntro ? blocksHTML(c.partIntro) : ''}</div>`);
     parts.push(`<section class="lconcept" id="concept-${c.id.replace('.', '-')}"><div class="lchead"><h2${les.conceptsSub ? ' class="sub"' : ''}>${bidSyms(c.name)}</h2></div>${blocksHTML(c.text)}${own.length ? `<div class="lpractice">${blocksHTML(c.practice!)}<div class="lhands">${own.map(({ h, i }) => `<button class="lhand" data-go="${i}"><b>${prose(h.script!.title)}</b>${progGet(h.script!.id) ? '<span class="pdone">done</span>' : ''}</button>`).join('')}</div></div>` : ''}</section>`);
   }
   if (les.outro) parts.push(`<div class="lprose">${blocksHTML(les.outro)}</div>`);
-  if (set.length && !les.concepts.some(c => c.practice)) parts.push(`<section class="lend">${les.practiceIntro ? blocksHTML(les.practiceIntro) : ''}${practiceBtn}</section>`);
+  if (set.length && !les.concepts.some(c => c.practice)) {
+    // a lesson with part headings gets a part heading for its practice hands too, so they don't read as part of the last topic
+    let pi = les.practiceIntro ?? [];
+    const h0 = pi[0];
+    if (les.concepts.some(c => c.part) && h0 && typeof h0 === 'object' && 'h' in h0) { parts.push(`<div class="lpart"><h2>${bidSyms(h0.h)}</h2></div>`); pi = pi.slice(1); }
+    parts.push(`<section class="lend">${blocksHTML(pi)}${practiceBtn}</section>`);
+  }
   el.innerHTML = `<div class="lpage">${parts.join('')}</div>`;
   el.querySelectorAll<HTMLButtonElement>('[data-go]').forEach(b => b.onclick = () => playHand(Number(b.dataset.go)));
   el.querySelectorAll<HTMLButtonElement>('[data-lesson]').forEach(b => b.onclick = () => openLesson(Number(b.dataset.lesson)));

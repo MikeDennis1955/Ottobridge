@@ -1,0 +1,74 @@
+# Lesson 8, the Lesson 2 deal L02-08 bid again with five-card majors. Mike (2026-12-03): North jumps to 4S (a 2S rebid would be the weakest bid); 4S fails on the 4-1 trump break.
+title: Lesson 2 revisited: partner rebids her suit
+id: L08-08
+type: exercise
+lesson: 8
+concepts: 8.5, 8.3
+student: S
+board: 8
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AKQ986 K4     83     Q53
+  E  3      Q987   A752   KT86
+  S  54     AJT53  KQJ6   72
+  W  JT72   62     T94    AJ94
+
+auction:
+  W Pass
+  N 1S     = 13+ points, 5+ spades
+  E Pass
+  S 2H*    = 10+ points, 5+ hearts
+     key: 11 points, only two spades, and five hearts. Hearts rank lower than spades, so you need 10+ to bid them at the two level. You have it.
+     not 1NT: 1NT shows 6-9. Did you count 11?
+     not 2S: Partner has five spades and you have two: only seven. Is that a fit?
+     not 2NT: 2NT shows 12-14 and a balanced hand. Did you count 11?
+     not Pass: Did you count your points? 11 is plenty to respond.
+     not *: With 10+ points and five hearts, which response shows them?
+  W Pass
+  N 4S     = 6+ spades, enough for game
+  E Pass
+  S Pass*  = Happy with game
+     key: Partner's jump to game shows six or more spades and enough to want game opposite your 10+. With your two spades, that's eight trumps. Pass.
+     not 4NT: Partner has told you where to play and how high. Is there anything more to find out?
+     not 5H: Partner didn't support hearts. She chose spades. Trust her.
+     not *: Partner has picked the contract. What's left to do?
+  W Pass
+
+auction recap:
+  You met this deal in Lesson 2, where partner rebid a quiet 2♠ and you
+  stopped there. Now 1♠ already promised five spades, so repeating them
+  promises six. A minimum 2♠ rebid would be partner's weakest bid, but her
+  hand is better than that. Your 2♥ showed 10+, so her 14 points and six
+  good spades are worth a jump to game. North is declarer, because she
+  bid spades first, and so East will lead to the first trick.
+
+play:
+  1   E C6  S C2  W CA  N C3
+  2   W S2  N SQ  E S3  S S4
+      note: West switches to a trump.
+  3   N SK  E H7  S S5  W S7
+      note: Declarer's plan: draw trumps, then drive out the ♦A. East shows out: West has four trumps.
+  4   N SA  E D2  S H3  W SJ
+      note: The ♠A. Only West's ♠T is still out.
+  5   N D3  E D5  S DJ  W D4
+      note: Now the diamonds, toward dummy's honors.
+  6   S DK  W D9  N D8  E DA
+      note: Keep leading diamonds to drive out the ace.
+  7   E CK  S C7  W C4  N C5
+  8   E C8  S H5  W CJ  N CQ
+  9   N S6  E H8  S HT  W ST
+      note: Declarer gives up West's ♠T.
+  10  W H2  N H4  E HQ  S HA
+  11  S HJ  W H6  N HK  E H9
+      note: Over to declarer's ♥K.
+  12  N S8  E D7  S D6  W C9
+      note: Declarer's trumps are winners.
+  13  N S9  E CT  S DQ  W DT
+      note: The last trump. 9 tricks: 4♠ down one.
+
+play recap:
+  Declarer's plan: draw trumps, then drive out the ♦A.
+
+  4♠ down one, losing a trump, two clubs and a diamond. Most days the
+  trumps split 3-2 and 4♠ makes. Here West had four of them: bad luck,
+  but still a good contract.
