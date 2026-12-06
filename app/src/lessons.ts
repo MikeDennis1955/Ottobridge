@@ -744,6 +744,7 @@ export const LESSONS: Lesson[] = [
           'For example, you open 3S and partner bids 4D. You hold:',
           { pre: 'S: AQJT954\nH: J53\nD: --\nC: 874' },
           'Pass. Very unhappy, but partner heard your preempt and decided that diamonds was a better spot. Don\'t argue.',
+          'In our system, a new suit from the preempter\'s partner is not forcing: partner is choosing the contract. (Many experienced pairs play it as forcing, but we keep it simple.) The same goes after a weak two: only 2NT asks a question.',
         ] },
       { id: '10.7', name: 'Weak two bids',
         part: 'Weak two bids',
@@ -843,8 +844,8 @@ export const SYSTEM: SysItem[] = [
   { from: 7, head: 'How high to compete', text: 'Count your trumps together: with 8, compete to the 2-level; with 9, to the 3-level.' },
   { from: 9, head: 'Jacoby transfers', text: ['Over 1NT, 2♦ shows 5+ hearts and 2♥ shows 5+ spades, any strength. Opener must bid the next suit up.', 'Then responder passes (weak), bids 2NT (five cards, 8-9), raises to 3 (six cards, 8-9), bids 3NT (five cards, 10+; opener chooses), raises to 4 (six cards, 10+), or bids a new suit (natural, forcing to game).', 'Over 2NT, 3♦ and 3♥ are transfers the same way.'] },
   { from: 9, head: 'Other responses to 1NT', text: ['Pass: 7 or fewer points with no 5-card major, including a weak hand with long diamonds.', '2NT: 8-9, balanced, no 4-card major.', '3NT: 10-14, balanced, no 4-card major.'] },
-  { from: 10, head: 'Preempts: opening 3 or 4 of a suit', text: ['3 of a suit: a strong 7-card suit (at least 2 of the top 3 honors), little outside, less than an opening hand.', '4 of a suit: the same with an 8-card suit.', 'Responder judges game by aces and kings, not queens and jacks; with 4-card support and a weak hand, raise to make the opponents\' lives harder.', 'Rule number one: once you\'ve preempted, you\'re done. Don\'t bid again unless partner asks a question.'] },
-  { from: 10, head: 'Weak two bids', text: ['2♦, 2♥ or 2♠: a decent 6-card suit and about 5-10 HCP. With 11 HCP and a good suit, open at the 1-level instead.', '2NT response: asks for a feature (a side ace or king). Opener bids the feature\'s suit, or rebids the suit without one.'] },
+  { from: 10, head: 'Preempts: opening 3 or 4 of a suit', text: ['3 of a suit: a strong 7-card suit (at least 2 of the top 3 honors), little outside, less than an opening hand.', '4 of a suit: the same with an 8-card suit.', 'Responder judges game by aces and kings, not queens and jacks; with 4-card support and a weak hand, raise to make the opponents\' lives harder.', 'Rule number one: once you\'ve preempted, you\'re done. Don\'t bid again unless partner asks a question.', 'A new suit from the preempter\'s partner is not forcing: partner is choosing the contract.'] },
+  { from: 10, head: 'Weak two bids', text: ['2♦, 2♥ or 2♠: a decent 6-card suit and about 5-10 HCP. With 11 HCP and a good suit, open at the 1-level instead.', '2NT response: asks for a feature (a side ace or king). Opener bids the feature\'s suit, or rebids the suit without one.', 'A new suit response is not forcing: responder is choosing the contract.'] },
   { from: 10, head: 'The strong 2♣ opening', text: ['2♣: 22+ points, artificial and forcing. It says nothing about clubs.', 'Responder usually bids 2♦, waiting.', 'Any bid short of game is forcing, except opener\'s 2NT rebid (balanced 22-23: Stayman and transfers apply) and a later rebid of opener\'s own suit.'] },
   { from: 10, head: 'Jump overcalls', text: 'A jump overcall (2♠ over 1♦, 3♦ over 1♠) is preemptive: like a weak two or a 3-level preempt, with a good suit.' },
 ];

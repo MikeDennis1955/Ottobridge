@@ -19,7 +19,7 @@ auction:
   S Pass*  = No game, and no fit
      key: 12 HCP, but a singleton heart. Partner has 5 to 10 HCP, so even opposite her best hand you're short of game, and you have no fit to help her hearts. Pass, and let her play a contract she has chosen.
      not 2NT: 2NT asks partner for a feature, looking for game. Even if she has one, is there enough for game with your singleton heart?
-     not 2S: A new suit asks partner to bid again, but she has told you about her hand already. Where will the tricks for a higher contract come from?
+     not 2S: A new suit from you would be to play, not forcing, and you have only four spades. Why move from partner's six-card suit?
      not 3NT: Partner has 5 to 10 HCP and her hearts need entries. With your singleton heart, can you reach them?
      not *: Partner has six hearts and 5 to 10 HCP. You have 12 and a singleton heart. Is there a game?
   W Pass   = 12 HCP, but nothing safe to bid
@@ -32,28 +32,31 @@ auction recap:
 play:
   1   E DT  S DK  W DA  N D4
       note: East leads the ♦10. West takes dummy's king with his ace.
-  2   W CA  N C5  E C4  S C3
-  3   W SQ  N S5  E S6  S SA
-      note: Dummy's ♠A wins.
-  4   S H4  W H5  N HQ  E HA
-      note: Declarer's plan: drive out the ♥A, draw trumps, then use dummy's diamonds and clubs.
-  5   E SK  S S4  W S2  N S8
-  6   E CK  S C7  W C2  N CT
-  7   E H8  S D5  W H7  N HT
-  8   N HK  E H2  S D6  W HJ
-      note: That's all the trumps.
-  9   N DJ  E D7  S DQ  W D2
-      note: Over to dummy's ♦Q.
-  10  S CQ  W C6  N D8  E C9
-      note: Dummy's ♣Q is a winner now. Declarer throws a diamond.
-  11  S SJ  W S3  N H3  E S9
-      note: Declarer ruffs, to get back to her hand.
-  12  N H9  E D9  S S7  W D3
-  13  N H6  E ST  S C8  W CJ
-      note: 8 tricks: 2♥ made.
+  2   W C2  N C5  E CK  S C3
+      note: West switches to a low club, through to partner.
+  3   E C9  S C7  W CJ  N CT
+      note: East returns a club, and West's jack wins: dummy's queen is trapped.
+  4   W S2  N S5  E SK  S SA
+      note: West leads a spade, and East's king forces out dummy's ace.
+  5   S H4  W H5  N HQ  E HA
+      note: Declarer starts on trumps. East wins the ace.
+  6   E ST  S S4  W S3  N S8
+      note: East cashes the ♠10: declarer had no way to get rid of the second spade.
+  7   E D7  S DQ  W D3  N D8
+  8   S D5  W D2  N DJ  E D9
+  9   N HK  E H2  S S7  W H7
+  10  N H3  E H8  S C8  W HJ
+      note: West's ♥J wins a trick too.
+  11  W CA  N H6  E C4  S CQ
+  12  N H9  E S6  S SJ  W C6
+  13  N HT  E S9  S D6  W SQ
+      note: 7 tricks: 2♥ down one.
 
 play recap:
-  Partner lost a diamond, two clubs, a spade and the ♥A: 2♥ made.
+  Partner lost a diamond, two clubs, a spade and two hearts: 2♥ down one.
 
-  Your 12 HCP helped partner take eight tricks. But there were no more to
-  be had: with your singleton heart, no game was close.
+  The defenders were good. West switched to clubs and trapped dummy's
+  queen, then knocked out dummy's ♠A before partner could use the
+  diamonds. Your 12 HCP still left partner a trick short: with your
+  singleton heart, there was no game, and a weak two often goes down a
+  trick when partner has the wrong hand.

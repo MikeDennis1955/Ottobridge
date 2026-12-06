@@ -46,31 +46,38 @@ planning:
   remind: You can afford four losers in 3♠. Count them suit by suit in your own hand.
 
 play:
-  1   W DT  N D3  E DK  S D2
-      note: West leads the ♦10, partner's suit. East wins the king.
-  2   E DA  S D8  W D5  N DJ
+  1   W DT  N D3  E D9  S D2
+      note: West leads the ♦10, partner's suit. East plays the 9: partner's ten is already winning.
+  2   W D6  N DJ  E DK  S D8
+      note: West plays another diamond, and East wins the king.
   3   E SA  S S5  W S2  N S4
       note: East cashes the ♠A.
-  4   E D9  S C3  W D6  N DQ
-      note: Dummy's ♦Q wins, and you throw your low club on it.
-  5   N S9  E S3  S S8  W C4
-      note: The plan: draw trumps, then lead toward dummy's A-Q of hearts.
-  6   N S7  E S6  S ST  W H6
-      note: That's all the trumps.
-  7   S HT  W H7  N H5  E HK
-      note: Lead toward dummy's A-Q. If West has the king, it's trapped. Here East has it.
-  8   E D7  S SJ  W C6  N C2
-      note: You ruff East's diamond.
-  9   S H4  W HJ  N HQ  E H2
-  10  N HA  E H9  S H3  W C8
-  11  N CA  E C5  S CK  W C9
-  12  N H8  E D4  S SQ  W CT
-  13  S SK  W CJ  N C7  E CQ
-      note: 9 tricks: 3♠ made.
+  4   E S6  S S8  W C4  N S7
+      note: East gets out with a trump, a safe card.
+  5   S SK  W C6  N S9  E S3
+      note: Draw the last trump.
+  6   S HT  W HJ  N HQ  E HK
+      note: Lead toward dummy's A-Q, hoping West has the king. West covers your 10 with the jack, and East's king wins.
+  7   E C5  S C3  W C8  N CA
+      note: East gets out with a club, giving nothing away.
+  8   N HA  E H2  S H3  W H6
+      note: Cash the ♥A. Perhaps the 9 falls.
+  9   N H8  E H9  S H4  W H7
+      note: No luck: East's 9 wins the third heart.
+  10  E CQ  S CK  W C9  N C2
+  11  S SQ  W CT  N C7  E D4
+      note: Your trumps take the rest.
+  12  S SJ  W CJ  N H5  E D7
+  13  S ST  W D5  N DQ  E DA
+      note: 8 tricks: 3♠ down one.
 
 play recap:
-  You lost two diamonds, the ♠A and the ♥K. 3♠ made.
+  You lost two diamonds, the ♠A and two hearts. 3♠ down one.
+
+  The defense was careful. East let partner's ♦10 win the first trick,
+  so dummy's ♦Q never became a winner for a heart discard, and West
+  covered your ♥10 with the jack.
 
   East-West had 21 HCP and could have made a partscore in diamonds or
   no-trump. Your 2♠ took away their room, and partner's raise took away
-  even more.
+  even more. Down one is a small price.

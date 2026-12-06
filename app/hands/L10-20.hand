@@ -50,9 +50,11 @@ play:
   2   E SA  S S4  W S6  N S2
   3   E SK  S S7  W SJ  N S8
   4   E CK  S C3  W C4  N C5
-  5   E C8  S C7  W CT  N C9
+  5   E C8  S C7  W CQ  N C9
+      note: Declarer cashes dummy's clubs, ready to ruff one if they don't break.
   6   W CA  N D3  E C2  S CJ
-  7   W CQ  N H7  E H3  S SQ
+      note: Your jack falls, so dummy's clubs are good.
+  7   W CT  N H7  E H3  S SQ
       note: You ruff with your ♠Q: the defense's first trick.
   8   S H8  W H6  N H9  E S3
       note: You lead another heart, partner's suit. Declarer ruffs.

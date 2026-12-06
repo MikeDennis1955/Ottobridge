@@ -25,7 +25,7 @@ auction:
      key: Partner has heard your preempt and prefers to play in her own long suit.
   E Pass
   S Pass*  = Rule number one: don't argue
-     key: Very unhappy, but partner heard your preempt and decided that diamonds was a better spot. Don't argue.
+     key: Very unhappy, but partner heard your preempt and decided that diamonds was a better spot. Her new suit is not forcing: she is choosing the contract. Don't argue.
      not 4S: Partner knows you have seven spades: you told her with 3♠. She still chose diamonds. Rule number one?
      not *: You've told your story with 3♠, and partner has chosen the contract. Rule number one?
   W Pass

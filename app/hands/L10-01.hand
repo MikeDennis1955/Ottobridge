@@ -1,4 +1,4 @@
-# Lesson 10, Mike's Exercise 3 (South's cards). Partner opens 3H; with aces, kings and the HK, 3NT (4H a fair shot too).
+# Lesson 10, Mike's Exercise 3 (South's cards). Partner opens 3H; with aces, kings and the HK, bid 4H (Mike's choice; 3NT a fair shot too).
 title: Partner preempts, and you have the aces
 id: L10-01
 type: exercise
@@ -17,55 +17,48 @@ auction:
   N 3H     = A preempt: a strong 7-card heart suit, little outside
      key: Partner opens 3♥: seven good hearts and not much else, probably 5 to 9 HCP.
   E Pass   = 12 HCP: not enough to come in at the 3-level
-  S 3NT*   = To play: nine tricks look easy
-     key: Count tricks, not points. Partner's hearts plus your ♥K should give seven heart tricks, and your ♠A and ♣A make nine. The ♥K is the key card: it means partner's suit will run.
-     not 4H: A fair shot too: you'd be well placed in hearts. But with the ♥K to help partner's suit, nine tricks in no-trump look like a sure thing.
-     not Pass: You have 17 HCP, mostly aces and kings, and the ♥K to fill partner's suit. Can you count nine tricks?
-     not *: Partner has seven good hearts, and your ♥K fills the suit. How many tricks can you count?
+  S 4H*    = To play: game in partner's hearts
+     key: Count tricks, not points. Partner's hearts plus your ♥K should run, and your aces and kings cover her losers. Game in hearts is safer than no-trump: if the hearts break badly, your trumps still look after the side suits.
+     not 3NT: A fair shot too: nine tricks look likely. But if the hearts break 4-0, can you still run them in no-trump?
+     not Pass: You have 17 HCP, mostly aces and kings, and the ♥K to fill partner's suit. Is there a game?
+     not *: Partner has seven good hearts, and your ♥K fills the suit. How many tricks can you count, and where?
   W Pass
   N Pass   = Rule number one: once you've preempted, you're done
   E Pass
 
 auction recap:
   Partner's 3♥ showed seven good hearts and little else. You held aces and
-  kings, plus the ♥K to fill partner's suit, so you could count nine tricks
-  in no-trump. You are declarer, because you bid no-trump first, and so West
-  will lead to the first trick.
-
-planning:
-  winners: 9
-  spades: 1 = The ace.
-  hearts: 7 = Your king and partner's seven: all seven of partner's hearts will be winners once the suit is drawn.
-  diamonds: 0 = The ace is out. Your K-Q will make a trick only after it's gone.
-  clubs: 1 = The ace.
-  remind: You need nine tricks in 3NT. Count them suit by suit before you play.
+  kings, plus the ♥K to fill partner's suit, so you bid game in hearts.
+  Partner is declarer, and so East will lead to the first trick.
 
 play:
-  1   W S2  N S6  E SQ  S SA
-      note: West leads a low spade. Take your ace: you have nine tricks ready, so there's no reason to wait.
+  1   E CK  S CA  W C3  N C6
+      note: East leads the ♣K, top of a sequence, so he has the queen too. Declarer wins dummy's ace.
   2   S HK  W H5  N H4  E H3
-      note: The plan: run the hearts. Cash the king first, the high card from the short side.
+      note: Trumps first: the king from the short side.
   3   S H2  W H6  N HJ  E H9
-      note: Now over to partner's hearts. That's all the opponents' hearts gone.
-  4   N HA  E C4  S C2  W D2
-      note: Partner's hearts are all winners now.
-  5   N HQ  E S5  S S3  W C3
-  6   N HT  E D8  S S4  W D4
-  7   N H8  E C8  S D5  W C5
-  8   N H7  E D9  S C7  W D6
-  9   N C9  E CQ  S CA  W CT
-      note: Come back to your ♣A: that's nine tricks.
-  10  S DK  W D7  N D3  E DA
-      note: Your ♦K drives out the ace, but the defense takes the rest.
-  11  E CK  S CJ  W S9  N C6
-  12  E S7  S ST  W SJ  N S8
-  13  W SK  N DT  E DJ  S DQ
-      note: 9 tricks: 3NT made.
+      note: That's all the trumps.
+  4   N C9  E CQ  S C2  W C5
+      note: Declarer leads toward dummy's ♣J. East's lead marked him with the queen, so he takes it now.
+  5   E C4  S CJ  W CT  N S6
+      note: East gets out with a club. Dummy's jack wins, and declarer throws a spade.
+  6   S DK  W D2  N D3  E DA
+      note: Dummy's ♦K drives out the ace.
+  7   E D9  S DQ  W D4  N DT
+  8   S SA  W S2  N S8  E S5
+  9   S S3  W S9  N H7  E S7
+      note: Declarer ruffs to get back to her hand.
+  10  N HA  E D8  S D5  W D6
+  11  N HQ  E DJ  S C7  W D7
+  12  N HT  E C8  S S4  W SJ
+  13  N H8  E SQ  S ST  W SK
+      note: 11 tricks: 4♥ made with an overtrick.
 
 play recap:
-  The plan was simply to run the hearts. Partner's seven and your ♥K gave
-  seven heart tricks, and the two black aces made nine.
+  Partner lost a club and a diamond: 4♥ made with an overtrick.
 
-  3NT made. 4♥ would have made too. What mattered was that
-  you judged your hand by its aces and kings, and by the ♥K that fills
+  4♥ was the safer game: if the hearts had broken 4-0, your aces and
+  kings would still have looked after partner's other suits, where in
+  no-trump the hearts might not have run. What mattered was that you
+  judged your hand by its aces and kings, and by the ♥K that fills
   partner's suit.

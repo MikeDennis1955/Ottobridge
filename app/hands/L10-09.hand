@@ -1,4 +1,4 @@
-# Lesson 10, after Mike's Exercise 6 (South's cards KT53 4 JT8763 94; East overcalls 3H here instead of doubling). Raise partner's weak two to 4S to make life hard; EW stop in 5H with 13 tricks.
+# Lesson 10, after Mike's Exercise 6 (South's cards KT53 4 JT8763 94; East overcalls 3H here instead of doubling). Raise partner's weak two to 4S to make life hard; EW stop in 5H and make 12 tricks (a slam).
 title: Raise the preempt
 id: L10-09
 type: exercise
@@ -8,10 +8,10 @@ student: S
 board: 9
 
 deal:            # spades  hearts  diamonds  clubs
-  N  QJ9874  Q3       K52      T6
+  N  AQJ874  Q3       52       T62
   E  6       AKJ987   Q9       A753
   S  KT53    4        JT8763   94
-  W  A2      T652     A4       KQJ82
+  W  92      T652     AK4      KQJ8
 
 auction:
   N 2S     = A weak two: a decent 6-card spade suit, less than an opening hand
@@ -40,34 +40,34 @@ lead planning:
   remind: Partner has shown a decent spade suit. Lead it.
 
 play:
-  1   S S3*  W SA  N S4  E S6
+  1   S S3*  W S2  N SJ  E S6
       S3 key: Lead partner's suit, low from your king.
       S3 not SK: Right suit! From an honor with three or more, lead low, so your king can still win a trick later.
       S3 not D: Partner's spades are the suit she asked you to lead when she opened 2♠. Why look elsewhere?
       S3 not H: A trump lead takes nothing from declarer. Partner has a suit; why not lead it?
       S3 not C: Partner's spades are the suit she asked you to lead when she opened 2♠. Why look elsewhere?
-      note: Dummy's ace wins.
-  2   W H2  N H3  E HA  S H4
+      note: Partner's jack wins.
+  2   N D5  E D9  S DT  W DA
+      note: Partner can count East for a single spade, so she switches to a diamond.
+  3   W H2  N H3  E HA  S H4
       note: Declarer draws trumps.
-  3   E HK  S D3  W H5  N HQ
+  4   E HK  S D3  W H5  N HQ
       note: Partner's ♥Q falls.
-  4   E C3  S C4  W CK  N C6
-      note: Now the clubs.
-  5   W CQ  N CT  E C5  S C9
-  6   W CJ  N S7  E C7  S D6
-  7   W C8  N S8  E CA  S D7
-  8   E D9  S D8  W DA  N D2
-  9   W C2  N S9  E DQ  S DT
-  10  W D4  N D5  E H7  S DJ
-  11  E HJ  S S5  W HT  N SJ
-  12  E H9  S ST  W H6  N SQ
-  13  E H8  S SK  W S2  N DK
-      note: Declarer takes every trick: 5♥ with two overtricks.
+  5   E DQ  S D6  W D4  N D2
+  6   E C3  S C4  W CK  N C2
+  7   W DK  N S4  E C5  S D7
+  8   W CQ  N C6  E C7  S C9
+  9   W CJ  N CT  E CA  S D8
+  10  E HJ  S S5  W HT  N S7
+  11  E H9  S ST  W H6  N S8
+  12  E H8  S SK  W S9  N SQ
+  13  E H7  S DJ  W C8  N SA
+      note: Declarer takes the rest: 5♥ with an overtrick.
 
 play recap:
-  East-West took all 13 tricks. With all four hands in view you can see
-  that they had a grand slam, worth 2210, and a small slam for 1460.
-  Your 4♠ left West no room to find out, so he settled for 5♥.
+  East-West took 12 tricks. With all four hands in view you can see that
+  they had a small slam, worth 1430. Your 4♠ left West no room to find
+  out, so he settled for 5♥.
 
   That's the point of raising a preempt. Even 4♠ doubled, down two,
   would have cost only 300.

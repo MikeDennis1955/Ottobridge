@@ -16,7 +16,7 @@ deal:            # spades  hearts  diamonds  clubs
 auction:
   E Pass   = 11 HCP: not quite an opening bid
   S 2S*    = A weak two: a decent 6-card spade suit, less than an opening hand
-     key: Six spades headed by the K-Q-10, and 10 HCP, several of them in side-suit queens and jacks. That's a solid weak two. The side-suit queens and jacks are just annoying.
+     key: Six spades headed by the K-Q-10, and 10 HCP, several of them in side-suit queens and jacks. That's a solid weak two, and a maximum one. The side-suit queens and jacks are just annoying.
      not 1S: Your 10 HCP include a lot of loose queens and jacks. That's not an opening bid. Is there a bid for a good six-card suit and a weak hand?
      not Pass: Six good spades and 10 HCP: just right for a weak two.
      not 3S: A 3-level preempt shows a seven-card suit. You have six.

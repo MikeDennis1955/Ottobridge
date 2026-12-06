@@ -51,7 +51,7 @@ play:
       note: Partner cashes the ♦A.
   3   N C2  E C5  S CT  W C9
       note: Then he leads his other club, and your 10 wins.
-  4   S CQ*  W H6  N HJ  E H2
+  4   S CQ*  W H6  N HJ  E S6
       CQ key: Keep leading clubs. Dummy has none left and must ruff, and partner may be able to ruff higher.
       CQ not D9: Partner has shown you the ♦A. Is there a suit where dummy has to ruff, and partner might ruff higher?
       CQ not S7: A spade gives nothing away, but there's a better idea. Dummy is out of clubs. What if you lead another?
@@ -64,8 +64,8 @@ play:
   9   E HQ  S HT  W D8  N S4
   10  E H9  S C3  W S9  N D7
   11  E SQ  S C6  W SK  N S8
-  12  W DK  N DT  E S6  S C8
-  13  W DQ  N ST  E SJ  S CJ
+  12  W DK  N DT  E SJ  S C8
+  13  W DQ  N ST  E H2  S CJ
       note: Declarer takes the rest: down one.
 
 play recap:

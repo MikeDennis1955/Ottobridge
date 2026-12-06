@@ -45,31 +45,30 @@ planning:
   remind: You can afford six losers in 2♠. Count them suit by suit in your own hand.
 
 play:
-  1   W D9  N D4  E DT  S D3
-      note: West leads the ♦9. East wins the 10.
+  1   W D9  N D4  E DK  S D3
+      note: West leads the ♦9. East wins the king.
   2   E DA  S D8  W D2  N D5
-  3   E D7  S DJ  W S2  N DQ
-      note: West ruffs the third diamond.
-  4   W HA  N H3  E H2  S H4
-  5   W H5  N H6  E HJ  S HQ
-      note: Your queen wins.
-  6   S SA  W S4  N S5  E S7
-      note: The plan: draw trumps, then lead toward dummy's K-J of clubs.
-  7   S SK  W SQ  N S8  E C3
+  3   E D6  S DJ  W S2  N DQ
+      note: West ruffs the third diamond with a small trump.
+  4   W S4  N S5  E S7  S S9
+      note: West exits with a trump, the safest card he has.
+  5   S SA  W SQ  N S8  E C3
       note: West's queen falls: that's all the trumps.
-  8   S C2  W C8  N CJ  E C4
-      note: Lead toward dummy's K-J and play the jack. If West has the queen, it wins.
-  9   N HK  E H8  S C7  W H7
-      note: Dummy's ♥K is a winner. You throw your last club on it.
-  10  N C5  E C6  S S3  W C9
-      note: You ruff dummy's club, and your trumps take the rest.
-  11  S SJ  W HT  N ST  E D6
-  12  S S9  W CQ  N H9  E CT
-  13  S S6  W CA  N CK  E DK
-      note: 9 tricks: 2♠ made with an overtrick.
+  6   S C2  W C8  N CK  E C4
+      note: Lead toward dummy's K-J. When West plays low, the king wins if he has the ace.
+  7   N H3  E H2  S HQ  W HA
+      note: Now lead toward your ♥Q. If East had the ace, the queen would win and the king later. Here West has it.
+  8   W CA  N C5  E C6  S C7
+  9   W H5  N HK  E H8  S H4
+  10  N CJ  E CT  S S3  W C9
+      note: You ruff dummy's last club, and your trumps take the rest.
+  11  S SK  W H7  N ST  E D7
+  12  S SJ  W HT  N H6  E DT
+  13  S S6  W CQ  N H9  E HJ
+      note: 8 tricks: 2♠ made.
 
 play recap:
-  You lost three diamonds and the ♥A. 2♠ made with an overtrick.
+  You lost two diamonds, a diamond ruff, the ♥A and the ♣A. 2♠ made.
 
   With 11 HCP and a good six-card suit, your hand was an opening bid, not
   a weak two. Partner raised, and you stopped in a partscore with your
