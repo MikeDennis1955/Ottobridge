@@ -16,24 +16,24 @@ deal:            # spades  hearts  diamonds  clubs
   W  754    A976   95     7642
 
 auction:
-  S 2NT*   = 21-22 points, balanced
+  S 2NT*   = 21-23 points, balanced
      key: 21 HCP and balanced: open 2NT.
      not 1NT: Did you count 21? That's too strong for 1NT, which shows 15-17.
-     not 1C: Did you count 21? A balanced 21-22 opens 2NT.
-     not 1S: Did you count 21? A balanced 21-22 opens 2NT.
+     not 1C: Did you count 21? A balanced 21-23 opens 2NT.
+     not 1S: Did you count 21? A balanced 21-23 opens 2NT.
      not 2C: Did you count 21? A two-bid in a suit needs 22 and a five-card suit.
-     not 3NT: Did you count 21? 3NT shows 23-25.
-     not *: Did you count 21? A balanced 21-22 opens 2NT.
+     not 3NT: Did you count 21? 3NT shows 24-26.
+     not *: Did you count 21? A balanced 21-23 opens 2NT.
   W Pass
   N 3NT    = 4+ points: game
   E Pass
   S Pass*  = Partner has chosen the game
-     key: Partner knows you have 21-22, so she knows your side has 25+. Pass.
+     key: Partner knows you have 21-23, so she knows your side has 25+. Pass.
      not *: Partner knew your range and chose game. Is there anything left to say?
   W Pass
 
 auction recap:
-  2NT describes your hand in one bid: 21-22 points, balanced. Partner
+  2NT describes your hand in one bid: 21-23 points, balanced. Partner
   needs only 4 points to know your side has 25, so with 8 she bids game.
   You are declarer, because you bid no-trump first, and so West will lead
   to the first trick.

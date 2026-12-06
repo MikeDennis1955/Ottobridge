@@ -1,0 +1,66 @@
+# Lesson 10: South opens 3D, partner bids 3NT. Rule number one: pass. Partner runs the diamonds.
+title: Partner bids 3NT
+id: L10-23
+type: exercise
+lesson: 10
+concepts: 10.6
+student: S
+board: 23
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AK4     KQ93     A2       T952
+  E  J632    JT64     4        AQ87
+  S  75      82       KQJT963  J4
+  W  QT98    A75      875      K63
+
+auction:
+  S 3D*    = A preempt: a strong 7-card diamond suit, little outside
+     key: Seven diamonds headed by the K-Q-J-10, and only a jack outside. A textbook preempt.
+     not 1D: Only 7 HCP. A one-level opening promises much more.
+     not 2D: A weak two shows six cards. You have seven.
+     not Pass: Seven strong diamonds and a weak hand: just right for a preempt.
+     not *: Seven strong diamonds and little else. What's the preemptive opening?
+  W Pass   = 9 HCP: nothing safe to bid at the 3-level
+  N 3NT    = To play
+     key: Partner has the ♦A and stoppers in the other suits. Your diamonds will run, so she bids 3NT.
+  E Pass
+  S Pass*  = Rule number one
+     key: Partner knows all about your diamonds and chose no-trump. Rule number one: you're done.
+     not 4D: Partner heard your preempt and chose 3NT. Don't argue: she knows your diamonds will run.
+     not *: You've told your story. Partner chose 3NT. Rule number one?
+  W Pass
+
+auction recap:
+  You opened 3♦ and partner, holding the ♦A, bid 3NT. You passed: rule
+  number one. Partner is declarer, and so East will lead to the first
+  trick.
+
+play:
+  1   E HJ  S H2  W HA  N H3
+      note: East leads the ♥J. West wins the ace and switches to clubs.
+  2   W CK  N C2  E C7  S C4
+  3   W C6  N C5  E CQ  S CJ
+  4   E CA  S D3  W C3  N C9
+      note: The defense has taken four tricks. Partner has the rest.
+  5   E SJ  S S5  W S8  N SK
+  6   N HK  E H4  S H8  W H5
+      note: Partner's plan: cash her winners, then the ♦A and over to your diamonds.
+  7   N SA  E S2  S S7  W S9
+  8   N DA  E D4  S D6  W D5
+      note: The ace first, the high card from the short side.
+  9   N HQ  E H6  S D9  W H7
+  10  N CT  E C8  S DT  W D7
+      note: Partner's ♣10 is a winner now.
+  11  N D2  E S3  S DJ  W D8
+      note: Over to your diamonds.
+  12  S DK  W ST  N S4  E S6
+  13  S DQ  W SQ  N H9  E HT
+      note: 9 tricks: 3NT made.
+
+play recap:
+  Partner lost a heart and three clubs, and took nine tricks: your
+  diamonds supplied six of them.
+
+  3NT made. In 4♦ partner would have needed ten tricks, and 3NT, a game,
+  scores far more than a partscore in diamonds. Rule number one: partner
+  heard your preempt and chose the contract.

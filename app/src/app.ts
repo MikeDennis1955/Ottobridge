@@ -7,7 +7,10 @@ declare const BUNDLED_HANDS: { file: string; text: string }[];
 declare const claude: any;
 import { scoreHand } from './score';
 import { Recorder, type Recording } from './recorder';
+import { MENUS } from './menus';
 import { LESSONS, CATALOG, systemFor, type Block, type Concept, type Lesson } from './lessons';
+import { SCORING, SCORING_TITLE, type TableBlock } from './scoring';
+import { GLOSSARY } from './glossary';
 
 // ---------- state ----------
 type Step =
@@ -44,7 +47,7 @@ const S = {
   notes: new Map<string, Note>(),
   db: null as any,
   playing: 0 as any,
-  view: 'home' as 'home' | 'lesson' | 'hand' | 'wrap',   // student mode screens
+  view: 'home' as 'home' | 'lesson' | 'hand' | 'wrap' | 'scoring' | 'glossary',   // student mode screens
   fresh: false,   // reviewer preview: show the home page as a first-time visitor sees it
   lesson: 5,
   concept: '' as string,                  // concept the student came from
@@ -205,8 +208,12 @@ function render() {
   const page = S.mode === 'student' && S.view !== 'hand';
   $('#lessonview').hidden = !page; ($('main') as HTMLElement).hidden = page;
   renderSetbar();
+  // Print this hand: only on a hand, and (for students) once it has been played out, so it never shows hidden hands early
+  const pm = $<HTMLButtonElement>('#m-print'), atEnd = L?.steps[S.step]?.kind === 'playRecap';
+  pm.hidden = page || !L?.script; pm.disabled = !atEnd;
+  pm.innerHTML = 'Print this hand' + (atEnd ? '' : ' <span class="muted small">(at the end of the hand)</span>');
   if (!(S.mode === 'student' && S.view === 'hand')) closeNotes();
-  if (page) { S.view === 'home' ? renderHome() : S.view === 'wrap' ? renderWrap() : renderLesson(); return; }
+  if (page) { S.view === 'home' ? renderHome() : S.view === 'wrap' ? renderWrap() : S.view === 'scoring' ? renderScoring() : S.view === 'glossary' ? renderGlossary() : renderLesson(); return; }
   if (!L) return;
   const s = L.script;
   const fatal = !s || L.parseErrors.length > 0 && !L.steps.length;
@@ -214,7 +221,7 @@ function render() {
   $('#meta').innerHTML = s ? [
     `<span class="chip type-${s.type}">${{ exercise: 'Exercise', example: 'Example', counting: 'Counting hand' }[s.type] ?? s.type}</span>`,
     `Lesson ${s.lesson}`, s.concepts.length && S.mode === 'review' ? `Concepts ${esc(s.concepts.join(', '))}` : '',
-    s.board ? `Board ${s.board}` : '', `Dealer ${SEAT_NAME[s.dealer]}`, `Vul ${s.vulnerable === 'none' ? 'none' : s.vulnerable}`,
+    s.board && S.mode === 'review' ? `Board ${s.board}` : '', `Dealer ${SEAT_NAME[s.dealer]}`, `Vul ${s.vulnerable === 'none' ? 'none' : s.vulnerable}`,
     `Student ${SEAT_NAME[s.student]}`, L.edited && S.mode === 'review' ? '<span class="chip edited">Edited</span>' : '',
   ].filter(Boolean).join('<span class="dot">·</span>') : '';
   renderChecksBadge(L);
@@ -247,6 +254,74 @@ function scoreHTML(L: Loaded): string {
   return `<p class="scoreline"><b>${sc.side} +${sc.points}</b> <span class="muted">(${esc(how)})</span></p>`;
 }
 
+/** A one-page printout of the current hand: header, the four hands, the auction, both recaps and the result.
+ *  It goes into #printsheet, which only the print stylesheet shows; the browser's Print dialog can save it as a PDF. */
+function printHand() {
+  const L = S.hands[S.cur], s = L?.script, d = L?.derived;
+  if (!s || !d) return;
+  const c = d.contract, set = setOf(s.lesson), k = set.findIndex(x => x.i === S.cur);
+  const VUL_SHORT: Record<string, string> = { none: 'None vulnerable', NS: 'North-South vulnerable', EW: 'East-West vulnerable', both: 'Both vulnerable' };
+  const handBox = (seat: Seat) => {
+    const h = s.deal[seat] ?? [];
+    const rows = SUITS.map(su => {
+      const rs = h.filter(x => x.suit === su).sort((a, b) => RANKS.indexOf(a.rank) - RANKS.indexOf(b.rank)).map(x => x.rank === 'T' ? '10' : x.rank).join(' ');
+      return `<div>${suitSpan(su)} ${rs || '—'}</div>`;
+    }).join('');
+    return `<div class="ph ph-${seat}"><b>${SEAT_NAME[seat]}${seat === s.student ? ' (you)' : ''}</b>${rows}<span class="phcp">${hcp(h)} HCP</span></div>`;
+  };
+  // auction grid, West North East South, starting in the dealer's column
+  const order: Seat[] = ['W', 'N', 'E', 'S'];
+  const cells: string[] = Array(order.indexOf(s.dealer)).fill('<td></td>');
+  s.auction.forEach(a => cells.push(`<td>${callHTML(a.call, 'sm')}</td>`));
+  const rows: string[] = [];
+  for (let i = 0; i < cells.length; i += 4) rows.push(`<tr>${cells.slice(i, i + 4).join('')}</tr>`);
+  let result = '';
+  if (c) {
+    const need = c.level + 6, t = d.declarerTricks;
+    const res = t >= need ? (t > need ? `made with ${t - need} overtrick${t - need > 1 ? 's' : ''}` : 'made exactly') : `down ${need - t}`;
+    result = `<h2>Result</h2><p><b>${c.level}${c.strain === 'NT' ? 'NT' : suitSpan(c.strain)}${c.doubled ? ' ' + c.doubled : ''} by ${SEAT_NAME[c.declarer]}, ${res}.</b> Declarer's side took ${t} of 13 tricks.</p>${scoreHTML(L)}`;
+  }
+  const lesson = lessonMeta(s.lesson);
+  $('#printsheet').innerHTML = `<div class="phead"><div class="pbrand">Ottobridge</div><div>${esc(lname(s.lesson))} · Hand ${k + 1} of ${set.length}</div></div>
+    <h1>${prose(s.title)}</h1>
+    <p class="pmeta">Dealer ${SEAT_NAME[s.dealer]} · ${VUL_SHORT[s.vulnerable]}</p>
+    <div class="pdeal">${handBox('N')}${handBox('W')}<div class="pcomp"></div>${handBox('E')}${handBox('S')}</div>
+    <h2>The auction</h2><table class="pauction"><tr>${order.map(x => `<th>${SEAT_NAME[x]}</th>`).join('')}</tr>${rows.join('')}</table>
+    ${s.auctionRecap ? `<h2>Auction recap</h2><p>${prose(s.auctionRecap)}</p>` : ''}
+    ${s.playRecap ? `<h2>Play recap</h2><p>${prose(s.playRecap)}</p>` : ''}
+    ${result}`;
+  $('#menu').hidden = true;
+  // Some frames (e.g. the claude.ai review link) silently ignore print(). If no print dialog starts, offer the sheet in a tab of its own.
+  let started = false;
+  const mark = () => { started = true; };
+  window.addEventListener('beforeprint', mark, { once: true });
+  try { window.print(); } catch { /* blocked */ }
+  setTimeout(() => { window.removeEventListener('beforeprint', mark); if (!started) printFallback(); }, 600);
+}
+const PF_HINT = `<p class="pfhint">To print this hand or save it as a PDF, use your browser's Print command (Ctrl+P, or ⌘P on a Mac) if the Print dialog doesn't open by itself.</p>`;
+/** The print sheet as a page of its own (with its print styles), for when this page can't open the print dialog. */
+function printSheetDoc(): string {
+  const css: string[] = [];
+  for (const sh of Array.from(document.styleSheets)) {
+    let rules: CSSRuleList; try { rules = sh.cssRules; } catch { continue; }
+    for (const r of Array.from(rules)) if (r instanceof CSSMediaRule && /print/.test(r.conditionText ?? r.media.mediaText)) for (const x of Array.from(r.cssRules)) css.push(x.cssText);
+  }
+
+  const title = document.querySelector('#printsheet h1')?.textContent ?? 'Ottobridge hand';
+  return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)}</title><style>${css.join('\n')}\nbody{margin:24px;background:#fff;color:#000}#printsheet{display:block!important;max-width:18cm}.pfhint{font:14px system-ui,sans-serif;background:#fff6d6;border:1px solid #e0c66a;border-radius:8px;padding:8px 12px;max-width:18cm}@media print{.pfhint{display:none}}</style></head><body>${$('#printsheet').outerHTML.replace(' aria-hidden="true">', '>' + PF_HINT)}<script>window.onload=function(){setTimeout(function(){window.print()},300)}<\/script></body></html>`;
+}
+function printFallback() {
+  const url = URL.createObjectURL(new Blob([printSheetDoc()], { type: 'text/html' }));
+  const w = window.open(url, '_blank');
+  if (w) return;
+  // pop-ups blocked too (downloads are blocked in that frame as well): point to the public site, where printing works
+  const box = document.getElementById('printfallback') ?? Object.assign(document.body.appendChild(document.createElement('div')), { id: 'printfallback' });
+  box.setAttribute('role', 'dialog');
+  box.innerHTML = `<p><b>This page can't open the Print dialog here.</b> Open the hand on the Ottobridge site, <span class="nowrap">mikedennis1955.github.io/Ottobridge</span>, and print it from there.</p><div class="row"><button class="btn" id="pfclose">Close</button></div>`;
+  box.hidden = false;
+  $('#pfclose').onclick = () => { box.hidden = true; };
+}
+
 // --- Record play (Reviewer mode): Mike plays the hand; threads read it from the 'recordings' collection ---
 async function openRecorder() {
   const L = S.hands[S.cur], s = L?.script, c = L?.derived?.contract;
@@ -272,11 +347,15 @@ function handsFor(lesson: number, concept?: string) {
 }
 function progGet(id: string): { right: number; total: number } | null { try { return JSON.parse(lsGet('prog:' + id) || 'null'); } catch { return null; } }
 function progSet(id: string, v: { right: number; total: number }) { lsSet('prog:' + id, JSON.stringify(v)); }
-const bidSyms = (t: string) => prose(t).replace(/\b([1-7])([CDHS])\b/g, (_, n, su) => n + suitSpan(su)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+const bidSyms = (t: string) => prose(t).replace(/\b([1-7])([CDHS])\b/g, (_, n, su) => n + suitSpan(su)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+  .replace(/\[\[scoring\|(.+?)\]\]/g, '<button class="linkbtn" data-page="scoring">$1</button>') // link to the Scoring page
+  .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
 function blocksHTML(bs: Block[]) {
   return bs.map(b => typeof b === 'string' ? `<p>${bidSyms(b)}</p>` : 'list' in b ? `<ul>${b.list.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ul>` : 'fold' in b ? `<details class="lfold"><summary>${esc(b.fold)}</summary>${b.text.map(x => `<p>${bidSyms(x)}</p>`).join('')}</details>` : 'aside' in b ? `<aside class="laside"><div class="lasidet">${esc(b.aside)}</div>${b.text.map(x => `<p>${bidSyms(x)}</p>`).join('')}</aside>` : 'ol' in b ? `<ol>${b.ol.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ol>` : 'sub' in b ? `<h4>${esc(b.sub)}</h4>` : 'note' in b ? `<aside class="lnote">${bidSyms(b.note)}</aside>` : 'pre' in b ? `<pre class="lpre">${bidSyms(b.pre)}</pre>` : 'auction' in b ? ((a: string[]) => `<table class="lauc"><tr><th>West</th><th>North</th><th>East</th><th>South</th></tr>${Array.from({ length: Math.ceil(a.length / 4) }, (_, r) => `<tr>${[0, 1, 2, 3].map(c => `<td>${a[r * 4 + c] ? bidSyms(a[r * 4 + c]) : ''}</td>`).join('')}</tr>`).join('')}</table>`)(['', ...b.auction]) : `<h3>${esc(b.h)}</h3>`).join('');
 }
-function conceptOf(lesson: number, id: string): Concept | undefined { return LESSONS.find(l => l.n === lesson)?.concepts.find(c => c.id === id); }
+function conceptOf(lesson: number, id: string): Concept | undefined { // a hand may also be tagged with an earlier lesson's concept (e.g. 3.5, entries)
+  return LESSONS.find(l => l.n === lesson)?.concepts.find(c => c.id === id) ?? LESSONS.flatMap(l => l.concepts).find(c => c.id === id);
+}
 // --- progress and resume (browser storage only) ---
 const setOf = (lesson: number) => handsFor(lesson).sort((a, b) => a.h.script!.id.localeCompare(b.h.script!.id, 'en', { numeric: true }));
 function lessonDone(n: number) { const set = setOf(n); return { done: set.filter(x => progGet(x.h.script!.id)).length, total: set.length }; }
@@ -284,6 +363,9 @@ function resumeGet(): { lesson: number; id: string } | null { try { return JSON.
 function furthest(): number { return Number(lsGet('furthest') || 0); }
 function markOpened(n: number) { if (n > furthest()) lsSet('furthest', String(n)); }
 const lessonMeta = (n: number) => CATALOG.find(c => c.n === n);
+// Students see lesson titles only; lesson numbers are for us (Reviewer mode).
+const lname = (n: number) => S.mode === 'review' ? `Lesson ${n}: ${lessonMeta(n)?.title ?? ''}` : (lessonMeta(n)?.title ?? `Lesson ${n}`);
+const lshort = (n: number) => S.mode === 'review' ? `Lesson ${n}` : (lessonMeta(n)?.title ?? `Lesson ${n}`);
 const lessonReady = (n: number) => !!LESSONS.find(l => l.n === n) && setOf(n).length > 0;
 
 function renderHome() {
@@ -293,21 +375,32 @@ function renderHome() {
   const parts: string[] = ['<div class="lpage">'];
   if (ri >= 0) {
     const set = setOf(r!.lesson), pos = set.findIndex(x => x.i === ri);
-    parts.push(`<button class="continue" id="cont"><span class="lbl">Continue</span><b>Lesson ${r!.lesson}, hand ${pos + 1} of ${set.length}</b><span>${prose(S.hands[ri].script!.title)}</span></button>`);
+    parts.push(`<button class="continue" id="cont"><span class="lbl">Continue</span><b>${esc(lshort(r!.lesson))}, hand ${pos + 1} of ${set.length}</b><span>${prose(S.hands[ri].script!.title)}</span></button>`);
   } else {
-    parts.push(`<div class="welcome"><h1>Welcome</h1><p>Each lesson has a short reading and a set of hands to bid and play. Start with Lesson 1, or jump to any lesson you like.</p><p><b>About the practice hands.</b> Every hand in Ottobridge is scripted. You choose your own bids and plays, and dummy's plays when you are declarer. If your choice matches the script, fine. If it does the same job, such as a touching card, the script's card is played without comment. If our analysis says it would go wrong, we explain why and show the script's choice.</p><p><b>Demonstrations.</b> A few hands carry a yellow <span class="demotag">Demo</span> badge on the table. Those play themselves: press Autoplay to watch, or step through with Next. They pause at the moment that matters.</p><p>New here? We recommend the <b>Orientation Tour</b> first: a one-minute look at the table and the menu.</p><button class="btn primary" id="welcometour">Take the Orientation Tour</button></div>`);
+    parts.push(`<div class="welcome"><h1>Welcome</h1><p>Each lesson has a short reading and a set of hands to bid and play. Start with the first lesson, or jump to any lesson you like.</p><p><b>About the practice hands.</b> Every hand in Ottobridge is scripted. You choose your own bids and plays, and dummy's plays when you are declarer. If your choice matches the script, fine. If it does the same job, such as a touching card, the script's card is played without comment. If our analysis says it would go wrong, we explain why and show the script's choice.</p><p><b>Demonstrations.</b> A few hands carry a yellow <span class="demotag">Demo</span> badge on the table. Those play themselves: press Autoplay to watch, or step through with Next. They pause at the moment that matters.</p><p>New here? We recommend the <b>Orientation Tour</b> first: a one-minute look at the table and the menu.</p><button class="btn primary" id="welcometour">Take the Orientation Tour</button></div>`);
   }
-  parts.push('<h2 class="homeh">Your lessons</h2><div class="lessonlist">');
-  for (const c of CATALOG) {
-    const ready = lessonReady(c.n), pr = ready ? (S.fresh ? { done: 0, total: setOf(c.n).length } : lessonDone(c.n)) : null;
-    const start = ri < 0 && c.n === 1;
-    parts.push(`<button class="lrow${ready ? '' : ' soon'}" ${ready ? `data-lesson="${c.n}"` : 'disabled'}><span class="ln">${c.n}</span><span class="lt"><b>${esc(c.title)}</b>${c.summary ? `<span class="muted small">${esc(c.summary)}</span>` : ''}</span><span class="lp">${!ready ? 'Coming soon' : start ? '<span class="pdone">Start here</span>' : pr!.done ? `${pr!.done} of ${pr!.total} hands` : `${pr!.total} hands`}</span></button>`);
+  for (const m of MENUS) {
+    parts.push(`<section class="menu"><h2 class="homeh">${esc(m.title)}</h2>${m.topics ? `<p class="muted">${esc(m.goal)}</p>` : `<details class="mgoal"><summary>What you'll master</summary><p>${esc(m.goal)}</p></details>`}`);
+    if (m.lessons.length || m.planned?.length) {
+      parts.push('<div class="lessonlist">');
+      for (const n of m.lessons) {
+        const c = lessonMeta(n); if (!c) continue;
+        const ready = lessonReady(c.n), pr = ready ? (S.fresh ? { done: 0, total: setOf(c.n).length } : lessonDone(c.n)) : null;
+        const start = ri < 0 && c.n === 1;
+        parts.push(`<button class="lrow${ready ? '' : ' soon'}" ${ready ? `data-lesson="${c.n}"` : 'disabled'}><span class="ln">${c.n}</span><span class="lt"><b>${esc(c.title)}</b>${c.summary ? `<span class="muted small">${esc(c.summary)}</span>` : ''}</span><span class="lp">${!ready ? 'Coming soon' : start ? '<span class="pdone">Start here</span>' : pr!.done ? `${pr!.done} of ${pr!.total} hands` : `${pr!.total} hands`}</span></button>`);
+      }
+      for (const t of m.planned ?? []) parts.push(`<button class="lrow soon" disabled><span class="ln"></span><span class="lt"><b>${esc(t)}</b></span><span class="lp">Coming soon</span></button>`);
+      parts.push('</div>');
+    }
+    if (m.topics?.length) parts.push(`<ul class="mtopics">${m.topics.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`);
+    parts.push('</section>');
   }
-  parts.push('</div></div>');
+  parts.push('<p class="homefoot"><button class="linkbtn" id="aboutlink">About Ottobridge</button></p></div>');
   el.innerHTML = parts.join('');
   el.querySelectorAll<HTMLButtonElement>('[data-lesson]').forEach(b => b.onclick = () => openLesson(Number(b.dataset.lesson)));
   const cb = document.getElementById('cont'); if (cb) cb.onclick = () => playHand(ri);
   const wt = document.getElementById('welcometour'); if (wt) wt.onclick = takeTour;
+  const ab = document.getElementById('aboutlink'); if (ab) ab.onclick = openAbout;
 }
 
 function renderLesson() {
@@ -316,10 +409,10 @@ function renderLesson() {
   const set = setOf(les.n), pr = lessonDone(les.n);
   const nextUp = set.find(x => !progGet(x.h.script!.id)) ?? set[0];
   const practiceBtn = set.length ? `<button class="btn primary big" data-go="${nextUp.i}">${pr.done === 0 ? `Practice this lesson: ${set.length} hand${set.length > 1 ? 's' : ''}` : pr.done < pr.total ? `Continue: hand ${set.findIndex(x => x === nextUp) + 1} of ${set.length}` : 'Play the hands again'}</button>` : '';
-  const parts: string[] = [`<h1>Lesson ${les.n}: ${esc(les.title)}</h1>`];
+  const parts: string[] = [`<h1>${esc(lname(les.n))}</h1>`];
   if (les.date) parts.push(`<div class="muted small">${esc(les.date)}</div>`);
   const unread = (lessonMeta(les.n)?.builds ?? []).filter(n => !lsGet('opened:' + n));
-  if (unread.length) parts.push(`<aside class="lnote">This lesson builds on ${unread.map(n => `<button class="linkbtn" data-lesson="${n}">Lesson ${n} (${esc(lessonMeta(n)?.title ?? '')})</button>`).join(' and ')}. You're welcome to carry on, or start there first.</aside>`);
+  if (unread.length) parts.push(`<aside class="lnote">This lesson builds on ${unread.map(n => `<button class="linkbtn" data-lesson="${n}">${esc(lname(n))}</button>`).join(' and ')}. You're welcome to carry on, or start there first.</aside>`);
   if (set.length && !les.concepts.some(c => c.practice)) parts.push(`<div class="lstart">${practiceBtn}<span class="muted small">${pr.done ? `${pr.done} of ${pr.total} played` : 'Read on first, or start now. The lesson text is always one tap away at the table.'}</span></div>`);
   if (les.intro.length) parts.push(les.introFold ? `<details class="lintro"><summary>${esc(les.introFold)}</summary>${blocksHTML(les.intro)}</details>` : `<div class="lprose">${blocksHTML(les.intro)}</div>`);
   if (les.body) parts.push(`<section class="lconcept">${blocksHTML(les.body)}</section>`);
@@ -353,15 +446,54 @@ function renderWrap() {
     return hs.length ? `<tr><td>${bidSyms(c.name)}</td><td>${ps.length} of ${hs.length} hands played${total ? ` · ${right} of ${total} choices right` : ''}</td></tr>` : '';
   }).join('');
   const retry = set.filter(x => { const p = progGet(x.h.script!.id); return p && p.total && p.right < p.total; });
-  const nextL = CATALOG.find(c => c.n > S.lesson && lessonReady(c.n));
-  el.innerHTML = `<div class="lpage"><h1>Lesson ${les.n} complete</h1><p>Here's how it went, topic by topic.</p><table class="wrapt">${rows}</table>`
+  const order = MENUS.flatMap(m => m.lessons), nextL = order.slice(order.indexOf(S.lesson) + 1).map(n => lessonMeta(n)!).find(c => c && lessonReady(c.n));
+  el.innerHTML = `<div class="lpage"><h1>${esc(lname(les.n))}: complete</h1><p>Here's how it went, topic by topic.</p><table class="wrapt">${rows}</table>`
     + (retry.length ? `<h3>Worth another try</h3><div class="lhands">${retry.map(x => `<button class="lhand" data-go="${x.i}"><b>${prose(x.h.script!.title)}</b><span class="pdone">${progGet(x.h.script!.id)!.right}/${progGet(x.h.script!.id)!.total}</span></button>`).join('')}</div>` : '')
-    + `<div class="row wraprow">${nextL ? `<button class="btn primary" data-lesson="${nextL.n}">Next: Lesson ${nextL.n}, ${esc(nextL.title)}</button>` : ''}<button class="btn" id="tohome">Back to your lessons</button></div></div>`;
+    + `<div class="row wraprow">${nextL ? `<button class="btn primary" data-lesson="${nextL.n}">Next: ${esc(lname(nextL.n))}</button>` : ''}<button class="btn" id="tohome">Back to your lessons</button></div></div>`;
   el.querySelectorAll<HTMLButtonElement>('[data-go]').forEach(b => b.onclick = () => playHand(Number(b.dataset.go)));
   el.querySelectorAll<HTMLButtonElement>('[data-lesson]').forEach(b => b.onclick = () => openLesson(Number(b.dataset.lesson)));
   $('#tohome').onclick = goHome;
 }
 
+function tableHTML(b: TableBlock) {
+  return `<div class="ltablew"><table class="ltable">${b.table.map((r, i) => `<tr>${r.map(c => i ? `<td>${bidSyms(c)}</td>` : `<th>${bidSyms(c)}</th>`).join('')}</tr>`).join('')}</table>${b.caption ? `<div class="lcap">${esc(b.caption)}</div>` : ''}</div>`;
+}
+// The scoring write-up, its own page (linked from Lesson 1's last paragraph).
+function renderScoring() {
+  const el = $('#lessonview');
+  el.innerHTML = `<div class="lpage"><h1>${esc(SCORING_TITLE)}</h1><div class="lprose">${SCORING.map(b => typeof b === 'object' && 'table' in b ? tableHTML(b) : blocksHTML([b])).join('')}</div><div class="row wraprow">${S.lesson ? `<button class="btn" data-lesson="${S.lesson}">Back to Lesson ${S.lesson}</button>` : ''}<button class="btn" id="tohome">Back to your lessons</button></div></div>`;
+  el.querySelectorAll<HTMLButtonElement>('[data-lesson]').forEach(b => b.onclick = () => openLesson(Number(b.dataset.lesson)));
+  $('#tohome').onclick = goHome;
+}
+// Glossary page: A to Z, with a filter box and see-also links.
+const gslug = (t: string) => 'g-' + t.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+function renderGlossary() {
+  const el = $('#lessonview');
+  const known = new Set(GLOSSARY.map(g => g.term));
+  const sorted = [...GLOSSARY].sort((a, b) => a.term.localeCompare(b.term));
+  const letters = [...new Set(sorted.map(g => g.term[0].toUpperCase()))];
+  const body = letters.map(L => `<section class="gsec" data-letter="${L}"><h2 class="gletter" id="gl-${L}">${L}</h2>${sorted.filter(g => g.term[0].toUpperCase() === L).map(g =>
+    `<div class="gentry" id="${gslug(g.term)}" data-text="${esc((g.term + ' ' + g.def).toLowerCase())}"><dt>${esc(g.term)}</dt><dd>${bidSyms(g.def)}${g.see?.length ? `<span class="gsee">See also: ${g.see.filter(x => known.has(x)).map(x => `<button class="linkbtn" data-gloss="${esc(x)}">${esc(x)}</button>`).join(', ')}.</span>` : ''}</dd></div>`).join('')}</section>`).join('');
+  el.innerHTML = `<div class="lpage"><h1>Glossary</h1><p class="muted">Bridge has a lot of jargon. Here are the words you'll meet in the lessons and hands, in plain English.</p>
+<input id="gfilter" type="search" placeholder="Find a word" aria-label="Find a word" autocomplete="off"><nav class="gnav">${letters.map(L => `<a href="#gl-${L}" data-jump="${L}">${L}</a>`).join('')}</nav><dl class="glossary">${body}</dl><p class="muted small" id="gnone" hidden>No matches.</p></div>`;
+  const f = $<HTMLInputElement>('#gfilter');
+  f.oninput = () => {
+    const q = f.value.trim().toLowerCase(); let any = false;
+    el.querySelectorAll<HTMLElement>('.gsec').forEach(sec => {
+      let n = 0; sec.querySelectorAll<HTMLElement>('.gentry').forEach(e => { const on = !q || e.dataset.text!.includes(q); e.hidden = !on; if (on) n++; });
+      sec.hidden = !n; if (n) any = true;
+    });
+    $('#gnone').hidden = any;
+  };
+  el.querySelectorAll<HTMLAnchorElement>('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); document.getElementById('gl-' + a.dataset.jump)?.scrollIntoView({ block: 'start' }); });
+  el.querySelectorAll<HTMLButtonElement>('[data-gloss]').forEach(b => b.onclick = () => {
+    if (f.value) { f.value = ''; f.dispatchEvent(new Event('input')); }
+    const t = document.getElementById(gslug(b.dataset.gloss!)); if (!t) return;
+    t.scrollIntoView({ block: 'center' }); t.classList.remove('gflash'); void t.offsetWidth; t.classList.add('gflash');
+  });
+}
+function openGlossary() { closeNotes(); S.fresh = false; S.view = 'glossary'; render(); window.scrollTo(0, 0); }
+function openScoring() { closeNotes(); S.fresh = false; S.view = 'scoring'; render(); window.scrollTo(0, 0); }
 function goHome() { S.fresh = false; S.view = 'home'; render(); window.scrollTo(0, 0); }
 function openLesson(n: number, concept = '') {
   S.fresh = false;
@@ -387,7 +519,7 @@ function renderSetbar() {
   const on = S.mode === 'student' && S.view === 'hand';
   bar.hidden = !on; if (!on) return;
   const set = setOf(S.lesson), k = set.findIndex(x => x.i === S.cur);
-  bar.innerHTML = `<span class="setpos">Lesson ${S.lesson} · Hand ${k + 1} of ${set.length}</span><span class="dots">${set.map((x, j) => `<button class="sdot${j === k ? ' cur' : ''}${progGet(x.h.script!.id) ? ' done' : ''}" data-go="${x.i}" aria-label="Hand ${j + 1}${progGet(x.h.script!.id) ? ', played' : ''}" title="${esc(x.h.script!.title)}"></button>`).join('')}</span><button class="btn ghost sm" id="notesbtn">Lesson notes</button>`;
+  bar.innerHTML = `<span class="setpos">${esc(lshort(S.lesson))} · Hand ${k + 1} of ${set.length}</span><span class="dots">${set.map((x, j) => `<button class="sdot${j === k ? ' cur' : ''}${progGet(x.h.script!.id) ? ' done' : ''}" data-go="${x.i}" aria-label="Hand ${j + 1}${progGet(x.h.script!.id) ? ', played' : ''}" title="${esc(x.h.script!.title)}"></button>`).join('')}</span><button class="btn ghost sm" id="notesbtn">Lesson notes</button>`;
   bar.querySelectorAll<HTMLButtonElement>('[data-go]').forEach(b => b.onclick = () => playHand(Number(b.dataset.go)));
   $('#notesbtn').onclick = () => openNotes();
 }
@@ -398,7 +530,7 @@ function openNotes() {
   const les = LESSONS.find(l => l.n === L.script!.lesson);
   const cs = L.script.concepts.map(id => conceptOf(L.script!.lesson, id)).filter(Boolean) as Concept[];
   const d = $('#notesdrawer');
-  d.innerHTML = `<div class="ndhead"><b>Lesson ${L.script.lesson} notes</b><button class="btn ghost sm" id="ndclose" aria-label="Close">✕</button></div><div class="lpage">${cs.map(c => `<h3>${bidSyms(c.name)}</h3>${blocksHTML(c.text)}`).join('') || (les ? blocksHTML(les.intro) : '')}</div><button class="linkbtn" id="ndfull">Open the whole lesson</button>`;
+  d.innerHTML = `<div class="ndhead"><b>${S.mode === 'review' ? `Lesson ${L.script.lesson} notes` : 'Lesson notes'}</b><button class="btn ghost sm" id="ndclose" aria-label="Close">✕</button></div><div class="lpage">${cs.map(c => `<h3>${bidSyms(c.name)}</h3>${blocksHTML(c.text)}`).join('') || (les ? blocksHTML(les.intro) : '')}</div><button class="linkbtn" id="ndfull">Open the whole lesson</button>`;
   d.hidden = false; d.classList.add('open');
   $('#ndclose').onclick = closeNotes;
   $('#ndfull').onclick = () => { closeNotes(); openLesson(L.script!.lesson, cs[0]?.id); };
@@ -407,7 +539,20 @@ function openNotes() {
 function openSystem() {
   const n = Math.max(2, (S.view === 'home' ? resumeGet()?.lesson : S.lesson) || 2); // the lesson in front of the student (on the home page, the last one worked on), not how far they've got
   const d = $('#notesdrawer');
-  d.innerHTML = `<div class="ndhead"><b>Our system: Lesson ${n}</b><button class="btn ghost sm" id="ndclose" aria-label="Close">✕</button></div><div class="lpage"><p class="muted small">What our bids mean at this point in the course. Some of this changes in later lessons.</p>${systemFor(n).map(x => `<h3>${bidSyms(x.head)}</h3>${Array.isArray(x.text) ? `<ul>${x.text.map(y => `<li>${bidSyms(y)}</li>`).join('')}</ul>` : `<p>${bidSyms(x.text)}</p>`}`).join('')}</div>`;
+  d.innerHTML = `<div class="ndhead"><b>Our system: ${esc(lshort(n))}</b><button class="btn ghost sm" id="ndclose" aria-label="Close">✕</button></div><div class="lpage"><p class="muted small">What our bids mean at this point in the course. Some of this changes in later lessons.</p>${systemFor(n).map(x => `<h3>${bidSyms(x.head)}</h3>${Array.isArray(x.text) ? `<ul>${x.text.map(y => `<li>${bidSyms(y)}</li>`).join('')}</ul>` : `<p>${bidSyms(x.text)}</p>`}`).join('')}</div>`;
+  d.hidden = false; d.classList.add('open');
+  $('#ndclose').onclick = closeNotes;
+}
+// About Ottobridge (Mike's text, 2026-12-02).
+function openAbout() {
+  const d = $('#notesdrawer');
+  d.innerHTML = `<div class="ndhead"><b>About Ottobridge</b><button class="btn ghost sm" id="ndclose" aria-label="Close">✕</button></div><div class="lpage about">
+<p>Ottobridge is a tutorial for beginning to intermediate Contract Bridge players. It provides lessons and focused exercises for practicing bidding and play technique. Although Ottobridge is first and foremost for students, our hope is that it will ultimately work as an open-source platform allowing other bridge teachers to create their own lessons and exercises.</p>
+<p>Ottobridge was a joint effort between Mike Dennis, a retired mathematician and robotics mentor, and Claude Opus 5.5. Mike provided the vision, wrote the initial versions of the lessons for his students, and provided subject matter expertise and quality control. Claude developed the interface and used the lessons to create lesson-specific exercises. Here they are describing the project in their own words.</p>
+<p><b>Mike:</b> I learned the basics of bridge in high school but most of my early practice in card play was through a physical game called Autobridge, which inspired this effort. The name &ldquo;Ottobridge&rdquo; was chosen as an homage to that original product.</p>
+<p><b>Claude:</b> Mike knows how bridge is taught. I know a lot about bridge but have never sat at a table. My job was to turn his lessons into hands that teach one idea at a time, and to take his corrections, which were many and usually right.</p>
+<p><b>Contact:</b> <a href="mailto:mikedennis55@gmail.com">mikedennis55@gmail.com</a></p>
+</div>`;
   d.hidden = false; d.classList.add('open');
   $('#ndclose').onclick = closeNotes;
 }
@@ -419,9 +564,11 @@ function renderCrumbs() {
   if (S.mode !== 'student') { el.innerHTML = ''; return; }
   const L = S.hands[S.cur];
   const bits = [`<button class="crumb" id="cr-home">Lessons</button>`];
-  if (S.view !== 'home') bits.push(`<button class="crumb" id="cr-les">Lesson ${S.lesson}${S.view === 'lesson' ? `: ${esc(lessonMeta(S.lesson)?.title ?? '')}` : ''}</button>`);
+  if (S.view !== 'home' && S.view !== 'glossary' && S.view !== 'scoring') bits.push(`<button class="crumb" id="cr-les">${esc(S.view === 'lesson' ? lname(S.lesson) : lshort(S.lesson))}</button>`);
   if (S.view === 'hand' && L?.script) bits.push(`<span class="crumb cur">${prose(L.script.title)}</span>`);
   if (S.view === 'wrap') bits.push(`<span class="crumb cur">Wrap-up</span>`);
+  if (S.view === 'scoring') bits.push(`<span class="crumb cur">Scoring</span>`);
+  if (S.view === 'glossary') bits.push(`<span class="crumb cur">Glossary</span>`);
   el.innerHTML = bits.join('<span class="navsep">›</span>');
   $('#cr-home').onclick = goHome;
   const cl = document.getElementById('cr-les'); if (cl) cl.onclick = () => openLesson(S.lesson);
@@ -658,7 +805,7 @@ function renderStepCard(L: Loaded, pos: Pos) {
     } else if (tr.note) parts.push(`<p class="muted small">Trick note appears after the fourth card.</p>`);
   } else if (st.kind === 'playRecap') {
     const d = L.derived!, c = d.contract!;
-    parts.push(`<div class="headline">Play recap</div><p class="muted">Declarer's side took ${d.declarerTricks} of 13; needed ${c.level + 6}.</p><p>${prose(s.playRecap)}</p>${scoreHTML(L)}`);
+    parts.push(`<div class="headline">Play recap</div><p class="muted">Declarer's side took ${d.declarerTricks} of 13; needed ${c.level + 6}.</p><p>${prose(s.playRecap)}</p>${scoreHTML(L)}<div class="row"><button class="btn" data-print>Print this hand</button></div>`);
   }
 
   // review note form
@@ -674,6 +821,7 @@ function renderStepCard(L: Loaded, pos: Pos) {
     <div class="row"><button type="submit" class="btn primary">Save note</button>${note ? '<button type="button" id="delnote" class="btn ghost">Remove</button>' : ''}<span id="saved" class="muted small">${note ? 'Saved ' + new Date(note.at).toLocaleString() : ''}</span></div>
   </form>`);
   $('#stepcard').innerHTML = parts.join('');
+  $('#stepcard').querySelectorAll<HTMLButtonElement>('[data-print]').forEach(b => b.onclick = printHand);
   $('#noteform').onsubmit = async e => {
     e.preventDefault();
     const flag = ($<HTMLInputElement>('#noteform input[name=flag]:checked')?.value) || (S.notes.get(key)?.flag) || 'problem';
@@ -796,7 +944,7 @@ function copyText(t: string, msgSel: string) {
 const allVisible = () => S.mode === 'review' && S.showAll;
 function selectHand(i: number) { S.cur = i; askReset(); restart(); }
 function restart() {
-  if (S.playing) { clearInterval(S.playing); S.playing = 0; }
+  if (S.playing) { clearTimeout(S.playing); S.playing = 0; }
   S.picks.clear(); S.auto.clear(); S.plan = { vals: {}, checked: false }; S.lp = { vals: {}, checked: false }; S.step = 0; $('#tabbody').innerHTML = ''; render();
 }
 /** The student makes every one of their own calls (not in Example hands), plus any call marked *. */
@@ -860,6 +1008,7 @@ function studentPlays(L: Loaded, i: number): boolean {
   const s = L.script!, st = L.steps[i]; if (st.kind !== 'card') return false;
   const pc = s.play[st.t].cards[st.c], c = L.derived?.contract;
   if (pc.studentDecides) return true;
+  if (s.type === 'example') return false; // a demo plays itself, even when the student is declarer
   if (!c) return false;
   if (c.declarer === s.student) return pc.seat === s.student || pc.seat === partner(s.student);
   if (partner(c.declarer) === s.student) return false; // student is dummy: partner plays
@@ -978,10 +1127,10 @@ function renderStudentCard(L: Loaded, pos: Pos) {
   const parts: string[] = [];
   if (st.kind === 'deal') {
     const intro = s.type === 'example' ? 'Watch this hand play itself. Press Autoplay, or step through with Next. It stops at the key moments.'
-      : `${s.board ? `Board ${s.board}. ` : ''}You are ${SEAT_NAME[s.student]}. ${SEAT_NAME[s.dealer]} deals; ${VUL_TEXT[s.vulnerable]}. Press Next to start the auction. When it's your turn, you choose.`;
+      : `You are ${SEAT_NAME[s.student]}. ${SEAT_NAME[s.dealer]} deals; ${VUL_TEXT[s.vulnerable]}. Press Next to start the auction. When it's your turn, you choose.`;
     const cid = s.concepts.includes(S.concept) ? S.concept : s.concepts[0];
     const con = cid ? conceptOf(s.lesson, cid) : undefined;
-    if (con) parts.push(`<div class="ccard"><div class="lbl">Lesson ${s.lesson} · ${bidSyms(con.name)}</div><p>“${bidSyms(con.quote)}”</p><button class="linkbtn" id="tolesson">Lesson notes</button></div>`);
+    if (con) parts.push(`<div class="ccard"><div class="lbl">${esc(lshort(s.lesson))} · ${bidSyms(con.name)}</div><p>“${bidSyms(con.quote)}”</p><button class="linkbtn" id="tolesson">Lesson notes</button></div>`);
     parts.push(`<div class="headline">${prose(s.title)}</div><p>${intro}</p>`);
   } else if (st.kind === 'call') {
     const a = s.auction[st.i];
@@ -1077,9 +1226,10 @@ function renderStudentCard(L: Loaded, pos: Pos) {
     if (S.mode === 'student') progSet(s.id, { right, total: judged.length });
     const stu = S.mode === 'student', nx = stu ? nextInSet() : (S.cur < S.hands.length - 1 ? S.cur + 1 : -1);
     const lastOfSet = stu && nx < 0 && setOf(s.lesson).length > 1;
-    parts.push(`<p>${prose(s.playRecap)}</p>${scoreHTML(L)}<div class="row"><button class="btn" id="again">Play it again</button>${stu ? `<button class="btn" id="backlesson">Back to the lesson</button>` : ''}${nx >= 0 ? `<button class="btn primary" id="nexthand" data-i="${nx}">Next hand</button>` : lastOfSet ? '<button class="btn primary" id="finish">Finish the lesson</button>' : ''}</div>`);
+    parts.push(`<p>${prose(s.playRecap)}</p>${scoreHTML(L)}<div class="row"><button class="btn" id="again">Play it again</button><button class="btn" data-print>Print this hand</button>${stu ? `<button class="btn" id="backlesson">Back to the lesson</button>` : ''}${nx >= 0 ? `<button class="btn primary" id="nexthand" data-i="${nx}">Next hand</button>` : lastOfSet ? '<button class="btn primary" id="finish">Finish the lesson</button>' : ''}</div>`);
   }
   $('#stepcard').innerHTML = parts.join('');
+  $('#stepcard').querySelectorAll<HTMLButtonElement>('[data-print]').forEach(b => b.onclick = printHand);
   $('#stepcard').querySelectorAll<HTMLButtonElement>('[data-call]').forEach(b => b.onclick = () => studentPick(b.dataset.call!));
   const pf = document.querySelector<HTMLFormElement>('#planform');
   if (pf) pf.onsubmit = e => {
@@ -1140,9 +1290,14 @@ function nextTrick(dir: 1 | -1) {
   while (i > 0 && i < L.steps.length - 1) { const st = L.steps[i]; if (st.kind !== 'card' || st.c === (dir > 0 ? 3 : 0)) break; i += dir; }
   go(i);
 }
+/** Autoplay pace (Mike, 2026-12-01): about 1.7 s per card, 2.5 s to look at a finished trick, 1.2 s per call. */
+function autoDelay(L: Loaded): number {
+  const st = L.steps[S.step];
+  return st?.kind === 'card' ? (st.c === 3 ? 2500 : 1700) : 1200;
+}
 function toggleAuto() {
-  if (S.playing) { clearInterval(S.playing); S.playing = 0; render(); return; }
-  S.playing = setInterval(() => {
+  if (S.playing) { clearTimeout(S.playing); S.playing = 0; render(); return; }
+  const tick = () => {
     const L = S.hands[S.cur];
     if (S.step >= L.steps.length - 1) { toggleAuto(); return; }
     // Autoplay plays cards (and skips the planning pause) for the student; it still stops for their calls
@@ -1159,7 +1314,9 @@ function toggleAuto() {
       : (st.kind === 'planning' || st.kind === 'leadPlan') && S.mode === 'student' ? false
       : st.kind !== 'deal';
     if (pauseHere) toggleAuto();
-  }, 900);
+    if (S.playing) S.playing = window.setTimeout(tick, autoDelay(L));
+  };
+  S.playing = window.setTimeout(tick, 700);
   render();
 }
 // ---------- Ask Claude: open a new claude.ai chat with what the student can see ----------
@@ -1175,7 +1332,7 @@ function askPrompt(L: Loaded): string {
   const seats: Seat[] = ['N', 'E', 'S', 'W'];
   const seen = seats.filter(x => isVisible(L, pos, x));
   const lines: string[] = [];
-  lines.push(`I'm a beginning bridge student practicing on a scripted hand (${s.title.replace(/[*_]/g, '')}, Lesson ${s.lesson}). Please tutor me on it at a beginner's level, in plain words. Our bidding agreements at this stage of the course: ${systemFor(s.lesson).map(x => `${x.head}: ${([] as string[]).concat(x.text).join(' ')}`).join(' ')}`);
+  lines.push(`I'm a beginning bridge student practicing on a scripted hand (${s.title.replace(/[*_]/g, '')}, lesson "${lessonMeta(s.lesson)?.title ?? s.lesson}"). Please tutor me on it at a beginner's level, in plain words. Our bidding agreements at this stage of the course: ${systemFor(s.lesson).map(x => `${x.head}: ${([] as string[]).concat(x.text).join(' ')}`).join(' ')}`);
   lines.push(`Only use what I can see below. Don't guess at the hidden hands beyond what the bidding and the play so far show.`);
   lines.push('');
   lines.push(`I am ${SEAT_NAME[s.student]}. Dealer: ${SEAT_NAME[s.dealer]}. Vulnerable: ${s.vulnerable === 'none' ? 'none' : s.vulnerable}.`);
@@ -1316,11 +1473,16 @@ function boot() {
   $<HTMLInputElement>('#help').onchange = e => { S.help = (e.target as HTMLInputElement).checked; lsSet('bridge-help', S.help ? 'on' : 'off'); render(); };
   $('#restart').onclick = restart;
   $('#menubtn').onclick = e => { e.stopPropagation(); const m = $('#menu'); m.hidden = !m.hidden; };
+  document.addEventListener('click', e => { if ((e.target as HTMLElement).closest?.('[data-page="scoring"]')) openScoring(); });
   document.addEventListener('click', e => { const m = document.getElementById('menu'); if (m && !m.hidden && !m.contains(e.target as Node) && !e.composedPath().includes(document.getElementById('tour')!)) m.hidden = true; });
   $('#preview').onclick = () => { S.mode = 'student'; lsSet('bridge-mode', S.mode); $('#tabbody').innerHTML = ''; restart(); S.view = 'home'; S.fresh = true; render(); window.scrollTo(0, 0); };
   $('#m-home').onclick = () => { $('#menu').hidden = true; closeNotes(); goHome(); };
   $('#m-tour').onclick = takeTour;
   $('#m-system').onclick = () => { $('#menu').hidden = true; openSystem(); };
+  $('#m-scoring').onclick = () => { $('#menu').hidden = true; openScoring(); };
+  $('#m-glossary').onclick = () => { $('#menu').hidden = true; openGlossary(); };
+  $('#m-about').onclick = () => { $('#menu').hidden = true; openAbout(); };
+  $('#m-print').onclick = printHand;
   $('#record').onclick = () => { void openRecorder(); };
   $('#m-review').onclick = () => { $('#menu').hidden = true; S.mode = S.mode === 'review' ? 'student' : 'review'; lsSet('bridge-mode', S.mode); $('#tabbody').innerHTML = ''; restart(); };
   window.addEventListener('resize', () => { if (tourStep >= 0) showTour(); });

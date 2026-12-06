@@ -1,0 +1,71 @@
+# Lesson 10: South opens 3D, everyone passes, and East-West never find their spade game. Down one beats -620.
+title: The preempt does its job
+id: L10-03
+type: exercise
+lesson: 10
+concepts: 10.1
+student: S
+board: 3
+
+deal:            # spades  hearts  diamonds  clubs
+  N  J42     AT32     752      AQT
+  E  AQ98    K976     84       K65
+  S  75      84       KQJT963  92
+  W  KT63    QJ5      A        J8743
+
+auction:
+  S 3D*    = A preempt: a strong 7-card diamond suit, little outside
+     key: Seven diamonds headed by K-Q-J, and almost nothing else: 6 HCP. That's a classic 3-level preempt. It takes away a whole level of the opponents' bidding room.
+     not Pass: You're too weak to open at the one level, but this is exactly the hand for a preempt: a strong seven-card suit and little outside.
+     not 1D: You have only 6 HCP. A one-level opening promises 13 points or so, and partner would expect much more.
+     not 2D: In our system a 2-level opening in diamonds is a weak two: six cards. You have seven. How high does a seven-card suit open?
+     not *: Seven good diamonds and almost nothing outside. What kind of opening bid fits that?
+  W Pass   = 11 HCP: too risky to come in at the 3-level
+  N Pass   = Two aces, but no fit: no game in sight
+  E Pass   = 12 HCP: still too risky at the 3-level
+
+auction recap:
+  Your 3♦ took away all of East-West's one- and two-level bidding. Both
+  opponents had fair hands but nothing safe to bid at the 3-level, so they
+  passed. You are declarer, and so West will lead to the first trick.
+
+planning:
+  trumps out: 3
+  losers: 5
+  spades: 2 = Two small, and dummy's J-4-2 won't help: the ace, king and queen are out. You can ruff the third round.
+  hearts: 1 = Dummy's ace takes one; you lose the other.
+  diamonds: 1 = The ace is out.
+  clubs: 1 = Dummy's A-Q, but the king is out. You lose one club unless West has the king.
+  remind: You can afford four losers in 3♦. Expect to go down one or two: that's part of the plan when you preempt.
+
+play:
+  1   W HQ  N HA  E H9  S H4
+      note: West leads the ♥Q. Dummy's ace wins.
+  2   N D2  E D4  S DK  W DA
+      note: The plan: knock out the ♦A and draw trumps, then try the clubs.
+  3   W HJ  N H3  E H6  S H8
+      note: West takes his ♥J.
+  4   W S3  N S2  E SQ  S S5
+      note: Now spades. East takes two.
+  5   E SA  S S7  W S6  N S4
+  6   E S9  S D3  W ST  N SJ
+      note: You ruff the third spade.
+  7   S DQ  W C3  N D5  E D8
+      note: Draw East's last trump.
+  8   S C2  W C4  N CQ  E CK
+      note: Lead toward dummy's A-Q and play the queen. If West has the king, it wins. Not today: East has it.
+  9   E C6  S C9  W C7  N CA
+  10  N D7  E H7  S DJ  W C8
+      note: Back to your hand to run the diamonds.
+  11  S DT  W CJ  N H2  E C5
+  12  S D9  W H5  N HT  E S8
+  13  S D6  W SK  N CT  E HK
+      note: 8 tricks: down one.
+
+play recap:
+  You lost two spades, a heart, a diamond and a club: down one, minus 50.
+
+  That's a good result. Look at all four hands: East and West have 23
+  HCP and eight spades between them, enough for 4♠, worth 620 to them
+  vulnerable. Your 3♦ left them no room to find it. Going down a little to
+  stop the opponents' game is what preempts are for.

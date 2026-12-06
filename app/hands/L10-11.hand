@@ -1,0 +1,87 @@
+# Lesson 10, Mike's Exercise 7 (South's cards T5 AQT765 K2 953): weak 2H, partner asks with 2NT, show the DK feature. Play has a marked trump finesse (punish the wrong order).
+title: Partner asks: show your feature
+id: L10-11
+type: exercise
+lesson: 10
+concepts: 10.7, 10.8
+student: S
+board: 11
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AQ3     K82      A853     KJ4
+  E  J7642   3        J64      Q762
+  S  T5      AQT765   K2       953
+  W  K98     J94      QT97     AT8
+
+auction:
+  S 2H*    = A weak two: a decent 6-card heart suit, less than an opening hand
+     key: Six hearts headed by the A-Q-10, and 9 HCP: a textbook weak two.
+     not 1H: With 9 HCP you're not strong enough to open at the one level. Is there a bid that describes six good hearts and a weak hand?
+     not Pass: Six good hearts and 9 HCP: a hand made for a weak two.
+     not 3H: A 3-level preempt promises seven cards. You have six.
+     not *: Six good hearts and less than an opening bid. What does that open?
+  W Pass   = 10 HCP and no good suit
+  N 2NT    = Asking: do you have a side ace or king?
+     key: Partner's 2NT asks you to show a feature: an ace or king outside hearts.
+  E Pass
+  S 3D*    = A feature: the ♦K
+     key: You have the ♦K, a feature to show. Bid it.
+     not 3H: Rebidding your suit says you have no feature. Is that right?
+     not 4H: Partner asked you a question. Answer it, and let partner decide.
+     not Pass: 2NT asks you a question, and you must answer.
+     not *: Partner asked about a side ace or king. Do you have one?
+  W Pass
+  N 4H     = Game
+     key: Partner has 17 HCP and three hearts. Your ♦K makes her A-x-x-x solid enough: game.
+  E Pass
+  S Pass*  = Done
+     key: Partner has placed the contract. Rule number one: you've preempted, so you're done.
+     not *: Partner has heard your preempt and your feature, and chosen the contract. Anything to add?
+  W Pass
+
+auction recap:
+  Your weak 2♥ showed six good hearts. Partner asked about features with
+  2NT, and your 3♦ showed the ♦K. That was enough for partner to bid game.
+  You are declarer, because you bid hearts first, and so West will lead to
+  the first trick.
+
+planning:
+  trumps out: 4
+  losers: 1-3
+  spades: 0-1 = Dummy's A-Q opposite your 10-5. If West has the king, it's no loser.
+  hearts: 0 = Nine trumps, missing the jack.
+  diamonds: 0 = Your king and dummy's ace. You can ruff dummy's third diamond.
+  clubs: 1-2 = Three small opposite dummy's K-J. The ace and queen are out.
+  remind: You can afford three losers in 4♥. Count them suit by suit in your own hand.
+
+play:
+  1   W D7  N D3  E DJ  S DK
+      note: West leads a diamond. Your king wins.
+  2   S H5  W H4  N HK  E H3
+      note: The plan: draw trumps, take the spade finesse, ruff a diamond, then lead twice toward dummy's clubs. Dummy's king first, the high card from the short side.
+  3   N H2  E S2  S HQ  W H9
+      note: East shows out, so West started with J-9-4. His jack is now alone, and your ace will catch it.
+  4   S HA  W HJ  N H8  E S4
+      note: That's all the trumps.
+  5   S S5  W S8  N SQ  E S6
+      note: Now lead toward dummy's A-Q and play the queen. West has the king, so it wins.
+  6   N SA  E S7  S ST  W S9
+  7   N DA  E D4  S D2  W D9
+  8   N D8  E D6  S H6  W DT
+      note: You ruff dummy's diamond.
+  9   S C3  W C8  N CK  E C2
+      note: Now a club toward the K-J. West has the ace and ducks, so the king wins.
+  10  N S3  E SJ  S H7  W SK
+      note: Back to your hand with a spade ruff, to lead clubs toward dummy again.
+  11  S C5  W CT  N CJ  E CQ
+      note: East has the queen. You lose two clubs.
+  12  E C7  S C9  W CA  N C4
+  13  W DQ  N D5  E C6  S HT
+      note: Your last trump wins. 11 tricks: 4♥ made with an overtrick.
+
+play recap:
+  The plan: draw trumps, take the spade finesse, ruff a diamond, and lead
+  toward the clubs. You lost only two clubs.
+
+  Your 3♦ told partner what she needed to know. With the ♦K, your hearts
+  and her strong hand, game was a good bet.

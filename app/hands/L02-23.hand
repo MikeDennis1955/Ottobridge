@@ -16,10 +16,10 @@ deal:            # spades  hearts  diamonds  clubs
   W  T3     T98    JT2    AT972
 
 auction:
-  N 2NT    = 21-22 points, balanced
+  N 2NT    = 21-23 points, balanced
   E Pass
   S 3NT*   = 4+ points: game
-     key: 5 HCP opposite 21-22 makes at least 26. Bid game.
+     key: 5 HCP opposite 21-23 makes at least 26. Bid game.
      not Pass: Did you count 5? With 4 or more opposite 2NT, raise to game.
      not *: With 4+ points opposite 2NT, the lesson says raise to 3NT.
   W Pass
@@ -27,7 +27,7 @@ auction:
   E Pass
 
 auction recap:
-  Partner's 2NT showed 21-22 points and a balanced hand. Your 5 points
+  Partner's 2NT showed 21-23 points and a balanced hand. Your 5 points
   bring your side to at least 26, so you bid game. North is declarer,
   because she bid no-trump first, and so East will lead to the first
   trick.

@@ -1,0 +1,69 @@
+# Lesson 10, Mike's Exercise 4 (South's cards): eight spades, open 4S. On a good day it makes.
+title: Eight spades: open at the 4-level
+id: L10-07
+type: exercise
+lesson: 10
+concepts: 10.3
+student: S
+board: 7
+
+deal:            # spades  hearts  diamonds  clubs
+  N  63      A852     K842     A73
+  E  Q       43       AT653    QT952
+  S  AKJT8754  J7     9        64
+  W  92      KQT96    QJ7      KJ8
+
+auction:
+  S 4S*    = A preempt: an 8-card spade suit, not much else
+     key: Eight spades with the A-K-J-10, and little outside. Open 4♠: you may even make it on a good day, but your main purpose is to take bidding room away from the opponents.
+     not 3S: A 3-level preempt shows a seven-card suit. With eight, go one level higher: more trumps, more safety, and less room for the opponents.
+     not 1S: You have only 9 HCP. Your spades are worth a lot, but partner would expect an opening hand outside them.
+     not 2S: A weak two shows six cards. You have eight. How high does an eight-card suit open?
+     not *: Eight good spades and little outside. How high should you preempt?
+  W Pass   = 12 HCP and five hearts: not enough to come in at the 5-level
+  N Pass   = Rule number one applies to partner's preempt too: no reason to bid
+  E Pass
+
+auction recap:
+  You opened 4♠, and nobody had anything to say at the 5-level. You are
+  declarer, and so West will lead to the first trick.
+
+planning:
+  trumps out: 3
+  losers: 3-4
+  spades: 0-1 = Ten trumps, missing the Q-9-2.
+  hearts: 1 = Your J-7 opposite dummy's ace: you lose one heart.
+  diamonds: 1 = Your single 9. Dummy's king might win a trick, but your 9 is a loser.
+  clubs: 1 = Two small opposite dummy's ace.
+  remind: You can afford three losers in 4♠. Count them suit by suit in your own hand.
+
+play:
+  1   W HK  N H2  E H4  S H7
+      note: West leads the ♥K, top of his K-Q-10.
+  2   W HQ  N HA  E H3  S HJ
+      note: Dummy's ace takes the second heart.
+  3   N S3  E SQ  S SA  W S2
+      note: The plan: draw trumps, then lose a diamond and a club. With ten trumps, play for the drop: East's queen falls at once.
+  4   S SK  W S9  N S6  E C2
+      note: That's all the trumps.
+  5   S D9  W D7  N DK  E DA
+      note: Lead toward dummy's ♦K. If West has the ace, the king wins. Here East has it.
+  6   E CQ  S C4  W C8  N CA
+      note: East leads the ♣Q. Dummy's ace wins.
+  7   N C3  E C5  S C6  W CJ
+      note: Give up your last club.
+  8   W HT  N H5  E D3  S S4
+      note: You ruff West's heart. The rest of your trumps are winners.
+  9   S SJ  W H6  N D2  E D5
+  10  S ST  W H9  N H8  E D6
+  11  S S8  W DJ  N D4  E DT
+  12  S S7  W DQ  N C7  E C9
+  13  S S5  W CK  N D8  E CT
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  You drew trumps and lost a heart, a diamond and a club. 4♠ made.
+
+  A good day: partner's two aces and the ♦K were just enough. On another
+  day you'd go down a trick or two, and that would be fine too, because a
+  4♠ opening takes away so much of the opponents' bidding room.

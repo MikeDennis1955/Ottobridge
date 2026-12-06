@@ -14,7 +14,7 @@ deal:            # spades  hearts  diamonds  clubs
   W  853     J762    K97     AT2
 
 auction:
-  N 2NT    = 21-22 points, balanced
+  N 2NT    = 21-23 points, balanced
   E Pass
   S 3H*    = Transfer: 5+ spades. Please bid 3♠
      key: Over 2NT, 3♥ is a transfer to spades, just as 2♥ is over 1NT.
@@ -26,8 +26,8 @@ auction:
   N 3S     = Accepting the transfer
   E Pass
   S 4S*    = Six spades, enough for game opposite 2NT
-     key: Six spades and 4 points opposite 21-22: a good shot at game. Bid it.
-     not Pass: Partner has 21-22 points and at least two spades. Your six spades make a fit, and your points push the total near 25.
+     key: Six spades and 4 points opposite 21-23: a good shot at game. Bid it.
+     not Pass: Partner has 21-23 points and at least two spades. Your six spades make a fit, and your points push the total near 25.
      not 3NT: 3NT would show exactly five spades. You have six: eight trumps at least.
      not *: You have six spades opposite a 2NT opener. Partscore or game?
   W Pass

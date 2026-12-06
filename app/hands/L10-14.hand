@@ -1,0 +1,71 @@
+# Lesson 10: a preemptive 3D overcall over 1S. East-West still reach 4S, and South leads the DK; the defense takes two diamonds, the HA and the CK.
+title: Three diamonds over their 1♠
+id: L10-14
+type: exercise
+lesson: 10
+concepts: 10.11
+student: S
+board: 14
+
+deal:            # spades  hearts  diamonds  clubs
+  N  975     AT632    A2       K54
+  E  AKJ84   KQ5      86       Q93
+  S  6       84       KQJT973  T82
+  W  QT32    J97      54       AJ76
+
+auction:
+  E 1S     = 13+ points, 5+ spades
+  S 3D*    = A preemptive jump overcall: a strong 7-card diamond suit, weak hand
+     key: Seven strong diamonds and little else. A jump to 3♦ over their 1♠ works just like a 3♦ opening: it takes away West's room to answer his partner.
+     not 2D: A simple overcall shows about 10+ points. You have 6, and seven good diamonds. Which bid makes life harder for the opponents?
+     not Pass: Seven strong diamonds: you're well placed to get in the opponents' way. Your suit is good enough to keep you out of real trouble.
+     not *: Seven good diamonds and a weak hand, after they opened. What's the preemptive bid?
+  W 3S     = Four spades: competing at the 3-level
+  N Pass   = 11 HCP, but only two diamonds
+  E 4S     = Game
+  S Pass
+  W Pass
+  N Pass
+
+auction recap:
+  East opened 1♠ and you jumped to 3♦. West still found room to raise, and
+  East bid game. East is declarer, and so you, South, will lead to the
+  first trick.
+
+lead planning:
+  declarer: 13-17 = East opened and then bid game opposite a raise.
+  dummy: 6-10 = West raised to 3♠ over your preempt.
+  partner: 7-15 = 40, minus your 6, East's 13 to 17 and West's 6 to 10.
+  remind: Your diamonds are a strong sequence.
+
+play:
+  1   S DK*  W D4  N D2  E D6
+      DK key: The king, top of your strong sequence. It's safe, and it may set up tricks for later.
+      DK not DQ: Right suit! From a sequence like K-Q-J-10, lead the top card.
+      DK not S: A trump lead is quiet, but your diamond sequence is safe and strong. Why not lead it?
+      DK not H: Leading from two small hearts may help declarer. Your diamond sequence is safe and strong. Why not lead it?
+      DK not C: Leading from three small clubs may help declarer. Your diamond sequence is safe and strong. Why not lead it?
+      note: Your king wins.
+  2   S DQ  W D5  N DA  E D8
+      note: Partner has to play the ace on your queen, his last diamond.
+  3   N S9  E S4  S S6  W ST
+      note: Partner leads a quiet trump.
+  4   W CA  N C4  E C3  S C2
+  5   W HJ  N H2  E H5  S H4
+  6   W CJ  N C5  E C9  S C8
+  7   W SQ  N S5  E S8  S D3
+  8   W S3  N S7  E SJ  S D7
+  9   E SA  S H8  W S2  N H3
+  10  E SK  S D9  W C6  N H6
+  11  E HK  S DT  W H7  N HA
+      note: Partner's ♥A wins.
+  12  N CK  E CQ  S CT  W C7
+      note: And his ♣K: down one.
+  13  N HT  E HQ  S DJ  W H9
+
+play recap:
+  The defense took your ♦K, partner's ♦A, ♥A and ♣K: down one.
+
+  Your 3♦ didn't stop East-West from finding their spade fit, and that's
+  fine: a preempt makes the opponents guess, and sometimes they guess
+  right. Here they reached a game that didn't make.

@@ -16,12 +16,12 @@ deal:            # spades  hearts  diamonds  clubs
   W  952    Q54    K5     QT542
 
 auction:
-  N 2NT    = 21-22 points, balanced
+  N 2NT    = 21-23 points, balanced
   E Pass
   S 3C*    = Stayman: do you have a 4-card major?
      key: Four spades and 6 points: ask for a major.
      not 3NT: You have four spades. Ask first.
-     not Pass: 6 points opposite 21-22 is enough for game.
+     not Pass: 6 points opposite 21-23 is enough for game.
   W Pass
   N 3H     = Four hearts (maybe four spades too)
   E Pass
