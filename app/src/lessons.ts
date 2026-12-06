@@ -90,7 +90,7 @@ export const LESSONS: Lesson[] = [
           { h: 'An Oversimplified, Massively Incomplete Guide to Bidding' },
           { sub: 'A. Opening bids' },
           'Balanced hands:',
-          { list: ['15-17 HCP: 1NT', '21-22 HCP: 2NT', '23-25 HCP: 3NT'] },
+          { list: ['15-17 HCP: 1NT', '21-23 HCP: 2NT', '24-26 HCP: 3NT'] },
           'Unbalanced hands, along with balanced hands that do not meet the requirements for a NT opening: a bid of 1 of a suit shows 13+ points and promises at least 4 cards in the suit bid.',
           { list: [
             'With two 4-card suits, bid the lower-ranking one first.',
@@ -387,7 +387,7 @@ export const LESSONS: Lesson[] = [
         text: ['When your partner opens 1NT, you still have the standard 2NT and 3NT response available, but you will generally not make those bids if you have a 4-card or longer major suit. Instead, a response of 2C over partner\'s 1NT (and subsequent pass by opponent) shows 8+ HCP and at least one 4- or 5-card major suit. It requests opener to rebid in a 4-card major if they have one (opener rebids 2H if they have both hearts and spades) and otherwise rebid 2D.'] },
       { id: '5.7', name: 'Stayman over 2NT',
         quote: '…in that situation, 3C is Stayman, showing 4+ HCP and at least one 4- or 5-card major.',
-        text: ['**Reminder:** our 2NT opening shows a balanced hand with 21-22 HCP.', 'Technically, that defines the Stayman convention, with the additional note that the exact same structure works over an opening 2NT bid, i.e. in that situation, 3C is Stayman, showing 4+ HCP and at least one 4- or 5-card major.'] },
+        text: ['**Reminder:** our 2NT opening shows a balanced hand with 21-23 HCP.', 'Technically, that defines the Stayman convention, with the additional note that the exact same structure works over an opening 2NT bid, i.e. in that situation, 3C is Stayman, showing 4+ HCP and at least one 4- or 5-card major.'] },
       { id: '5.1', name: 'Responses to 1NT',
         quote: 'A player who responds to 1NT with something other than 2C is conveying clear information.',
         text: [
@@ -613,7 +613,7 @@ export const LESSONS: Lesson[] = [
             'With two long suits, prefer to open the longer under most circumstances.',
             'With two 5-card suits, open the higher-ranking suit first.',
           ] },
-          'Balanced hands with 15-17 HCP still open 1NT (21-22, 2NT; 23-25, 3NT), and a two-bid still shows 22+ points and at least a 5-card suit, forcing partner to respond.',
+          'Balanced hands with 15-17 HCP still open 1NT (21-23, 2NT; 24-26, 3NT), and a two-bid still shows 22+ points and at least a 5-card suit, forcing partner to respond.',
         ] },
       { id: '8.2', name: 'No five-card major? Open a minor',
         quote: 'In the minor suits, an opening bid tends to promise 4 cards, but can be made with as few as 3 cards.',
@@ -679,7 +679,7 @@ export const LESSONS: Lesson[] = [
     ],
     outro: [
       { fold: 'The revised bidding chart (Lessons 2, 5, 7, and 8 together)', text: [
-        '**Opening bids.** Balanced: 15-17 HCP, 1NT; 21-22, 2NT; 23-25, 3NT. Otherwise 1 of a suit with 13+ points: **a major promises 5+ cards; a minor usually 4, sometimes 3.** With two 4-card suits, bid the lower; with two long suits, the longer; with two 5-card suits, the higher. 2 of a suit: 22+ points and a 5+ card suit, forcing.',
+        '**Opening bids.** Balanced: 15-17 HCP, 1NT; 21-23, 2NT; 24-26, 3NT. Otherwise 1 of a suit with 13+ points: **a major promises 5+ cards; a minor usually 4, sometimes 3.** With two 4-card suits, bid the lower; with two long suits, the longer; with two 5-card suits, the higher. 2 of a suit: 22+ points and a 5+ card suit, forcing.',
         '**Responding to 1 of a suit**, roughly in order of attractiveness: fewer than 6 points, pass. **6-9 and 3+ card support for partner\'s major: raise to 2.** **6-9 and 4+ (prefer 5) for partner\'s minor, with no major to bid: raise to 2.** An opening hand or better and 4+ card support: raise to 3, forcing. 6+ and a 4+ card higher-ranking suit: bid it at the 1 level. **6-9 HCP, balanced, no 4-card major to bid, poor support: 1NT.** 10+ and a 5-card lower-ranking suit: bid it at the 2 level. 12-14 HCP, balanced, no good support: 2NT.',
         '**Responding to 1NT:** 7 or fewer points and no long suit, pass; 7 or fewer and a long suit other than clubs, 2 of it, to play. 8-9 balanced without a 4-card major, 2NT (invitational); 10+, 3NT. 8+ with one or both majors of 4 or 5 cards: 2C, Stayman.',
         '**Responding to 2NT:** fewer than 4 HCP, pass; 4+ without a 4-card major, 3NT; 4+ and a 6-card major, 4 of the major; 4+ and one or both 4- or 5-card majors, 3C, Stayman.',
@@ -702,7 +702,7 @@ export const LESSONS: Lesson[] = [
     ],
     intro: [
       { h: 'Why transfer?' },
-      'No-trump openings give responder a great deal of information. This includes 2NT openings and sequences like 2♣–Pass–2♦–Pass–2NT, which show a balanced hand a bit stronger than a basic 2NT opening, say 23-24 HCP. With a narrow point range and the promise of a balanced hand, responder can picture a narrow range of final contracts. We have already met Stayman as one tool for deciding between no-trump and a major suit. (Minor-suit contracts are less attractive, because game in a minor needs 11 tricks.)',
+      'No-trump openings give responder a great deal of information. This includes 2NT and 3NT openings, which show even stronger balanced hands. With a narrow point range and the promise of a balanced hand, responder can picture a narrow range of final contracts. We have already met Stayman as one tool for deciding between no-trump and a major suit. (Minor-suit contracts are less attractive, because game in a minor needs 11 tricks.)',
       'But Stayman will sometimes leave responder as declarer, and that costs us in two ways. The no-trump opener usually has much the stronger hand, and it is better to hide those high cards from the defense than to show them in dummy. And a balanced hand with high cards spread around will often gain a trick when the opening lead comes up to it, as declarer, rather than through it, as dummy. We want no-trump auctions that make the no-trump opener the declarer as often as possible.',
     ],
     concepts: [
@@ -777,6 +777,128 @@ export const LESSONS: Lesson[] = [
       ] },
     ],
   },
+  {
+    n: 10, title: 'Preemptive Bidding',
+    practiceIntro: [
+      { h: 'The practice hands' },
+      'You sit South in every hand, and the hands come in three kinds:',
+      { list: [
+        '**You preempt.** You choose the opening bid or overcall, and then usually play the hand yourself. Some of these contracts go down: that is part of the plan when you preempt, and the recap shows what the opponents could have made.',
+        '**Partner preempts, or opens 2♣.** You decide what to do about it. When partner plays the hand, you watch from dummy\'s seat, or press Claim to skip to the result.',
+        '**The opponents play the hand.** A few times the opponents outbid you, and you make the opening lead.',
+      ] },
+    ],
+    intro: [
+      { h: 'Review and prelude' },
+      'Our bidding system has been largely silent about opening bids above the level of 2. While you might suppose that such opening bids would be based on even stronger hands than our current 2-level openings, the truth is nearer the opposite. **Opening suit bids above the 2-level tend to be weak!** They are based on long and strong suits and will in most cases fall short of opening bid strength. The purpose is to disrupt the smooth communication of the opponents and prevent them from finding suitable contracts, especially game or even slam contracts that might otherwise be available if they had the space to explore properly. The first part of this lesson describes the requirements for such an opening bid, generally called a “preempt”.',
+      'At the same time, our current methods (“strong two-bids”) reserve most of an entire level of bidding for hands that come up very infrequently. Other than quizzes, I don\'t think one of these 23+ HCP monsters has arisen even once in our actual play. We will therefore follow the course of virtually all modern bidders and treat most of the 2-level openings like a smaller-scale 3-level preemptive structure. The second half of the lesson focuses on these “weak two bids”. We also have to discuss some way to handle the rare but important times when you really have one of those strong hands.',
+    ],
+    concepts: [
+      { id: '10.1', name: 'Opening three of a suit',
+        part: 'Opening three or four of a suit',
+        quote: 'An opening bid of three in a suit shows a strong 7-card suit with little or no high cards outside of the suit.',
+        text: [
+          'An opening bid of three in a suit shows a strong 7-card suit with little or no high cards outside of the suit. A useful standard for a “strong” suit is at least 2 of the top 3 cards in the suit, i.e. a minimum of a king and a queen. It would be rare to have an ace on the side, or as much as a pair of kings. It could include a few points in side-suit queens and jacks.',
+          'Understand that a preempt is not necessarily made with the expectation of making your contract. If partner is weak, you will likely fail by a trick or two at least, maybe more. The hope is that your sacrifice will be significantly less than what the opponents could score on their own. While there\'s no shame in failing at any contract, you positively expect to fail at your opening 3-level contract unless partner holds a really solid dummy.',
+        ] },
+      { id: '10.2', name: 'Too good to preempt',
+        quote: 'If the hand starts to look like an opening hand, it may be too strong for a preempt.',
+        text: [
+          'If the hand starts to look like an opening hand, it may be too strong for a preempt. Remember: while the purpose of this type of bid is to disrupt the opponents, it could backfire and disrupt your side instead. If you have something like an opening hand yourself and open at the 3-level, your partner will not likely credit you with so much, and you could miss an excellent game contract.',
+          'For example, as dealer you hold:',
+          { pre: 'S: A52\nH: AQJ8753\nD: 53\nC: 9' },
+          'Open 1H. This hand is way too good to preempt with. You will keep rebidding hearts, of course.',
+        ] },
+      { id: '10.3', name: 'Opening four of a suit',
+        quote: 'The same general principles apply, except that you will want an 8-card suit to open at the 4-level.',
+        text: [
+          'The same general principles apply, except that you will want an 8-card suit to open at the 4-level. As dealer you hold:',
+          { pre: 'S: AKJT8754\nH: J7\nD: 9\nC: 64' },
+          'Open 4S. You might even make it on a good day, but your main purpose is disruption.',
+        ] },
+      { id: '10.4', name: 'Partner preempts: count aces and kings',
+        part: 'When partner preempts',
+        quote: 'Judge your prospects for game mostly by the presence of aces and kings in your hand.',
+        text: [
+          'In responding to an opening preempt by your partner, you should judge your prospects for game mostly by the presence of aces and kings in your hand. Secondary honors in side suits are not apt to be much help. A hand with 3 aces and a king in side suits would generally offer a useful dummy for game. One with as many or more HCP concentrated in queens and jacks would probably not be as useful.',
+          'For example, partner opens 3H and you hold:',
+          { pre: 'S: AT43\nH: K2\nD: KQ5\nC: AJ72' },
+          'Bid 3NT or 4H. Either could be right. With your king in partner\'s suit, it looks like 9 tricks off the top is a cinch, but if something goes wrong, 4H provides a bit more safety. Interestingly, 4H would definitely be preferable if the king of hearts were in another suit. Then you would be much less confident about cashing lots of heart tricks in no-trump.',
+        ] },
+      { id: '10.5', name: 'Raise the preempt',
+        quote: 'You may also choose to advance the purpose of the preempt by raising partner\'s suit with a weak, distributional hand and 4-card support.',
+        text: [
+          'You may also choose to advance the purpose of the preempt by raising partner\'s suit with a weak, distributional hand and 4-card support for partner. With such a hand, the opponents are virtually certain of at least a small slam and possibly a grand slam, so doing your part to hamper their prospects will make it more difficult for them to find their best spot.',
+          'For example, partner opens 2S (a weak two, coming up below), East doubles, and you hold:',
+          { pre: 'S: KT53\nH: 4\nD: JT8763\nC: 94' },
+          'Bid 4S. The opponents are almost certain of at least 12 tricks if they\'re allowed to play. Make life difficult for them. Even a 700 or 800 point set will likely show a profit compared to what they can score on their own.',
+        ] },
+      { id: '10.6', name: 'Rule number one',
+        quote: 'Once you\'ve preempted, you are basically done.',
+        text: [
+          '**Rule number one in preempts: once you\'ve preempted, you are basically done.** Don\'t bid again unless partner specifically asks you a question. If partner bids no-trump or a suit of their own, don\'t argue by rebidding your own suit, even if you\'re void in theirs.',
+          'For example, you open 3S and partner bids 4D. You hold:',
+          { pre: 'S: AQJT954\nH: J53\nD: --\nC: 874' },
+          'Pass. Very unhappy, but partner heard your preempt and decided that diamonds was a better spot. Don\'t argue.',
+          'In our system, a new suit from the preempter\'s partner is not forcing: partner is choosing the contract. (Many experienced pairs play it as forcing, but we keep it simple.) The same goes after a weak two: only 2NT asks a question.',
+        ] },
+      { id: '10.7', name: 'Weak two bids',
+        part: 'Weak two bids',
+        quote: 'An opening bid of 2D, 2H, or 2S shows a decent 6-card suit and less than an opening hand.',
+        text: [
+          'An opening bid of 2D, 2H, or 2S shows a decent 6-card suit and less than an opening hand. We sometimes stipulate a range of 5-10 HCP, but 10 starts to be too strong. A hand with as much as 11 HCP and a good 6-card suit should definitely prefer to open at the 1-level. The same general considerations outlined above in terms of partner\'s responses and so forth remain, although we tend to be a little more flexible about side-suit aces or kings.',
+          'For example, as dealer you hold:',
+          { pre: 'S: KQT863\nH: QT7\nD: J83\nC: Q' },
+          'Open 2S. A solid weak two bid. The side-suit queens and jacks are just annoying.',
+        ] },
+      { id: '10.8', name: 'Partner asks with 2NT',
+        quote: 'A 2NT response from partner asks you to name a feature of your hand, typically a side A or K.',
+        text: [
+          'One exception to “once you\'ve preempted, you\'re done”: a 2NT response from partner asks you to name a feature of your hand, typically a side A or K, for purposes of evaluating game prospects. Without such a feature, you will usually rebid your original suit.',
+          'For example, as dealer you hold:',
+          { pre: 'S: AJT632\nH: 97\nD: K75\nC: T6' },
+          'Open 2S. A decent suit, though not quite 2 of the top 3. If partner pursues game with 2NT, you will rebid 3D to show a feature in that suit.',
+          'Or you open 2H, and partner bids 2NT. You hold:',
+          { pre: 'S: T5\nH: AQT765\nD: K2\nC: 953' },
+          'Bid 3D. Partner requested you to bid a side-suit feature, and you certainly have one to show.',
+        ] },
+      { id: '10.9', name: 'The strong 2♣ opening',
+        part: 'The strong 2♣ opening',
+        quote: 'An opening bid of 2C is definitely forcing but says nothing about clubs, just promises a 22+ HCP monster.',
+        text: [
+          'You may have noticed that our list of weak two bids did not include 2C. That\'s because we reserve that bid for all of the hands that we previously would have opened with a strong two bid in a suit. So an opening bid of 2C is definitely forcing but says nothing about clubs: it just promises that 22+ HCP monster. Responder to 2C will usually respond 2D, called a waiting bid, to give opener maximum space to describe their hand. Note that this 2D bid doesn\'t promise anything about diamonds.',
+          'There are many agreements and treatments that have been designed to respond and rebid after a 2C opening. One simple rule is that 2C is game-forcing, i.e. any bid short of a game contract is forcing. I prefer to make some simple exceptions. For example, the sequence 2C–P–2D–P–2NT shows a balanced 22-23 points and can be passed by a truly broke responder. Likewise, a rebid of their suit by opener can be passed, e.g., 2C–P–2D–P–2H–P–3C–P–3H could be passed by a responder who can\'t see a trick in their own hand.',
+          'For example, partner opens 2C and you hold:',
+          { pre: 'S: JT85\nH: Q75\nD: T7\nC: J975' },
+          'Bid 2D. This is a waiting bid to allow partner to show what her hand is like. Did you think about “raising” clubs? Remember, partner\'s 2C opening is strong and forcing, but says nothing about that suit.',
+        ] },
+      { id: '10.10', name: '2♣, then 2NT',
+        quote: 'Rebid 2NT to show a balanced 22-23. All of the Stayman logic applies after that.',
+        text: [
+          'As dealer you hold:',
+          { pre: 'S: AQT3\nH: KQ7\nD: AK53\nC: AJ' },
+          'Open 2C. After partner\'s expected 2D response, rebid 2NT to show a balanced 22-23. Note that all of the Stayman logic applies after that, with of course appropriate modifications for points. Transfers work too, just as they do over a 2NT opening.',
+          'With a balanced 24-25, open 2C and rebid 3NT instead. And note that the 2NT opening itself now shows 20-21 (it was 21-23), and the 3NT opening is gone: weak twos and 2C give us more ways to show the strong balanced hands, so each range can be narrower.',
+        ] },
+      { id: '10.11', name: 'Preempts in competition',
+        part: 'Preempts in competition',
+        quote: 'A jump in a major directly over the opponent\'s opening bid of 1 in a minor suit is essentially a weak two bid.',
+        text: [
+          'These same principles apply in auctions where the opponents have opened. For example, a jump in a major directly over the opponent\'s opening bid of 1 in a minor suit is essentially a weak two bid. A bid of 3D over the opponent\'s 1S opener is preemptive as well. Suit quality becomes more of a factor in these decisions, as it is a strong trump suit that will usually insulate you against the worst disasters, and you already know that at least one of the opponents has a good hand.',
+          'The opponents can preempt too, of course. When they jump over partner\'s opening, you just have less room: bid what you would have bid anyway, one level higher if you must.',
+        ] },
+    ],
+    outro: [
+      { fold: 'Opening bids, with preempts (the chart so far)', text: [
+        '**1 of a suit:** 13+ points; a major promises 5+ cards.',
+        '**1NT:** 15-17 balanced. **2NT:** 20-21 balanced.',
+        '**2♣:** 22+ points, artificial and forcing. Partner usually responds 2♦, waiting. Opener\'s 2NT rebid shows a balanced 22-23; a 3NT rebid, 24-25.',
+        '**2♦, 2♥ or 2♠, a weak two:** a decent 6-card suit, about 5-10 HCP. Partner\'s 2NT asks for a side ace or king.',
+        '**3 of a suit:** a strong 7-card suit, little outside, less than an opening hand. **4 of a suit:** the same with an 8-card suit.',
+        'After a preempt, partner counts aces and kings to judge game, and raises with support and a weak hand to make the opponents\' lives harder. The preempter is done unless asked.',
+      ] },
+    ],
+  },
 ];
 
 // The full course, for the home page. A lesson is playable once it is in LESSONS and has hands.
@@ -791,7 +913,7 @@ export const CATALOG: CatalogEntry[] = [
   { n: 7, title: 'Competitive Bidding', summary: 'Bidding after the opponents open: overcalls, the 1NT overcall, takeout doubles, and how high to compete by counting your trumps.', builds: [2, 6] },
   { n: 8, title: 'Five-Card Majors', summary: 'Opening 1♥ or 1♠ promises five cards: what changes for opening bids, responses and opener\'s rebids.', builds: [2, 5] },
   { n: 9, title: 'Jacoby Transfers', summary: 'Responding to 1NT or 2NT with a five-card major, so the no-trump opener plays the hand.', builds: [5, 8] },
-  { n: 10, title: 'Preemptive Bidding' },
+  { n: 10, title: 'Preemptive Bidding', summary: 'Weak opening bids with long suits: 3- and 4-level preempts, weak twos, the strong 2♣ opening, and preempts over the opponents\' openings.', builds: [7, 9] },
   { n: 11, title: 'Managing Trumps 1' },
   { n: 12, title: 'Managing Trumps 2' },
 ];
@@ -802,7 +924,8 @@ export interface SysItem { from: number; until?: number; head: string; text: str
 export const SYSTEM: SysItem[] = [
   { from: 2, head: 'Counting points', text: 'Ace 4, king 3, queen 2, jack 1. For a trump contract, add distribution points: doubleton 1, singleton 2, void 3.' },
   { from: 2, until: 8, head: 'Opening one of a suit', text: ['13+ points and at least 4 cards in the suit: four-card majors, Goren style.', 'With two 4-card suits, open the lower-ranking.', 'With two 5-card suits, open the higher-ranking.', 'Otherwise open the longer suit.'] },
-  { from: 2, head: 'Opening no-trump (balanced hands)', text: '1NT 15-17 HCP. 2NT 21-22 HCP. 3NT 23-25 HCP.' },
+  { from: 2, until: 10, head: 'Opening no-trump (balanced hands)', text: '1NT 15-17 HCP. 2NT 21-23 HCP. 3NT 24-26 HCP.' },
+  { from: 10, head: 'Opening no-trump (balanced hands)', text: '1NT 15-17 HCP. 2NT 20-21 HCP. 22-23: open 2♣, then rebid 2NT. 24-25: open 2♣, then rebid 3NT.' },
   { from: 8, head: 'Opening one of a suit', text: ['13+ points. 1♥ or 1♠ promises 5+ cards.', '1♣ or 1♦ usually shows 4+ cards, but may be only 3 when you have no 5-card major and no 4-card minor. With three in each minor, open 1♣.', 'With two 4-card suits, open the lower-ranking. With two 5-card suits, open the higher-ranking. Otherwise open the longer suit.'] },
   { from: 8, head: 'Responding to one of a suit', text: ['Under 6 points, pass.', '6-9 points and 3+ card support for partner\'s major: raise to 2.', 'Over a minor, show a 4-card major first: 6+ points, bid it at the 1 level (with both majors, 1♥ first).', '6-9 points, 4+ (prefer 5) card support for partner\'s minor and no major to show: raise to 2.', 'An opening hand or better and 4+ card support: jump raise to 3, forcing to game.', '6-9 HCP, balanced, no 4-card major to show, poor support: 1NT.', '10+ points and a 5-card lower-ranking suit: bid it at the 2 level.', '12-14 HCP, balanced, no good support: 2NT.'] },
   { from: 8, head: 'Opener\'s second bid', text: ['Rebidding your own suit usually shows 6+ cards.', 'Raise partner\'s major response with 4-card support.', 'A balanced minimum (13-14): 1NT.', 'A second suit: bid it if it ranks below your first suit, or at the 1 level.'] },
@@ -817,6 +940,10 @@ export const SYSTEM: SysItem[] = [
   { from: 7, head: 'How high to compete', text: 'Count your trumps together: with 8, compete to the 2-level; with 9, to the 3-level.' },
   { from: 9, head: 'Jacoby transfers', text: ['Over 1NT, 2♦ shows 5+ hearts and 2♥ shows 5+ spades, any strength. Opener must bid the next suit up.', 'Then responder passes (weak), bids 2NT (five cards, 8-9), raises to 3 (six cards, 8-9), bids 3NT (five cards, 10+; opener chooses), raises to 4 (six cards, 10+), or bids a new suit (natural, forcing to game).', 'Over 2NT, 3♦ and 3♥ are transfers the same way.'] },
   { from: 9, head: 'Other responses to 1NT', text: ['Pass: 7 or fewer points with no 5-card major, including a weak hand with long diamonds.', '2NT: 8-9, balanced, no 4-card major.', '3NT: 10-14, balanced, no 4-card major.'] },
+  { from: 10, head: 'Preempts: opening 3 or 4 of a suit', text: ['3 of a suit: a strong 7-card suit (at least 2 of the top 3 honors), little outside, less than an opening hand.', '4 of a suit: the same with an 8-card suit.', 'Responder judges game by aces and kings, not queens and jacks; with 4-card support and a weak hand, raise to make the opponents\' lives harder.', 'Rule number one: once you\'ve preempted, you\'re done. Don\'t bid again unless partner asks a question.', 'A new suit from the preempter\'s partner is not forcing: partner is choosing the contract.'] },
+  { from: 10, head: 'Weak two bids', text: ['2♦, 2♥ or 2♠: a decent 6-card suit and about 5-10 HCP. With 11 HCP and a good suit, open at the 1-level instead.', '2NT response: asks for a feature (a side ace or king). Opener bids the feature\'s suit, or rebids the suit without one.', 'A new suit response is not forcing: responder is choosing the contract.'] },
+  { from: 10, head: 'The strong 2♣ opening', text: ['2♣: 22+ points, artificial and forcing. It says nothing about clubs.', 'Responder usually bids 2♦, waiting.', 'Any bid short of game is forcing, except opener\'s 2NT rebid (balanced 22-23: Stayman and transfers apply) and a later rebid of opener\'s own suit.'] },
+  { from: 10, head: 'Jump overcalls', text: 'A jump overcall (2♠ over 1♦, 3♦ over 1♠) is preemptive: like a weak two or a 3-level preempt, with a good suit.' },
 ];
 /** The agreements in force for a hand from lesson n. */
 export function systemFor(n: number): SysItem[] { return SYSTEM.filter(x => x.from <= n && (x.until === undefined || n < x.until)); }

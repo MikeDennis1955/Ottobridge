@@ -1,0 +1,64 @@
+# Lesson 10, Mike's Exercise 3 (South's cards). Partner opens 3H; with aces, kings and the HK, bid 4H (Mike's choice; 3NT a fair shot too).
+title: Partner preempts, and you have the aces
+id: L10-01
+type: exercise
+lesson: 10
+concepts: 10.4
+student: S
+board: 1
+
+deal:            # spades  hearts  diamonds  clubs
+  N  86      AQJT874  T3      96
+  E  Q75     93       AJ98    KQ84
+  S  AT43    K2       KQ5     AJ72
+  W  KJ92    65       7642    T53
+
+auction:
+  N 3H     = A preempt: a strong 7-card heart suit, little outside
+     key: Partner opens 3♥: seven good hearts and not much else, probably 5 to 9 HCP.
+  E Pass   = 12 HCP: not enough to come in at the 3-level
+  S 4H*    = To play: game in partner's hearts
+     key: Count tricks, not points. Partner's hearts plus your ♥K should run, and your aces and kings cover her losers. Game in hearts is safer than no-trump: if the hearts break badly, your trumps still look after the side suits.
+     not 3NT: A fair shot too: nine tricks look likely. But if the hearts break 4-0, can you still run them in no-trump?
+     not Pass: You have 17 HCP, mostly aces and kings, and the ♥K to fill partner's suit. Is there a game?
+     not *: Partner has seven good hearts, and your ♥K fills the suit. How many tricks can you count, and where?
+  W Pass
+  N Pass   = Rule number one: once you've preempted, you're done
+  E Pass
+
+auction recap:
+  Partner's 3♥ showed seven good hearts and little else. You held aces and
+  kings, plus the ♥K to fill partner's suit, so you bid game in hearts.
+  Partner is declarer, and so East will lead to the first trick.
+
+play:
+  1   E CK  S CA  W C3  N C6
+      note: East leads the ♣K, top of a sequence, so he has the queen too. Declarer wins dummy's ace.
+  2   S HK  W H5  N H4  E H3
+      note: Trumps first: the king from the short side.
+  3   S H2  W H6  N HJ  E H9
+      note: That's all the trumps.
+  4   N C9  E CQ  S C2  W C5
+      note: Declarer leads toward dummy's ♣J. East's lead marked him with the queen, so he takes it now.
+  5   E C4  S CJ  W CT  N S6
+      note: East gets out with a club. Dummy's jack wins, and declarer throws a spade.
+  6   S DK  W D2  N D3  E DA
+      note: Dummy's ♦K drives out the ace.
+  7   E D9  S DQ  W D4  N DT
+  8   S SA  W S2  N S8  E S5
+  9   S S3  W S9  N H7  E S7
+      note: Declarer ruffs to get back to her hand.
+  10  N HA  E D8  S D5  W D6
+  11  N HQ  E DJ  S C7  W D7
+  12  N HT  E C8  S S4  W SJ
+  13  N H8  E SQ  S ST  W SK
+      note: 11 tricks: 4♥ made with an overtrick.
+
+play recap:
+  Partner lost a club and a diamond: 4♥ made with an overtrick.
+
+  4♥ was the safer game: if the hearts had broken 4-0, your aces and
+  kings would still have looked after partner's other suits, where in
+  no-trump the hearts might not have run. What mattered was that you
+  judged your hand by its aces and kings, and by the ♥K that fills
+  partner's suit.

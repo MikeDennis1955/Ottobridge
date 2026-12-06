@@ -1,0 +1,75 @@
+# Lesson 10, Mike's Exercise 5 hand given to North (AJT632 97 K75 T6): partner opens 2S, South asks with 2NT, North shows the DK.
+title: Partner's weak two, and you ask
+id: L10-04
+type: exercise
+lesson: 10
+concepts: 10.8
+student: S
+board: 4
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJT632  97       K75      T6
+  E  Q97     QJT8     J98      K54
+  S  K84     AK52     AQ62     73
+  W  5       643      T43      AQJ982
+
+auction:
+  W Pass   = Not enough to open
+  N 2S     = A weak two: a decent 6-card spade suit, less than an opening hand
+     key: Partner opens a weak two: six decent spades and roughly 5 to 10 HCP.
+  E Pass   = Not enough to come in at the 3-level
+  S 2NT*   = Asking: do you have a side ace or king?
+     key: Three spades and 16 HCP, mostly aces and kings. Game is possible, but only if partner has a little extra. 2NT asks her to show a feature: an ace or king outside spades.
+     not 4S: A fair shot too. But partner may have as little as 5 HCP. 2NT asks a question first, and costs nothing.
+     not Pass: You have 16 HCP, three spades and three aces. Opposite a decent six-card suit, game is close. Why not ask?
+     not 3S: Raising a weak two doesn't invite game: it's a preemptive move, to keep the opponents out. Which bid asks partner about her hand?
+     not *: Game is close. Which bid asks partner to tell you more?
+  W Pass
+  N 3D     = A feature: the ace or king of diamonds
+     key: Partner shows a diamond feature: the ace or king. You have the ace, so it must be the king.
+  E Pass
+  S 4S*    = Game
+     key: Partner's ♦K fills your A-Q, so the diamonds should all be winners. With nine spades and your aces and kings, game looks good.
+     not 3S: Partner's ♦K is just what you hoped to hear. Can you count enough tricks for game?
+     not 3NT: Partner has six spades and you have three. Isn't the nine-card fit the better game?
+     not *: Partner's ♦K fills your diamonds. Is there a game?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Partner's weak two showed six decent spades. Your 2NT asked for a side
+  ace or king, and partner's 3♦ showed the ♦K, which filled your A-Q. That
+  was enough for game. Partner is declarer, because she bid spades first,
+  and so East will lead to the first trick.
+
+play:
+  1   E HQ  S HA  W H3  N H7
+      note: East leads the ♥Q, top of his sequence. Dummy's ace wins.
+  2   S SK  W S5  N S2  E S7
+      note: Declarer's plan: draw trumps, then run the diamonds. She starts with dummy's king, the high card from the short side.
+  3   S S4  W C2  N SJ  E S9
+      note: West shows out, so East has the ♠Q. Declarer leads toward her A-J and plays the jack.
+  4   N SA  E SQ  S S8  W C8
+      note: The ace drops East's queen. Cashing the king first is what let declarer pick up the queen.
+  5   N DK  E D8  S D2  W D3
+      note: Now the diamonds. The king first, from the short side.
+  6   N D5  E D9  S DQ  W D4
+  7   S DA  W DT  N D7  E DJ
+  8   S D6  W C9  N C6  E C4
+      note: Dummy's last diamond is a winner too. Declarer throws a club.
+  9   S HK  W H4  N H9  E H8
+  10  S H5  W H6  N S3  E HT
+      note: Declarer ruffs a heart.
+  11  N CT  E C5  S C3  W CJ
+      note: Now she gives up the clubs.
+  12  W CA  N S6  E CK  S C7
+  13  N ST  E HJ  S H2  W CQ
+      note: 12 tricks: 4♠ made with two overtricks.
+
+play recap:
+  Declarer drew trumps, picking up East's queen, and then ran the
+  diamonds. Your ♦A and ♦Q, with partner's king, were worth three tricks.
+
+  4♠ made with two overtricks. Partner's 3♦ told you just what you needed
+  to know: her ♦K made your diamonds solid.

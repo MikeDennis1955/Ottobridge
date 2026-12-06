@@ -1,0 +1,76 @@
+# Lesson 10: South opens 3C (vulnerable), West doubles, East bids 4H. South leads the CK; partner's CA and DA, and a ruff, beat it.
+title: Preempt, then lead
+id: L10-18
+type: exercise
+lesson: 10
+concepts: 10.1
+student: S
+board: 18
+
+deal:            # spades  hearts  diamonds  clubs
+  N  T843    J53      AT74     A2
+  E  QJ65    KQ972    J5       54
+  S  7       T84      92       KQJT863
+  W  AK92    A6       KQ863    97
+
+auction:
+  E Pass   = 9 HCP: not enough to open
+  S 3C*    = A preempt: a strong 7-card club suit, little outside
+     key: Seven clubs headed by the K-Q-J-10, and nothing outside. A classic 3♣ preempt.
+     not Pass: Seven strong clubs and a weak hand: just right for a preempt.
+     not 1C: Only 6 HCP. A one-level opening promises much more.
+     not 2C: In our system 2♣ is the strong, artificial opening: 22 or more! How high does a weak hand with seven clubs open?
+     not *: Seven strong clubs and little else. What's the preemptive opening?
+  W X      = A takeout double: support for the other suits, or a strong hand
+  N Pass   = Only two clubs: nothing to add
+  E 4H     = Game in hearts
+     key: East has five hearts and some values opposite the double, so he jumps straight to game. Your preempt cost them their chance to explore.
+  S Pass
+  W Pass
+  N Pass
+
+auction recap:
+  You opened 3♣, West doubled for takeout, and East bid 4♥. East is
+  declarer, and so you, South, will lead to the first trick.
+
+lead planning:
+  declarer: 6-12 = East passed as dealer, then jumped to game opposite the double.
+  dummy: 13-20 = West's takeout double at the 3-level shows a good hand.
+  partner: 3-15 = 40, minus your 6, East's 6 to 12 and West's 13 to 20.
+  remind: Your clubs are a strong sequence.
+
+play:
+  1   S CK*  W C7  N CA  E C4
+      CK key: The king, top of your strong sequence.
+      CK not CQ: Right suit! From K-Q-J-10, lead the top card.
+      CK not S: Your clubs are a strong sequence, and safe to lead. Why look elsewhere?
+      CK not H: A trump lead is quiet, but your clubs are a strong sequence, and safe to lead. Why look elsewhere?
+      CK not D: Your clubs are a strong sequence, and safe to lead. Why look elsewhere?
+      note: Partner overtakes with the ace! He has a plan.
+  2   N DA  E D5  S D2  W D3
+      note: Partner cashes the ♦A.
+  3   N C2  E C5  S CT  W C9
+      note: Then he leads his other club, and your 10 wins.
+  4   S CQ*  W H6  N HJ  E S6
+      CQ key: Keep leading clubs. Dummy has none left and must ruff, and partner may be able to ruff higher.
+      CQ not D9: Partner has shown you the ♦A. Is there a suit where dummy has to ruff, and partner might ruff higher?
+      CQ not S7: A spade gives nothing away, but there's a better idea. Dummy is out of clubs. What if you lead another?
+      CQ not H4: A trump helps declarer draw trumps. Dummy is out of clubs. What if you lead another?
+      note: Dummy ruffs, and partner overruffs with the ♥J. That's the defense's fourth trick.
+  5   N H5  E H7  S H8  W HA
+  6   W SA  N S3  E S5  S S7
+  7   W D6  N D4  E DJ  S D9
+  8   E HK  S H4  W S2  N H3
+  9   E HQ  S HT  W D8  N S4
+  10  E H9  S C3  W S9  N D7
+  11  E SQ  S C6  W SK  N S8
+  12  W DK  N DT  E SJ  S C8
+  13  W DQ  N ST  E H2  S CJ
+      note: Declarer takes the rest: down one.
+
+play recap:
+  The defense took the ♣A, ♦A, a club, and partner's overruff with the
+  ♥J: down one.
+
+  Your 3♣ didn't stop East-West from finding their heart game, but it made
+  them guess, and partner's careful defense did the rest.

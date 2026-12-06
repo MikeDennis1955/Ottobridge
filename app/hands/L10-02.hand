@@ -1,0 +1,82 @@
+# Lesson 10, Mike's Exercise 1 (South's cards): far too good to preempt. Open 1H and keep bidding hearts.
+title: Too good to preempt
+id: L10-02
+type: exercise
+lesson: 10
+concepts: 10.2
+student: S
+board: 2
+
+deal:            # spades  hearts  diamonds  clubs
+  N  Q874    K64      A76     T85
+  E  JT6     T9       KQ84    J743
+  S  A52     AQJ8753  53      9
+  W  K93     2        JT92    AKQ62
+
+auction:
+  E Pass   = Not enough to open
+  S 1H*    = 13+ points, 5+ hearts
+     key: Seven hearts, but also an ace on the side and 11 HCP: with distribution, a full opening bid. A preempt promises little outside the suit. This hand is far too good for that.
+     not 3H: Seven good hearts, but count the rest: the ♠A too, and 15 points with your shape. A preempt tells partner you have little outside your suit. Is that this hand?
+     not 4H: You might make it, but partner will expect a weak hand and may miss a slam, or let the opponents steal it. Is this hand really a preempt?
+     not 2H: In our system 2♥ would be a weak two: six cards and less than an opening bid. You have seven hearts and an opening hand.
+     not *: Seven hearts, the ♠A, and 15 points with your shape. Is that a preempt, or an opening bid?
+  W 2C     = An overcall: 10+ points and a good 5+ card club suit
+  N 2H     = 6-9 points, 3+ hearts
+  E 3C     = Four clubs: competing to the 3-level with nine trumps
+  S 4H*    = Game
+     key: Partner's raise shows three or more hearts and 6 to 9 points. With your seven-card suit and your opening hand, game is worth bidding.
+     not Pass: Partner has three hearts, so you have ten trumps. Your seven-card suit is worth a lot more than its high cards. Is 25 out of reach?
+     not 3H: A fair try, but with seven hearts opposite partner's three, you have plenty of reasons to bid the game yourself.
+     not *: You have ten hearts between you and an opening hand. What's your best game?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Your hand was much too good to preempt, so you opened 1♥ and then, after
+  partner's raise, bid the game. You are declarer, because you bid hearts
+  first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 3
+  losers: 3-4
+  spades: 1-2 = Your ace, but two small ones opposite partner's Q-8-7-4. The queen may make a trick.
+  hearts: 0 = Ten trumps, missing only the 10, 9 and 2.
+  diamonds: 1 = Dummy's ace takes one diamond; you lose the other.
+  clubs: 1 = Your single club.
+  remind: You can afford three losers in 4♥. Count them suit by suit in your own hand.
+
+play:
+  1   W CA  N C5  E C3  S C9
+      note: West leads the ♣A, the ace from his ace-king.
+  2   W DJ  N DA  E D4  S D3
+      note: West switches to diamonds. Dummy's ace wins.
+  3   N HK  E H9  S H3  W H2
+      note: The plan: draw trumps, then lead toward dummy's ♠Q. The king first, the high card from the short side.
+  4   N H4  E HT  S HQ  W C2
+      note: That's all the trumps. West showed out on the second round.
+  5   S S2  W S3  N SQ  E S6
+      note: Lead toward dummy's queen. If West has the king, the queen makes a trick.
+  6   N S4  E ST  S SA  W S9
+      note: The queen won. Back to your ace.
+  7   S S5  W SK  N S7  E SJ
+      note: Give up your last spade loser.
+  8   W CK  N C8  E C4  S H5
+      note: You ruff West's club.
+  9   S D5  W D2  N D7  E DQ
+      note: Now give up your diamond loser.
+  10  E CJ  S H7  W C6  N CT
+      note: You ruff again, and your last three trumps are all winners.
+  11  S HA  W D9  N H6  E D8
+  12  S HJ  W DT  N S8  E DK
+  13  S H8  W CQ  N D6  E C7
+      note: 10 tricks: 4♥ made.
+
+play recap:
+  The plan: draw trumps, then lead toward the ♠Q. West held the ♠K, so
+  the queen scored, and you lost just a spade, a diamond and a club.
+
+  4♥ made. Opening a preempt would have told partner you had almost nothing
+  outside hearts, and he would never have raised. With seven hearts and an
+  opening hand, open at the one level and keep bidding your hearts.

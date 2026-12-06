@@ -1,0 +1,73 @@
+# Lesson 10: partner opens a weak 2H, East overcalls 2S, South raises to 3H with three trumps (nine together). EW still reach 4S; South leads partner's suit.
+title: Raise partner's weak two
+id: L10-20
+type: exercise
+lesson: 10
+concepts: 10.5
+student: S
+board: 20
+
+deal:            # spades  hearts  diamonds  clubs
+  N  82      KQJ974   J83      95
+  E  AKT953  A3       Q4       K82
+  S  Q74     T85      K962     J73
+  W  J6      62       AT75     AQT64
+
+auction:
+  W Pass   = 11 HCP: not quite an opening bid
+  N 2H     = A weak two: a decent 6-card heart suit, less than an opening hand
+  E 2S     = An overcall: a good spade suit and an opening hand or so
+  S 3H*    = Nine trumps: raise to the 3-level
+     key: Partner has six hearts and you have three: nine trumps. Raise to the 3-level. It isn't a try for game: it takes away West's room to show his hand.
+     not Pass: You have three hearts: nine trumps together. With a weak hand and a fit, how high should you compete?
+     not 4H: A fair shot at making life harder, but with only three trumps and a balanced hand, the 3-level is enough.
+     not 2NT: 2NT asks partner for a feature, looking for game. With 6 HCP, are you hoping for game?
+     not *: You have three of partner's hearts. How many trumps is that together, and how high does that take you?
+  W 4S     = Game: enough points, and a fit for partner's spades
+  N Pass   = Rule number one
+  E Pass
+  S Pass
+
+auction recap:
+  Partner opened a weak 2♥, East overcalled 2♠, and you raised to 3♥ with
+  three trumps. West still bid game. East is declarer, because he bid
+  spades first, and so you, South, will lead to the first trick.
+
+lead planning:
+  declarer: 12-17 = East overcalled at the 2-level over a weak two: a good suit and an opening hand or so.
+  dummy: 10-12 = West passed as dealer, then bid game.
+  partner: 5-10 = Partner's weak two showed 5 to 10.
+  remind: Partner has shown a decent heart suit. Lead it.
+
+play:
+  1   S HT*  W H2  N H4  E HA
+      HT key: Partner's suit. From three small cards, lead the top one: it tells partner you have nothing worth keeping in the suit.
+      HT not H5: Right suit! From three small cards, the top one tells partner you have no honor there.
+      HT not D: Partner asked for a heart lead when she opened 2♥. Why look elsewhere?
+      HT not C: Partner asked for a heart lead when she opened 2♥. Why look elsewhere?
+      HT not S: A trump lead is quiet, but partner asked for a heart lead when she opened 2♥.
+      note: Declarer wins the ♥A.
+  2   E SA  S S4  W S6  N S2
+  3   E SK  S S7  W SJ  N S8
+  4   E CK  S C3  W C4  N C5
+  5   E C8  S C7  W CQ  N C9
+      note: Declarer cashes dummy's clubs, ready to ruff one if they don't break.
+  6   W CA  N D3  E C2  S CJ
+      note: Your jack falls, so dummy's clubs are good.
+  7   W CT  N H7  E H3  S SQ
+      note: You ruff with your ♠Q: the defense's first trick.
+  8   S H8  W H6  N H9  E S3
+      note: You lead another heart, partner's suit. Declarer ruffs.
+  9   E D4  S D2  W DA  N D8
+  10  W C6  N HJ  E DQ  S D6
+  11  W DT  N DJ  E S5  S D9
+  12  E ST  S H5  W D5  N HK
+  13  E S9  S DK  W D7  N HQ
+      note: Declarer takes twelve tricks.
+
+play recap:
+  Declarer lost only one trick: 4♠ made with two overtricks.
+
+  East-West had a slam available, but your 3♥ raise took away West's room
+  to explore. He settled for game. Raising partner's weak two with three
+  trumps (nine together) is safe and makes the opponents' lives harder.
