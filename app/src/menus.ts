@@ -5,13 +5,13 @@ export interface Menu { key: string; title: string; goal: string; lessons: numbe
 export const MENUS: Menu[] = [
   {
     key: 'beginning', title: 'Beginning',
-    goal: 'The classic way to bid and play: four-card majors and strong two-bids, the style most of us learned around the kitchen table. When you finish these lessons you should be able to sit down at a party or rubber-bridge game and hold your own. You will count your points, open and respond, find a fit and settle on a sensible contract, and get into the auction when the opponents open. As declarer you will make a plan before you play, count your winners and losers, set up long suits, and take a finesse. The only convention is Stayman, which nearly every social game uses.',
-    lessons: [1, 2, 3, 4, 5, 7],
+    goal: 'The classic way to bid and play: four-card majors and strong two-bids, the style most of us learned around the kitchen table. When you finish these lessons you should be able to sit down at a party or rubber-bridge game and hold your own. You will count your points, open and respond, find a fit and settle on a sensible contract, and get into the auction when the opponents open. As declarer you will make a plan before you play, count your winners and losers, set up long suits, and take a finesse. No conventions: everything you bid means what it says.',
+    lessons: [1, 2, 3, 4, 7],
   },
   {
     key: 'int-bidding', title: 'Intermediate Bidding',
-    goal: 'For players who want to try duplicate or play with a regular partner at a club. We switch to five-card majors and add the conventions you will see on almost every convention card. Each lesson adds to our system card, and the ☰ menu shows the card as it stands at that lesson. When you finish, you should be able to fill out a standard convention card with a partner, understand the opponents\' bids, and handle the auctions that come up at a club game.',
-    lessons: [8, 9, 10],
+    goal: 'For players who want to try duplicate or play with a regular partner at a club. We add Stayman, switch to five-card majors, and add the other conventions you will see on almost every convention card. Each lesson adds to our system card, and the ☰ menu shows the card as it stands at that lesson. When you finish, you should be able to fill out a standard convention card with a partner, understand the opponents\' bids, and handle the auctions that come up at a club game.',
+    lessons: [5, 8, 9, 10],
     planned: ['Conventional Doubles', 'Basic Slam Bidding'],
   },
   {
