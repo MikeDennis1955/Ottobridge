@@ -1,0 +1,90 @@
+# Lesson 9: partner transfers, then bids a new suit (3♦: natural, forcing to game). With three spades, you bid 3♠.
+title: A new suit: show your support
+id: L09-11
+type: exercise
+lesson: 9
+concepts: 9.7
+student: S
+board: 11
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AQ984   6       AQJ74   85
+  E  T32     JT85    96      AKT3
+  S  KJ5     AQ4     K83     QJ72
+  W  76      K9732   T52     964
+
+auction:
+  S 1NT*   = 15-17 points, balanced
+     key: 16 HCP, balanced: 1NT.
+     not 1C: A balanced 16 opens 1NT.
+     not *: 16 HCP and a balanced hand. What's the opening bid?
+  W Pass
+  N 2H     = Transfer: 5+ spades. Please bid 2♠
+  E Pass
+  S 2S*    = Accepting the transfer
+     key: 2♥ is a transfer. Bid 2♠.
+     not *: 2♥ is a transfer. Which suit is partner asking you to bid?
+  W Pass
+  N 3D     = A second suit, diamonds: forcing to game
+  E Pass
+  S 3S*    = I have three spades
+     key: Partner's 3♦ is natural and forces to game: five spades, some diamonds, and enough for game. With three spades, you have eight together: say so with 3♠.
+     not Pass: 3♦ is forcing. Partner has shown a game hand, so you must bid again.
+     not 3NT: 3NT says you have only two spades. You have three: eight together. Show your support.
+     not 4S: 3♠ shows the support and leaves partner room to say more. With game already settled, there's no need to jump.
+     not *: Partner has five spades and a game hand. How many spades do you have?
+  W Pass
+  N 4S     = Game in spades
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  Partner's 2♥ showed five or more spades; her 3♦ added a second suit and
+  promised enough for game. Your 3♠ showed three-card support, and partner
+  bid game in the eight-card fit. You are declarer, because you bid spades
+  first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 2
+  spades: 0 = Dummy's A-Q-9-8-4 opposite your K-J-5: no losers.
+  hearts: 0 = Dummy's singleton opposite your A-Q-4.
+  diamonds: 0 = Dummy's A-Q-J-7-4 opposite your K-8-3.
+  clubs: 2 = Dummy's 8-5 opposite your Q-J-7-2: the ace and king are out.
+  remind: Dummy has more trumps than you, so count the losers in dummy's hand.
+  remind: In 4♠ you can afford three losers.
+
+play:
+  1   W H3  N H6  E HT  S HQ
+      note: West leads a low heart. Your queen wins.
+  2   S SK*  W S6  N S4  E S2
+      note: The plan: draw trumps, then run dummy's diamonds.
+      SK key: Draw trumps first, starting with the king, the high card from the short side.
+      SK not D3: The diamonds can wait. Draw trumps first, so the opponents can't ruff your winners.
+  3   S SJ  W S7  N S8  E S3
+  4   S S5  W H2  N SQ  E ST
+      note: The last trump falls. Dummy's queen wins.
+  5   N D4  E D6  S DK  W D2
+      note: Now the diamonds: your king first, the high card from the short side.
+  6   S D3  W D5  N DQ  E D9
+  7   N DA  E C3  S D8  W DT
+      note: West's ten falls. Dummy's diamonds are all winners.
+  8   N DJ  E H5  S H4  W H7
+      note: Throw a heart.
+  9   N D7  E H8  S C2  W H9
+      note: And a club.
+  10  N SA  E CT  S C7  W C4
+  11  N C5  E CK  S CQ  W C6
+      note: Give up the clubs. East wins the king.
+  12  E CA  S CJ  W C9  N C8
+      note: And the ♣A.
+  13  E HJ  S HA  W HK  N S9
+      note: The last trick is yours. 11 tricks: 4♠ made with an overtrick.
+
+play recap:
+  The plan: draw trumps, then run dummy's diamonds. With five diamond
+  tricks, you lost only two clubs.
+
+  4♠ made with an overtrick. Your 3♠ found the eight-card spade fit
+  after partner's game-forcing 3♦.

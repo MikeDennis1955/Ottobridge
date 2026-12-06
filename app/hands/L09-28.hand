@@ -1,0 +1,66 @@
+# Lesson 9: the simplest response of all. 12 points, balanced, no major: 3NT.
+title: No major, enough for game: 3NT
+id: L09-28
+type: exercise
+lesson: 9
+concepts: 9.3
+student: S
+board: 28
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJ6     Q84     KQ5     A932
+  E  QT85    JT72    J4      865
+  S  K72     K53     A962    QT4
+  W  943     A96     T873    KJ7
+
+auction:
+  W Pass
+  N 1NT    = 15-17 points, balanced
+  E Pass
+  S 3NT*   = 10-15 points, balanced, no 4-card major: let's play game
+     key: 12 points, balanced, and no major to look for. Game, and no-trump: 3NT.
+     not 2C: Stayman asks for a major. You have none to find.
+     not 2NT: 2NT invites, with 8-9 points. You have 12: enough for game opposite any 1NT.
+     not 2D: 2♦ is a transfer now, promising five hearts.
+     not *: 12 points, balanced, no four-card major. How do you bid game?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Transfers and Stayman are for hands with a major. With no major and
+  enough for game, you simply bid 3NT. North is declarer, because North bid
+  no-trump first, and so East will lead to the first trick.
+
+play:
+  1   E HJ  S H3  W H6  N HQ
+      note: East leads the ♥J, top of a sequence. West keeps his ace, and declarer's queen wins.
+  2   N DK  E D4  S D2  W D3
+      note: Declarer's plan: take the diamonds, then set up the clubs. The high cards from the short side first.
+  3   N DQ  E DJ  S D6  W D7
+  4   N C2  E C5  S CT  W CJ
+      note: Lead a club toward dummy's Q-10. West's jack wins.
+  5   W HA  N H4  E H2  S H5
+      note: West cashes the ♥A.
+  6   W S9  N S6  E S5  S SK
+      note: West switches to a spade, and dummy's king wins.
+  7   S DA  W D8  N D5  E C6
+      note: Dummy's ♦A.
+  8   S HK  W H9  N H8  E H7
+      note: And the ♥K.
+  9   S CQ  W C7  N C3  E C8
+      note: The ♣Q wins.
+  10  S S7  W S3  N SA  E S8
+      note: Back to declarer's ♠A.
+  11  N CA  E ST  S C4  W CK
+      note: The ♣A drops West's king.
+  12  N C9  E HT  S S2  W S4
+      note: And the ♣9 is good.
+  13  N SJ  E SQ  S D9  W DT
+      note: 10 tricks: 3NT made with an overtrick.
+
+play recap:
+  Declarer's plan: take the diamonds, then set up the clubs.
+
+  3NT made with an overtrick. No Stayman and no transfer: with no major and
+  enough for game, 3NT says it all.

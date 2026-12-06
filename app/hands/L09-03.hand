@@ -1,0 +1,87 @@
+# Lesson 9: a garden-variety Stayman auction. You open 1NT, partner asks with 2♣, you show four spades, and partner bids game.
+title: Stayman finds a spade fit
+id: L09-03
+type: exercise
+lesson: 9
+concepts: 9.3
+student: S
+board: 3
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJ62    K4      Q873    K65
+  E  983     QJT     T942    A74
+  S  KQ74    A83     KJ5     Q92
+  W  T5      97652   A6      JT83
+
+auction:
+  S 1NT*   = 15-17 points, balanced
+     key: 15 HCP, balanced: 1NT, even with four spades. With five-card majors, 1♠ would promise five.
+     not 1S: In our system 1♠ promises five spades. A balanced 15 opens 1NT.
+     not 1C: A balanced 15 opens 1NT: it tells partner almost everything in one bid.
+     not *: 15 HCP and a balanced hand. What's the opening bid?
+  W Pass
+  N 2C     = Stayman: do you have a 4-card major?
+  E Pass
+  S 2S*    = Four spades
+     key: Partner's 2♣ is Stayman, asking for a four-card major. You have four spades: say so.
+     not 2D: 2♦ says you have no four-card major. You have four spades.
+     not 2H: 2♥ shows four hearts. You have four spades.
+     not Pass: 2♣ is Stayman, not clubs. Partner is asking you a question.
+     not *: Partner asked for a four-card major. Which one do you have?
+  W Pass
+  N 4S     = Let's play game in spades
+  E Pass
+  S Pass*  = Partner has placed the contract
+     key: Partner found the spade fit and chose the game. Your job is done.
+     not *: Partner knows you have 15-17 and four spades, and chose game. Is there anything left to say?
+  W Pass
+
+auction recap:
+  Not every hand calls for a transfer. Partner had four spades, not five,
+  so she used Stayman, and your 2♠ found the 4-4 fit. You are declarer,
+  because you bid spades first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 2-3
+  spades: 0 = Your K-Q-7-4 opposite dummy's A-J-6-2: no losers.
+  hearts: 0 = Your A-8-3 opposite dummy's K-4: dummy can ruff your third heart.
+  diamonds: 1 = Your K-J-5 opposite dummy's Q-8-7-3: the ace is out.
+  clubs: 1-2 = Your Q-9-2 opposite dummy's K-6-5: the ace is out, and maybe another.
+  remind: Count your losers in your own hand, the hand with the trumps.
+  remind: In 4♠ you can afford three losers.
+
+play:
+  1   W CJ  N C5  E C4  S CQ
+      note: West leads the ♣J. East plays low, and your queen wins.
+  2   S SK*  W S5  N S2  E S3
+      note: The plan: draw trumps, ruff your third heart in dummy, then knock out the ♦A.
+      SK key: Draw trumps first. Five are out, and you have plenty.
+      SK not H3: Ruffing the heart can wait: dummy has four trumps, enough to draw trumps and still ruff. Draw them first.
+  3   S SQ  W ST  N S6  E S8
+  4   S S4  W H2  N SA  E S9
+      note: The last trumps fall. Dummy wins.
+  5   N HK  E HT  S H3  W H5
+      note: Now the hearts: dummy's king first, the high card from the short side.
+  6   N H4  E HJ  S HA  W H6
+  7   S H8  W H7  N SJ  E HQ
+      note: Ruff your third heart in dummy.
+  8   N D3  E D2  S DK  W DA
+      note: Now drive out the ♦A.
+  9   W D6  N DQ  E D4  S D5
+      note: West returns a diamond to dummy's queen.
+  10  N D8  E D9  S DJ  W H9
+      note: Your ♦J wins.
+  11  S C2  W C3  N CK  E CA
+      note: Lead a club toward dummy's king. East has the ace.
+  12  E DT  S S7  W C8  N D7
+      note: Ruff East's diamond.
+  13  S C9  W CT  N C6  E C7
+      note: West's ♣10 takes the last trick. 10 tricks: 4♠ made.
+
+play recap:
+  The plan: draw trumps, ruff a heart in dummy, and knock out the ♦A. You
+  lost the ♦A, the ♣A and one more club.
+
+  4♠ made. Stayman is still the tool for a four-card major: transfers
+  are for five or more.

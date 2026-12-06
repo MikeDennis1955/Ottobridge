@@ -1,0 +1,74 @@
+# Lesson 9: Lesson 5's Exercise 5 deal, bid again with transfers. A weak hand with six spades: transfer, then pass.
+title: Weak with long spades: transfer and pass
+id: L09-04
+type: exercise
+lesson: 9
+concepts: 9.2
+student: S
+board: 4
+
+deal:            # spades  hearts  diamonds  clubs
+  N  K8      AQ62    AK94    T74
+  E  A52     K93     QT7     Q953
+  S  JT9764  54      J32     82
+  W  Q3      JT87    865     AKJ6
+
+auction:
+  W Pass
+  N 1NT    = 15-17 points, balanced
+  E Pass
+  S 2H*    = Transfer: 5+ spades. Please bid 2♠
+     key: A weak hand with six spades. Spades will play better than 1NT, so transfer: 2♥ asks partner to bid 2♠.
+     not 2S: Before transfers, 2♠ was the weak bid. Now 2♥ gets you to the same contract, with partner playing it.
+     not Pass: Your hand is useless in no-trump but worth several tricks with spades as trumps. Can you get there?
+     not *: You have six spades and a weak hand. Which bid shows the spades?
+  W Pass
+  N 2S     = Accepting the transfer
+  E Pass
+  S Pass*  = Weak: let's play 2♠
+     key: You have 3 points. Game is out of reach, and 2♠ is where you wanted to play. Pass.
+     not 3S: Raising to 3♠ would invite game, with 8-9 points. You have 3.
+     not 2NT: Spades, not no-trump, is where your hand is useful. You've arrived.
+     not *: Partner bid 2♠ because you asked. Is there any reason to bid again?
+  W Pass
+
+auction recap:
+  Your 2♥ was a transfer, and after partner's 2♠ you passed: a weak hand
+  with long spades. This is the deal from your Exercise 5 in Lesson 5, where
+  you bid 2♠ yourself and played it. Now partner plays it, with the strong
+  hand hidden. North is declarer, because North bid spades first, and so
+  East will lead to the first trick.
+
+play:
+  1   E C3  S C2  W CJ  N C4
+      note: East leads a low club. West wins the jack.
+  2   W CA  N C7  E C5  S C8
+  3   W D8  N DA  E D7  S D2
+      note: West switches to a diamond.
+  4   N CT  E C9  S S4  W C6
+      note: Declarer's plan: ruff a club in dummy, then knock out the ♠A. Dummy has no clubs left, so declarer ruffs one now.
+  5   S SJ  W S3  N S8  E SA
+      note: Now trumps, leading dummy's jack. East takes the ace.
+  6   E S2  S S6  W SQ  N SK
+      note: East leads a trump back. West's queen falls under the king, and the trumps are drawn.
+  7   N DK  E DT  S D3  W D5
+      note: Cash the ♦K.
+  8   N D4  E DQ  S DJ  W D6
+      note: East's ♦Q wins.
+  9   E CQ  S S7  W CK  N H2
+      note: Dummy ruffs a club.
+  10  S H4  W H8  N HA  E H3
+      note: Over to the ♥A.
+  11  N HQ  E HK  S H5  W HT
+      note: East has the ♥K.
+  12  E H9  S ST  W HJ  N H6
+      note: Dummy ruffs the heart.
+  13  S S9  W H7  N D9  E S5
+      note: Dummy's last trump wins. 8 tricks: 2♠ made.
+
+play recap:
+  Declarer's plan: ruff clubs in dummy, and let dummy's long trumps do the
+  work. The defense took two clubs, the ♠A, the ♦Q and the ♥K.
+
+  2♠ made. Same contract as in Lesson 5, but now it was played from
+  partner's side. Your 3-point hand won four tricks, all with trumps.

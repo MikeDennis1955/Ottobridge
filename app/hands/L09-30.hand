@@ -1,0 +1,88 @@
+# Lesson 9: you open 2NT and partner transfers with 3♦. You accept, partner passes, and you play 3♥.
+title: You open 2NT: partner transfers
+id: L09-30
+type: exercise
+lesson: 9
+concepts: 9.8, 9.2
+student: S
+board: 30
+
+deal:            # spades  hearts  diamonds  clubs
+  N  873     QJ974   862     85
+  E  T94     A2      QT93    A632
+  S  AQ      K83     AKJ5    KQ74
+  W  KJ652   T65     74      JT9
+
+auction:
+  E Pass
+  S 2NT*   = 21-22 points, balanced
+     key: 22 HCP and a balanced hand: 2NT.
+     not 1NT: 1NT shows 15-17. You have 22.
+     not 2C: In our system, open 2NT with a balanced 21-22.
+     not *: 22 HCP, balanced. What's the opening bid?
+  W Pass
+  N 3D     = Transfer: 5+ hearts. Please bid 3♥
+  E Pass
+  S 3H*    = Accepting the transfer
+     key: Transfers work over 2NT too, one level higher. 3♦ asks you to bid 3♥.
+     not 3NT: 3♦ is a transfer. Partner is asking you to bid 3♥.
+     not Pass: 3♦ isn't diamonds. It's a transfer to hearts.
+     not *: Partner bid 3♦ over your 2NT. What does that ask you to do?
+  W Pass
+  N Pass   = Weak: let's play 3♥
+     key: North has five hearts and almost nothing else, so he stops in 3♥.
+  E Pass
+
+auction recap:
+  Partner's 3♦ was a transfer, just like 2♦ over 1NT. With a weak hand and
+  five hearts he passed 3♥. You are declarer, because you bid hearts first,
+  and so West will lead to the first trick, into your strong hand.
+
+planning:
+  trumps out: 5
+  losers: 3-5
+  spades: 1-2 = Dummy's 8-7-3 opposite your A-Q: the ace and queen cover two. The queen may lose to the king, and dummy's third spade is a loser.
+  hearts: 1 = Dummy's Q-J-9-7-4 opposite your K-8-3: the ace is out.
+  diamonds: 0-1 = Dummy's 8-6-2 opposite your A-K-J-5: the ace and king, and the jack if East has the queen.
+  clubs: 1 = Dummy's 8-5 opposite your K-Q-7-4: the ace is out.
+  remind: Dummy has more trumps than you, so count the losers in dummy's hand.
+  remind: In 3♥ you can afford four losers.
+
+play:
+  1   W CJ  N C5  E C2  S CQ
+      note: West leads the ♣J, top of a sequence. Your queen wins.
+  2   S HK*  W H5  N H4  E HA
+      note: The plan: draw trumps, then lead diamonds from dummy toward your A-K-J.
+      HK key: Start on trumps. The ace must be lost, so let's get on with it.
+      HK not DA: Draw trumps first, so the opponents can't ruff your winners.
+  3   E ST  S SQ  W SK  N S3
+      note: East switches to a spade. Your queen loses to West's king.
+  4   W SJ  N S7  E S4  S SA
+      note: West leads another spade, and your ace wins.
+  5   S H8  W H6  N HJ  E H2
+      note: Now draw trumps. Dummy's jack wins.
+  6   N HQ  E D3  S H3  W HT
+      note: And the queen draws West's last trump. You're in dummy.
+  7   N D8*  E D9  S DJ  W D4
+      note: Lead a diamond toward your A-K-J. The jack wins: East has the queen.
+      D8 key: You're in dummy, so use the chance: lead toward your A-K-J, and finesse the jack.
+      D8 not C8: Use dummy's lead for the diamonds. Lead toward your A-K-J.
+  8   S DA  W D7  N D2  E DT
+      note: Cash the ♦A.
+  9   S DK  W S2  N D6  E DQ
+      note: And the king. East's queen falls.
+  10  S D5  W S5  N S8  E C3
+      note: Your last diamond is good.
+  11  S CK  W C9  N C8  E CA
+      note: Drive out the ♣A.
+  12  E S9  S C4  W S6  N H9
+      note: Dummy ruffs the spade.
+  13  N H7  E C6  S C7  W CT
+      note: 10 tricks: 3♥ made with an overtrick.
+
+play recap:
+  The plan: draw trumps, ending in dummy, then lead a diamond toward your
+  A-K-J. The finesse worked, and your fourth diamond made a trick too.
+
+  3♥ made with an overtrick. Over 2NT, the transfer put the contract in
+  your hand, with your strong hand hidden.

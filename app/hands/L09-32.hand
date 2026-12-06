@@ -1,0 +1,83 @@
+# Lesson 9: five hearts and 8 points: transfer, then 2NT. Partner has a minimum with three hearts and bids 3♥.
+title: Five hearts, an invitation
+id: L09-32
+type: exercise
+lesson: 9
+concepts: 9.6
+student: S
+board: 32
+
+deal:            # spades  hearts  diamonds  clubs
+  N  K83     A95     KQ84    K62
+  E  JT7     Q763    J3      AQ54
+  S  95      KJ842   A76     973
+  W  AQ642   T       T952    JT8
+
+auction:
+  W Pass
+  N 1NT    = 15-17 points, balanced
+  E Pass
+  S 2D*    = Transfer: 5+ hearts. Please bid 2♥
+     key: Five hearts: transfer first. Your strength comes into the picture with your next bid.
+     not 2C: With five hearts, transfer. Stayman is for four-card majors.
+     not 2NT: 2NT says nothing about your five hearts. Partner may have three.
+     not *: You have five hearts. Which bid shows them?
+  W Pass
+  N 2H     = Accepting the transfer
+  E Pass
+  S 2NT*   = Exactly five hearts, 8-9 points: inviting game
+     key: Five hearts and 8 points: invite with 2NT. Partner now knows your shape and strength, and chooses.
+     not 3H: Raising hearts would show six. You have five.
+     not 3NT: 3NT is for 10 or more. With 8, invite, and let partner decide.
+     not Pass: With 8 points opposite 15-17, game is possible. Invite.
+     not *: Five hearts and 8 points. Which bid invites game?
+  W Pass
+  N 3H     = A minimum, with three hearts
+     key: North has a minimum, 15, but three hearts, so he declines in hearts: 3♥.
+  E Pass
+  S Pass*  = Partner has chosen
+     key: Partner chose a part-score in hearts. You've told your story.
+     not 4H: Partner declined your invitation. You have 8, nothing extra.
+     not *: Partner declined your invitation, and chose hearts. Anything to add?
+  W Pass
+
+auction recap:
+  Your 2NT showed exactly five hearts and 8-9 points. North had three
+  hearts and a minimum, so he chose 3♥. North is declarer, because North
+  bid hearts first, and so East will lead to the first trick.
+
+play:
+  1   E SJ  S S5  W S2  N SK
+      note: East leads the ♠J, top of a sequence. Declarer's king wins.
+  2   N HA  E H3  S H2  W HT
+      note: Declarer's plan: draw trumps, then take the diamonds. The ace first. West's 10 falls.
+  3   N H9  E H6  S H4  W S4
+      note: West is out of hearts, so East has the queen. Declarer lets the 9 run, and it wins.
+  4   N H5  E H7  S H8  W S6
+      note: Again: the 8 wins.
+  5   S HK  W C8  N C2  E HQ
+      note: Dummy's king catches East's queen. The trumps are all gone.
+  6   S DA  W D2  N D4  E D3
+      note: Now the diamonds: dummy's ace first, the high card from the short side.
+  7   S C9  W CT  N CK  E CA
+      note: A club from dummy. East takes the ace.
+  8   E ST  S S9  W SQ  N S3
+      note: East leads a spade, and West's queen wins.
+  9   W SA  N S8  E S7  S HJ
+      note: Dummy ruffs the ♠A.
+  10  S D7  W D5  N DK  E DJ
+      note: Over to declarer's ♦K. East's jack falls.
+  11  N DQ  E C4  S D6  W D9
+      note: Cash the ♦Q.
+  12  N C6  E C5  S C3  W CJ
+      note: West wins the club.
+  13  W DT  N D8  E CQ  S C7
+      note: And West's ♦10 takes the last trick. 9 tricks: 3♥ made.
+
+play recap:
+  Declarer's plan: draw trumps, then take the diamonds. The trump finesse
+  caught East's queen, so declarer lost just a spade, two clubs and a
+  diamond.
+
+  3♥ made exactly. Your 2NT showed your hand, and North, with three hearts
+  and a minimum, chose the right spot.

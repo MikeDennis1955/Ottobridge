@@ -1,0 +1,92 @@
+# Lesson 9: partner transfers, then bids 3NT (five hearts, game values). With three hearts you choose 4♥, and play it.
+title: Partner offers a choice of games
+id: L09-07
+type: exercise
+lesson: 9
+concepts: 9.5
+student: S
+board: 7
+
+deal:            # spades  hearts  diamonds  clubs
+  N  83      KJ742   A93     Q85
+  E  A975    T8      Q762    KJ9
+  S  KQ      A96     KJ84    A732
+  W  JT642   Q53     T5      T64
+
+auction:
+  S 1NT*   = 15-17 points, balanced
+     key: 17 HCP and a balanced hand: 1NT. A doubleton is fine in a balanced hand.
+     not 1C: With 17 HCP and no singleton or void, open 1NT. It describes your hand in one bid.
+     not *: 17 HCP, balanced. What's the opening bid?
+  W Pass
+  N 2D     = Transfer: 5+ hearts. Please bid 2♥
+  E Pass
+  S 2H*    = Accepting the transfer
+     key: 2♦ is a transfer to hearts. Bid 2♥.
+     not 3H: Partner may have nothing at all. Accept the transfer at the two level, and let partner describe her hand.
+     not *: 2♦ is a transfer. Which suit is partner asking you to bid?
+  W Pass
+  N 3NT    = Exactly five hearts, 10+ points: choose a game
+  E Pass
+  S 4H*    = I have three hearts: let's play in hearts
+     key: Partner has exactly five hearts and enough for game, and asks you to choose. With three hearts, you have eight together: choose 4♥.
+     not Pass: Partner's 3NT offers you a choice. You have three hearts: eight together. Which game do you prefer?
+     not *: Partner showed five hearts and game values. How many hearts do you have?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Partner's 2♦ showed five or more hearts; her 3NT then said "exactly five
+  hearts, and enough for game: you choose." With three hearts you have an
+  eight-card fit, so you chose 4♥. You are declarer, because you bid hearts
+  first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 2-5
+  spades: 1 = Dummy's 8-3 opposite your K-Q: the ace is out.
+  hearts: 0-1 = Dummy's K-J-7-4-2 opposite your A-9-6: only the queen is missing.
+  diamonds: 0-1 = Dummy's A-9-3 opposite your K-J-8-4: only the queen is missing.
+  clubs: 1-2 = Dummy's Q-8-5 opposite your ace: the king is out.
+  remind: Dummy has more trumps than you, so count the losers in dummy's hand.
+  remind: In 4♥ you can afford three losers.
+
+play:
+  1   W SJ  N S3  E S9  S SQ
+      note: West leads the ♠J. East plays low, and your queen wins.
+  2   S HA*  W H3  N H2  E H8
+      note: The plan: draw trumps, then take your diamonds.
+      HA key: Start drawing trumps. With the ace first, you can see what falls before you choose how to go on.
+      HA not D4: The diamonds can wait. Draw trumps first, so the opponents can't ruff your winners.
+  3   S H6  W H5  N HJ*  E HT
+      note: Eight trumps, missing the queen: eight ever, nine never. Lead toward dummy's K-J and finesse the jack. It wins: West has the queen.
+      HJ key: With eight trumps, finesse for the queen: play the jack. If West has the queen, it wins.
+      HJ not HK: Eight ever, nine never. With eight trumps, finesse the jack rather than play for the queen to drop.
+  4   N HK  E D2  S H9  W HQ
+      note: The king draws West's queen. The trumps are all gone.
+  5   N DA  E D6  S D4  W D5
+      note: Now the diamonds: dummy's ace first.
+  6   N D3  E D7  S DJ  W DT
+      note: Then lead toward your K-J. East plays low, so finesse the jack. It wins: East has the queen.
+  7   S DK  W S2  N D9  E DQ
+      note: The king drops East's queen.
+  8   S D8  W S4  N S8  E S5
+      note: Your last diamond is good. Dummy throws a spade.
+  9   S SK  W S6  N C5  E SA
+      note: Drive out the ♠A.
+  10  E S7  S C2  W ST  N H4
+      note: East leads a spade. Dummy ruffs.
+  11  N C8  E C9  S CA  W C4
+      note: Back to your ♣A.
+  12  S C7  W C6  N CQ  E CK
+      note: Lead toward dummy's ♣Q. East has the king.
+  13  E CJ  S C3  W CT  N H7
+      note: Dummy ruffs the last club. 11 tricks: 4♥ made with an overtrick.
+
+play recap:
+  The plan: draw trumps, then take your diamonds. Both finesses worked,
+  for trumps and for diamonds, so you lost only the ♠A and a club.
+
+  4♥ made with an overtrick. Partner's 3NT let you choose the game, and
+  with three hearts you chose the eight-card fit.

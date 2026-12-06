@@ -1,0 +1,93 @@
+# Lesson 9: partner transfers to spades, then invites with 2NT. You have a maximum and two spades: 3NT.
+title: Partner invites: 3NT
+id: L09-10
+type: exercise
+lesson: 9
+concepts: 9.6
+student: S
+board: 10
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJ974   J65     Q4      983
+  E  T6      K32     T72     AT752
+  S  K5      AQ84    KJ93    KJ6
+  W  Q832    T97     A865    Q4
+
+auction:
+  E Pass
+  S 1NT*   = 15-17 points, balanced
+     key: 17 HCP and a balanced hand: 1NT.
+     not 1D: A balanced 17 opens 1NT.
+     not 1H: In our system 1♥ promises five hearts. A balanced 17 opens 1NT.
+     not *: 17 HCP, balanced. What's the opening bid?
+  W Pass
+  N 2H     = Transfer: 5+ spades. Please bid 2♠
+  E Pass
+  S 2S*    = Accepting the transfer
+     key: 2♥ is a transfer to spades. Bid 2♠, even with only two.
+     not Pass: 2♥ isn't hearts. Partner is asking you to bid 2♠.
+     not *: 2♥ is a transfer. Which suit is partner asking you to bid?
+  W Pass
+  N 2NT    = Exactly five spades, 8-9 points: inviting game
+  E Pass
+  S 3NT*   = A maximum, and only two spades
+     key: Partner has five spades and 8-9 points. You have 17, a maximum, so bid game. With only two spades, the game is 3NT.
+     not Pass: Partner is inviting game. You have 17, the top of your range. Accept!
+     not 4S: Partner has five spades and you have two: only seven together. Which game is better?
+     not 3S: 3♠ would decline the invitation, with three spades. You have a maximum and two spades.
+     not *: Partner showed five spades and 8-9 points. You have 17 and two spades. Which call?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Partner's 2♥ showed five or more spades; then 2NT said "exactly five,
+  8-9 points: an invitation." With a maximum and only two spades, you chose
+  3NT. You are declarer, because you bid no-trump first, and so West will
+  lead to the first trick.
+
+planning:
+  winners: 6-11
+  spades: 2-4 = Your K-5 opposite dummy's A-J-9-7-4: the ace and king, and more if the queen is with West.
+  hearts: 1-2 = Your A-Q-8-4 opposite dummy's J-6-5: the ace, and the queen if East has the king.
+  diamonds: 2-3 = Your K-J-9-3 opposite dummy's Q-4: West's ace is out.
+  clubs: 1-2 = Your K-J-6 opposite dummy's 9-8-3: the ace and queen are out.
+  remind: In 3NT you need nine tricks.
+
+play:
+  1   W D5  N D4  E DT  S DJ
+      note: West leads the ♦5, fourth from his longest suit. Your jack wins.
+  2   S SK  W S2  N S4  E S6
+      note: The plan: set up dummy's spades. The king first, the high card from the short side.
+  3   S S5  W S3  N SJ*  E ST
+      note: Lead toward dummy and finesse the jack. It wins: West has the queen.
+      SJ key: Seven spades between you, missing the queen: finesse. If West has the queen, the jack wins.
+      SJ not SA: Finesse the jack. The ace won't drop the queen unless it is doubleton.
+  4   N SA  E C2  S H4  W S8
+      note: Cash the ♠A. East is out of spades.
+  5   N C9  E C5  S CK  W C4
+      note: West still has the ♠Q, so dummy's last spades can wait. Lead a club toward your K-J. Your king wins.
+  6   S D3  W D6  N DQ  E D2
+      note: Back to dummy's ♦Q.
+  7   N HJ  E HK  S HA  W H7
+      note: Lead the ♥J. East covers with the king, and your ace wins.
+  8   S HQ  W H9  N H5  E H2
+      note: Your queen is good.
+  9   S C6  W CQ  N C3  E C7
+      note: Lead another club. West's queen wins.
+  10  W DA  N H6  E D7  S D9
+      note: West cashes the ♦A. Your ♦K is now good.
+  11  W SQ  N S7  E H3  S H8
+      note: And the ♠Q.
+  12  W HT  N C8  E CT  S CJ
+      note: West's last heart wins.
+  13  W D8  N S9  E CA  S DK
+      note: 9 tricks: 3NT made.
+
+play recap:
+  The plan: set up dummy's spades with the finesse, and add tricks in
+  hearts, diamonds and clubs. You made three spades, two hearts, three
+  diamonds and a club.
+
+  3NT made. With a maximum and only two spades, no-trump was the right
+  game.
