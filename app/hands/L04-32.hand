@@ -1,0 +1,82 @@
+# Lesson 4, batch 2 (replaced after Mike's review; the old Q95-in-trumps deal had an endplay and is saved in notes/endplay-candidates): a two-way finesse at no-trump. Hold up the spades twice, then finesse into East, the safe hand. The finesse loses, and 3NT still makes.
+title: Finesse into the safe hand
+id: L04-32
+type: exercise
+lesson: 4
+concepts: 4.6
+student: S
+board: 118
+dealer: E
+vulnerable: EW
+
+deal:            # spades  hearts  diamonds  clubs
+  N  953    K63    KT94   KQ2
+  E  T2     QJT8   Q87    J854
+  S  A74    A52    AJ32   A76
+  W  KQJ86  974    65     T93
+
+auction:
+  E Pass
+  S 1NT    = 15-17 points, balanced
+     not *: 17 points and a balanced hand: what does the lesson open?
+  W Pass
+  N 3NT    = 10+ points: game
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You opened 1NT and partner raised to game. You are declarer, because you
+  bid no-trump first, and so West will lead to the first trick.
+
+planning:
+  winners: 9-10
+  spades: 1 = The ace.
+  hearts: 2 = The ace and king.
+  diamonds: 3-4 = The ace and king, and the jack or ten even if you lose a trick to the queen. Four if you find the queen.
+  clubs: 3 = The ace, king and queen.
+  remind: You need 9 tricks. Count the obvious winners in each suit: spades, hearts, diamonds, clubs.
+  remind: You may lose a diamond trick to the queen. Which opponent can you afford to let in?
+play:
+  1   W SK  N S3  E S2  S S4*
+      note: Nine winners, even if you lose a diamond to the queen. The danger is West's spades: if West gets in after setting them up, West cashes them.
+      S4 key: Hold up. Let West's king win, and keep your ace for the third round. Then East may have no spade left.
+      S4 not SA: Did you think about holding up? Win now, and East can lead a spade back to West if East gets in. Duck twice, and East may have none left.
+  2   W SQ  N S5  E ST  S S7*
+      note: West continues spades.
+      S7 key: Hold up again.
+      S7 not SA: Did you think about holding up once more? If East started with two spades, East will have none left after this trick.
+  3   W SJ  N S9  E H8  S SA
+      note: Now win. East shows out: East has no spades left, so East is the safe opponent to let in.
+  4   S DA  W D5  N D4  E D7
+      note: Cash the ♦A, then lead toward dummy's king-ten.
+  5   S D2  W D6  N D9*  E DQ
+      note: Lead a low diamond toward dummy.
+      D9 key: West played low, so finesse the nine (or the ten). If West has the queen, it wins. If East has it, East wins, but East has no spade to lead.
+      D9 not DK: Did you think about the finesse? With the ace-jack and king-ten, you can finesse either way. Finesse so that if it loses, it loses to East, who has no spades.
+      D9 not *: Did you think about which way to finesse? If you lose a diamond to West, West cashes the spades. Finesse so that if it loses, it loses to East.
+  6   E HQ  S HA  W H4  N H3
+      note: The finesse lost, but to the safe hand. East can't reach West's spades. Win the ace.
+  7   S D3  W C3  N DK  E D8
+      note: Now the diamonds are yours: dummy's king,
+  8   N DT  E C4  S DJ  W C9
+      note: and your jack.
+  9   S H2  W H7  N HK  E HT
+      note: Over to dummy's ♥K for the clubs.
+  10  N CK  E C5  S C6  W CT
+  11  N CQ  E C8  S C7  W S6
+  12  N C2  E CJ  S CA  W S8
+      note: That's nine tricks.
+  13  S H5  W H9  N H6  E HJ
+      note: 9 tricks: 3NT made.
+
+play recap:
+  The plan: nine winners, even after losing a diamond to the queen, as long
+  as West never got in to cash the spades.
+
+  You held up the ♠A until the third round. That left East without a spade.
+  With the ace-jack opposite the king-ten, you could finesse either way for
+  the queen, so you chose the way that, if it lost, would lose to East. It
+  did lose, but East had no spade to lead, and you made your contract.
+  Finesse the other way and lose to West, and West would have cashed two
+  more spades: down one.
