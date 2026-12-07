@@ -1,91 +1,80 @@
-# Bidding Over the Opponents (lesson 13; was L07-10 in Competitive Bidding), Mike's Exercise 8 (2026-11-28). South's cards are Mike's. Too strong to overcall: double, then bid your suit.
-title: Double, then bid your suit
+# Bidding Over the Opponents (lesson 13; was L07-12 in Competitive Bidding), Mike's Exercise 7 (2026-11-28). South's cards are Mike's; West deals, so no passes in front. Answering partner's double with 10+: jump.
+title: Jump to show 10 or more
 id: L13-04
 type: exercise
 lesson: 13
-concepts: 13.4, 13.2
+concepts: 13.3
 student: S
-board: 10
+board: 12
 
 deal:            # spades  hearts  diamonds  clubs
-  N  852    A53     Q82     T643
-  E  KQJ963 6       J94     AK9
-  S  A4     KQJ842  AK6     Q5
-  W  T7     T97     T753    J872
+  N  A652   Q9      KJ7     QJ64
+  E  T9     JT2     T9862   A52
+  S  KJ874  864     AQ4     T7
+  W  Q3     AK753   53      K983
 
 auction:
-  E 1S     = 13+ points, 4+ spades
-  S X*     = Takeout double: opening values or better
-     key: 19 points and a strong six-card suit: much too good for a simple overcall. Double first, and bid your hearts next time.
-     not 2H: 2♥ would show about 10 to 16. Partner would pass with a few points, and you could miss a game. How can you show a stronger hand?
-     not *: Your hand is too strong for an overcall. Which call shows a strong hand first?
-  W Pass   = Nothing to say
-  N 2C     = Forced to bid: 0-9 points, 4+ clubs
-  E Pass   = Nothing more to say
-  S 2H*    = Double, then a new suit: too strong for an overcall
-     key: Now show your hearts. A double followed by your own suit tells partner you have a hand too strong to overcall.
-     not Pass: Partner had to bid, and may have nothing. But your plan was to show your hearts now.
-     not 3C: Partner's 2♣ was forced and may hide very little. Your plan was to show your own suit now.
-     not *: Your plan was to double first and then bid your own suit. Which suit is that?
-  W Pass   = Nothing to say
-  N 3H     = A raise: 3+ hearts and a few useful cards
-  E Pass   = Nothing more to say
-  S 4H*    = Game
-     key: Partner raised, so she has heart support and some useful cards. Opposite your 19, that's enough for game.
-     not Pass: Partner raised with heart support. Your 19 points and good six-card suit need very little from her. Is there enough for game?
-  W Pass   = Nothing to add
-  N Pass   = Nothing to add
-  E Pass   = Nothing to add
+  W 1H     = 13+ points, 4+ hearts
+  N X      = Takeout double: opening values, support for the unbid suits
+  E Pass   = Nothing to say
+  S 2S*    = A jump: 10-12 points, 4+ spades
+     key: With 10 points and five spades, jump to 2♠. A simple 1♠ would show 0 to 9, and partner would expect very little. Your jump says your side has most of the points.
+     not 1S: 1♠ shows 0 to 9 points, and partner might hold that little. With 10 and five spades, how can you tell her you have a good hand?
+     not 4S: Game is possible, but partner may have a minimum double. A jump to 2♠ shows your good hand and lets her decide.
+     not 2H: Bidding their suit, the cue-bid, shows 13 or more. With 10, which bid shows your hand?
+     not Pass: Partner's double asks you to bid, and you're delighted to: five spades and 10 points. How can you show that?
+     not *: Partner asked you to pick a suit. With five spades and 10 points, how can you show a good hand?
+  W Pass   = Nothing more to say
+  N Pass   = A minimum double: nothing extra
+  E Pass   = Nothing to say
 
 auction recap:
-  East opened 1♠ and you doubled. Partner was forced to bid and chose 2♣.
-  Then your 2♥ showed a hand too strong to overcall, and partner, with
-  three hearts and an ace, raised. That was enough for you to bid game. You
-  are declarer, because you bid hearts first, and so West will lead to the
+  West opened 1♥ and partner doubled for takeout. Your jump to 2♠ showed 10
+  to 12 points, and partner, with a minimum double, passed. You are
+  declarer, because you bid spades first, and so West will lead to the
   first trick.
 
 planning:
   trumps out: 4
-  losers: 3
-  spades: 1 = Your ♠4.
-  hearts: 0 = Solid.
-  diamonds: 0 = The ace and king, and dummy's queen.
-  clubs: 2 = The ace and king are missing, and East opened, so expect him to have both.
-  remind: You can afford three losers in 4♥. Count them suit by suit in your own hand.
+  losers: 4-5
+  spades: 0-1 = Nine trumps missing the queen: cash the ace and king, and the queen will usually fall.
+  hearts: 2 = The ace and king. Your third heart can be ruffed in dummy.
+  diamonds: 0 = The ace and queen, and dummy's king.
+  clubs: 2 = The ace and king are missing.
+  remind: You can afford five losers in 2♠. Count them suit by suit in your own hand.
   remind: How many trumps are out?
 
 play:
-  1   W ST   N S2   E SJ   S SA
-      note: West leads his partner's suit, and you win the ace.
-  2   S HK   W H7   N H3   E H6
-      note: Three losers: a spade and two clubs, and you can afford three. Draw trumps first, so nothing of yours gets ruffed.
-  3   S HQ   W H9   N H5   E D4
-      note: East is out of trumps, so West has two left.
-  4   S HJ   W HT   N HA   E S6
-      note: Your ♥J draws West's last trump, and dummy's ace has to take it.
-  5   N D2   E D9   S DA   W D3
-      note: Now the diamonds.
-  6   S DK   W D5   N D8   E DJ
-      note: Take the ♦K too.
-  7   S D6   W D7   N DQ   E S3
-      note: Over to dummy's ♦Q.
-  8   N C3   E CK   S C5   W C2
-      note: Time to give up your losers. Lead a club toward your queen: if East had the king without the ace, the queen would win. But East opened, so expect both.
-  9   E SK   S S4   W S7   N S5
-      note: East takes his spade.
-  10  E SQ   S H4   W C7   N S8
-      note: You ruff the next one.
-  11  S CQ   W C8   N C4   E CA
-      note: Give up the last club.
-  12  E S9   S H8   W CJ   N C6
-  13  S H2   W DT   N CT   E C9
-      note: 10 tricks: 4♥ made.
+  1   W HA   N H9   E H2   S H4
+  2   W HK   N HQ   E HT   S H6
+      note: West takes his two hearts. Dummy is out of hearts now, so a third heart would be ruffed.
+  3   W D5   N D7   E D8   S DQ
+      note: West switches to a diamond, and your queen wins.
+  4   S S4   W S3   N SA   E S9
+      note: Draw trumps. Start with dummy's ace, the high card from the short side.
+  5   N S2   E ST   S SK   W SQ
+      note: Back to your king, and West's queen falls. All their trumps are gone.
+  6   S H8   W H3   N S5   E HJ
+      note: Now ruff your last heart in dummy.
+  7   N CQ   E C2   S C7   W CK
+      note: Your two club losers are left. Give them up now.
+  8   W D3   N DJ   E D6   S D4
+      note: West gets out with a diamond, and dummy's jack wins.
+  9   N CJ   E CA   S CT   W C3
+      note: Now give up the second club.
+  10  E C5   S S7   W C8   N C4
+      note: You ruff East's club.
+  11  S DA   W H5   N DK   E D2
+      note: Cash your ♦A. Dummy's king has to go under it.
+  12  S SJ   W H7   N S6   E D9
+      note: Your last two trumps are winners.
+  13  S S8   W C9   N C6   E DT
+      note: 9 tricks: 2♠ made with an overtrick.
 
 play recap:
-  The plan: draw trumps, take the diamonds, and give up the spade and the
-  two clubs. You lost just the three tricks you expected.
+  The plan: draw trumps, ruff your third heart in dummy, and give up the two
+  clubs. You lost just two hearts and two clubs: nine tricks.
 
-  The auction was the main event. Partner had only 6 points, and if you had
-  overcalled 2♥ she would have passed. By doubling first and then bidding
-  hearts, you told her you were much stronger than an overcall, so her
-  little raise was enough to reach game.
+  The jump to 2♠ told partner you had 10 to 12 points, not the 0 to 9 a
+  simple 1♠ would show. With a minimum double, she passed, and 2♠ was just
+  right.

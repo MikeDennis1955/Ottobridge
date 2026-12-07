@@ -608,6 +608,13 @@ export const LESSONS: Lesson[] = [
         text: [
           'An overcall of 1NT shows the same general hand as an opening 1NT bid, with the proviso that you promise some strength in opener\'s suit. After all, the opponents have already named a suit that is the most likely line of defensive attack against your possible NT contract, so you want to be able to keep them from running a bunch of tricks in that suit.',
         ] },
+      { id: '7.6', name: 'The takeout double',
+        part: 'The takeout double',
+        quote: 'A double of an opening bid shows opening values and support for the unbid suits.',
+        text: [
+          'The takeout double is covered in its own lesson, Bidding Over the Opponents. In brief: a double of an opening suit bid shows opening values and support for the unbid suits (ideally 4 cards in an unbid major), or a very strong hand with a good suit of its own, which the doubler bids next. If the next player passes, partner must bid: a simple bid shows 0-9 HCP, a jump 10-12, and a cue-bid of the opponent\'s suit 13 or more. With a minimum, the doubler then passes: don\'t tell the story twice.',
+          'The practice hands include a couple of takeout doubles, as a reminder that the same rule applies: count your trumps.',
+        ] },
     ],
   },
   {

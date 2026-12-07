@@ -1,0 +1,74 @@
+# Lesson 7, new hand (2026-11-30). West deals. Partner doubles, East raises: not forced, but eight trumps say compete to 2S.
+title: Eight trumps: compete at the 2-level
+id: L07-32
+type: exercise
+lesson: 7
+concepts: 7.6, 7.4
+student: S
+board: 32
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AQT3   T8      KT6     A943
+  E  72     Q43     A873    J872
+  S  K864   J76     Q54     QT5
+  W  J95    AK952   J92     K6
+
+auction:
+  W 1H     = 13+ points, 4+ hearts
+  N X      = Takeout double: opening values, support for the unbid suits
+  E 2H     = 6-9 points, 3+ hearts
+  S 2S*    = Eight trumps: compete to the 2-level
+     key: East's raise means you don't have to bid. But partner's double promised four spades, and you have four: eight trumps. Compete to the 2-level.
+     not Pass: You're not forced any more, but count your trumps. Partner's double promised four spades, and you have four. Should West have 2♥ for free?
+     not 3S: Eight trumps say the 2-level, and you have only 8 points. Why go higher?
+     not *: Partner's double promised four spades, and you have four. How high does eight trumps say to compete?
+  W Pass   = Nothing more to say
+  N Pass   = A minimum double: nothing extra
+  E Pass   = Nothing more to say
+
+auction recap:
+  West opened 1♥, partner doubled, and East raised. You weren't forced to
+  bid, but with four spades and the four partner's double promised, your
+  side had eight trumps, so you competed to 2♠. You are declarer, because
+  you bid spades first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 4-6
+  spades: 0 = The king, and dummy's ace, queen and ten.
+  hearts: 2 = Three small hearts. Dummy can ruff the third.
+  diamonds: 1-2 = Your queen and dummy's king, but the ace and jack are out.
+  clubs: 1-2 = Your Q-10 and dummy's ace. The king and jack are out.
+  remind: You can afford five losers in 2♠. Count them suit by suit in your own hand.
+  remind: West opened 1♥. Where are the missing high cards likely to be?
+
+play:
+  1   W HA   N H8   E H3   S H6
+      note: West cashes his top hearts.
+  2   W HK   N HT   E H4   S H7
+  3   W H9   N S3   E HQ   S HJ
+      note: Dummy ruffs the third heart.
+  4   N SA   E S2   S S4   W S5
+      note: Draw trumps.
+  5   N SQ   E S7   S S6   W S9
+  6   N ST   E C2   S SK   W SJ
+      note: West's jack falls under your king. Their trumps are gone.
+  7   S DQ   W D2   N D6   E DA
+      note: Lead your ♦Q to knock out the ace.
+  8   E D8   S D4   W D9   N DT
+      note: Dummy's 10 wins.
+  9   N CA   E C7   S C5   W C6
+  10  N DK   E D3   S D5   W DJ
+  11  N C9   E C8   S CT   W CK
+      note: West wins his ♣K.
+  12  W H5   N C3   E D7   S S8
+      note: You ruff.
+  13  S CQ   W H2   N C4   E CJ
+      note: 9 tricks: 2♠ made with an overtrick.
+
+play recap:
+  The plan: ruff the third heart in dummy, draw trumps, and knock out the
+  ♦A. You lost two hearts, the ♦A and the ♣K.
+
+  The key moment was the auction. You didn't have to bid over East's
+  raise, but eight trumps between you made 2♠ the right place to play.

@@ -1,0 +1,79 @@
+# Lesson 7, Mike's Exercise 9 (2026-11-28). South's cards are Mike's; West deals. Partner doubles, East raises: nine trumps, so bid 3H.
+title: Your Exercise 9: partner doubles, they raise
+id: L07-04
+type: exercise
+lesson: 7
+concepts: 7.6, 7.4
+student: S
+board: 4
+
+deal:            # spades  hearts  diamonds  clubs
+  N  83     Q843    KT9     AQJT
+  E  J75    7       J642    K8652
+  S  642    KJT65   AQ7     73
+  W  AKQT9  A92     853     94
+
+auction:
+  W 1S     = 13+ points, 4+ spades
+  N X      = Takeout double: opening values, support for the unbid suits
+  E 2S     = 6-9 points, 3+ spades
+  S 3H*    = Nine trumps: compete to the 3-level
+     key: Count your trumps: partner's double promised four hearts, and you have five. Nine trumps: compete to the 3-level.
+     not Pass: East's raise means you don't have to bid, but should you? Partner's double promised four hearts, and you have five. How high does the lesson say to compete with nine?
+     not 4H: Partner may have a minimum double, and your 10 points don't make game a sure thing. Nine trumps say the 3-level.
+     not *: Partner's double promised four hearts, and you have five. What does that make, and how high can you go?
+  W Pass   = Nothing more to say
+  N Pass   = Nothing extra for her double
+  E Pass   = Nothing more to say
+
+auction recap:
+  West opened 1♠, partner doubled, and East raised spades. With five hearts
+  and the four partner's double promised, you had nine trumps, so you bid
+  3♥. You are declarer, because you bid hearts first, and so West will lead
+  to the first trick.
+
+  Had West bid on to 3♠, you'd have let him play there: you'd already
+  competed to the 3-level, as high as nine trumps say.
+
+planning:
+  trumps out: 4
+  losers: 3-4
+  spades: 2 = Three small spades, but dummy can ruff the third.
+  hearts: 1 = The ace is missing.
+  diamonds: 0 = The ace and queen, and dummy's king.
+  clubs: 0-1 = The king is missing.
+  remind: You can afford four losers in 3♥. Count them suit by suit in your own hand.
+  remind: West opened 1♠. Where are the missing high cards likely to be?
+
+play:
+  1   W SA   N S3   E S5   S S2
+  2   W SK   N S8   E S7   S S4
+  3   W HA   N H3   E H7   S H5
+      note: West cashes his ♥A.
+  4   W SQ   N H4   E SJ   S S6
+      note: Dummy ruffs the third spade.
+  5   N HQ   E D2   S H6   W H2
+      note: Draw the rest of the trumps.
+  6   N H8   E C2   S HT   W H9
+      note: All their trumps are gone.
+  7   S C3   W C4   N CQ   E CK
+      note: Try the club finesse. If West holds the ♣K, the ♣Q wins and you lose no club. Today East has it.
+  8   E D4   S DQ   W D3   N D9
+      note: East gets out with a diamond.
+  9   S DA   W D5   N DT   E D6
+      note: Cash your diamonds, ending in dummy.
+  10  S D7   W D8   N DK   E DJ
+  11  N CA   E C5   S C7   W C9
+      note: Dummy's clubs are all winners now.
+  12  N CJ   E C6   S HJ   W ST
+      note: You have only trumps left, so you ruff partner's winner. No harm done.
+  13  S HK   W S9   N CT   E C8
+      note: 9 tricks: 3♥ made.
+
+play recap:
+  The plan: ruff the third spade in dummy, draw trumps, and take your
+  diamonds and clubs, trying the club finesse on the way. It lost, but it
+  cost nothing to try. You lost two spades, the ♥A and the ♣K.
+
+  The auction was the point. East's raise took away the need to bid, but
+  nine trumps say compete to the 3-level, and 3♥ made.
