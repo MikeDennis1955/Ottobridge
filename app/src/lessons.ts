@@ -375,7 +375,7 @@ export const LESSONS: Lesson[] = [
         '**Some you declare.** Your side wins the auction, you play the hand from South, and the planning pause before trick one works as before.',
         '**Some you defend.** East-West win the auction, East is declarer, and you, South, make the opening lead. After the lead the hand plays itself, stopping only when there is a card for you to choose.',
       ] },
-      'Either way, the bidding is the main event. Watch especially for the moments when the opponents bid over your side and you must decide whether to bid again: count your trumps.',
+      'Either way, the bidding is the main event.',
     ],
     intro: [
       'Until now, our side has opened the bidding on every hand. In real life, the opponents often get there first, and we need ways to get into the auction after they open. This lesson starts with the most useful of them, the takeout double.',
@@ -409,11 +409,6 @@ export const LESSONS: Lesson[] = [
       { id: '13.4', name: 'Double, then bid your own suit',
         quote: 'A takeout double can also be used to show a very strong hand with its own suit.',
         text: ['Note that a takeout double can also be used to show a very strong hand with its own suit, typically at least 17+ HCP and a decent 5-card or longer suit. The doubler shows this hand by bidding the suit at her next turn.'] },
-      { id: '13.5', name: 'How high should we compete? (Count your trumps)',
-        quote: 'With 8 trumps together, be willing to compete to the 2-level; with 9, to the 3-level.',
-        text: [
-          'Once both sides are bidding, the question is less “how many points do we have?” and more “how many trumps do we have between us?” A handy guide: with 8 trumps together, be willing to compete to the 2-level; with 9, to the 3-level. With only 8, think twice before bidding at the 3-level, and let the opponents have the last word. To count, add what partner has promised to what you hold: a takeout double usually promises 4 cards in an unbid major.',
-        ] },
     ],
   },
   {
@@ -613,7 +608,7 @@ export const LESSONS: Lesson[] = [
         quote: 'A double of an opening bid shows opening values and support for the unbid suits.',
         text: [
           'The takeout double is covered in its own lesson, Bidding Over the Opponents. In brief: a double of an opening suit bid shows opening values and support for the unbid suits (ideally 4 cards in an unbid major), or a very strong hand with a good suit of its own, which the doubler bids next. If the next player passes, partner must bid: a simple bid shows 0-9 HCP, a jump 10-12, and a cue-bid of the opponent\'s suit 13 or more. With a minimum, the doubler then passes: don\'t tell the story twice.',
-          'The practice hands include a couple of takeout doubles, as a reminder that the same rule applies: count your trumps.',
+          'A few of the practice hands include takeout doubles, as a reminder that the same rule applies: count your trumps.',
         ] },
     ],
   },
@@ -941,7 +936,7 @@ export const CATALOG: CatalogEntry[] = [
   { n: 5, title: 'Responding to NT (Stayman)', summary: 'Finding a 4-4 major fit after partner opens 1NT or 2NT.', builds: [2] },
   { n: 6, title: 'Opening Leads', summary: 'Choosing the first card on defense: reading the auction, partner\'s suit, sequences, and leads against no-trump and suit contracts.', builds: [2, 5] },
   { n: 7, title: 'Competitive Bidding', summary: 'Bidding after the opponents open: overcalls, the 1NT overcall, and how high to compete by counting your trumps.', builds: [13, 6] },
-  { n: 13, title: 'Bidding Over the Opponents', summary: 'Getting into the auction when the opponents open: the takeout double, answering it, and how high to compete.', builds: [2] },
+  { n: 13, title: 'Bidding Over the Opponents', summary: 'Getting into the auction when the opponents open: the takeout double and answering it.', builds: [2] },
   { n: 8, title: 'Five-Card Majors', summary: 'Opening 1♥ or 1♠ promises five cards: what changes for opening bids, responses and opener\'s rebids.', builds: [2, 5] },
   { n: 9, title: 'Jacoby Transfers', summary: 'Responding to 1NT or 2NT with a five-card major, so the no-trump opener plays the hand.', builds: [5, 8] },
   { n: 10, title: 'Preemptive Bidding', summary: 'Weak opening bids with long suits: 3- and 4-level preempts, weak twos, the strong 2♣ opening, and preempts over the opponents\' openings.', builds: [7, 9] },
@@ -968,7 +963,7 @@ export const SYSTEM: SysItem[] = [
   { from: 5, until: 9, head: 'Other responses to 1NT', text: ['2♦, 2♥ or 2♠: fewer than 8 points and a 5- or 6-card suit; opener must pass.', '2NT: 8-9, balanced, no 4-card major.', '3NT: 10-14, balanced, no 4-card major.', '3♥ or 3♠: 8-9 points and a 6-card major, inviting game.', '4♥ or 4♠: 6+ cards, usually 10+ points; opener must pass.'] },
   { from: 7, head: 'Overcalls', text: ['A suit overcall: about 10+ points and a good 5+ card suit (spades can be a little weaker).', '1NT overcall: 15-17 balanced, with a stopper in their suit.', 'Raising an overcall: the fit matters more than points; with 4-card support, raise with as few as 5 or 6.'] },
   { from: 13, head: 'Takeout doubles', text: ['Double of an opening suit bid: opening values and support for the unbid suits (ideally 4 cards in an unbid major), or a very strong hand (17+) with its own suit, bid next.', 'Partner must bid if the next player passes: a simple bid shows 0-9 HCP, a jump 10-12, a cue-bid of their suit 13+.', 'The doubler then passes a minimum: don\'t tell the story twice.'] },
-  { from: 13, head: 'How high to compete', text: 'Count your trumps together: with 8, compete to the 2-level; with 9, to the 3-level.' },
+  { from: 7, head: 'How high to compete', text: 'Count your trumps together: with 8, compete to the 2-level; with 9, to the 3-level.' },
   { from: 9, head: 'Jacoby transfers', text: ['Over 1NT, 2♦ shows 5+ hearts and 2♥ shows 5+ spades, any strength. Opener must bid the next suit up.', 'Then responder passes (weak), bids 2NT (five cards, 8-9), raises to 3 (six cards, 8-9), bids 3NT (five cards, 10+; opener chooses), raises to 4 (six cards, 10+), or bids a new suit (natural, forcing to game).', 'Over 2NT, 3♦ and 3♥ are transfers the same way.'] },
   { from: 9, head: 'Other responses to 1NT', text: ['Pass: 7 or fewer points with no 5-card major, including a weak hand with long diamonds.', '2NT: 8-9, balanced, no 4-card major.', '3NT: 10-14, balanced, no 4-card major.'] },
   { from: 10, head: 'Preempts: opening 3 or 4 of a suit', text: ['3 of a suit: a strong 7-card suit (at least 2 of the top 3 honors), little outside, less than an opening hand.', '4 of a suit: the same with an 8-card suit.', 'Responder judges game by aces and kings, not queens and jacks; with 4-card support and a weak hand, raise to make the opponents\' lives harder.', 'Rule number one: once you\'ve preempted, you\'re done. Don\'t bid again unless partner asks a question.', 'A new suit from the preempter\'s partner is not forcing: partner is choosing the contract.'] },

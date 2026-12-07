@@ -1,86 +1,96 @@
-# Bidding Over the Opponents (lesson 13; was L07-16 in Competitive Bidding), new hand (2026-11-29). West deals. Partner doubles 1C and you have 13: cue-bid 2C to show it, then find the spade fit.
-title: The cue-bid: 13 or more
+# Bidding Over the Opponents (lesson 13; was L07-18 in Competitive Bidding), the takeout-double example from Mike's lesson text (South's cards and the auction are his). East deals. You double, partner answers 1S, East rebids 2H: your hand is already described, so pass. Partner competes to 2S (Mike's note), East goes to 3H, and you pass again: story told. (Trump-count wording removed 2026-12-07.)
+title: Don't tell the story twice
 id: L13-07
 type: exercise
 lesson: 13
-concepts: 13.3
+concepts: 13.1, 13.2
 student: S
-board: 16
+board: 18
 
 deal:            # spades  hearts  diamonds  clubs
-  N  T82    AK52    KQT3    75
-  E  J76    J64     852     T983
-  S  AKQ93  T98     A97     64
-  W  54     Q73     J64     AKQJ2
+  N  QT98   K742    K85     T2
+  E  4      AQT863  QJ2     A73
+  S  KJ52   9       AT74    KQ86
+  W  A763   J5      963     J954
 
 auction:
-  W 1C     = 13+ points, 3+ clubs
-  N X      = Takeout double: opening values, support for the unbid suits
-  E Pass   = Nothing to say
-  S 2C*    = The cue-bid: 13+ points
-     key: You have 13 points, and partner has an opening hand too. Game is in sight, so tell her with the cue-bid: a bid of their suit shows 13 or more. It says nothing about clubs.
-     not 1S: 1♠ shows 0 to 9 points. Partner would pass with a minimum, and you'd miss a game. Is there a bid that shows 13 or more?
-     not 2S: A jump shows 10 to 12. You have more. Which bid does the lesson say shows 13 or more?
-     not 4S: Game is likely, but partner may have only three spades, or four hearts. Can you show your strength first and find the best fit together?
-     not *: You have 13 points opposite an opening hand. Which bid shows that?
-  W Pass   = Nothing more to say
-  N 2H     = Her 4-card major
-  E Pass   = Nothing to say
-  S 2S*    = Five spades
-     key: Now show your suit. Partner knows you have 13 or more, so she won't drop you short of game.
-     not 4H: You have only three hearts. Partner's double promised support for spades too. What's your own suit?
-     not 3NT: West has strong clubs, and you have only two. Is there a better place, with your good five-card suit?
-     not *: You've shown your strength. Now show your suit.
+  E 1H     = 13+ points, 4+ hearts
+  S X*     = Takeout double: opening values, support for the unbid suits
+     key: Thirteen points, a singleton heart, and four cards in every other suit, including spades: the perfect takeout double.
+     not 1S: An overcall wants a good five-card suit. You have four spades, and good diamonds and clubs too. Which call shows support for all of them?
+     not 1NT: A 1NT overcall promises 15 to 17 and hearts stopped. You have 13 and a singleton heart.
+     not Pass: You'd have opened this hand, and you can play in any suit but hearts. Which call says so?
+     not *: Short in hearts, with support for everything else. Which call shows that?
   W Pass   = Nothing to say
-  N 4S     = Three spades, and enough for game
-  E Pass   = Nothing to say
-  S Pass   = Game reached
-  W Pass   = Nothing more to say
+  N 1S     = 0-9 points, 4+ spades
+  E 2H     = Extra hearts
+  S Pass*  = Your double already told your story
+     key: Your double already said "13 or so, short in hearts, support for the other suits." Partner's 1♠ might be zero points. Bidding 2♠ would tell the same story twice, and push partner higher with nothing extra to show.
+     not 2S: Your double promised spade support already, and partner may hold nothing. Do you have anything more to tell her?
+     not X: A second double still says "short in hearts, support for the rest," and partner's 1♠ may be very weak. Do you have more to show than you've already shown?
+     not *: Your double already described your hand. Is there anything new to say?
+  W Pass   = Nothing to add
+  N 2S     = Competing: the top of her 0-9
+  E 3H     = Six hearts: competing to the 3-level
+  S Pass*  = Still nothing new to say
+     key: Partner's 2♠ was her own idea: she knows your double promised spades, and she has the top of her range. You still have nothing extra for your double, so the decision was hers, and she made it. Let East have 3♥.
+     not 3S: Partner already knew about your spades when she bid 2♠. Do you have anything new to tell her?
+     not X: Your double already told your story, and you don't have the trumps to punish 3♥. Is there anything new to say?
+     not *: Your hand is already described. Let East have the 3-level.
+  W Pass   = Nothing to add
+  N Pass   = Nothing more to say
 
 auction recap:
-  West opened 1♣ and partner doubled. With 13 points you cue-bid 2♣, which
-  says nothing about clubs: it shows 13 or more. Partner showed her four
-  hearts, you showed five spades, and with three of them she raised to
-  game. You are declarer, because you bid spades first, and so West will
-  lead to the first trick.
+  East opened 1♥ and you doubled for takeout. Partner was forced to bid
+  and answered 1♠, showing 0 to 9 points. When East rebid his hearts, you
+  passed: your double had already told your story. But partner, at the top
+  of her range and knowing your double promised spades, competed to 2♠.
+  East went on to 3♥, and with your story told, you let him have
+  it. East is declarer, and so you, South, will lead to the first trick.
 
-planning:
-  trumps out: 5
-  losers: 3
-  spades: 0 = The ace, king and queen.
-  hearts: 1 = Dummy's ace and king. The queen is missing.
-  diamonds: 0 = Your ace and dummy's king, queen and ten.
-  clubs: 2 = Two small clubs. The ace and king are missing.
-  remind: You can afford three losers in 4♠. Count them suit by suit in your own hand.
-  remind: How many trumps are out?
+lead planning:
+  declarer: 13-17 = East opened and bid his hearts twice more on his own: 13 or more, with long hearts.
+  dummy: 0-8 = West passed his partner's opening, even after your double: a weak hand.
+  partner: 6-9 = Partner's 1♠ was forced, but she bid 2♠ on her own: the top of her 0-9 range.
+  remind: Partner has four spades, and so do you.
 
 play:
-  1   W CA   N C5   E C3   S C4
-      note: West leads his ♣A.
-  2   W CK   N C7   E C8   S C6
-  3   W CQ   N S2   E C9   S D7
-      note: Dummy ruffs the third club. You don't need to ruff in your hand as well.
-  4   N ST   E S6   S S3   W S4
-      note: Now draw trumps.
-  5   N S8   E S7   S S9   W S5
-  6   S SA   W C2   N H2   E SJ
-      note: The ♠A takes East's jack. Their trumps are all gone.
-  7   S DA   W D4   N D3   E D2
-      note: Now the diamonds: the ace first, from the shorter side.
-  8   S HT   W H3   N HK   E H4
-      note: Over to dummy.
-  9   N DK   E D5   S D9   W D6
-  10  N HA   E H6   S H8   W H7
-  11  N DQ   E D8   S H9   W DJ
-      note: Dummy's last diamonds are winners. You throw a heart.
-  12  N DT   E CT   S SQ   W CJ
-      note: You have only trumps left.
-  13  S SK   W HQ   N H5   E HJ
-      note: 11 tricks: 4♠ made with an overtrick.
+  1   S CK*  W C4   N CT   E CA
+      CK key: Top of your K-Q. Leading from a sequence is safe, and once the ace is gone your queen will be a winner.
+      CK not C: Right suit! From K-Q, lead the king.
+      CK not S: Partner's spades are a fine suit to lead, but leading away from your K-J could hand declarer a trick. Is there a safer start?
+      CK not D: Leading away from your ace against a suit contract can give declarer a trick he couldn't take himself. Is there a sequence to lead from?
+      CK not H: A trump lead from a singleton can cost partner a trump trick. Is there a sequence to lead from?
+      ok: S
+      note: A spade, partner's suit, is a fine lead too. Declarer wins the ♣A.
+  2   E H3   S H9   W HJ   N HK
+      note: Declarer leads a trump toward dummy's jack. Partner covers with the king.
+  3   N C2   E C3   S CQ   W C5
+      note: Partner returns a club, and your queen wins.
+  4   S C6   W C9   N H2   E C7
+      note: Another club, and partner ruffs.
+  5   N ST   E S4   S S2   W SA
+      note: Partner switches to spades. Dummy's ace wins.
+  6   W S3   N S8   E H6   S S5
+      note: Declarer ruffs a spade...
+  7   E HA   S D4   W H5   N H4
+      note: ...and draws trumps.
+  8   E HQ   S SJ   W S6   N H7
+  9   E D2   S DT   W D3   N D5
+      note: Declarer leads a diamond, and your 10 wins.
+  10  S DA   W D6   N D8   E DJ
+  11  S D7   W D9   N DK   E DQ
+      note: Partner's ♦K takes the third diamond trick.
+  12  N SQ   E HT   S SK   W S7
+  13  E H8   S C8   W CJ   N S9
+      note: Down two.
 
 play recap:
-  The plan: lose two clubs, ruff the third in dummy, draw trumps, and take
-  your top cards. Dummy's fourth diamond gave you a home for a heart.
+  Declarer's plan: draw trumps and give up the diamonds. The defense took
+  six tricks: the ♥K, the ♣Q, partner's club ruff and three diamonds. 3♥
+  went down two.
 
-  The key moment was the cue-bid. A simple 1♠ would have shown 0 to 9,
-  and partner, with a minimum double, would have passed.
+  The point of the hand was your passes. Your double had already described
+  your hand, so you left the next move to partner. She knew about your
+  spades, and with the top of her range she competed to 2♠. Then you
+  both let East have the 3-level.

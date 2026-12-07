@@ -1,9 +1,9 @@
-# Bidding Over the Opponents (lesson 13; was L07-06 in Competitive Bidding), Mike's Exercise 4 (2026-11-28). South's cards are Mike's. South doubles; East-West outbid us and make it. Eight trumps: don't bid on.
+# Bidding Over the Opponents (lesson 13; was L07-06 in Competitive Bidding), Mike's Exercise 4 (2026-11-28). South's cards are Mike's. South doubles; East-West outbid us and make it. Your story is told: don't bid on. (Trump-count wording removed 2026-12-07: BOTO teaches no Law.)
 title: A takeout double, not quite perfect
 id: L13-01
 type: exercise
 lesson: 13
-concepts: 13.1, 13.2, 13.5
+concepts: 13.1, 13.2
 student: S
 board: 6
 
@@ -24,17 +24,17 @@ auction:
   W 2D     = 6-9 points, 3+ diamonds
   N 2H     = 4+ hearts and some values (not forced, as West bid)
   E 3D     = Competing: extra diamond length
-  S Pass*  = Eight trumps, and your hand is already described
-     key: Partner's 2♥ promised four hearts, and you have four: eight trumps, so let them have the 3-level. Besides, your double already told your story.
-     not 3H: Count your trumps: four plus partner's four is eight. And your double has already described your hand. How high does eight trumps say to go?
-     not *: Eight trumps, and your double already told your story. Let partner decide.
+  S Pass*  = Your double already told your story
+     key: Your double already said "opening values, support for the unbid suits." Partner has shown her hearts, and she knows what you have. Bidding 3♥ would tell the same story twice. Let partner decide.
+     not 3H: Your double promised heart support already, and you have nothing extra. Do you have anything new to tell partner?
+     not *: Your double already told your story. Let partner decide.
   W Pass   = Nothing to add
   N Pass   = Nothing more to say
 
 auction recap:
   East opened 1♦ and you doubled for takeout. West raised diamonds, and
   partner, who didn't have to bid after that, showed her hearts. East
-  pushed on to 3♦, and with eight hearts between you, you let him have it.
+  pushed on to 3♦, and with your story already told, you let him have it.
   East is declarer, and so you, South, will lead to the first trick.
 
 lead planning:
@@ -79,5 +79,5 @@ play recap:
   would have gone down three, so passing was still right.
 
   The double did its job: it brought partner into the auction to show her
-  hearts, and gave you the lead you wanted. Then, with eight hearts between
-  you, you let them have the 3-level.
+  hearts, and gave you the lead you wanted. Then, with nothing more to
+  say, you let them have the 3-level.

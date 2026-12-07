@@ -1,91 +1,75 @@
-# Bidding Over the Opponents (lesson 13; was L07-19 in Competitive Bidding), new hand (2026-11-29). South deals and passes. Partner doubles, you answer 1S with 9; partner's raise shows a strong double, and the top of your range accepts.
-title: Partner raises your answer
+# Bidding Over the Opponents (lesson 13; was L07-20 in Competitive Bidding), new hand (2026-11-29). West deals. Partner doubles 1C; with 5 points you must still bid, and four hearts is the answer. Partner passes a minimum.
+title: Bid even with nothing
 id: L13-09
 type: exercise
 lesson: 13
-concepts: 13.3, 13.4
+concepts: 13.2, 13.3
 student: S
-board: 19
+board: 20
 
 deal:            # spades  hearts  diamonds  clubs
-  N  KQ92   J       A652    AQ65
-  E  653    6432    43      JT82
-  S  AT74   Q87     QJ9     743
-  W  J8     AKT95   KT87    K9
+  N  AJ53   AQ32    873     AT
+  E  KQ972  T986    T2      74
+  S  6      J754    J654    K952
+  W  T84    K       AKQ9    QJ863
 
 auction:
-  S Pass   = Not enough to open
-  W 1H     = 13+ points, 4+ hearts
+  W 1C     = 13+ points, 3+ clubs
   N X      = Takeout double: opening values, support for the unbid suits
   E Pass   = Nothing to say
-  S 1S*    = 0-9 points, 4+ spades
-     key: Partner's double asks you to pick a suit, and you have four spades. With 9 points, the most a simple answer can hold, bid 1♠ for now.
-     not 2S: A jump shows 10 to 12. You have 9: close, but bid 1♠ and see what partner does next.
-     not Pass: Partner's double asks you to bid, and East's pass leaves it to you. Which unbid suit do you like best?
-     not 1NT: You have a good four-card major. Isn't that what partner was hoping to hear?
-     not *: Partner asked you to pick a suit. Which one do you have four of?
+  S 1H*    = 0-9 points, 4+ hearts
+     key: Only 5 points, but partner's double asks you to bid, and East's pass means nobody else will. Pick your best unbid suit: four hearts, at the 1-level.
+     not Pass: Passing would leave West in 1♣ doubled, and he'd likely make it with overtricks. Partner's double asked you to bid. Which unbid suit do you like?
+     not 1D: You have four hearts and four diamonds. Partner's double was mostly hoping to hear about a major. Which one do you have?
+     not 1NT: You don't have the points for 1NT, and no club stopper worth the name. Which suit can you name instead?
+     not *: Partner asked you to pick a suit. Which unbid major do you have four of?
   W Pass   = Nothing more to say
-  N 2S     = A strong double, about 16+: invites game
+  N Pass   = A minimum double: nothing extra
   E Pass   = Nothing to say
-  S 4S*    = Top of your range: accept
-     key: Partner knew your 1♠ might be nothing at all, and raised anyway. That's a strong double, about 16 or more, inviting game. Your 9 points are the most you could have, so bid it.
-     not Pass: Partner raised knowing you might have 0 points. You have 9, the top of your 0-9 range. Is that enough to say yes?
-     not 3S: Partner's raise asks whether you have the top of your range. You do. Why not say so with the bid that matters?
-     not *: Partner's raise invites game. With 9 points, the most your 1♠ could show, what should you do?
-  W Pass   = Nothing more to say
-  N Pass   = Nothing more to say
-  E Pass   = Nothing more to say
 
 auction recap:
-  You passed, West opened 1♥ and partner doubled. You answered 1♠, showing
-  0 to 9 points. When partner raised anyway, she was showing a strong
-  double, so with 9 points, the top of your range, you bid game. You are
-  declarer, because you bid spades first, and so West will lead to the
+  West opened 1♣ and partner doubled. With East passing, you had to bid,
+  so you named your four hearts, showing 0 to 9 points. Partner, with a
+  minimum double, passed: she has already told her story. You are
+  declarer, because you bid hearts first, and so West will lead to the
   first trick.
-
-  Competing isn't always about stealing a part-score. When both of you
-  have something extra, a competitive auction can end in game.
 
 planning:
   trumps out: 5
-  losers: 2-3
-  spades: 0 = The ace, king and queen.
-  hearts: 1 = The ace is missing. Dummy can ruff your other two hearts.
-  diamonds: 1 = The king is missing.
-  clubs: 0-1 = The king is missing. Dummy's queen wins if West holds it.
-  remind: You can afford three losers in 4♠. Count them suit by suit in your own hand.
-  remind: West opened 1♥. Who is likely to hold the missing kings?
+  losers: 6-7
+  spades: 0 = A singleton. Dummy's ace wins the first round, and you can ruff the rest.
+  hearts: 1-2 = Dummy's ace and queen, but the king is missing, and your jack may lose too.
+  diamonds: 3 = Four small diamonds opposite three. West opened, and he may hold the top honors.
+  clubs: 2 = Your king and dummy's ace. Your other two clubs are losers.
+  remind: You can afford six losers in 1♥. Count them suit by suit in your own hand.
+  remind: How many trumps are out?
 
 play:
-  1   W HA   N HJ   E H2   S H7
-      note: West cashes the ♥A, and dummy's jack falls.
-  2   W HK   N S2   E H3   S H8
-      note: Dummy ruffs the ♥K.
-  3   N SK   E S3   S S4   W S8
-      note: Now draw trumps.
-  4   N SQ   E S5   S S7   W SJ
-  5   N S9   E S6   S ST   W H5
-      note: East had three trumps. That's all of them.
-  6   S HQ   W H9   N D2   E H4
-      note: Your ♥Q is now the top heart. Dummy throws a diamond.
-  7   S C7*  W C9   N CQ   E C2
-      C7 key: Lead toward dummy's ♣Q. West opened, so he probably holds the king, and if he does, the queen wins.
-      C7 not D: The diamonds can wait. West opened, so he probably holds the ♣K. How can you make dummy's queen a winner?
-      note: West plays low, and the queen wins.
-  8   N CA   E C8   S C3   W CK
-      note: West's king falls under the ace.
-  9   N DA   E D3   S D9   W D7
-  10  N D6   E D4   S DJ   W DK
-      note: Give up the diamond.
-  11  W HT   N D5   E H6   S SA
-  12  S DQ   W D8   N C5   E CT
-  13  S C4   W DT   N C6   E CJ
-      note: 10 tricks: 4♠ made.
+  1   W DA   N D3   E DT   S D4
+      note: West leads his top diamonds.
+  2   W DK   N D7   E D2   S D5
+  3   W DQ   N D8   E S2   S D6
+      note: East has no more diamonds.
+  4   W D9   N HQ   E H6   S DJ
+      note: East is out of diamonds, so dummy ruffs high with the queen. A low ruff would let East overruff.
+  5   N HA   E H8   S H4   W HK
+      note: The ♥A, and West's king falls.
+  6   N H3   E H9   S HJ   W C3
+  7   S CK   W C6   N CT   E C4
+      note: Now the clubs: the king first, from the shorter side.
+  8   S C9   W C8   N CA   E C7
+  9   N H2   E HT   S H5   W S4
+      note: East wins his last trump.
+  10  E SK   S S6   W S8   N S3
+  11  E SQ   S C2   W ST   N SA
+  12  N SJ   E S7   S C5   W CJ
+  13  N S5   E S9   S H7   W CQ
+      note: 8 tricks: 1♥ made with an overtrick.
 
 play recap:
-  The plan: draw trumps, use your ♥Q once the ace and king are gone, and
-  lead toward dummy's ♣Q, since West's opening made him the favorite to
-  hold the king.
+  The plan: ruff high when East can overruff, use dummy's top hearts, and
+  take the club tricks. You lost three diamonds, a heart and a spade.
 
-  The key moment was the second bid. Partner's raise of a forced answer
-  showed a strong double, and your 9 points were enough for game.
+  The key moment was the first bid. Partner's double asked you to choose
+  a suit, and with East passing, you had to answer even with 5 points.
+  Partner, with a minimum, passed.

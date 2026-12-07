@@ -1,84 +1,75 @@
-# Bidding Over the Opponents (lesson 13; was L07-29 in Competitive Bidding), new hand (2026-11-30). North deals and passes. Too strong to overcall: double first, then bid your own suit to show the big hand.
-title: Double, then bid your spades
+# Bidding Over the Opponents (lesson 13; was L07-35 in Competitive Bidding), new hand (2026-11-30). South deals and passes. Partner doubles 1D, East bids 1H: you're no longer forced, but with four spades and 8 points you bid anyway.
+title: Not forced, but worth a bid
 id: L13-15
 type: exercise
 lesson: 13
-concepts: 13.4, 13.1
+concepts: 13.2, 13.3
 student: S
-board: 29
+board: 35
 
 deal:            # spades  hearts  diamonds  clubs
-  N  62     9654    Q42     T962
-  E  54     KQ732   A87     KJ3
-  S  AKQT73 8       KJ3     A54
-  W  J98    AJT     T965    Q87
+  N  KJ43   A983    A4      632
+  E  A2     T754    Q86     Q954
+  S  9765   KJ6     KJ52    T8
+  W  QT8    Q2      T973    AKJ7
 
 auction:
-  N Pass   = Not enough to open
-  E 1H     = 13+ points, 4+ hearts
-  S X*     = Takeout double: here, a very strong hand
-     key: Seventeen points and six strong spades: too good for a simple 1♠ overcall, which partner would pass with a few points. Double first, then bid your spades to show the extra strength.
-     not 1S: A simple overcall shows about an opening hand, so partner would pass 1♠ with a few points. With 17 and a fine suit, how can you show more?
-     not 2S: Jump overcalls aren't part of our system yet. What does the lesson suggest for a very strong hand with its own suit?
-     not 1NT: Your hand isn't balanced, and you have a singleton heart. What's the call for a very strong hand with a long suit?
-     not *: Seventeen points and six good spades. What does the lesson say about doubling first?
-  W 2H     = 6-9 points, 3+ hearts
-  N Pass   = Nothing to say
-  E Pass   = A minimum: happy in 2♥
-  S 2S*    = Now show the spades
-     key: Now bid your suit. Doubling and then bidding a new suit shows a very strong hand with a suit of its own, about 17 or more.
-     not Pass: Your double asked partner to choose, but West's raise took that away from her. Will 2♥ be a good result for your side?
-     not X: A second double still asks partner to pick a suit, and she may have no spades. Which call shows your own suit?
-     not 3S: Partner passed and may have nothing at all. Bidding your suit already shows the strong hand. Why bid higher?
-     not *: You doubled with a strong hand and a suit of your own. What's the next step?
+  S Pass   = Not enough to open
+  W 1D     = 13+ points, 4+ diamonds
+  N X      = Takeout double: opening values, support for the unbid suits
+  E 1H     = 6+ points, 4+ hearts
+  S 1S*    = 4+ spades and some values
+     key: East's bid takes you off the hook: partner's double no longer forces you to bid. But you have four spades and 8 points, and partner promised spade support. Bid them.
+     not Pass: East's bid means you don't have to bid. But with four spades and 8 points, would you rather let East play 1♥?
+     not 2S: A jump shows 10 to 12. You have 8. What's the simple bid?
+     not 2D: The cue-bid shows 13 or more. You have 8.
+     not *: Partner's double promised spades. You have four of them and some points. What's the simple bid?
   W Pass   = Nothing more to say
-  N Pass   = Nothing to say
+  N Pass   = A minimum double: nothing extra
   E Pass   = Nothing more to say
 
 auction recap:
-  Partner passed and East opened 1♥. You doubled, and after West's raise
-  you bid 2♠. Doubling first and then bidding your own suit shows a very
-  strong hand, about 17 or more, with a good suit. Partner, with almost
-  nothing, passed. You are declarer, because you bid spades first, and so
-  West will lead to the first trick.
+  You passed, West opened 1♦ and partner doubled. East's 1♥ meant you were
+  no longer forced to bid, so your 1♠ promised some values, not just four
+  spades. Partner, with a minimum double, passed. You are declarer, because
+  you bid spades first, and so West will lead to the first trick.
 
 planning:
   trumps out: 5
-  losers: 4-5
-  spades: 0 = The ace, king, queen and ten.
-  hearts: 1 = A singleton heart.
-  diamonds: 1-2 = The king and jack, but the ace and queen are out.
-  clubs: 2 = The ace, but your other two clubs are losers.
-  remind: You can afford five losers in 2♠. Count them suit by suit in your own hand.
-  remind: East opened 1♥. Where are the missing high cards likely to be?
+  losers: 4-7
+  spades: 1-2 = The ace and queen are missing. The queen may fall.
+  hearts: 0-1 = Your king and jack, and dummy's ace. The queen is out.
+  diamonds: 1-2 = Your king and jack, and dummy's ace. The queen is out.
+  clubs: 2 = Two small clubs. The ace and king are out.
+  remind: You can afford six losers in 1♠. Count them suit by suit in your own hand.
+  remind: West opened 1♦. Where are the missing high cards likely to be?
 
 play:
-  1   W HA   N H4   E H2   S H8
-      note: West leads his partner's suit and wins the ace.
-  2   W DT   N D2   E D7   S DJ
-      note: West switches to diamonds. Your jack wins.
-  3   S SA   W S8   N S2   E S4
-      note: Draw trumps.
-  4   S SK   W S9   N S6   E S5
-  5   S SQ   W SJ   N C2   E H3
-      note: West's jack falls. Their trumps are all gone.
-  6   S CA   W C7   N C6   E C3
-  7   S C5   W C8   N C9   E CJ
-      note: Give up a club.
-  8   E HK   S S3   W HT   N H5
-      note: You ruff.
-  9   S DK   W D5   N D4   E DA
-      note: Knock out the ♦A.
-  10  E CK   S C4   W CQ   N CT
-  11  E HQ   S S7   W HJ   N H6
-  12  S D3   W D6   N DQ   E D8
-      note: Dummy's ♦Q is now a winner.
-  13  N H9   E H7   S ST   W D9
-      note: 9 tricks: 2♠ made with an overtrick.
+  1   W CA   N C2   E C4   S C8
+      note: West leads his top clubs.
+  2   W CK   N C3   E C5   S CT
+  3   W DT   N D4   E D6   S DJ
+      note: West switches to diamonds, and your jack wins.
+  4   S S9   W ST   N SJ   E SA
+      note: Start on trumps. East wins the ace.
+  5   E CQ   S S5   W C7   N C6
+      note: You ruff the third club.
+  6   S S7   W S8   N SK   E S2
+  7   N S4   E H4   S S6   W SQ
+      note: West's queen wins, but now their trumps are gone.
+  8   W CJ   N S3   E C9   S D2
+      note: Dummy ruffs.
+  9   N HA   E H5   S H6   W H2
+  10  N DA   E D8   S D5   W D3
+  11  N H9   E H7   S HK   W HQ
+      note: West's queen falls under your king.
+  12  S DK   W D7   N H3   E DQ
+  13  S HJ   W D9   N H8   E HT
+      note: 9 tricks: 1♠ made with two overtricks.
 
 play recap:
-  The plan: draw trumps, then give up what you must in clubs and
-  diamonds. You lost the ♥A, two clubs and the ♦A.
+  The plan: draw trumps, ruff the clubs, and take your top cards in the
+  red suits. You lost two clubs and two trumps.
 
-  The key moment was the auction. Double, then bid your suit: that's how
-  partner learns you have a strong hand with spades of your own.
+  The key moment was the auction. East's bid meant you didn't have to
+  answer the double, but four spades and 8 points were worth showing.
