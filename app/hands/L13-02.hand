@@ -1,71 +1,76 @@
-# Bidding Over the Opponents (lesson 13; was L07-08 in Competitive Bidding), Mike's Exercise 6 (2026-11-28). South's cards are Mike's; West deals. Partner doubles and you have nothing: you must still bid. Down two beats their doubled overtricks.
-title: Nothing, but you must bid
+# Bidding Over the Opponents (lesson 13), Mike's overcall example 2 turned around (South's cards are his): East opens 1S, South's best suit. Stay out of their way: pass. West raises, and South's spades sit over East's: 2S goes down.
+title: They bid your suit: stay out
 id: L13-02
 type: exercise
 lesson: 13
-concepts: 13.5
+concepts: 13.2
 student: S
-board: 8
+board: 14
 
 deal:            # spades  hearts  diamonds  clubs
-  N  AQ73   96     AQJ8    K53
-  E  K964   85     K653    Q86
-  S  T52    T732   974     J94
-  W  J8     AKQJ4  T2      AT72
+  N  6      T962    QJ2     KJ854
+  E  AJ94   AJ3     965     A76
+  S  KQT75  85      AK4     T93
+  W  832    KQ74    T873    Q2
 
 auction:
-  W 1H     = 13+ points, 4+ hearts
-  N X      = Takeout double: opening values, support for the unbid suits
-  E Pass   = Nothing to say
-  S 1S*    = Forced to bid: 0-9 points
-     key: Just about as bad as it gets, but you must bid. Left in 1♥ doubled, the opponents would make it with overtricks, and doubled overtricks are expensive. Partner's double promised spades, so bid the cheapest: 1♠.
-     not Pass: Partner's double asks you to bid, and you must, even with nothing. Left in 1♥ doubled, the opponents would make several overtricks.
-     not 1NT: 1NT would promise some points and a heart stopper. With nothing, bid the cheapest suit partner has promised.
-     not 2C: That's a level higher than you need. Partner's double promised spades especially: bid the cheapest.
-     not 2D: That's a level higher than you need. Partner's double promised spades especially: bid the cheapest.
-     not *: You must bid something. Which is the cheapest suit partner's double promised?
-  W Pass   = Nothing more to say
-  N Pass   = Partner may have nothing: don't tell the story twice
-  E Pass   = Nothing to say
+  E 1S     = 13+ points, 4+ spades
+  S Pass*  = They bid your suit: stay out of their way
+     key: An opening hand and a good five-card suit, but East has just opened your suit. You can't overcall 1♠, and there's nothing else to bid. Pass, and let them get into trouble.
+     not X: A takeout double promises support for every unbid suit, including hearts, and asks partner to bid. Is that your hand?
+     not 1NT: A 1NT overcall promises 15 to 17. You have 12, and the spades are better kept quiet. Is there anything to bid?
+     not 2D: An overcall wants a good five-card suit. Your diamonds are only three long. What's left?
+     not *: East has bid your best suit. What does the lesson say to do?
+  W 2S     = 6-9 points, 3+ spades
+  N Pass   = Not enough to bid
+  E Pass   = A minimum opening
+  S Pass   = Happy to defend
 
 auction recap:
-  West opened 1♥ and partner doubled. With 1 point you still had to bid,
-  and 1♠ was the cheapest suit partner promised. Partner, knowing you might
-  have nothing at all, passed. You are declarer, because you bid spades
-  first, and so West will lead to the first trick.
+  East opened 1♠, your best suit, so you passed. West raised to 2♠, and
+  everyone passed. Remember that East might have only four spades. East is
+  declarer, and so you, South, will lead to the first trick.
 
-planning:
-  trumps out: 6
-  remind: You have 1 point and seven trumps between you. Expect to go down: every trick you take helps.
-  remind: How many trumps are out?
+lead planning:
+  declarer: 13-15 = East opened, then passed West's raise: a minimum.
+  dummy: 6-9 = West's single raise showed 6 to 9.
+  partner: 0-8 = 40, minus your 12, East's 13 or so and West's 6 to 9, leaves very little.
+  remind: You hold five trumps, with good ones. Don't waste them.
 
 play:
-  1   W HA   N H6   E H5   S H2
-  2   W HK   N H9   E H8   S H3
-  3   W HQ   N S3   E S4   S H7
-      note: Dummy ruffs, but East overruffs.
-  4   E CQ   S C4   W C2   N CK
-      note: Dummy's ♣K wins.
-  5   N SA   E S6   S S2   W S8
-      note: Start drawing trumps with dummy's ace.
-  6   N DA   E D3   S D4   W D2
-      note: Now dummy's diamonds.
-  7   N DQ   E D5   S D7   W DT
-      note: The ♦Q wins too.
-  8   N SQ   E SK   S S5   W SJ
-      note: Another trump. East wins the king.
-  9   E DK   S D9   W H4   N D8
-  10  E C8   S C9   W CT   N C3
-  11  W CA   N C5   E C6   S CJ
-  12  W HJ   N S7   E S9   S HT
-  13  E D6   S ST   W C7   N DJ
-      note: Your last trump wins: 5 tricks, down two.
+  1   S DA*  W D3   N D2   E D5
+      DA key: A-K at the top: lead the ace, keep the lead, and look at dummy.
+      DA not D: Right suit! From A-K, lead the ace.
+      DA not S: Your trumps will take tricks on their own. Leading one only helps declarer draw them. Is there a better start?
+      DA not H: Leading from two small hearts doesn't set up anything. Do you have a stronger suit to start?
+      DA not C: Leading from 10-9-3 is fine but slow. Can you start with a suit that keeps the lead?
+      note: Your ♦A wins.
+  2   S DK   W D7   N DJ   E D6
+      note: Cash the ♦K, then try a third diamond.
+  3   S D4   W D8   N DQ   E D9
+      note: Partner's ♦Q wins the third diamond.
+  4   N S6   E S4   S ST   W S2
+      note: Partner leads a trump through declarer, and your ♠10 wins.
+  5   S SK   W S3   N H2   E SA
+      note: Lead trumps yourself, so declarer can't ruff his losers in dummy.
+  6   E HA   S H5   W H4   N H6
+  7   E CA   S C3   W C2   N C4
+  8   E C7   S C9   W CQ   N CK
+      note: Partner's ♣K wins.
+  9   N CJ   E C6   S CT   W S8
+      note: Dummy ruffs.
+  10  W HK   N H9   E H3   S H8
+  11  W HQ   N HT   E HJ   S S5
+      note: You ruff.
+  12  S SQ   W H7   N C5   E S9
+      note: Your ♠Q wins.
+  13  S S7   W DT   N C8   E SJ
+      note: 6 tricks: 2♠ is down two.
 
 play recap:
-  Down two in 1♠, for 100 points to East-West. That sounds bad, but if you
-  had passed partner's double, West would have made 1♥ doubled with two
-  overtricks: 360 points to them. Bidding something, anything, was much
-  better.
+  Declarer's plan: draw trumps and take his winners. But with your K-Q-10
+  sitting over his trumps, he could never draw them all.
 
-  Partner played her part too: knowing you might have nothing at all, she
-  didn't bid again.
+  The key moment was your pass. When the opponents bid your best suit,
+  stay out of their way. Sometimes, as here, they get into trouble on
+  their own.

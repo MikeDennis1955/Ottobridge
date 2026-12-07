@@ -1,75 +1,71 @@
-# Bidding Over the Opponents (lesson 13; was L07-20 in Competitive Bidding), new hand (2026-11-29). West deals. Partner doubles 1C; with 5 points you must still bid, and four hearts is the answer. Partner passes a minimum.
-title: Bid even with nothing
+# Bidding Over the Opponents (lesson 13; was L07-08 in Competitive Bidding), Mike's Exercise 6 (2026-11-28). South's cards are Mike's; West deals. Partner doubles and you have nothing: you must still bid. Down two beats their doubled overtricks.
+title: Nothing, but you must bid
 id: L13-09
 type: exercise
 lesson: 13
-concepts: 13.5, 13.6
+concepts: 13.5
 student: S
-board: 20
+board: 8
 
 deal:            # spades  hearts  diamonds  clubs
-  N  AJ53   AQ32    873     AT
-  E  KQ972  T986    T2      74
-  S  6      J754    J654    K952
-  W  T84    K       AKQ9    QJ863
+  N  AQ73   96     AQJ8    K53
+  E  K964   85     K653    Q86
+  S  T52    T732   974     J94
+  W  J8     AKQJ4  T2      AT72
 
 auction:
-  W 1C     = 13+ points, 3+ clubs
+  W 1H     = 13+ points, 4+ hearts
   N X      = Takeout double: opening values, support for the unbid suits
   E Pass   = Nothing to say
-  S 1H*    = 0-9 points, 4+ hearts
-     key: Only 5 points, but partner's double asks you to bid, and East's pass means nobody else will. Pick your best unbid suit: four hearts, at the 1-level.
-     not Pass: Passing would leave West in 1♣ doubled, and he'd likely make it with overtricks. Partner's double asked you to bid. Which unbid suit do you like?
-     not 1D: You have four hearts and four diamonds. Partner's double was mostly hoping to hear about a major. Which one do you have?
-     not 1NT: You don't have the points for 1NT, and no club stopper worth the name. Which suit can you name instead?
-     not *: Partner asked you to pick a suit. Which unbid major do you have four of?
+  S 1S*    = Forced to bid: 0-9 points
+     key: Just about as bad as it gets, but you must bid. Left in 1♥ doubled, the opponents would make it with overtricks, and doubled overtricks are expensive. Partner's double promised spades, so bid the cheapest: 1♠.
+     not Pass: Partner's double asks you to bid, and you must, even with nothing. Left in 1♥ doubled, the opponents would make several overtricks.
+     not 1NT: 1NT would promise some points and a heart stopper. With nothing, bid the cheapest suit partner has promised.
+     not 2C: That's a level higher than you need. Partner's double promised spades especially: bid the cheapest.
+     not 2D: That's a level higher than you need. Partner's double promised spades especially: bid the cheapest.
+     not *: You must bid something. Which is the cheapest suit partner's double promised?
   W Pass   = Nothing more to say
-  N Pass   = A minimum double: nothing extra
+  N Pass   = Partner may have nothing: don't tell the story twice
   E Pass   = Nothing to say
 
 auction recap:
-  West opened 1♣ and partner doubled. With East passing, you had to bid,
-  so you named your four hearts, showing 0 to 9 points. Partner, with a
-  minimum double, passed: she has already told her story. You are
-  declarer, because you bid hearts first, and so West will lead to the
-  first trick.
+  West opened 1♥ and partner doubled. With 1 point you still had to bid,
+  and 1♠ was the cheapest suit partner promised. Partner, knowing you might
+  have nothing at all, passed. You are declarer, because you bid spades
+  first, and so West will lead to the first trick.
 
 planning:
-  trumps out: 5
-  losers: 6-7
-  spades: 0 = A singleton. Dummy's ace wins the first round, and you can ruff the rest.
-  hearts: 1-2 = Dummy's ace and queen, but the king is missing, and your jack may lose too.
-  diamonds: 3 = Four small diamonds opposite three. West opened, and he may hold the top honors.
-  clubs: 2 = Your king and dummy's ace. Your other two clubs are losers.
-  remind: You can afford six losers in 1♥. Count them suit by suit in your own hand.
+  trumps out: 6
+  remind: You have 1 point and seven trumps between you. Expect to go down: every trick you take helps.
   remind: How many trumps are out?
 
 play:
-  1   W DA   N D3   E DT   S D4
-      note: West leads his top diamonds.
-  2   W DK   N D7   E D2   S D5
-  3   W DQ   N D8   E S2   S D6
-      note: East has no more diamonds.
-  4   W D9   N HQ   E H6   S DJ
-      note: East is out of diamonds, so dummy ruffs high with the queen. A low ruff would let East overruff.
-  5   N HA   E H8   S H4   W HK
-      note: The ♥A, and West's king falls.
-  6   N H3   E H9   S HJ   W C3
-  7   S CK   W C6   N CT   E C4
-      note: Now the clubs: the king first, from the shorter side.
-  8   S C9   W C8   N CA   E C7
-  9   N H2   E HT   S H5   W S4
-      note: East wins his last trump.
-  10  E SK   S S6   W S8   N S3
-  11  E SQ   S C2   W ST   N SA
-  12  N SJ   E S7   S C5   W CJ
-  13  N S5   E S9   S H7   W CQ
-      note: 8 tricks: 1♥ made with an overtrick.
+  1   W HA   N H6   E H5   S H2
+  2   W HK   N H9   E H8   S H3
+  3   W HQ   N S3   E S4   S H7
+      note: Dummy ruffs, but East overruffs.
+  4   E CQ   S C4   W C2   N CK
+      note: Dummy's ♣K wins.
+  5   N SA   E S6   S S2   W S8
+      note: Start drawing trumps with dummy's ace.
+  6   N DA   E D3   S D4   W D2
+      note: Now dummy's diamonds.
+  7   N DQ   E D5   S D7   W DT
+      note: The ♦Q wins too.
+  8   N SQ   E SK   S S5   W SJ
+      note: Another trump. East wins the king.
+  9   E DK   S D9   W H4   N D8
+  10  E C8   S C9   W CT   N C3
+  11  W CA   N C5   E C6   S CJ
+  12  W HJ   N S7   E S9   S HT
+  13  E D6   S ST   W C7   N DJ
+      note: Your last trump wins: 5 tricks, down two.
 
 play recap:
-  The plan: ruff high when East can overruff, use dummy's top hearts, and
-  take the club tricks. You lost three diamonds, a heart and a spade.
+  Down two in 1♠, for 100 points to East-West. That sounds bad, but if you
+  had passed partner's double, West would have made 1♥ doubled with two
+  overtricks: 360 points to them. Bidding something, anything, was much
+  better.
 
-  The key moment was the first bid. Partner's double asked you to choose
-  a suit, and with East passing, you had to answer even with 5 points.
-  Partner, with a minimum, passed.
+  Partner played her part too: knowing you might have nothing at all, she
+  didn't bid again.
