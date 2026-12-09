@@ -1,0 +1,59 @@
+# Card Combinations (lesson 14), Example 5B: the good line of the pair (same deal as L14-05A).
+# AK532 opposite 84 in a trump contract: no duck. The A and K are all you need.
+title: Don't duck this one, played properly
+id: L14-05B
+type: example
+lesson: 14
+concepts: 14.5
+line: good
+twin: L14-05A
+student: S
+board: 11
+dealer: S
+vulnerable: none
+
+deal:            # spades  hearts  diamonds  clubs
+  N  764    432    AK532  43
+  E  8532   A5     QT6    QJ76
+  S  AKQ    KQJT98 84     52
+  W  JT9    76     J97    AKT98
+
+auction:
+  S 1H     = 13+ points and 4+ hearts
+  W Pass
+  N 2H     = 6-9 points and 3+ hearts
+  E Pass
+  S 4H     = Game. Your strong hearts make your hand worth more than its 15 points.
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  The same deal, the same auction, the same opening lead. This time watch
+  the diamonds.
+
+play:
+  1   W CA  N C3  E C7  S C2
+  2   W CK  N C4  E C6  S C5
+  3   W SJ  N S4  E S2  S SA
+      note: The defenders have two club tricks, and they'll get the ♥A. That's three, and there's no fourth: you have no diamond losers at all. Once the ace and king have won, there are no diamonds left in your hand. So two diamond tricks are all you need.
+      pause
+  4   S HK  W H6  N H2  E HA
+      HK key: No duck. Start on the trumps instead.
+  5   E S8  S SK  W S9  N S6
+  6   S HQ  W H7  N H3  E H5
+      note: The defenders' trumps are gone.
+  7   S SQ  W ST  N S7  E S3
+  8   S D4  W D7  N DA  E D6
+  9   N DK  E DT  S D8  W D9
+      note: Two diamond tricks, which is all you needed.
+  10  N D5  E DQ  S HJ  W DJ
+  11  S HT  W CT  N H4  E S5
+  12  S H9  W C9  N D3  E CJ
+  13  S H8  W C8  N D2  E CQ
+      note: 10 tricks: 4♥ made.
+
+play recap:
+  The same diamonds as Example 4, and the opposite advice. The suit is only
+  part of the hand. In a trump contract you're usually counting losers, and
+  ducking a round of a suit where you have none just adds one.

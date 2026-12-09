@@ -1,0 +1,74 @@
+# Card Combinations (lesson 14), exercise for Example 10 ("Just no"). Q63 opposite J75: leave clubs alone and set up diamonds instead.
+title: Leave it alone
+id: L14-10A
+type: exercise
+lesson: 14
+concepts: 14.10
+student: S
+board: 26
+dealer: E
+vulnerable: both
+
+deal:            # spades  hearts  diamonds  clubs
+  N  Q7     J82    KQ543  Q63
+  E  653    T963   62     AT82
+  S  AK42   AK5    JT9    J75
+  W  JT98   Q74    A87    K94
+
+auction:
+  E Pass
+  S 1NT    = 15-17 points, balanced
+     not *: 16 points and a balanced hand: what does the lesson open?
+  W Pass
+  N 3NT    = 10+ points: game
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You opened 1NT and partner raised to game. You are declarer, because you
+  bid no-trump first, and so West will lead to the first trick.
+
+planning:
+  winners: 5
+  spades: 3 = The ace, king and queen.
+  hearts: 2 = The ace and king.
+  diamonds: 0 = None yet, but four once the ace is gone.
+  clubs: 0 = None. And don't go looking for one.
+  remind: You need 9 tricks. Count the obvious winners in each suit.
+  remind: Which suit can give you four more tricks for the loss of one?
+play:
+  1   W SJ  N S7* E S3  S SA
+      note: Five tricks on top, and the diamonds give four more once the ace is gone. You'll lose the lead once, so keep your spade stoppers: dummy's queen and your king are two more.
+      S7 key: Keep the queen. With ♠Q7 opposite your AK, it's a stopper you'll need when they lead spades again.
+      S7 not SQ: Covering spends a stopper you may need later. Play low and win in your hand.
+  2   S DJ* W DA  N D3  E D2
+      note: Now a diamond, to knock out the ace. Start with your jack: the honors from the short side first.
+      DJ key: Diamonds: lose one trick to the ace and four winners follow.
+      DJ not C5: Q63 opposite J75 is a suit to leave alone. Whoever leads it first usually loses tricks in it: lead it yourself and you could lose four club tricks. Set up diamonds instead.
+      DJ not C7: Q63 opposite J75 is a suit to leave alone. Whoever leads it first usually loses tricks in it: lead it yourself and you could lose four club tricks. Set up diamonds instead.
+      DJ not CJ: Q63 opposite J75 is a suit to leave alone. Whoever leads it first usually loses tricks in it: lead it yourself and you could lose four club tricks. Set up diamonds instead.
+  3   W ST  N SQ  E S5  S S2
+      note: West keeps on with spades, and dummy's queen wins. Your diamonds are ready to run.
+  4   N DK  E D6  S D9  W D7
+      note: Cash the diamonds, playing your 9 and 10 under dummy's honors.
+  5   N DQ  E H3  S DT  W D8
+  6   N D5  E H6  S S4  W S8
+  7   N D4  E H9  S C5  W C4
+      note: Four diamond tricks.
+  8   N H2  E HT  S HA  W H4
+      note: Back to your hand for your last winners.
+  9   S HK  W H7  N H8  E C2
+  10  S SK  W S9  N C3  E S6
+      note: Nine tricks. The defenders take the rest.
+  11  S H5  W HQ  N HJ  E C8
+  12  W C9  N C6  E CT  S C7
+  13  E CA  S CJ  W CK  N CQ
+      note: 9 tricks: 3NT made.
+
+play recap:
+  The plan: five tricks on top and four diamonds once the ace was gone.
+  Clubs had nothing to offer: with Q63 opposite J75, leading the suit
+  yourself usually loses every trick in it, while waiting for the defenders
+  to lead it guarantees you one. You never needed a club trick, so you never
+  touched the suit until the end, when your nine tricks were already safe.

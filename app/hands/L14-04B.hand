@@ -1,0 +1,66 @@
+# Card Combinations (lesson 14), Example 4B: the good line of the pair (same deal as L14-04A).
+# AK752 opposite 64: duck the first round, then the A, K and the long cards all win in dummy.
+title: Losing a trick on purpose, played properly
+id: L14-04B
+type: example
+lesson: 14
+concepts: 14.4
+line: good
+twin: L14-04A
+student: S
+board: 8
+dealer: W
+vulnerable: none
+
+deal:            # spades  hearts  diamonds  clubs
+  N  765    8742   AK752  3
+  E  32     QT95   QJ8    8764
+  S  AK4    AK3    64     AQJ52
+  W  QJT98  J6     T93    KT9
+
+auction:
+  W Pass
+  N Pass
+  E Pass
+  S 2NT    = 21-23 points, balanced
+  W Pass
+  N 3NT    = 4+ points: enough for game opposite 21-23
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  The same deal, the same auction, the same opening lead. This time watch the
+  first round of diamonds.
+
+play:
+  1   W SQ  N S5  E S2  S SK
+      note: Seven tricks on top, and dummy's diamonds can make it nine if they split 3-3. You will have to lose one round of diamonds whatever you do. The question is when, because dummy has no way in except diamonds.
+      pause
+  2   S D4  W D3  N D2  E D8
+      D2 key: Duck: play low from both hands and let the defenders have the trick they were always going to get. Dummy keeps the ace and king.
+  3   E S3  S SA  W S8  N S6
+      note: East goes back to her partner's spades. That knocks out your last spade stopper, but you won't need to lose the lead again.
+  4   S D6  W D9  N DA  E DJ
+      note: Now a diamond to the ace...
+  5   N DK  E DQ  S H3  W DT
+      note: ...and the king. Everyone followed three times, so dummy's last two diamonds are winners, and this time you're in dummy to cash them.
+      pause
+  6   N D7  E H5  S C2  W H6
+  7   N D5  E H9  S C5  W C9
+      note: Four diamond tricks, and now your other winners.
+  8   N H2  E HT  S HA  W HJ
+  9   S HK  W S9  N H4  E HQ
+  10  S CA  W CT  N C3  E C4
+      note: Nine tricks. The defenders take the rest.
+  11  S CQ  W CK  N H7  E C6
+  12  W SJ  N S7  E C7  S S4
+  13  W ST  N H8  E C8  S CJ
+      note: 9 tricks: 3NT made.
+
+play recap:
+  When you must lose a trick in a suit, lose it early. Ducking the first
+  round kept dummy's ace and king as the way in to the long cards. A second
+  benefit: if the diamonds had split 4-2, you would have found out while you
+  still controlled the other suits, free to try something else. This works
+  only when you need the extra tricks. In the next example you don't.

@@ -220,7 +220,7 @@ function render() {
   $('#title').innerHTML = s ? `${prose(s.title)}` : esc(L.file);
   $('#meta').innerHTML = s ? [
     `<span class="chip type-${s.type}">${{ exercise: 'Exercise', example: 'Example', counting: 'Counting hand' }[s.type] ?? s.type}</span>`,
-    `Lesson ${s.lesson}`, s.concepts.length && S.mode === 'review' ? `Concepts ${esc(s.concepts.join(', '))}` : '',
+    S.mode === 'review' ? `Lesson ${s.lesson}` : '', s.concepts.length && S.mode === 'review' ? `Concepts ${esc(s.concepts.join(', '))}` : '',
     s.board && S.mode === 'review' ? `Board ${s.board}` : '', `Dealer ${SEAT_NAME[s.dealer]}`, `Vul ${s.vulnerable === 'none' ? 'none' : s.vulnerable}`,
     `Student ${SEAT_NAME[s.student]}`, L.edited && S.mode === 'review' ? '<span class="chip edited">Edited</span>' : '',
   ].filter(Boolean).join('<span class="dot">·</span>') : '';
@@ -351,7 +351,14 @@ const bidSyms = (t: string) => prose(t).replace(/\b([1-7])([CDHS])\b/g, (_, n, s
   .replace(/\[\[scoring\|(.+?)\]\]/g, '<button class="linkbtn" data-page="scoring">$1</button>') // link to the Scoring page
   .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
 function blocksHTML(bs: Block[]) {
-  return bs.map(b => typeof b === 'string' ? `<p>${bidSyms(b)}</p>` : 'list' in b ? `<ul>${b.list.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ul>` : 'fold' in b ? `<details class="lfold"><summary>${esc(b.fold)}</summary>${b.text.map(x => `<p>${bidSyms(x)}</p>`).join('')}</details>` : 'aside' in b ? `<aside class="laside"><div class="lasidet">${esc(b.aside)}</div>${b.text.map(x => `<p>${bidSyms(x)}</p>`).join('')}</aside>` : 'ol' in b ? `<ol>${b.ol.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ol>` : 'sub' in b ? `<h4>${esc(b.sub)}</h4>` : 'note' in b ? `<aside class="lnote">${bidSyms(b.note)}</aside>` : 'pre' in b ? `<pre class="lpre">${bidSyms(b.pre)}</pre>` : 'auction' in b ? ((a: string[]) => `<table class="lauc"><tr><th>West</th><th>North</th><th>East</th><th>South</th></tr>${Array.from({ length: Math.ceil(a.length / 4) }, (_, r) => `<tr>${[0, 1, 2, 3].map(c => `<td>${a[r * 4 + c] ? bidSyms(a[r * 4 + c]) : ''}</td>`).join('')}</tr>`).join('')}</table>`)(['', ...b.auction]) : `<h3>${esc(b.h)}</h3>`).join('');
+  return bs.map(b => typeof b === 'string' ? `<p>${bidSyms(b)}</p>` : 'demo' in b ? demoHTML(b.demo) : 'list' in b ? `<ul>${b.list.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ul>` : 'fold' in b ? `<details class="lfold"><summary>${esc(b.fold)}</summary>${b.text.map(x => `<p>${bidSyms(x)}</p>`).join('')}</details>` : 'aside' in b ? `<aside class="laside"><div class="lasidet">${esc(b.aside)}</div>${b.text.map(x => `<p>${bidSyms(x)}</p>`).join('')}</aside>` : 'ol' in b ? `<ol>${b.ol.map(x => `<li>${bidSyms(x)}</li>`).join('')}</ol>` : 'sub' in b ? `<h4>${esc(b.sub)}</h4>` : 'note' in b ? `<aside class="lnote">${bidSyms(b.note)}</aside>` : 'pre' in b ? `<pre class="lpre">${bidSyms(b.pre)}</pre>` : 'auction' in b ? ((a: string[]) => `<table class="lauc"><tr><th>West</th><th>North</th><th>East</th><th>South</th></tr>${Array.from({ length: Math.ceil(a.length / 4) }, (_, r) => `<tr>${[0, 1, 2, 3].map(c => `<td>${a[r * 4 + c] ? bidSyms(a[r * 4 + c]) : ''}</td>`).join('')}</tr>`).join('')}</table>`)(['', ...b.auction]) : `<h3>${esc(b.h)}</h3>`).join('');
+}
+// A "bad line, good line" demo inside the lesson text: one button that starts the careless line.
+function demoHTML(id: string) {
+  const i = S.hands.findIndex(h => h.script?.id === id), h = S.hands[i]?.script;
+  if (!h) return S.mode === 'review' ? `<aside class="lnote">Missing demo hand ${esc(id)}</aside>` : '';
+  const done = progGet(id) && (h.twin ? progGet(h.twin) : true);
+  return `<div class="ldemo"><button class="btn primary" data-go="${i}">▶ Watch: ${prose(h.title)}</button><span class="muted small">${h.line === 'bad' ? 'One deal, played twice: first the careless way, then properly.' : 'A demonstration: it plays itself.'}${done ? ' <span class="pdone">watched</span>' : ''}</span></div>`;
 }
 function conceptOf(lesson: number, id: string): Concept | undefined { // a hand may also be tagged with an earlier lesson's concept (e.g. 3.5, entries)
   return LESSONS.find(l => l.n === lesson)?.concepts.find(c => c.id === id) ?? LESSONS.flatMap(l => l.concepts).find(c => c.id === id);
@@ -508,6 +515,8 @@ function playHand(i: number) {
   selectHand(i); window.scrollTo(0, 0);
   if (!lsGet('toured')) setTimeout(startTour, 400);
 }
+// "Bad line, good line" demos: the other hand of the pair (same deal, other line), or -1.
+function twinOf(s: HandScript): number { return s.twin ? S.hands.findIndex(h => h.script?.id === s.twin) : -1; }
 function nextInSet(): number {
   const set = setOf(S.lesson), k = set.findIndex(x => x.i === S.cur);
   return k >= 0 && k < set.length - 1 ? set[k + 1].i : -1;
@@ -717,7 +726,7 @@ function renderTable(L: Loaded, pos: Pos) {
   const contract = c && pos.callsShown === s.auction.length
     ? `<div class="contract"><b>${c.level}${c.strain === 'NT' ? 'NT' : SUIT_SYM[c.strain]}${c.doubled}</b> by ${SEAT_NAME[c.declarer]}<br><span>N–S ${pos.tricksNS} · E–W ${pos.tricksEW}</span>${pos.final ? `<br><b class="fscore">${scoreShort(L)}</b>` : ''}</div>` : '';
   const prompt = S.mode === 'student' && pendingAt(L, S.step) && L.steps[S.step].kind === 'card' ? `<div class="yourturn">Your play: tap a card</div>` : '';
-  const demo = s.type === 'example' ? `<div class="demobadge" title="This hand plays itself: press Autoplay, or step through with Next.">Demo</div>` : '';
+  const demo = s.type === 'example' ? `<div class="demobadge" title="This hand plays itself: press Autoplay, or step through with Next.">${s.line === 'bad' ? 'Demo: the careless line' : s.line === 'good' ? 'Demo: played properly' : 'Demo'}</div>` : '';
   $('#table').innerHTML = `<div class="felt">${demo}${prompt}${hands}<div class="centre">${centre}</div>${contract}<div class="compass">${(['top', 'left', 'right', 'bottom'] as const).map(p => `<span class="c-${p}">${seatAt(s.student, p)}</span>`).join('')}</div></div>`;
   $('#table').querySelectorAll<HTMLButtonElement>('[data-play]').forEach(b => b.onclick = () => studentPick(b.dataset.play!));
 }
@@ -1226,7 +1235,8 @@ function renderStudentCard(L: Loaded, pos: Pos) {
     if (S.mode === 'student') progSet(s.id, { right, total: judged.length });
     const stu = S.mode === 'student', nx = stu ? nextInSet() : (S.cur < S.hands.length - 1 ? S.cur + 1 : -1);
     const lastOfSet = stu && nx < 0 && setOf(s.lesson).length > 1;
-    parts.push(`<p>${prose(s.playRecap)}</p>${scoreHTML(L)}<div class="row"><button class="btn" id="again">Play it again</button><button class="btn" data-print>Print this hand</button>${stu ? `<button class="btn" id="backlesson">Back to the lesson</button>` : ''}${nx >= 0 ? `<button class="btn primary" id="nexthand" data-i="${nx}">Next hand</button>` : lastOfSet ? '<button class="btn primary" id="finish">Finish the lesson</button>' : ''}</div>`);
+    const tw = twinOf(s), badLine = s.line === 'bad' && tw >= 0, goodLine = s.line === 'good' && tw >= 0;
+    parts.push(`<p>${prose(s.playRecap)}</p>${scoreHTML(L)}<div class="row"><button class="btn" id="again">${s.type === 'example' ? 'Watch it again' : 'Play it again'}</button>${goodLine ? `<button class="btn" data-twin="${tw}">Replay the careless line</button>` : ''}${badLine ? `<button class="btn primary" data-twin="${tw}">Now watch it played properly</button>` : ''}<button class="btn" data-print>Print this hand</button>${stu ? `<button class="btn" id="backlesson">Back to the lesson</button>` : ''}${badLine ? '' : nx >= 0 ? `<button class="btn primary" id="nexthand" data-i="${nx}">Next hand</button>` : lastOfSet ? '<button class="btn primary" id="finish">Finish the lesson</button>' : ''}</div>`);
   }
   $('#stepcard').innerHTML = parts.join('');
   $('#stepcard').querySelectorAll<HTMLButtonElement>('[data-print]').forEach(b => b.onclick = printHand);
@@ -1246,6 +1256,7 @@ function renderStudentCard(L: Loaded, pos: Pos) {
     S.lp.checked = true; render();
   };
   const ag = document.querySelector<HTMLButtonElement>('#again'); if (ag) ag.onclick = restart;
+  document.querySelectorAll<HTMLButtonElement>('#stepcard [data-twin]').forEach(b => b.onclick = () => S.mode === 'student' ? playHand(Number(b.dataset.twin)) : selectHand(Number(b.dataset.twin)));
   const nh = document.querySelector<HTMLButtonElement>('#nexthand'); if (nh) nh.onclick = () => S.mode === 'student' ? playHand(Number(nh.dataset.i)) : selectHand(Number(nh.dataset.i));
   const fin = document.querySelector<HTMLButtonElement>('#finish'); if (fin) fin.onclick = () => { S.view = 'wrap'; render(); window.scrollTo(0, 0); };
   const bl = document.querySelector<HTMLButtonElement>('#backlesson'); if (bl) bl.onclick = () => openLesson(L.script!.lesson);
@@ -1257,6 +1268,8 @@ function renderStudentCard(L: Loaded, pos: Pos) {
 // What Next does once the hand is over: move on to the next hand (or finish the lesson), else nothing.
 function endAction(): { label: string; run: () => void } | null {
   const L = S.hands[S.cur]; if (!L?.steps.length || S.step < L.steps.length - 1) return null;
+  const tw = twinOf(L.script!);
+  if (L.script!.line === 'bad' && tw >= 0) return { label: 'Now watch it played properly', run: () => S.mode === 'student' ? playHand(tw) : selectHand(tw) };
   if (S.mode === 'student') {
     const nx = nextInSet();
     if (nx >= 0) return { label: 'Next hand', run: () => playHand(nx) };

@@ -1,0 +1,65 @@
+# Card Combinations (lesson 14), Example 9A: bad line, good line pair with L14-09B (same deal).
+# Mike's avoidance hand (North's SPADE 3 removed: his draft gave North 14 cards). Nine-card club fit missing the Q. Careless line: K then A (nine never) leaves West's Q to win and cash hearts.
+title: Keep West off lead
+id: L14-09A
+type: example
+lesson: 14
+concepts: 14.9
+line: bad
+twin: L14-09B
+student: S
+board: 24
+dealer: W
+vulnerable: none
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A9     73     AQ754  KJ92
+  E  KQT863 65     JT32   3
+  S  J5     A84    K96    AT764
+  W  742    KQJT92 8      Q85
+
+auction:
+  W 2H     = A weak two-bid: a good 6-card heart suit and not much else. (The opponents' tool; see Preemptive Bidding.)
+  N 3D     = An opening hand and a good diamond suit
+  E Pass
+  S 3NT    = A heart stopper and enough for game
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  West opened a weak 2♥, partner overcalled 3♦, and you bid 3NT with your
+  heart stopper. You are declarer, and West will lead to the first trick. This
+  is a demonstration: watch.
+
+play:
+  1   W HK  N H3  E H6  S H4
+      note: Duck the first heart. If you win it, West can cash all his remaining hearts the moment his side gets in.
+  2   W HQ  N H7  E H5  S HA
+      note: You can afford to win the second heart: East has none left, so she can't lead one back to West. West still has four good hearts, so he is the dangerous opponent. Now the clubs. You have nine of them, missing the queen. In this run we'll follow the rule of thumb and play for the drop.
+      pause
+  3   S C4  W C5  N CK  E C3
+      CK key: The careless plan: the king, then back to the ace, hoping the queen falls.
+  4   N C2  E S3  S CA  W C8
+      note: East shows out, so West still has the queen, and you can't play another club without letting him in with it. You must find your tricks elsewhere.
+      pause
+  5   S D6  W D8  N DA  E D2
+  6   N D4  E D3  S DK  W S2
+      note: West shows out of diamonds too. East has the ♦J and ♦T left, so you have only three diamond tricks.
+  7   S D9  W S4  N DQ  E DT
+  8   N D5  E DJ  S H8  W S7
+      note: Losing a diamond to East is safe, since she has no hearts, and dummy's 7 is now a winner. But that makes only eight. The ninth would have to come from clubs, and West's queen guards them.
+  9   E SK  S S5  W H2  N SA
+  10  N D7  E S6  S SJ  W H9
+  11  N CJ  E S8  S C6  W CQ
+      note: In the end you have to lead clubs, and West's queen wins.
+  12  W HJ  N C9  E ST  S C7
+  13  W HT  N S9  E SQ  S CT
+      note: 8 tricks: 3NT down one.
+
+play recap:
+  Nothing unusual happened: a 3-1 club split and a 4-1 diamond split. But
+  together they meant you needed one more trick from the clubs, and the only
+  way to get it was to let West in. With nine cards, playing for the drop is
+  usually right. Here the right question was a different one: which opponent
+  can hurt you? Next, the same deal again.

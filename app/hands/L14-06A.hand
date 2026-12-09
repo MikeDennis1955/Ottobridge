@@ -1,0 +1,58 @@
+# Card Combinations (lesson 14), Example 6A: bad line, good line pair with L14-06B (same deal).
+# K942 opposite A76, need 3 tricks, dummy has no other entry. Careless line: K, A, then lose the third round with dummy's winner stranded.
+title: Which way home?
+id: L14-06A
+type: example
+lesson: 14
+concepts: 14.6
+line: bad
+twin: L14-06B
+student: S
+board: 13
+dealer: N
+vulnerable: both
+
+deal:            # spades  hearts  diamonds  clubs
+  N  8765   K942   8643   5
+  E  QJT    J53    QJT9   764
+  S  AK4    A76    AK2    AK32
+  W  932    QT8    75     QJT98
+
+auction:
+  N Pass
+  E Pass
+  S 3NT    = 24-26 points, balanced
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  You opened 3NT, and that ended the auction. You are declarer, and West will
+  lead to the first trick. This is a demonstration: watch.
+
+play:
+  1   W CQ  N C5  E C4  S CK
+      note: Eight tricks on top: two spades, two diamonds, two clubs, and the ♥A and ♥K. If the hearts split 3-3, dummy's fourth heart is the ninth. You'll lose one round of hearts along the way, and dummy has no way in except hearts. In this run we'll play it the careless way.
+      pause
+  2   S H6  W H8  N HK  E H3
+      HK key: The careless play: dummy's king first. Now dummy has only small hearts left.
+  3   N H2  E H5  S HA  W HT
+  4   S H7  W HQ  N H4  E HJ
+      note: Hearts split 3-3, so dummy's ♥9 is a winner. But West won the third round, and dummy has no way in. The winner is stranded.
+      pause
+  5   W CJ  N S5  E C6  S CA
+  6   S SA  W S2  N S6  E ST
+  7   S SK  W S3  N S7  E SJ
+  8   S DA  W D5  N D3  E D9
+  9   S DK  W D7  N D4  E DT
+      note: Eight tricks, and nowhere to find a ninth.
+  10  S D2  W C8  N D6  E DJ
+  11  E DQ  S C2  W C9  N D8
+  12  E SQ  S S4  W S9  N S8
+  13  E C7  S C3  W CT  N H9
+      note: 8 tricks: 3NT down one.
+
+play recap:
+  You took the ace and king of hearts in the wrong order: the king first, so
+  the third round was lost from your hand, with dummy's 9 a winner and no way
+  to reach it. Next, the same deal again.

@@ -1,0 +1,60 @@
+# Card Combinations (lesson 14), Example 6B: the good line of the pair (same deal as L14-06A).
+# K942 opposite A76: duck a round, then the A, then the K, and the long card wins in dummy.
+title: Which way home?, played properly
+id: L14-06B
+type: example
+lesson: 14
+concepts: 14.6
+line: good
+twin: L14-06A
+student: S
+board: 13
+dealer: N
+vulnerable: both
+
+deal:            # spades  hearts  diamonds  clubs
+  N  8765   K942   8643   5
+  E  QJT    J53    QJT9   764
+  S  AK4    A76    AK2    AK32
+  W  932    QT8    75     QJT98
+
+auction:
+  N Pass
+  E Pass
+  S 3NT    = 24-26 points, balanced
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  The same deal, the same auction, the same opening lead. This time watch the
+  hearts.
+
+play:
+  1   W CQ  N C5  E C4  S CK
+      note: Eight tricks on top, and dummy's fourth heart is the ninth if hearts split 3-3. You'll lose one round of hearts along the way. The question is which round, because dummy has no way in except hearts.
+      pause
+  2   S H6  W H8  N H2  E H3
+      H2 key: Duck the first round: low from both hands.
+  3   W CJ  N S5  E C6  S CA
+  4   S HA  W HT  N H4  E H5
+      note: Now the ace from your hand...
+  5   S H7  W HQ  N HK  E HJ
+      note: ...and the king last, so the third round is won in dummy. Everyone has followed three times.
+  6   N H9  E C7  S C2  W S9
+      note: Dummy's last heart is the ninth trick.
+  7   N S6  E ST  S SA  W S2
+  8   S SK  W S3  N S7  E SJ
+  9   S DA  W D5  N D3  E D9
+  10  S DK  W D7  N D4  E DT
+      note: Nine tricks. The defenders take the rest.
+  11  S D2  W C8  N D6  E DJ
+  12  E DQ  S C3  W C9  N D8
+  13  E SQ  S S4  W CT  N S8
+      note: 9 tricks: 3NT made.
+
+play recap:
+  Two pieces of timing. Duck the round you must lose, early, as in Example 4.
+  Then cash the honors so the suit ends in the hand with the long card: the
+  ace from your hand, then the king, then dummy's 9. Before you start, check
+  that you really need that third trick; here you did.

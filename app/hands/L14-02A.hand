@@ -1,0 +1,60 @@
+# Card Combinations (lesson 14), Example 2A: bad line, good line pair with L14-02B (same deal).
+# A82 opposite KQT75, need 5 tricks; East has J964. Careless line: dummy's ace first, so when West shows out you are in the wrong hand.
+title: The jack that got away
+id: L14-02A
+type: example
+lesson: 14
+concepts: 14.2
+line: bad
+twin: L14-02B
+student: S
+board: 3
+dealer: S
+vulnerable: EW
+
+deal:            # spades  hearts  diamonds  clubs
+  N  8643   865    A82    743
+  E  T92    KJ7    J964   865
+  S  AK7    AQ4    KQT75  A2
+  W  QJ5    T932   3      KQJT9
+
+auction:
+  S 2NT    = 21-23 points, balanced
+  W Pass
+  N 3NT    = 4+ points: enough for game opposite 21-23
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You opened 2NT and partner raised to game. You are declarer, and West will
+  lead to the first trick. This is a demonstration: watch.
+
+play:
+  1   W CK  N C3  E C5  S CA
+      note: Four tricks outside diamonds: two spades, a heart and a club. You need all five diamonds, and the only card that can stop you is the jack. If the suit splits 3-2 any order works. If one defender has four diamonds to the jack, the order matters. In this run we'll play it the careless way.
+      pause
+  2   S D5  W D3  N DA  E D4
+      DA key: The careless play: dummy's ace on the first round. Dummy has no other way in, so that was dummy's last chance to lead a diamond.
+  3   N D2  E D6  S DK  W H2
+      note: West shows out. East started with four diamonds to the jack and still holds ♦J9. Your ♦QT sit right over them, and a finesse of the 10 would win. But a finesse needs a lead from dummy, and dummy has no way back in.
+      pause
+  4   S DQ  W H3  N D8  E D9
+  5   S DT  W H9  N C4  E DJ
+      note: East's jack takes a trick.
+  6   E C8  S C2  W C9  N C7
+      note: And now the defenders run their clubs.
+  7   W CQ  N S3  E C6  S S7
+  8   W CJ  N S4  E S2  S H4
+  9   W CT  N S6  E S9  S HQ
+  10  W HT  N H5  E H7  S HA
+  11  S SA  W S5  N S8  E ST
+  12  S SK  W SJ  N H6  E HJ
+  13  S D7  W SQ  N H8  E HK
+      note: 8 tricks: 3NT down one.
+
+play recap:
+  East's diamonds were J964, and you could have caught the jack: the ♦QT
+  were sitting over it. But the bad split showed up only on the second round,
+  and by then dummy's ace was gone and you were in the wrong hand. Next, the
+  same deal, with the diamonds played in a better order.

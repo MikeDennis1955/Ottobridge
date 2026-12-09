@@ -6,8 +6,7 @@ export const MENUS: Menu[] = [
   {
     key: 'beginning', title: 'Beginning',
     goal: 'The classic way to bid and play: four-card majors and strong two-bids, the style most of us learned around the kitchen table. When you finish these lessons you should be able to sit down at a party or rubber-bridge game and hold your own. You will count your points, open and respond, find a fit and settle on a sensible contract, and get into the auction when the opponents open. As declarer you will make a plan before you play, count your winners and losers, set up long suits, and take a finesse. No conventions except one, the takeout double: everything else you bid means what it says.',
-    lessons: [1, 2, 3, 4, 13],
-    planned: ['Card Combinations'],
+    lessons: [1, 2, 3, 4, 14, 13],
   },
   {
     key: 'int-bidding', title: 'Intermediate Bidding',

@@ -1,0 +1,62 @@
+# Card Combinations (lesson 14), Example 2B: the good line of the pair (same deal as L14-02A).
+# A82 opposite KQT75: a top honor from the long hand first, then over to the ace, so you are in dummy when you learn about a 4-1 split.
+title: The jack that got away, played properly
+id: L14-02B
+type: example
+lesson: 14
+concepts: 14.2
+line: good
+twin: L14-02A
+student: S
+board: 3
+dealer: S
+vulnerable: EW
+
+deal:            # spades  hearts  diamonds  clubs
+  N  8643   865    A82    743
+  E  T92    KJ7    J964   865
+  S  AK7    AQ4    KQT75  A2
+  W  QJ5    T932   3      KQJT9
+
+auction:
+  S 2NT    = 21-23 points, balanced
+  W Pass
+  N 3NT    = 4+ points: enough for game opposite 21-23
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  The same deal, the same auction, the same opening lead. This time watch
+  which hand wins the second diamond.
+
+play:
+  1   W CK  N C3  E C5  S CA
+      note: You need all five diamonds, and only the jack can stop you. You'll find out about a bad split on the second round, when someone shows out. So plan to win that second round in dummy, with the ace, where you can lead through East if you need to.
+      pause
+  2   S DK  W D3  N D2  E D4
+      DK key: A top honor from your hand first, keeping dummy's ace for the second round.
+  3   S D5  W H2  N DA  E D6
+      note: West shows out. East started with four diamonds to the jack and has ♦J9 left. This time you are in dummy, so you can lead through her.
+      pause
+  4   N D8  E D9  S DT  W H3
+      note: East plays the 9, so the 10 is enough.
+  5   S DQ  W H9  N C4  E DJ
+      note: The queen drops East's jack, and your 7 is the fifth diamond trick.
+  6   S D7  W HT  N C7  E C6
+  7   S SA  W S5  N S3  E S2
+  8   S SK  W SJ  N S4  E S9
+  9   S HA  W C9  N H5  E H7
+      note: Nine tricks. The defenders take the rest.
+  10  S S7  W SQ  N S6  E ST
+  11  W CQ  N S8  E C8  S C2
+  12  W CJ  N H6  E HJ  S H4
+  13  W CT  N H8  E HK  S HQ
+      note: 9 tricks: 3NT made.
+
+play recap:
+  The rule: don't assume the suit will split nicely. Ask where the bad split
+  could be caught, and arrange to be in the right hand when you find out. With
+  ♦A82 opposite ♦KQT75, a top honor from your hand first, then over to the
+  ace, keeps a finesse against East's jack. If West had held the four
+  diamonds, nothing would have worked, and nothing was lost by trying.
