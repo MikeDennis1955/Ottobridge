@@ -555,7 +555,7 @@ export const LESSONS: Lesson[] = [
       }
     ],
     "outro": [
-      "The Play of the Hand At Bridge, by Louis Watson, is widely considered the definitive work on the subject. Of relevance to the subject of this lesson, it provides a comprehensive catalog of card combinations and the correct way to play them."
+      "[The Play of the Hand at Contract Bridge](https://www.amazon.com/dp/0064632091), by Louis Watson, is widely considered the definitive work on the subject. Of relevance to the subject of this lesson, it provides a comprehensive catalog of card combinations and the correct way to play them."
     ]
   },
   {
