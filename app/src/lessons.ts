@@ -553,6 +553,9 @@ export const LESSONS: Lesson[] = [
           "If you break this suit (lead it first), you're unlikely to take a trick, whereas if the opponents break the suit, you're guaranteed to win a trick, regardless of how the opponents' A and K are divided. If you do absolutely need to develop a trick in this suit, lead toward the Q, and when you get in after that loses, lead back toward the J. This will work whenever one defender holds the A and K in the same hand, but we can discount that holding in West's hand, because he would very likely have led one of those honors in the first place."
         ]
       }
+    ],
+    "outro": [
+      "The Play of the Hand At Bridge, by Louis Watson, is widely considered the definitive work on the subject. Of relevance to the subject of this lesson, it provides a comprehensive catalog of card combinations and the correct way to play them."
     ]
   },
   {
