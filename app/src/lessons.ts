@@ -390,7 +390,7 @@ export const LESSONS: Lesson[] = [
         ]
       },
       {
-        "note": "**Bad line, good line.** Most examples below come with a demonstration deal that plays itself twice: first the careless way, then properly. The cards and the defenders' plays are the same both times; only declarer's choices change. Press the yellow-edged button to watch, and use Next or Autoplay at the table."
+        "note": "**Bad line, good line.** Most of the examples in this lesson play through the same hand twice, once with the key misplay and then properly on the replay. The cards and the defenders' plays are the same both times; only declarer's choices change. Press the yellow-edged button to watch, and use Next or Autoplay at the table."
       }
     ],
     "concepts": [
