@@ -35,29 +35,23 @@ auction recap:
 
 play:
   1   W SQ  N SA  E S3  S S2
-      note: Count your tricks: two spades, two hearts, and the diamonds. Five diamond tricks would make nine. Dummy has ♦AQ5, you have ♦KJ862, and your hand has no way back in except diamonds. So the question is which diamond to play first. In this run we'll play it the careless way.
+      note: Two spades, two hearts and five diamonds make nine, and your hand has no way in except diamonds. In this run declarer plays the diamonds carelessly. Watch the next three tricks closely.
       pause
   2   N D5  E D3  S DK  W D9
-      D5 key: The careless play: dummy's 5 to your king. It looks harmless. The A, K, Q and J are all winners, so what does the order matter?
   3   S D2  W DT  N DA  E D4
-      note: Now a diamond over to dummy's ace...
   4   N DQ  E D7  S D6  W C2
-      note: ...and the queen. Both defenders followed twice, so your ♦J and ♦8 are winners. But you are in dummy, dummy has no diamonds left, and your hand has no other way in. Those two winners are stranded. The suit is blocked.
+      note: The diamonds split 3-2, so your ♦J and ♦8 are winners. But declarer played the king first, so dummy's ace and queen won the next two tricks. Now you are in dummy with no diamonds left, and your hand has no other way in. The suit is blocked, the two winners are stranded, and the defenders get time to set up their spades.
       pause
   5   N CQ  E C5  S C4  W CA
-      note: Seven tricks in sight, so you need two club tricks, and the defenders hold the ace and king. West wins the ace.
   6   W SJ  N SK  E S4  S S5
-      note: West knocks out dummy's last spade stopper.
   7   N CJ  E CK  S C7  W C6
-      note: East wins the club king and has a spade left to lead back.
   8   E S6  S S7  W ST  N C3
   9   W S9  N C9  E H3  S H2
   10  W S8  N H7  E H4  S H5
-      note: West's spades are all winners.
   11  W H6  N HK  E HT  S H8
   12  N HA  E HQ  S DJ  W H9
   13  N CT  E C8  S D8  W HJ
-      note: 8 tricks: 3NT down one, with two good diamonds still in your hand.
+      note: 8 tricks: down one, with two good diamonds still in your hand.
 
 play recap:
   Nothing went wrong with the cards. The diamonds split 3-2 and five diamond

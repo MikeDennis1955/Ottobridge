@@ -1304,9 +1304,18 @@ function nextTrick(dir: 1 | -1) {
   go(i);
 }
 /** Autoplay pace (Mike, 2026-12-01): about 1.7 s per card, 2.5 s to look at a finished trick, 1.2 s per call. */
+/** A step that shows a note waits long enough to read it (Mike, 2026-12-09): at least 4 s, plus about 0.3 s a word past the first dozen, up to 15 s. */
 function autoDelay(L: Loaded): number {
   const st = L.steps[S.step];
-  return st?.kind === 'card' ? (st.c === 3 ? 2500 : 1700) : 1200;
+  const base = st?.kind === 'card' ? (st.c === 3 ? 2500 : 1700) : 1200;
+  let text = '';
+  if (st?.kind === 'card') {
+    const tr = L.script!.play[st.t], pc = tr.cards[st.c];
+    text = [pc.key, st.c === 3 ? tr.note : ''].filter(Boolean).join(' ');
+  } else if (st?.kind === 'call') text = L.script!.auction[st.i].key ?? '';
+  if (!text) return base;
+  const words = text.split(/\s+/).length;
+  return Math.max(base, Math.min(15000, 4000 + Math.max(0, words - 12) * 300));
 }
 function toggleAuto() {
   if (S.playing) { clearTimeout(S.playing); S.playing = 0; render(); return; }

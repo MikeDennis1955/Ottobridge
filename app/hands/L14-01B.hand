@@ -34,24 +34,19 @@ auction recap:
 
 play:
   1   W SQ  N SA  E S3  S S2
-      note: Two spades, two hearts and five diamonds make nine. Your hand has no way in except diamonds, so plan the whole suit before you touch it: dummy's honors go first, and the last trick in the suit has to be won in your hand.
+      note: Same deal, played properly. Your hand has no way in except diamonds, so plan the whole suit before you touch it: dummy's honors go first, so the last diamond trick is won in your hand. Watch the next three tricks.
       pause
   2   N DA  E D3  S D2  W D9
-      DA key: The ace from the short side first.
   3   N DQ  E D4  S D6  W DT
-      note: Then the queen. Dummy's last diamond is the little 5.
   4   N D5  E D7  S DK  W C2
-      note: The 5 crosses to your king, and you are in the right hand. This is the moment the careless line went wrong: there, dummy won this trick with the queen.
+      note: Ace, queen, then the little 5 across to your king: you are in the right hand, with the ♦J and ♦8 still to cash. This is where the careless line went wrong. There, dummy won this trick with the queen and the suit was blocked.
       pause
   5   S DJ  W C6  N C3  E H3
   6   S D8  W H6  N C9  E C5
-      note: Five diamond tricks.
   7   S H2  W H9  N HA  E H4
-      note: Now cash the rest of your winners. That makes nine.
   8   N HK  E HT  S H5  W HJ
   9   N SK  E S4  S S5  W S8
   10  N CQ  E C8  S C4  W CA
-      note: Nine tricks are in. Dummy has only clubs and a small heart left, so the defenders take the rest.
   11  W SJ  N CJ  E S6  S S7
   12  W ST  N CT  E HQ  S H8
   13  W S9  N H7  E CK  S C7
