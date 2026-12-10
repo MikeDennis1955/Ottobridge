@@ -48,7 +48,7 @@ planning:
   remind: Dummy is short in diamonds and you are short in hearts.
 play:
   1   W HK  N HA  E H2  S H7
-      note: Dummy has one diamond and you have one heart, so this hand wants a crossruff: ruff diamonds in dummy and hearts in your hand. You'll need nearly all your trumps for that. Start by taking two rounds of trumps.
+      note: Dummy has one diamond and you have one heart. What are your trumps for on this hand, and how many rounds of trumps can you afford to draw?
   2   N S2  E S6  S SA  W S4
       note: A trump to your ace.
   3   S S3  W S5  N SK* E S9

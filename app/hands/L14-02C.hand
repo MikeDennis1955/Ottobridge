@@ -41,7 +41,7 @@ planning:
   remind: Which diamond could stop you, and where would it have to be for you to catch it?
 play:
   1   W SK  N S4  E S3  S SA
-      note: Four tricks outside diamonds, so you need all five diamonds. Only the jack can stop you. Dummy's ♦K is its only way in, so plan the diamonds now: you want to be in dummy on the second round, when you find out about a bad split.
+      note: Four tricks outside diamonds, so you need all five diamonds. Only the jack can stop you. Dummy's ♦K is its only way in. If someone shows out on the second round of diamonds, which hand do you want to be in?
   2   S DA* W D6  N D2  E D7
       note: Start with the ace from your hand.
       DA key: A high diamond from the hand with the ace and queen first, keeping dummy's king for the second round. The queen would do as well.

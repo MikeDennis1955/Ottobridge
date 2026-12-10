@@ -45,7 +45,7 @@ play:
       H4 key: Duck. If East started with only two hearts, she'll have none left after the next round.
       H4 not HA: If you win now, East keeps a heart to lead back to West whenever she gets in. Duck once.
   2   W HQ  N H3  E HT  S HA
-      note: Eight tricks on top, and the ninth has to come from clubs. You can finesse for the queen either way. West is the dangerous opponent, with his good hearts. East has none left. So finesse in the direction that lets only East win.
+      note: Eight tricks on top, and the ninth has to come from clubs. You can finesse for the queen either way. Which opponent can hurt you if he gets in?
   3   S C2  W C6  N CJ* E C7
       note: Lead toward dummy and finesse the jack.
       CJ key: West played low, so the jack goes in. If East wins with the queen, she can't hurt you.

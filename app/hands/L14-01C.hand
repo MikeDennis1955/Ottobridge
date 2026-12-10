@@ -39,7 +39,7 @@ planning:
   remind: Dummy's only way in is diamonds. Which diamond honors should go first?
 play:
   1   W SQ  N S2  E S3  S SK
-      note: Five diamonds, two spades and two hearts make nine. Dummy has no way in except diamonds, so the diamonds have to end in dummy: play your own honors first.
+      note: Five diamonds, two spades and two hearts make nine. Dummy has no way in except diamonds. Before you touch them: which hand must win the last diamond trick?
   2   S DK* W D8  N D2  E D4
       note: Start with the king.
       DK key: The honors from the short side first.

@@ -40,7 +40,7 @@ planning:
   remind: Dummy's only way in is diamonds. When should you lose the diamond trick you can't avoid?
 play:
   1   W SQ  N S2  E S3  S SK
-      note: Seven tricks on top. Dummy's diamonds can bring in two more if they split 3-3, but you'll have to lose one round, and dummy has no way in except diamonds. So lose that round first, while dummy still holds the ace and king.
+      note: Seven tricks on top. Dummy's diamonds can bring in two more if they split 3-3, but you'll have to lose one round, and dummy has no way in except diamonds. Which round should you lose?
   2   S D3  W D6  N D4* E D2
       note: Duck the first diamond: low from both hands.
       D4 key: Duck. Dummy keeps the ace and king as its way back in.
