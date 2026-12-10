@@ -32,27 +32,23 @@ auction recap:
 
 play:
   1   W CQ  N C5  E C4  S CK
-      note: Eight tricks on top: two spades, two diamonds, two clubs, and the ♥A and ♥K. If the hearts split 3-3, dummy's fourth heart is the ninth. You'll lose one round of hearts along the way, and dummy has no way in except hearts. In this run we'll play it the careless way.
-      pause
+      note: Eight tricks on top, and dummy's fourth heart is the ninth if hearts split 3-3. You must lose a round, and dummy has no way in except hearts. In this run declarer starts with dummy's king. Watch the next three tricks closely.
   2   S H6  W H8  N HK  E H3
-      HK key: The careless play: dummy's king first. Now dummy has only small hearts left.
   3   N H2  E H5  S HA  W HT
   4   S H7  W HQ  N H4  E HJ
-      note: Hearts split 3-3, so dummy's ♥9 is a winner. But West won the third round, and dummy has no way in. The winner is stranded.
-      pause
+      note: Hearts split 3-3, so dummy's ♥9 is a winner. But with the king gone first, the third round was lost while dummy held only small hearts, and now dummy has no way in. The winner is stranded.
   5   W CJ  N S5  E C6  S CA
   6   S SA  W S2  N S6  E ST
   7   S SK  W S3  N S7  E SJ
   8   S DA  W D5  N D3  E D9
   9   S DK  W D7  N D4  E DT
-      note: Eight tricks, and nowhere to find a ninth.
   10  S D2  W C8  N D6  E DJ
   11  E DQ  S C2  W C9  N D8
   12  E SQ  S S4  W S9  N S8
   13  E C7  S C3  W CT  N H9
-      note: 8 tricks: 3NT down one.
 
 play recap:
+  8 tricks: 3NT down one.
   You took the ace and king of hearts in the wrong order: the king first, so
   the third round was lost from your hand, with dummy's 9 a winner and no way
   to reach it. Next, the same deal again.

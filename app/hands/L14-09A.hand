@@ -34,30 +34,23 @@ auction recap:
 
 play:
   1   W HK  N H3  E H6  S H4
-      note: Duck the first heart. If you win it, West can cash all his remaining hearts the moment his side gets in.
   2   W HQ  N H7  E H5  S HA
-      note: You can afford to win the second heart: East has none left, so she can't lead one back to West. West still has four good hearts, so he is the dangerous opponent. Now the clubs. You have nine of them, missing the queen. In this run we'll follow the rule of thumb and play for the drop.
-      pause
+      note: You ducked the first heart and won the second. West has four good hearts and East has none, so West is the one opponent who must not get in. Now the clubs: nine, missing the queen. In this run declarer follows nine never and plays for the drop. Watch the next two tricks.
   3   S C4  W C5  N CK  E C3
-      CK key: The careless plan: the king, then back to the ace, hoping the queen falls.
   4   N C2  E S3  S CA  W C8
-      note: East shows out, so West still has the queen, and you can't play another club without letting him in with it. You must find your tricks elsewhere.
-      pause
+      note: East shows out, so West still has the ♣Q, and another club would let him in to run his hearts. Declarer tries the diamonds instead, but they split 4-1 and give only four tricks. That's eight, and in the end West's queen wins a club.
   5   S D6  W D8  N DA  E D2
   6   N D4  E D3  S DK  W S2
-      note: West shows out of diamonds too. East has the ♦J and ♦T left, so you have only three diamond tricks.
   7   S D9  W S4  N DQ  E DT
   8   N D5  E DJ  S H8  W S7
-      note: Losing a diamond to East is safe, since she has no hearts, and dummy's 7 is now a winner. But that makes only eight. The ninth would have to come from clubs, and West's queen guards them.
   9   E SK  S S5  W H2  N SA
   10  N D7  E S6  S SJ  W H9
   11  N CJ  E S8  S C6  W CQ
-      note: In the end you have to lead clubs, and West's queen wins.
   12  W HJ  N C9  E ST  S C7
   13  W HT  N S9  E SQ  S CT
-      note: 8 tricks: 3NT down one.
 
 play recap:
+  8 tricks: 3NT down one.
   Nothing unusual happened: a 3-1 club split and a 4-1 diamond split. But
   together they meant you needed one more trick from the clubs, and the only
   way to get it was to let West in. With nine cards, playing for the drop is

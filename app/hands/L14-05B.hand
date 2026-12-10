@@ -36,24 +36,21 @@ play:
   1   W CA  N C3  E C7  S C2
   2   W CK  N C4  E C6  S C5
   3   W SJ  N S4  E S2  S SA
-      note: The defenders have two club tricks, and they'll get the ♥A. That's three, and there's no fourth: you have no diamond losers at all. Once the ace and king have won, there are no diamonds left in your hand. So two diamond tricks are all you need.
-      pause
+      note: Same deal, played properly. Two club tricks and the ♥A make three for the defenders. You hold only two diamonds, so there is no diamond loser and no reason to duck. Draw trumps instead. Watch the next three tricks.
   4   S HK  W H6  N H2  E HA
-      HK key: No duck. Start on the trumps instead.
   5   E S8  S SK  W S9  N S6
   6   S HQ  W H7  N H3  E H5
-      note: The defenders' trumps are gone.
+      note: Trumps are drawn, and the defenders never got a diamond trick. The ace and king of diamonds are all you need from the suit.
   7   S SQ  W ST  N S7  E S3
   8   S D4  W D7  N DA  E D6
   9   N DK  E DT  S D8  W D9
-      note: Two diamond tricks, which is all you needed.
   10  N D5  E DQ  S HJ  W DJ
   11  S HT  W CT  N H4  E S5
   12  S H9  W C9  N D3  E CJ
   13  S H8  W C8  N D2  E CQ
-      note: 10 tricks: 4♥ made.
 
 play recap:
+  10 tricks: 4♥ made.
   The same diamonds as Example 4, and the opposite advice. The suit is only
   part of the hand. In a trump contract you're usually counting losers, and
   ducking a round of a suit where you have none just adds one.

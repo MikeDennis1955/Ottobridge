@@ -34,28 +34,23 @@ auction recap:
 
 play:
   1   W HK  N HA  E H2  S H5
-      note: West leads from a long, strong heart suit, and once dummy's ace is gone you have nothing left to stop it. So you can't afford to lose the lead. Count: a heart, two spades, a diamond, and you need all five clubs. You're in dummy, so start with the queen: if East has the king, the finesse wins.
   2   N CQ  E C5  S C4  W C2
-      note: East plays low, so the queen wins. You're still in dummy, so repeat the finesse with the jack.
   3   N CJ  E CK  S CA  W D6
-      note: This time East covers and West shows out. East started with ♣K965 and still holds the 9 and 6. Your ♣T8 sit over them, but which hand should lead the next club? In this run we'll play it the careless way.
-      pause
+      note: The queen won, and on the jack East covered and West showed out. East still holds ♣9 and ♣6 behind your ♣T8. Which hand should lead the next club? In this run declarer just leads from hand. Watch the next two tricks.
   4   S CT  W D9  N C3  E C6
-      CT key: The careless play: the 10 from your hand. It wins, but East still has the 9, and now you're the one who has to lead.
   5   S C8  W DT  N D2  E C9
-      note: East's 9 wins, and she has a heart to lead back.
+      note: The 10 won, but East still had the 9, and declarer had to lead the next club from hand. East's 9 won, and she leads a heart back: once dummy's ♥A was gone, West's hearts were ready to run. The next club needed to come from dummy, through East.
   6   E H3  S H8  W H9  N H4
   7   W HQ  N D5  E H6  S D3
   8   W HJ  N D7  E D4  S DJ
   9   W HT  N D8  E S3  S C7
   10  W H7  N S2  E DQ  S S5
-      note: West's hearts all win.
   11  W S4  N S6  E ST  S SQ
   12  S SA  W S8  N S9  E S7
   13  S DA  W SJ  N SK  E DK
-      note: 7 tricks: 3NT down two.
 
 play recap:
+  7 tricks: 3NT down two.
   You handled the finesse well: the queen, then the jack, and East's king was
   caught. The careless moment came after that. East still had the ♣9 behind
   your ♣T8, and the club you needed was a lead from dummy through her. Leading

@@ -33,29 +33,23 @@ auction recap:
 
 play:
   1   W HK  N H3  E H6  S H4
-      note: Duck the first heart, so that East will have none left to lead back.
   2   W HQ  N H7  E H5  S HA
-      note: West is the dangerous opponent: four good hearts. East has none. So when you have to give up a trick, give it to East. The clubs are where that choice is made. You have nine, missing the queen.
-      pause
+      note: Same deal, played properly. West has four good hearts and East has none, so if you must lose a club, lose it to East. Cash the ace, then finesse the jack: if it loses, it loses to safe East. Watch the next three tricks.
   3   S CA  W C5  N C2  E C3
-      CA key: Cash the ace first. If East's singleton were the queen, it would fall now.
   4   S C4  W C8  N CJ  E S3
-      CJ key: West plays low, so finesse the jack. If it loses, it loses to East, and East can't hurt you. Here West had the queen, so the jack wins.
   5   N CK  E S6  S C6  W CQ
-      note: The king drops West's queen. That's four club tricks so far, and a fifth to come.
+      note: The finesse won and the king dropped West's queen. Five club tricks, and West never got in. Had the finesse lost to East, you would still have been safe.
   6   N C9  E S8  S C7  W H2
   7   N DA  E D2  S D6  W D8
   8   N D4  E D3  S DK  W S2
-      note: West shows out of diamonds, but it doesn't matter now.
   9   S CT  W H9  N D5  E ST
   10  S D9  W HT  N DQ  E DT
   11  N SA  E SQ  S S5  W S4
-      note: Ten tricks. The defenders take the rest.
   12  N D7  E DJ  S H8  W HJ
   13  E SK  S SJ  W S7  N S9
-      note: 10 tricks: 3NT made with an overtrick.
 
 play recap:
+  10 tricks: 3NT made with an overtrick.
   The plan came from the hearts: East couldn't hurt you, West could. So you
   played the clubs to keep West off lead. If East had held the queen, she
   would have won the jack, but she'd have had no heart to lead, and you'd

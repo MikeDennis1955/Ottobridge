@@ -35,30 +35,23 @@ auction recap:
 
 play:
   1   W SQ  N S5  E S2  S SK
-      note: Seven tricks on top, and dummy's diamonds can make it nine if they split 3-3. You will have to lose one round of diamonds whatever you do. The question is when, because dummy has no way in except diamonds.
-      pause
+      note: Same deal, played properly. You must lose one round of diamonds, so lose it first, by ducking, and dummy keeps the ace and king. Watch the next four tricks.
   2   S D4  W D3  N D2  E D8
-      D2 key: Duck: play low from both hands and let the defenders have the trick they were always going to get. Dummy keeps the ace and king.
   3   E S3  S SA  W S8  N S6
-      note: East goes back to her partner's spades. That knocks out your last spade stopper, but you won't need to lose the lead again.
   4   S D6  W D9  N DA  E DJ
-      note: Now a diamond to the ace...
   5   N DK  E DQ  S H3  W DT
-      note: ...and the king. Everyone followed three times, so dummy's last two diamonds are winners, and this time you're in dummy to cash them.
-      pause
+      note: You lost the diamond you always had to lose, early. Then the ace and king, and everyone followed three times. This time you are in dummy, with two diamond winners to cash.
   6   N D7  E H5  S C2  W H6
   7   N D5  E H9  S C5  W C9
-      note: Four diamond tricks, and now your other winners.
   8   N H2  E HT  S HA  W HJ
   9   S HK  W S9  N H4  E HQ
   10  S CA  W CT  N C3  E C4
-      note: Nine tricks. The defenders take the rest.
   11  S CQ  W CK  N H7  E C6
   12  W SJ  N S7  E C7  S S4
   13  W ST  N H8  E C8  S CJ
-      note: 9 tricks: 3NT made.
 
 play recap:
+  9 tricks: 3NT made.
   When you must lose a trick in a suit, lose it early. Ducking the first
   round kept dummy's ace and king as the way in to the long cards. A second
   benefit: if the diamonds had split 4-2, you would have found out while you

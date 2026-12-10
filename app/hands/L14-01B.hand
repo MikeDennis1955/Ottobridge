@@ -35,12 +35,10 @@ auction recap:
 play:
   1   W SQ  N SA  E S3  S S2
       note: Same deal, played properly. Your hand has no way in except diamonds, so plan the whole suit before you touch it: dummy's honors go first, so the last diamond trick is won in your hand. Watch the next three tricks.
-      pause
   2   N DA  E D3  S D2  W D9
   3   N DQ  E D4  S D6  W DT
   4   N D5  E D7  S DK  W C2
       note: Ace, queen, then the little 5 across to your king: you are in the right hand, with the ♦J and ♦8 still to cash. This is where the careless line went wrong. There, dummy won this trick with the queen and the suit was blocked.
-      pause
   5   S DJ  W C6  N C3  E H3
   6   S D8  W H6  N C9  E C5
   7   S H2  W H9  N HA  E H4
@@ -50,9 +48,9 @@ play:
   11  W SJ  N CJ  E S6  S S7
   12  W ST  N CT  E HQ  S H8
   13  W S9  N H7  E CK  S C7
-      note: 9 tricks: 3NT made.
 
 play recap:
+  9 tricks: 3NT made.
   Same cards, same split, one trick more. The rule: when one hand is shorter
   in the suit, play its high cards first, so the suit ends in the long hand.
   Here dummy's ace and queen went first, and the little 5 carried you across

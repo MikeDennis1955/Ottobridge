@@ -32,18 +32,13 @@ auction recap:
 
 play:
   1   W CK  N C3  E C5  S CA
-      note: Four tricks outside diamonds: two spades, a heart and a club. You need all five diamonds, and the only card that can stop you is the jack. If the suit splits 3-2 any order works. If one defender has four diamonds to the jack, the order matters. In this run we'll play it the careless way.
-      pause
+      note: You need all five diamonds, and only the jack can stop you. If one defender has four diamonds to the jack, the order matters. In this run declarer plays carelessly, starting with dummy's ace. Watch the next two tricks closely.
   2   S D5  W D3  N DA  E D4
-      DA key: The careless play: dummy's ace on the first round. Dummy has no other way in, so that was dummy's last chance to lead a diamond.
   3   N D2  E D6  S DK  W H2
-      note: West shows out. East started with four diamonds to the jack and still holds ♦J9. Your ♦QT sit right over them, and a finesse of the 10 would win. But a finesse needs a lead from dummy, and dummy has no way back in.
-      pause
+      note: West shows out. East started with ♦J964 and still has the J and 9, and your ♦QT sit right over them. A finesse of the 10 would win, but a finesse needs a lead from dummy, and declarer spent dummy's only entry, the ♦A, on the first round. East's jack will take a trick, and the defenders will run their clubs.
   4   S DQ  W H3  N D8  E D9
   5   S DT  W H9  N C4  E DJ
-      note: East's jack takes a trick.
   6   E C8  S C2  W C9  N C7
-      note: And now the defenders run their clubs.
   7   W CQ  N S3  E C6  S S7
   8   W CJ  N S4  E S2  S H4
   9   W CT  N S6  E S9  S HQ
@@ -51,9 +46,9 @@ play:
   11  S SA  W S5  N S8  E ST
   12  S SK  W SJ  N H6  E HJ
   13  S D7  W SQ  N H8  E HK
-      note: 8 tricks: 3NT down one.
 
 play recap:
+  8 tricks: 3NT down one.
   East's diamonds were J964, and you could have caught the jack: the ♦QT
   were sitting over it. But the bad split showed up only on the second round,
   and by then dummy's ace was gone and you were in the wrong hand. Next, the

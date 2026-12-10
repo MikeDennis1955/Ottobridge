@@ -37,24 +37,21 @@ play:
   1   W CA  N C3  E C7  S C2
   2   W CK  N C4  E C6  S C5
   3   W SJ  N S4  E S2  S SA
-      note: The defenders have two club tricks, and they'll get the ♥A. That's three, so you can't afford a fourth. Dummy's diamonds look just like Example 4's. In this run we'll copy what worked there.
-      pause
+      note: The defenders have two club tricks and the ♥A coming: three, so you can't afford a fourth. Dummy's diamonds look just like Example 4's, so in this run declarer ducks a diamond, as there. Watch the next three tricks closely.
   4   S D4  W D7  N D2  E D6
-      D2 key: The careless play: a duck in diamonds, as in Example 4. West wins a trick you never had to lose.
   5   W ST  N S6  E S3  S SK
   6   S HK  W H6  N H2  E HA
-      note: The ♥A is the defenders' fourth trick.
+      note: West won the diamond duck, and the ♥A is the defenders' fourth trick. In Example 4 the third round of diamonds had to be lost anyway. Here you hold only two diamonds, so after the ace and king there is no diamond left to lose. The duck gave away a trick you never had to lose.
   7   E S8  S SQ  W S9  N S7
   8   S HQ  W H7  N H3  E H5
   9   S D8  W D9  N DA  E DT
   10  N DK  E DQ  S HJ  W DJ
-      note: Dummy's last two diamonds are winners now, but you have nothing left to throw on them. The duck bought you nothing.
   11  S HT  W CT  N H4  E S5
   12  S H9  W C9  N D5  E CJ
   13  S H8  W C8  N D3  E CQ
-      note: 9 tricks: 4♥ down one.
 
 play recap:
+  9 tricks: 4♥ down one.
   In Example 4 the duck cost nothing, because the third round of diamonds was
   going to be lost anyway. Here it was a pure gift: with only two diamonds in
   your hand, you never had a diamond loser. Before you duck, ask question 1:

@@ -35,13 +35,11 @@ auction recap:
 
 play:
   1   W SQ  N SA  E S3  S S2
-      note: Two spades, two hearts and five diamonds make nine, and your hand has no way in except diamonds. In this run declarer plays the diamonds carelessly. Watch the next three tricks closely.
-      pause
+      note: Two spades, two hearts and five diamonds make nine, and your hand has no way in except diamonds. In this run declarer plays the diamonds carelessly, starting with the king. Watch the next three tricks closely.
   2   N D5  E D3  S DK  W D9
   3   S D2  W DT  N DA  E D4
   4   N DQ  E D7  S D6  W C2
       note: The diamonds split 3-2, so your ♦J and ♦8 are winners. But declarer played the king first, so dummy's ace and queen won the next two tricks. Now you are in dummy with no diamonds left, and your hand has no other way in. The suit is blocked, the two winners are stranded, and the defenders get time to set up their spades.
-      pause
   5   N CQ  E C5  S C4  W CA
   6   W SJ  N SK  E S4  S S5
   7   N CJ  E CK  S C7  W C6
@@ -51,9 +49,9 @@ play:
   11  W H6  N HK  E HT  S H8
   12  N HA  E HQ  S DJ  W H9
   13  N CT  E C8  S D8  W HJ
-      note: 8 tricks: down one, with two good diamonds still in your hand.
 
 play recap:
+  8 tricks: 3NT down one.
   Nothing went wrong with the cards. The diamonds split 3-2 and five diamond
   tricks were there for the taking. The order of the honors cost the contract:
   by using your king first, you left dummy with the last two honors, and the

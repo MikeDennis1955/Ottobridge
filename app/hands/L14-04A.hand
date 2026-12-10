@@ -36,29 +36,23 @@ auction recap:
 
 play:
   1   W SQ  N S5  E S2  S SK
-      note: Count: two spades, two hearts, a club and two diamonds make seven. Dummy's diamonds can make it nine if the suit splits 3-3: you'll lose one round, and the last two diamonds will be winners. But dummy has no way in except diamonds. In this run we'll play it the careless way.
-      pause
+      note: Seven tricks on top, and dummy's diamonds can make nine if they split 3-3. You must lose one round of diamonds, and dummy has no way in except diamonds. In this run declarer cashes the ace and king first. Watch the next three tricks closely.
   2   S D4  W D3  N DA  E D8
-      DA key: The careless play: the ace and king first, losing the third round.
   3   N DK  E DJ  S D6  W D9
   4   N D2  E DQ  S H3  W DT
-      note: The diamonds split 3-3, so dummy's ♦75 are now winners. But East won the third round, and dummy has no other way in. Those two tricks are stranded.
-      pause
+      note: The diamonds split 3-3, so dummy's ♦75 are winners. But East won the third round, and dummy has no other way in. Those two tricks are stranded, and the defenders' spades will beat you. Losing a diamond wasn't the problem: losing it last was.
   5   E S3  S SA  W S8  N S6
-      note: East goes back to her partner's spades, and your last spade stopper is gone.
   6   S CQ  W CK  N C3  E C4
-      note: You need two more tricks, so you try the clubs. West wins the king.
   7   W SJ  N S7  E C6  S S4
   8   W ST  N D5  E C7  S C2
   9   W S9  N D7  E C8  S C5
-      note: West's spades all win, and dummy's diamond winners go on them.
   10  W H6  N H2  E H5  S HA
   11  S HK  W HJ  N H4  E H9
   12  S CA  W C9  N H7  E HT
   13  S CJ  W CT  N H8  E HQ
-      note: 8 tricks: 3NT down one.
 
 play recap:
+  8 tricks: 3NT down one.
   You didn't lose an extra trick: the third round of diamonds was always going
   to be lost. You lost it at the wrong time. After the ace and king, the
   trick you gave up was dummy's last chance to get in, and the two good

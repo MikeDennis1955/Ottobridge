@@ -34,30 +34,23 @@ auction recap:
 
 play:
   1   W HK  N HA  E H2  S H5
-      note: Once dummy's ♥A is gone you have nothing left to stop West's hearts, so you can't afford to lose the lead. You need all five clubs. You're in dummy, so start with the queen.
   2   N CQ  E C5  S C4  W C2
-      note: The queen wins. Repeat the finesse with the jack.
   3   N CJ  E CK  S CA  W D6
-      note: East covers and West shows out. East still holds ♣9 and ♣6, and your ♣T8 sit over them. To catch the 9, the next club has to come from dummy, through East. Dummy has one way in outside clubs: the ♠K.
-      pause
+      note: Same deal, played properly. East still holds ♣9 and ♣6 behind your ♣T8. To catch the 9, the next club has to come from dummy, through East, and dummy's only way in is the ♠K. Watch the next three tricks.
   4   S S5  W S4  N SK  E S3
-      S5 key: Over to dummy's ♠K, its only side entry. This is the moment the careless line went wrong.
   5   N C3  E C6  S C7  W D9
-      note: Lead through East. She plays the 6, so your 7 is enough.
   6   S CT  W DT  N S2  E C9
-      note: The 10 drops East's 9.
+      note: Over to the ♠K, a club through East, and the 10 dropped her 9. Five club tricks, and you never lost the lead to let West's hearts in.
   7   S C8  W H7  N S6  E S7
-      note: Five club tricks.
   8   S SA  W S8  N S9  E ST
   9   S SQ  W SJ  N D2  E H3
   10  S DA  W H9  N D5  E D4
-      note: Ten tricks. The defenders take the rest.
   11  S D3  W HT  N D7  E DQ
   12  E DK  S DJ  W HJ  N D8
   13  E H6  S H8  W HQ  N H4
-      note: 10 tricks: 3NT made with an overtrick.
 
 play recap:
+  10 tricks: 3NT made with an overtrick.
   The finesse caught East's king, and one more trip to dummy caught her 9 as
   well. Even when you handle a suit perfectly, it can depend on an entry
   somewhere else in the hand. Here the ♠K was dummy's only way in, so it was

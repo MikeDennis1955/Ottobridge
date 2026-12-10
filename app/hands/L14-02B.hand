@@ -32,29 +32,23 @@ auction recap:
 
 play:
   1   W CK  N C3  E C5  S CA
-      note: You need all five diamonds, and only the jack can stop you. You'll find out about a bad split on the second round, when someone shows out. So plan to win that second round in dummy, with the ace, where you can lead through East if you need to.
-      pause
+      note: Same deal, played properly. You need all five diamonds, and a bad split will show on the second round. So plan to win that round in dummy, with the ace, where you can still lead through East. Start with the king from your hand. Watch the next three tricks.
   2   S DK  W D3  N D2  E D4
-      DK key: A top honor from your hand first, keeping dummy's ace for the second round.
   3   S D5  W H2  N DA  E D6
-      note: West shows out. East started with four diamonds to the jack and has ♦J9 left. This time you are in dummy, so you can lead through her.
-      pause
   4   N D8  E D9  S DT  W H3
-      note: East plays the 9, so the 10 is enough.
+      note: West showed out on the second round, but this time you were in dummy. You led through East, your 10 covered her 9, and the queen will drop her jack: five diamond tricks.
   5   S DQ  W H9  N C4  E DJ
-      note: The queen drops East's jack, and your 7 is the fifth diamond trick.
   6   S D7  W HT  N C7  E C6
   7   S SA  W S5  N S3  E S2
   8   S SK  W SJ  N S4  E S9
   9   S HA  W C9  N H5  E H7
-      note: Nine tricks. The defenders take the rest.
   10  S S7  W SQ  N S6  E ST
   11  W CQ  N S8  E C8  S C2
   12  W CJ  N H6  E HJ  S H4
   13  W CT  N H8  E HK  S HQ
-      note: 9 tricks: 3NT made.
 
 play recap:
+  9 tricks: 3NT made.
   The rule: don't assume the suit will split nicely. Ask where the bad split
   could be caught, and arrange to be in the right hand when you find out. With
   ♦A82 opposite ♦KQT75, a top honor from your hand first, then over to the
