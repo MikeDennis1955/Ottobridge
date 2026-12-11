@@ -1,0 +1,85 @@
+# Managing Trumps 2: draw trumps first. East's 3D preempt (seven diamonds) and West's lead of the 9 say West has a singleton, so cashing dummy's diamonds before drawing trumps risks a ruff. Pair with L12-09 (same dummy, trump ace missing: discard first).
+title: Seven diamonds on your right
+id: L12-02
+type: exercise
+lesson: 12
+concepts: 12.1
+student: S
+board: 6
+
+deal:            # spades  hearts  diamonds  clubs
+  N  8642    A75     AKQ     763
+  E  T7      63      JT76542 AK
+  S  AKQJ5   K84     83      J52
+  W  93      QJT92   9       QT984
+
+auction:
+  E 3D     = Preempt: seven diamonds, less than an opening hand
+  S 3S*    = A good five-card suit and an opening hand
+     key: 14 points and A-K-Q-J-5: show your spades, even at the three level.
+     not X: A double asks partner to choose a suit. With five strong spades, name them yourself.
+     not Pass: 14 points and a great suit. Don't let the preempt shut you out!
+     not *: You have a fine five-card spade suit and 14 points. Which call shows that?
+  W Pass   = Nothing to say
+  N 4S     = Four trumps and 13 points: game
+  E Pass   = Nothing to say
+  S Pass*  = Partner has chosen the contract
+     key: Partner bid game. You have nothing extra to say.
+     not *: Partner has bid game. Is there anything new to say?
+  W Pass   = Nothing to say
+
+auction recap:
+  East opened 3♦, a preempt: seven diamonds and less than an opening
+  hand. You showed your fine spade suit anyway, and partner, with four
+  trumps and 13 points, bid game. You are declarer, because you bid
+  spades first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 4
+  spades: 0 = Solid.
+  hearts: 1 = Your K-8-4 opposite dummy's A-7-5: the third round.
+  diamonds: 0 = Dummy's A-K-Q cover your two, and the ♦Q is a spare winner.
+  clubs: 3 = Your J-5-2 opposite dummy's 7-6-3: the A-K-Q are out.
+  remind: In 4♠ you can afford three losers.
+  remind: East showed seven diamonds. How many can West have?
+
+play:
+  1   W D9  N DA  E D2  S D3
+      note: Four losers, one too many, and dummy's ♦Q can take care of the heart. But East showed seven diamonds, and you can see five more: West's 9 is a singleton. If you play the ♦K now, West will ruff it. Your trumps are solid, so drawing them first costs nothing. Draw trumps, then take the discard.
+      pause
+  2   N S2*  E S7  S SA  W S3
+      note: Draw trumps first.
+      S2 key: Your trumps are solid, so drawing them costs nothing, and it stops West from ruffing dummy's diamonds.
+      S2 not D: West's ♦9 was a singleton: East showed seven. If West ruffs dummy's diamond, you lose a trick you didn't need to. What can you do first?
+      S2 not *: West has no diamonds left. What can you do first, at no cost?
+  3   S SK  W S9  N S4  E ST
+      note: Both opponents followed twice: trumps are drawn.
+  4   S D8  W H2  N DK  E D4
+      note: Now the diamonds are safe.
+  5   N DQ  E D5  S H4  W H9
+      note: Throw away your heart loser.
+  6   N HA  E H3  S H8  W HT
+      note: Cash the ♥A...
+  7   N H7  E H6  S HK  W HJ
+      note: ...and the ♥K.
+  8   S CJ  W C4  N C3  E CK
+      note: Now give up the clubs. East wins the king...
+  9   E D6  S S5  W C8  N H5
+      note: ...and leads a diamond, which you ruff.
+  10  S C5  W C9  N C6  E CA
+      note: Another club. East's ace falls: he had only two.
+  11  E D7  S SJ  W CT  N C7
+      note: Ruff the diamond.
+  12  S C2  W CQ  N S6  E DT
+      note: Dummy ruffs your last club.
+  13  N S8  E DJ  S SQ  W HQ
+      note: 11 tricks: 4♠ made with an overtrick.
+
+play recap:
+  The plan: draw trumps first, then throw a heart on dummy's ♦Q.
+
+  This time there was no hurry: you held all the top trumps, so drawing
+  them didn't give the defense the lead. And the auction warned that West
+  had at most one diamond. Playing the diamonds first would have let West
+  ruff, and the defense would have had a trick to spare.

@@ -1,0 +1,91 @@
+# Managing Trumps 2: two trump losers (missing the A-K), two fast heart losers. Throw a heart on dummy's third diamond before touching trumps.
+title: Two trump losers
+id: L12-04
+type: exercise
+lesson: 12
+concepts: 12.2
+student: S
+board: 10
+
+deal:            # spades  hearts  diamonds  clubs
+  N  642     J932    KQ53    Q2
+  E  K3      AQ6     T762    8653
+  S  QJT987  85      A4      AK7
+  W  A5      KT74    J98     JT94
+
+auction:
+  E Pass   = Nothing to say
+  S 1S*    = 13+ points, five or more spades
+     key: 14 points and six spades: open 1♠.
+     not 2S: A 2♠ opening is a weak two: less than an opening hand. You have 14.
+     not *: 14 points and six spades. What's the opening bid?
+  W Pass   = Nothing to say
+  N 2S     = 6-9 points and three or more spades
+  E Pass   = Nothing to say
+  S 3S*    = Inviting game
+     key: 14 points, plus 2 for your doubletons, is 16. With partner's 6 to 9, game is possible but not certain: invite.
+     not 4S: A fair shot too, with a six-card suit. We'd invite: if partner has only 6, game is unlikely.
+     not Pass: 16 points with your doubletons, and a six-card suit. If partner has the top of her range, you belong in game. How can you ask?
+     not *: Partner has 6 to 9, and you have about 16. How can you ask whether partner has the top of her range?
+  W Pass   = Nothing to say
+  N 4S     = Accepting: the top of her range
+  E Pass   = Nothing to say
+  S Pass*  = Partner has accepted
+     key: Partner accepted the invitation. Pass.
+     not *: Partner has accepted your invitation. Anything more to say?
+  W Pass   = Nothing to say
+
+auction recap:
+  You opened 1♠ and partner raised to 2♠. With 16 points counting your
+  doubletons and a six-card suit, you invited with 3♠, and partner, at the
+  top of her range, went on to game. You are declarer, because you bid
+  spades first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 4
+  spades: 2 = The ace and king are out.
+  hearts: 2 = Your 8-5 opposite dummy's J-9-3-2: the A-K-Q are out. You can ruff the third round.
+  diamonds: 0 = Your A-4 opposite dummy's K-Q-5-3, and dummy's third diamond is a spare winner.
+  clubs: 0 = Your A-K-7 opposite dummy's Q-2.
+  remind: In 4♠ you can afford three losers.
+  remind: How many times will you give up the lead in trumps?
+
+play:
+  1   W CJ  N CQ  E C3  S C7
+      note: Dummy's ♣Q wins. Four losers: two trumps and two hearts. Dummy's third diamond can take a heart, but you'll give up the lead twice in trumps, and each time the defense can cash hearts. So take the discard before you touch trumps.
+      pause
+  2   N D3*  E D2  S DA  W D8
+      note: Diamonds first: your ace...
+      D3 key: Take the heart discard before you give up the lead.
+      D3 not S: The defense has the ♠A and ♠K. When they win one, what will they cash next?
+      D3 not *: The defense will get the lead twice in trumps, and they have hearts to cash. What can you do first?
+  3   S D4  W D9  N DK  E D6
+      note: ...over to dummy's king...
+  4   N DQ  E D7  S H5  W DJ
+      note: ...and throw a heart on the queen.
+  5   N S2  E S3  S SQ  W SA
+      note: Now lead trumps. West wins the ace.
+  6   W H4  N H2  E HQ  S H8
+      note: West switches to hearts, but now the defense can take only one heart trick.
+  7   E C5  S CK  W C4  N C2
+      note: East gets out with a club. Your king wins.
+  8   S SJ  W S5  N S4  E SK
+      note: Force out the ♠K.
+  9   E H6  S S7  W H7  N H3
+      note: Ruff East's heart.
+  10  S CA  W C9  N D5  E C6
+      note: Cash the ♣A.
+  11  S ST  W HT  N S6  E C8
+      note: The rest are trumps.
+  12  S S9  W CT  N H9  E DT
+  13  S S8  W HK  N HJ  E HA
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  The plan: throw a heart on dummy's third diamond, then lose your two
+  trump tricks.
+
+  You had to give up the lead twice in trumps, and the defense had two
+  heart tricks ready. Taking the discard first left them one heart and
+  the two top trumps.

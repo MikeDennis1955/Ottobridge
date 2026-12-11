@@ -1,0 +1,93 @@
+# Managing Trumps 2: draw trumps first, but with the A and Q, keeping dummy's HK as the entry to the long diamonds.
+title: Save the king
+id: L12-08
+type: exercise
+lesson: 12
+concepts: 12.1, 12.3
+student: S
+board: 18
+
+deal:            # spades  hearts  diamonds  clubs
+  N  97      K63     KQJT9   J83
+  E  T632    984     A32     AQ7
+  S  A84     AQJT75  4       K65
+  W  KQJ5    2       8765    T942
+
+auction:
+  E Pass   = Nothing to say
+  S 1H*    = 13+ points, five or more hearts
+     key: 14 points and six hearts: open 1♥.
+     not 2H: A 2♥ opening is a weak two: less than an opening hand. You have 14.
+     not *: 14 points and six hearts. What's the opening bid?
+  W Pass   = Nothing to say
+  N 2D     = 10+ points and five or more diamonds
+  E Pass   = Nothing to say
+  S 2H*    = Six hearts, a minimum opening
+     key: Rebidding your suit shows six hearts. Your hand is a minimum, so that's enough.
+     not 2NT: 2NT shows a balanced hand. You have six hearts and a singleton diamond.
+     not 3H: A jump shows extra values. You have 14: a minimum.
+     not *: Partner's 2♦ is forcing. What haven't you shown yet?
+  W Pass   = Nothing to say
+  N 3H     = Three-card support and 10-12 points: inviting game
+  E Pass   = Nothing to say
+  S 4H*    = Accepting the invitation
+     key: Six good hearts, and partner has 10 or more with support. That's enough: bid game.
+     not Pass: Partner has 10 or more and three hearts, and you have six good trumps. Add it up: is game likely?
+     not *: Partner invited game with heart support. Accept or decline?
+  W Pass   = Nothing to say
+  N Pass   = Nothing to add
+  E Pass   = Nothing to say
+
+auction recap:
+  You opened 1♥ and partner showed diamonds. You rebid your six hearts,
+  partner invited game with three-card support, and you accepted. You are
+  declarer, because you bid hearts first, and so West will lead to the
+  first trick.
+
+planning:
+  trumps out: 4
+  losers: 4
+  spades: 1 = Your A-8-4 opposite dummy's 9-7: the second round. Dummy can ruff the third.
+  hearts: 0 = Your A-Q-J-T-7-5 opposite dummy's K-6-3.
+  diamonds: 1 = Your singleton opposite dummy's K-Q-J-T-9: the ace. Once it's gone, dummy's diamonds are winners.
+  clubs: 2 = Your K-6-5 opposite dummy's J-8-3: the A and Q are out.
+  remind: In 4♥ you can afford three losers.
+  remind: Dummy's diamonds will be good once the ace is gone. How will you get back to dummy to use them?
+
+play:
+  1   W SK  N S7  E S2  S SA
+      note: Four losers, but dummy's diamonds can take care of them once the ace is gone, if you can get back to dummy. Dummy's only sure way in is the ♥K. Drawing trumps is right here: there's no reason to wait. But draw them with your ace and queen, and keep dummy's king.
+      pause
+  2   S HA  W H2  N H3  E H4
+      note: Draw trumps with your ace...
+  3   S HQ*  W S5  N H6  E H8
+      note: ...and queen. West shows out: East has one trump left.
+      HQ key: Keep dummy's ♥K. It's your way back to the diamonds.
+      HQ not H5: Dummy's ♥K is your only sure way back to the diamonds. Do you want to use it now?
+      HQ not *: Dummy's ♥K is your only sure way to the diamonds later. How can you draw trumps and keep it?
+  4   S D4  W D5  N DK  E DA
+      note: Now force out the ♦A. East wins it.
+  5   E S3  S S4  W SJ  N S9
+      note: East leads a spade, and West's ♠J wins.
+  6   W C2  N C3  E CA  S C5
+      note: West switches to clubs. East's ace wins.
+  7   E D2  S H5  W D6  N D9
+      note: East leads a diamond. Ruff it in your hand, so you can draw East's last trump with dummy's king.
+  8   S HJ  W C4  N HK  E H9
+      note: Now draw East's last trump with the king, and you're in dummy.
+  9   N DQ  E D3  S C6  W D7
+      note: Run the diamonds, throwing your losers.
+  10  N DJ  E S6  S S8  W D8
+  11  N DT  E C7  S CK  W C9
+      note: You can ruff the clubs from here, so the ♣K can go.
+  12  N CJ  E CQ  S H7  W CT
+  13  S HT  W SQ  N C8  E ST
+      note: 10 tricks: 4♥ made.
+
+play recap:
+  The plan: draw trumps with your ace and queen, force out the ♦A, and
+  keep dummy's ♥K as the way back to the diamonds.
+
+  This is a draw-trumps-first hand, but with a twist: which trumps you
+  draw them with matters. Spending dummy's king early would have left the
+  diamonds stranded.

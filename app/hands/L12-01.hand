@@ -1,0 +1,82 @@
+# Managing Trumps 2, the first lesson-text hand ("First things first"): 5D after a club lead. Throw a heart on dummy's second spade before leading trumps.
+title: A lucky lead
+id: L12-01
+type: exercise
+lesson: 12
+concepts: 12.2
+student: S
+board: 3
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AK7     J92     KJT7    KQ6
+  E  JT32    AK643   4       853
+  S  4       T5      Q98652  A974
+  W  Q9865   Q87     A3      JT2
+
+auction:
+  S 2D*    = Weak two: a six-card diamond suit, less than an opening hand
+     key: Six diamonds and only 6 points: too weak to open at the one level, but a fine weak two.
+     not Pass: Pass is a fair shot too, with such a modest suit. We like the weak two: it tells partner about your diamonds right away.
+     not 1D: Six points is far short of an opening bid. Is there a way to show six diamonds and a weak hand?
+     not *: Six diamonds, 6 points. Which call shows that?
+  W Pass   = Nothing to say
+  N 5D     = To play: 17 points, four diamonds, and no stopper in hearts
+  E Pass   = Nothing to say
+  S Pass*  = Partner has chosen the contract
+     key: Partner knows your hand within a point or two, and has chosen 5♦. Pass.
+     not *: Partner knows what you have and has placed the contract. Is there anything new to say?
+  W Pass   = Nothing to say
+
+auction recap:
+  You opened a weak 2♦: six diamonds and less than an opening hand.
+  Partner, with 17 points and four diamonds but nothing much in hearts,
+  jumped to 5♦ rather than risk 3NT. You are declarer, because you bid
+  diamonds first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 3
+  losers: 3
+  spades: 0 = Your singleton is covered by dummy's A-K, and the ♠K is a spare winner.
+  hearts: 2 = Your T-5 opposite dummy's J-9-2: the opponents have the A-K-Q. You can ruff the third round.
+  diamonds: 1 = The ace.
+  clubs: 0 = Dummy's K-Q and your ace, and dummy can ruff your fourth club.
+  remind: In 5♦ you can afford two losers.
+  remind: What will the defense do when they win the ♦A?
+
+play:
+  1   W CJ  N CQ  E C3  S C4
+      note: Three losers, one too many. Good thing West didn't lead a heart! If you lead trumps now, the defense wins the ♦A and cashes two hearts. But your spade is gone after one round, so dummy's ♠K is a spare winner. Use it first.
+      pause
+  2   N SA*  E S2  S S4  W S5
+      note: Cash the ♠A...
+      SA key: Throw a heart away before you let the defense in.
+      SA not D: If you lead trumps now, the defense wins the ace and cashes two hearts. Is there a loser you can get rid of first?
+      SA not *: The defense has two heart tricks ready the moment they get in. Is there a way to get rid of one first?
+  3   N SK  E S3  S H5  W S6
+      note: ...and throw a heart on the ♠K. Now you have only two losers.
+  4   N DK  E D4  S D2  W DA
+      note: Now lead trumps. West wins the ace.
+  5   W H7  N H2  E HK  S HT
+      note: West switches to hearts, but it's too late: the defense gets only one heart trick.
+  6   E C5  S C7  W CT  N CK
+      note: East gets out with a club. Dummy's king wins.
+  7   N DJ  E H3  S D5  W D3
+      note: Draw the last trump.
+  8   N HJ  E H4  S D6  W H8
+      note: Lead a heart from dummy and ruff it, to get back to your hand.
+  9   S CA  W C2  N C6  E C8
+      note: Cash the ♣A.
+  10  S C9  W S8  N S7  E H6
+      note: The opponents are out of clubs, so your ♣9 is good.
+  11  S DQ  W S9  N D7  E ST
+      note: The rest are trumps.
+  12  S D9  W SQ  N DT  E SJ
+  13  N H9  E HA  S D8  W HQ
+      note: 11 tricks: 5♦ made.
+
+play recap:
+  The plan: throw a heart on dummy's ♠K first, and only then lead trumps.
+
+  You had to lose the lead to the ♦A, and the defense had two heart
+  tricks waiting for that moment. Getting rid of one heart first left them
+  only one heart trick and the trump ace.
