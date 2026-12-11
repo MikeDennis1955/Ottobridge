@@ -15,9 +15,9 @@ vulnerable: EW
 
 deal:            # spades  hearts  diamonds  clubs
   N  K962   A4     8752   QJ3
-  E  T73    632    KQ4    K965
+  E  T743   632    KQ     K965
   S  AQ5    85     AJ3    AT874
-  W  J84    KQJT97 T96    2
+  W  J8     KQJT97 T964   2
 
 auction:
   E Pass
@@ -40,14 +40,14 @@ play:
   4   S CT  W D9  N C3  E C6
   5   S C8  W DT  N D2  E C9
       note: The 10 won, but East still had the 9, and declarer had to lead the next club from hand. East's 9 won, and she leads a heart back: once dummy's ♥A was gone, West's hearts were ready to run. The next club needed to come from dummy, through East.
-  6   E H3  S H8  W H9  N H4
-  7   W HQ  N D5  E H6  S D3
-  8   W HJ  N D7  E D4  S DJ
-  9   W HT  N D8  E S3  S C7
-  10  W H7  N S2  E DQ  S S5
-  11  W S4  N S6  E ST  S SQ
-  12  S SA  W S8  N S9  E S7
-  13  S DA  W SJ  N SK  E DK
+  6   E H6  S H8  W H9  N H4
+  7   W HQ  N S2  E H3  S D3
+  8   W HJ  N D5  E S3  S S5
+  9   W HT  N S6  E S4  S C7
+  10  W H7  N D7  E S7  S DJ
+  11  W SJ  N S9  E ST  S SQ
+  12  S SA  W S8  N SK  E DQ
+  13  S DA  W D4  N D8  E DK
 
 play recap:
   7 tricks: 3NT down two.

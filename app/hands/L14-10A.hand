@@ -39,9 +39,9 @@ planning:
   remind: Which suit can give you four more tricks for the loss of one?
 play:
   1   W SJ  N S7* E S3  S SA
-      note: Five tricks on top, and the diamonds give four more once the ace is gone. You'll lose the lead once, so keep your spade stoppers: dummy's queen and your king are two more.
-      S7 key: Keep the queen. With ♠Q7 opposite your AK, it's a stopper you'll need when they lead spades again.
-      S7 not SQ: Covering spends a stopper you may need later. Play low and win in your hand.
+      note: Five tricks on top, and the diamonds give four more once the ace is gone. You'll lose the lead once, to the ♦A. Dummy's ♠Q may matter: if West holds up his ace, it could be your way back to the diamonds.
+      S7 key: Keep the queen. If West holds up the ♦A for two rounds, dummy's ♠Q is your entry to the diamonds.
+      S7 not SQ: Covering spends dummy's only side entry. If West holds up the ♦A, how will you reach the diamonds? Play low and win in your hand.
   2   S DJ* W DA  N D3  E D2
       note: Now a diamond, to knock out the ace. Start with your jack: the honors from the short side first.
       DJ key: Diamonds: lose one trick to the ace and four winners follow.

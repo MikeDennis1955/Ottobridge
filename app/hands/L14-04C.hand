@@ -12,8 +12,8 @@ vulnerable: EW
 deal:            # spades  hearts  diamonds  clubs
   N  762    985    AK854  63
   E  53     KJT432 QT2    74
-  S  AK4    AQ7    73     AKJ52
-  W  QJT98  6      J96    QT98
+  S  AK4    AQ7    73     AK852
+  W  QJT98  6      J96    QJT9
 
 auction:
   N Pass
@@ -53,18 +53,16 @@ play:
   5   N DK  E DQ  S C2  W DJ
       note: ...and the king. Everyone followed three times, so dummy's last two diamonds are winners, and you're in dummy to cash them.
   6   N D8  E H2  S C5  W H6
-  7   N D5  E H3  S H7  W C8
+  7   N D5  E H3  S H7  W S8
       note: Four diamond tricks.
-  8   N H5  E H4  S HA  W C9
+  8   N H5  E H4  S HA  W S9
       note: Back to your hand with a heart for your last winners.
-  9   S CA  W CT  N C3  E C4
-  10  S CK  W CQ  N C6  E C7
-      note: West's queen falls, so your jack is a winner too.
-  11  S CJ  W S8  N H8  E HT
-      note: Ten tricks. The defenders take the rest.
-  12  S S4  W S9  N S7  E HJ
-  13  W ST  N H9  E HK  S HQ
-      note: 10 tricks: 3NT made with an overtrick.
+  9   S CA  W C9  N C3  E C4
+  10  S CK  W CT  N C6  E C7
+      note: Nine tricks. The clubs split 4-2, so the defenders take the rest.
+  11  S C8  W CJ  N H8  E HT
+  12  W CQ  N H9  E HJ  S S4
+  13  W ST  N S7  E HK  S HQ
 
 play recap:
   The plan: seven tricks on top and two more from dummy's diamonds if they

@@ -10,10 +10,10 @@ dealer: W
 vulnerable: both
 
 deal:            # spades  hearts  diamonds  clubs
-  N  J74    8652   K32    976
+  N  974    8652   K32    976
   E  53     QT9    J987   Q853
   S  A82    AK4    AQT54  AJ
-  W  KQT96  J73    6      KT42
+  W  KQJT6  J73    6      KT42
 
 auction:
   W Pass
@@ -61,9 +61,9 @@ play:
   9   S CA  W CT  N C6  E C5
       note: Nine tricks. The defenders take the rest.
   10  S CJ  W CK  N C7  E C8
-  11  W SQ  N SJ  E S5  S S2
-  12  W ST  N S7  E CQ  S S8
-  13  W S9  N C9  E HQ  S H4
+  11  W SQ  N S9  E S5  S S2
+  12  W SJ  N S7  E CQ  S S8
+  13  W ST  N C9  E HQ  S H4
       note: 9 tricks: 3NT made.
 
 play recap:

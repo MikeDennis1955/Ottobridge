@@ -15,9 +15,9 @@ vulnerable: EW
 
 deal:            # spades  hearts  diamonds  clubs
   N  K962   A4     8752   QJ3
-  E  T73    632    KQ4    K965
+  E  T743   632    KQ     K965
   S  AQ5    85     AJ3    AT874
-  W  J84    KQJT97 T96    2
+  W  J8     KQJT97 T964   2
 
 auction:
   E Pass
@@ -36,24 +36,24 @@ play:
   1   W HK  N HA  E H2  S H5
   2   N CQ  E C5  S C4  W C2
   3   N CJ  E CK  S CA  W D6
-      note: Same deal, played properly. East still holds ♣9 and ♣6 behind your ♣T8. To catch the 9, the next club has to come from dummy, through East, and dummy's only way in is the ♠K. Watch the next three tricks.
-  4   S S5  W S4  N SK  E S3
-  5   N C3  E C6  S C7  W D9
-  6   S CT  W DT  N S2  E C9
-      note: Over to the ♠K, a club through East, and the 10 dropped her 9. Five club tricks, and you never lost the lead to let West's hearts in.
-  7   S C8  W H7  N S6  E S7
-  8   S SA  W S8  N S9  E ST
-  9   S SQ  W SJ  N D2  E H3
-  10  S DA  W H9  N D5  E D4
-  11  S D3  W HT  N D7  E DQ
-  12  E DK  S DJ  W HJ  N D8
-  13  E H6  S H8  W HQ  N H4
+      note: Same deal, played properly. East still holds ♣9 and ♣6 behind your ♣T8. To catch the 9, the next club has to come from dummy, through East, and dummy's only way in is the ♠K. Cash your ♠A and ♠Q first (high cards from the short side), then cross to the king. Watch the next four tricks.
+  4   S SA  W S8  N S2  E S3
+  5   S SQ  W SJ  N S6  E S4
+  6   S S5  W H7  N SK  E S7
+  7   N C3  E C6  S C7  W D4
+      note: Ace, queen, then over to the ♠K, and a club through East. Your 7 wins, and next your 10 will drop her 9. Five club tricks, and you never gave up the lead to let West's hearts in.
+  8   S DA  W D9  N D2  E DQ
+  9   S CT  W H9  N H4  E C9
+  10  S C8  W HT  N D5  E H3
+  11  S DJ  W DT  N D7  E DK
+  12  E ST  S D3  W HJ  N S9
+  13  E H6  S H8  W HQ  N D8
 
 play recap:
   10 tricks: 3NT made with an overtrick.
   The finesse caught East's king, and one more trip to dummy caught her 9 as
   well. Even when you handle a suit perfectly, it can depend on an entry
-  somewhere else in the hand. Here the ♠K was dummy's only way in, so it was
-  worth more as a ride to dummy than as a spade trick, and you kept it for the
+  somewhere else in the hand. Here the ♠K was dummy's only way in. Cashing
+  the ace and queen first cost nothing, and the king was still there for the
   moment the clubs needed it. If East had covered the queen at once, dummy's
   jack would have been your way back instead.
