@@ -482,6 +482,7 @@ export const LESSONS: Lesson[] = [
             "pre": "North: AK532\nSouth: 84\nNeed: 2 tricks"
           },
           "So far, all of our examples have sought the maximum possible number of tricks in the suit in question. But often the need is to minimize the losers, or to use dummy's winners for other purposes. In a trump contract, it would usually be wrong to duck the first round in the hand above. You are seeking to minimize losers, and losing a trick in that suit might be silly. This is to emphasize the point above that the correct play of any suit depends on how that suit fits into the needs of your contract. Don't take the lesson to imply that with this holding, it's always right to duck a round first.",
+          "The same goes in no-trump. In the demonstration below you need only two diamond tricks, and losing the lead would let the opponents run their long suit. Ducking a round, as in Example 4, would hand them the lead for nothing.",
           {
             "demo": "L14-05A"
           }

@@ -1,5 +1,5 @@
 # Card Combinations (lesson 14), Example 5A: bad line, good line pair with L14-05B (same deal).
-# AK532 opposite 84 in a trump contract, need only 2 tricks. Careless line: duck a round, as in Example 4, and lose a trick that was never a loser.
+# AK532 opposite 84 in 3NT, need only 2 tricks from the suit, and West's spades run once the ♠A is gone. Careless line: duck a diamond, as in Example 4.
 title: Don't duck this one
 id: L14-05A
 type: example
@@ -13,46 +13,43 @@ dealer: S
 vulnerable: none
 
 deal:            # spades  hearts  diamonds  clubs
-  N  764    432    AK532  43
-  E  8532   A5     QT6    QJ76
-  S  AKQ    KQJT98 84     52
-  W  JT9    76     J97    AKT98
+  N  853    AQ6    AK532  72
+  E  T6     J93    QJ7    T9864
+  S  A72    K852   84     AKQ3
+  W  KQJ94  T74    T96    J5
 
 auction:
-  S 1H     = 13+ points and 4+ hearts
+  S 1NT    = 15-17 points, balanced
   W Pass
-  N 2H     = 6-9 points and 3+ hearts
+  N 3NT    = 10+ points: game
   E Pass
-  S 4H     = Game. Your strong hearts make your hand worth more than its 15 points.
+  S Pass
   W Pass
-  N Pass
-  E Pass
 
 auction recap:
-  You opened 1♥, partner raised to 2♥, and you went on to game. You are
-  declarer, and West will lead to the first trick. This is a demonstration:
-  watch.
+  You opened 1NT and partner raised to game. You are declarer, and West will
+  lead to the first trick. This is a demonstration: watch.
 
 play:
-  1   W CA  N C3  E C7  S C2
-  2   W CK  N C4  E C6  S C5
-  3   W SJ  N S4  E S2  S SA
-      note: The defenders have two club tricks and the ♥A coming: three, so you can't afford a fourth. Dummy's diamonds look just like Example 4's, so in this run declarer ducks a diamond, as there. Watch the next three tricks closely.
-  4   S D4  W D7  N D2  E D6
-  5   W ST  N S6  E S3  S SK
-  6   S HK  W H6  N H2  E HA
-      note: West won the diamond duck, and the ♥A is the defenders' fourth trick. In Example 4 the third round of diamonds had to be lost anyway. Here you hold only two diamonds, so after the ace and king there is no diamond left to lose. The duck gave away a trick you never had to lose.
-  7   E S8  S SQ  W S9  N S7
-  8   S HQ  W H7  N H3  E H5
-  9   S D8  W D9  N DA  E DT
-  10  N DK  E DQ  S HJ  W DJ
-  11  S HT  W CT  N H4  E S5
-  12  S H9  W C9  N D5  E CJ
-  13  S H8  W C8  N D3  E CQ
+  1   W SK  N S3  E S6  S SA
+      note: Count: the ♠A, three hearts, three clubs, and dummy's ♦A and ♦K make nine. But with your ♠A gone, West's spades are ready to run. Dummy's diamonds look just like Example 4's, so in this run declarer ducks a diamond, as there. Watch the next four tricks closely.
+  2   S D4  W DT  N D2  E D7
+  3   W SQ  N S5  E ST  S S2
+  4   W SJ  N S8  E H3  S S7
+  5   W S9  N C2  E C4  S H2
+      note: The duck gave West the lead, and he is running his spades. With the diamond, that's four tricks for the defense, and West still has one more spade. In Example 4 you needed four diamond tricks, so losing one was the price. Here two were enough, and the duck gave away the lead.
+  6   W S4  N D3  E C6  S C3
+  7   W HT  N H6  E H9  S HK
+  8   S CA  W C5  N C7  E C8
+  9   S CK  W CJ  N D5  E C9
+  10  S CQ  W H4  N HQ  E CT
+  11  S H8  W H7  N HA  E HJ
+  12  N DA  E DJ  S D8  W D6
+  13  N DK  E DQ  S H5  W D9
 
 play recap:
-  9 tricks: 4♥ down one.
-  In Example 4 the duck cost nothing, because the third round of diamonds was
-  going to be lost anyway. Here it was a pure gift: with only two diamonds in
-  your hand, you never had a diamond loser. Before you duck, ask question 1:
-  how many tricks do I need from this suit? Here, two.
+  8 tricks: 3NT down one.
+  In Example 4 the duck cost nothing: you needed four diamond tricks, and the
+  third round was going to be lost anyway. Here you needed only two, and you
+  couldn't afford to lose the lead. Before you duck, ask question 1: how many
+  tricks do I need from this suit? Here, two.
