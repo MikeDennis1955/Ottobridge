@@ -1,9 +1,9 @@
-# Lesson 7, new hand (2026-11-29). East deals. You double, partner bids spades over West's raise, East pushes to 3H. Eight trumps and your story told: pass, and lead.
+# Bidding Over the Opponents (lesson 13; was L07-22 in Competitive Bidding), new hand (2026-11-29). East deals. You double, partner bids spades over West's raise, East pushes to 3H. Your story told: pass, and lead. (Trump-count wording removed 2026-12-07.)
 title: You double, then let them have it
-id: L07-22
+id: L13-17
 type: exercise
-lesson: 7
-concepts: 7.6, 7.7, 7.4
+lesson: 13
+concepts: 13.4, 13.5
 student: S
 board: 22
 
@@ -24,18 +24,18 @@ auction:
   W 2H     = 6-9 points, 3+ hearts
   N 2S     = 4+ spades and some values (not forced, as West bid)
   E 3H     = Competing: extra heart length
-  S Pass*  = Eight trumps, and your hand is already described
-     key: Partner's 2♠ promised four spades, and you have four: eight trumps, so let them have the 3-level. Your double has already told your story.
-     not 3S: Count your trumps: your four plus partner's four is eight. And your double already described your hand. How high does eight trumps say to go?
+  S Pass*  = Your double already told your story
+     key: Your double already said "opening values, support for the unbid suits," and partner has shown her spades knowing that. Bidding 3♠ would tell the same story twice. Let partner decide.
+     not 3S: Your double promised spade support already, and you have nothing extra. Do you have anything new to tell partner?
      not X: Your double already said you're short in hearts. Would partner take a second double for takeout or for penalty?
-     not *: Eight trumps, and your double already told your story. Let partner decide.
+     not *: Your double already told your story. Let partner decide.
   W Pass   = Nothing to add
   N Pass   = Nothing more to say
 
 auction recap:
   East opened 1♥ and you doubled for takeout. West raised hearts, and
   partner, who didn't have to bid after that, showed her spades. East
-  pushed on to 3♥, and with eight spades between you, you let him have it.
+  pushed on to 3♥, and with your story already told, you let him have it.
   East is declarer, and so you, South, will lead to the first trick.
 
 lead planning:
@@ -79,6 +79,5 @@ play recap:
   took five tricks: the ♥Q, the ♣J, the ♠K and two diamonds. 3♥ went
   down one.
 
-  The key moment was your pass. With eight spades you let East have the
-  3-level, and your double had already told your story. 3♠ would have
-  gone down too.
+  The key moment was your pass. Your double had already told your story,
+  so you let East have the 3-level. 3♠ would have gone down too.

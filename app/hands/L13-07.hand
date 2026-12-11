@@ -1,0 +1,77 @@
+# Bidding Over the Opponents (lesson 13), new hand (2026-12-07). North deals and passes, East opens 1D: overcall 1H with an opening hand and A-Q-J-x-x. Everyone passes. West leads his singleton diamond and gets two ruffs, but 1H still makes.
+title: Overcall at the 1-level
+id: L13-07
+type: exercise
+lesson: 13
+concepts: 13.1
+student: S
+board: 9
+
+deal:            # spades  hearts  diamonds  clubs
+  N  T53    KT      J653    Q762
+  E  KQ2    752     AQT84   KJ
+  S  94     AQJ86   K72     A53
+  W  AJ876  943     9       T984
+
+auction:
+  N Pass   = Not enough to open
+  E 1D     = 13+ points, 4+ diamonds
+  S 1H*    = Overcall: an opening hand and a good 5+ card suit
+     key: Fourteen points and five hearts headed by the A-Q-J: an opening hand and a good suit. Overcall 1♥.
+     not X: A takeout double promises support for every unbid suit, including spades. You have two small spades. Which call shows your hearts?
+     not 1NT: A 1NT overcall promises 15 to 17, balanced, with diamonds stopped. Your hand has a good five-card heart suit and 14 points. Which call names it?
+     not Pass: You'd have opened this hand 1♥. Can you bid it now?
+     not 2H: One heart is enough to show an opening hand and a good suit. Why jump?
+     not *: An opening hand and five good hearts. Which call shows that?
+  W Pass   = Not enough to bid
+  N Pass   = Not enough to raise
+  E Pass   = Nothing more to say
+
+auction recap:
+  Partner passed, East opened 1♦ and you overcalled 1♥: an opening hand
+  and a good suit. Nobody else had anything to add. You are declarer, and
+  so West will lead to the first trick.
+
+planning:
+  trumps out: 6
+  losers: 5-6
+  spades: 2 = Two small ones, and dummy has nothing to help.
+  hearts: 0 = The A-Q-J and dummy's king.
+  diamonds: 2 = The ace is missing, and East opened diamonds, so your king is probably trapped. Count two losers.
+  clubs: 1-2 = Your ace, and dummy's queen may help with a second.
+  remind: You can afford six losers in 1♥. Count them suit by suit in your own hand.
+  remind: How many trumps are out?
+
+play:
+  1   W D9   N D3   E DA   S D2
+      note: West leads his partner's suit. East wins the ace.
+  2   E DQ   S D7   W H3   N D5
+      note: West has no more diamonds, and ruffs.
+  3   W SA   N S3   E S2   S S4
+      note: West cashes his ♠A.
+  4   W SJ   N S5   E SQ   S S9
+      note: East overtakes to give his partner another diamond ruff.
+  5   E DT   S DK   W H4   N D6
+      note: West ruffs your king. That's five tricks for the defense.
+  6   W CT   N C2   E CJ   S CA
+      note: Your ♣A wins. Now draw trumps.
+  7   S HA   W H9   N HT   E H2
+  8   S HQ   W C4   N HK   E H5
+      note: Their trumps are gone.
+  9   N DJ   E D4   S C3   W S6
+      note: Dummy's ♦J is good now.
+  10  N CQ   E CK   S C5   W C8
+  11  E SK   S H6   W S7   N ST
+      note: You ruff.
+  12  S HJ   W S8   N C6   E H7
+  13  S H8   W C9   N C7   E D8
+      note: 7 tricks: 1♥ made.
+
+play recap:
+  The plan: draw trumps and take your winners. West found his singleton
+  diamond, and the defense took two ruffs, but you still had seven
+  tricks.
+
+  The key moment was the overcall. With an opening hand and a good suit,
+  1♥ is the right bid. Here's a bonus: if East had ended up declaring,
+  your overcall would have told partner which suit to lead.

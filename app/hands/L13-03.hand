@@ -1,0 +1,82 @@
+# Bidding Over the Opponents (lesson 13), Mike's 1NT-overcall example 3 from his lesson text (South's cards and East's 1S are his). East opens 1S; South overcalls 1NT with spades solidly stopped. Partner invites with 2NT, South accepts with 17. 3NT makes with an overtrick.
+title: You were going to bid 1NT anyway
+id: L13-03
+type: exercise
+lesson: 13
+concepts: 13.3
+student: S
+board: 26
+
+deal:            # spades  hearts  diamonds  clubs
+  N  Q3     QJT     754     KT873
+  E  K7652  A83     AJ8     J6
+  S  AJT    K974    KT      AQ92
+  W  984    652     Q9632   54
+
+auction:
+  E 1S     = 13+ points, 4+ spades
+  S 1NT*   = 15-17 points, balanced, spades stopped
+     key: Seventeen points, balanced, and the A-J-10 of East's spades. Bid exactly what you were going to bid anyway: 1NT.
+     not X: A takeout double promises support for every unbid suit. You'd rather tell partner about a balanced 17 with spades stopped. Which bid does that?
+     not 2C: Your clubs are good, but only four long. Is there one bid that shows your whole hand?
+     not Pass: You'd have opened this hand 1NT. Can you bid it now?
+     not *: You'd have opened 1NT, and East's spades are well stopped. Can you bid it now?
+  W Pass   = Nothing to say
+  N 2NT    = 8-9 points, balanced: inviting game
+  E Pass   = Nothing to add
+  S 3NT*   = The top of 15-17: accept
+     key: Partner treats your 1NT just like an opening 1NT. With 17, the top of your range, accept the invitation.
+     not Pass: Partner is inviting you to bid game if you have the top of your range. Do you?
+     not *: Seventeen is the top of 15-17. What does that say about partner's invitation?
+  W Pass   = Nothing to say
+  N Pass   = Happy with game
+  E Pass   = Nothing to add
+
+auction recap:
+  East opened 1♠ and you overcalled 1NT: 15 to 17 points, balanced, with
+  spades stopped. Partner raised to 2NT, inviting game just as over an
+  opening 1NT, and with 17 you accepted. You are declarer, because you
+  bid no-trump first, and so West will lead to the first trick.
+
+planning:
+  winners: 10-12
+  spades: 2-3 = The ace, and your J-10 with dummy's queen can win another once the king is gone.
+  hearts: 3 = Once the ace is knocked out, your king and dummy's Q-J-10 win three.
+  diamonds: 0-1 = Your king may win if East has the ace and plays it first.
+  clubs: 5 = The ace, king and queen, and dummy's long cards.
+  remind: You need 9 tricks. Count the obvious winners in each suit.
+  remind: East opened 1♠. Is that suit safely stopped?
+
+play:
+  1   W S9   N S3   E S2   S ST
+      note: West leads his partner's suit. Your ♠10 wins: East's king is still out, but your A-J is waiting for it.
+  2   S CQ   W C4   N C3   E C6
+      note: Start with your clubs. The queen first, so they don't get stuck in your hand.
+  3   S CA   W C5   N C7   E CJ
+  4   S HK   W H2   N HT   E HA
+      note: Now knock out the ♥A while spades are still stopped. East wins.
+  5   E DA   S DT   W D2   N D4
+      note: East cashes his ♦A.
+  6   E SK   S SA   W S4   N SQ
+      note: East tries his ♠K, and your ace wins.
+  7   S DK   W D3   N D5   E D8
+      note: Your ♦K is good now that the ace is gone.
+  8   S SJ   W S8   N D7   E S5
+      note: And so is your ♠J.
+  9   S H9   W H5   N HJ   E H3
+      note: Over to dummy with a heart.
+  10  N CK   E S6   S C2   W H6
+      note: Now run the clubs.
+  11  N CT   E S7   S C9   W D6
+  12  N HQ   E H8   S H4   W D9
+  13  N C8   E DJ   S H7   W DQ
+      note: 11 tricks: 3NT made with two overtricks.
+
+play recap:
+  The plan: knock out the ♥A while spades are still stopped, and take
+  your clubs. East had no way to run his spades, because your A-J-10 sat
+  over them.
+
+  The key moment was the overcall. A 1NT overcall shows the same hand as
+  a 1NT opening, plus a stopper in their suit, so partner could raise
+  just as she would over an opening 1NT.

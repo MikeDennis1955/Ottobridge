@@ -367,6 +367,78 @@ export const LESSONS: Lesson[] = [
     ],
   },
   {
+    n: 13, title: 'Bidding Over the Opponents',
+    practiceIntro: [
+      { h: 'The practice hands' },
+      'In this lesson the opponents get into the auction too, so the hands come in two kinds:',
+      { list: [
+        '**Some you declare.** Your side wins the auction, you play the hand from South, and the planning pause before trick one works as before.',
+        '**Some you defend.** East-West win the auction, East is declarer, and you, South, make the opening lead. After the lead the hand plays itself, stopping only when there is a card for you to choose.',
+      ] },
+      'Either way, the bidding is the main event.',
+    ],
+    intro: [
+      'In Otto-World, the opponents\' cards are evenly divided, finesses win (mostly), and the opponents are quiet during the auction. In real life, not so much, particularly that last bit. On average, the opponents open the bidding half the time. That doesn\'t mean your side has to shut up. This lesson begins the discussion of a few options you have for competing after the opponents open the bidding. We continue the discussion in greater depth in the Competitive Bidding lesson (Intermediate).',
+    ],
+    concepts: [
+      { id: '13.1', name: 'A good suit and an opening hand',
+        part: 'Overcall in a suit',
+        quote: 'For now, we\'ll agree that an overcall shows a good 5-card suit or longer and a hand of opening strength.',
+        text: [
+          'When the opponent to your right has the temerity to open 1 of a suit, you can bid over her opening bid with a suit of your own. This is called an “overcall”. For now, we\'ll agree that it shows a good 5-card suit or longer and a hand of opening strength. A couple of examples:',
+          { pre: 'S: 5\nH: KJ8\nD: AQJ982\nC: QT4' },
+          'Partner deals and passes, and your right-hand opponent (RHO) opens 1S. You have an opening hand and a very nice suit. Overcall 2D.',
+          { pre: 'S: KQT75\nH: 85\nD: AK4\nC: T93' },
+          'Your RHO deals and opens 1C. You have an obvious 1S overcall. The same would be true for an opening bid of 1D or 1H.',
+        ] },
+      { id: '13.2', name: 'When they bid your suit, stay out of their way',
+        quote: 'When an opponent is bidding your best suit, stay out of their way.',
+        text: [
+          'But with the second hand above, you should not overcall 1S if RHO opens 1S, obviously! This example illustrates two important points about overcalling:',
+          { list: ['When an opponent is bidding your best suit, stay out of their way.', 'Sometimes you won\'t be able to get into the auction, even with quite a decent hand.'] },
+          'In the next sections we\'ll see some other tools we might use to get into the auction.',
+        ] },
+      { id: '13.3', name: 'Balanced, 15-17, their suit stopped',
+        part: 'Overcall in NT',
+        quote: 'An overcall of 1NT shows the same hand as an opening bid of 1NT, with one important additional requirement: something that can “stop” the opponents from running their suit.',
+        text: [
+          'When RHO opens 1 of a suit, an overcall of 1NT shows the same hand as an opening bid of 1NT (15-17 HCP, balanced distribution), with one important additional requirement: you should have something in the way of high cards that can “stop” the opponents from running their suit at NT. This could be the A or K of their suit, or even Qxx.',
+          { pre: 'S: AJT\nH: K974\nD: KT\nC: AQ92' },
+          'Over an opening of 1S by RHO, you can bid exactly what you were going to bid anyway, 1NT. You have spades solidly stopped.',
+          { pre: 'S: T7\nH: AQJ\nD: KQ65\nC: AJ95' },
+          'Same situation. RHO opens 1S and you have just as nice a hand as before. But because you can\'t stop the run of the spade suit, and don\'t have a suit of your own, you must pass. 😒',
+        ] },
+      { id: '13.4', name: 'What the double shows',
+        part: 'The takeout double',
+        partIntro: ['This is a new idea: your first convention! So far, all of our bids have been natural, in that they convey something specific related to the suit (or NT) attached to the bid. In the case of a suit bid, you\'re offering a long suit or showing support for a suit bid by partner. A notrump bid shows scattered values in a balanced hand. In contrast, a conventional bid is generally unrelated to the associated strain (suit or NT). Rather than pointing at a potential contract, it asks a pre-agreed question (How many aces do you have? Do you have a 4-card major?) or maybe instructs partner to do something specific at their next turn (Bid spades). Note the use of the word “pre-agreed”. A convention has to be discussed and agreed to by both partners. Well, except this one. It is played pretty universally and requires no specific discussion.'],
+        quote: 'The double of an opening bid is used to show opening bid values and support for the other suits.',
+        text: [
+          'The takeout double is conventional in that rather than conveying enthusiasm about defending, it says rather the opposite. We will motivate this convention with an example: assume that your right-hand opponent has dealt and opened 1H. What do you bid with this hand?',
+          { pre: 'S: KJ52\nH: 9\nD: AT74\nC: KQ86' },
+          'Nice hand! If RHO had passed, we would have cheerfully opened the hand, probably with 1C. But overcalling is unappealing. We have plenty of points to bid, but no clear direction, and especially no 5-card suit of our own. Notably, and canonically for our purposes, we have strong support in any of the other three suits than the one bid by RHO.',
+          'The solution for this hand type is to Double the opening 1H bid. The nominal purpose of the double is to express skepticism about the viability of the opponent\'s suggested contract with the hope of a big payday in defensive tricks. But that is extremely unlikely at the 1-level, both because you\'ll have to take a lot of tricks on defense to show a profit and because the opponents can cheaply escape to a more playable spot, forewarned that you hold a fistful of their proposed trump suit. So using the double to penalize the opponents at this level is almost entirely worthless. Instead, the double of an opening bid is used to show the hand type above, i.e., opening bid values and support for the other suits. Ideally, this “takeout double” promises 4-card support for any unbid major suit, although if you use it against a minor-suit opening, it could be based on 4 cards in one major and 3 cards in the other.',
+        ] },
+      { id: '13.5', name: 'Partner must bid; don\'t tell the story twice',
+        quote: 'If your left-hand opponent passes your double, partner is absolutely required to bid, even if (especially if) they have no points at all.',
+        text: [
+          'The name “takeout double” points to one very important aspect of the convention: if your left-hand opponent passes your double, partner is absolutely required to bid, even if (especially if) they have no points at all. Allowing the opponents to play a doubled contract at the one-level, especially when you don\'t have their trump suit, is likely to be a disastrous mistake. This in turn means that the doubler needs to tread very carefully in bidding more. For example, with the hand above and facing the following auction:',
+          { auction: ['', '1H', 'Dbl', 'P', '1S', '2H', '?'] },
+          'Be careful! It seems obvious to raise partner\'s suit, but in fact, you must pass. You forced partner to bid and suggested spades with your takeout double. Partner may have 0 HCP and maybe only a 3-card spade suit. Raising partner\'s spades would be an example of “telling the same story twice”, that is, you\'ve already described your hand quite accurately. If there\'s more to be done, it should be up to partner to compete further.',
+        ] },
+      { id: '13.6', name: 'Answering a takeout double',
+        quote: 'After your takeout double, any forced bid by partner shows only 0-9 HCP. With 10 or more HCP, partner should make a more aggressive bid.',
+        text: [
+          'After your takeout double, any forced bid by partner (forced if your LHO passes the double) shows only 0-9 HCP. With 10 or more HCP, partner should make a more aggressive bid, perhaps by jumping a level at her turn, e.g.:',
+          { auction: ['', '1H', 'Dbl', 'P', '2S'] },
+          'Even that is not forcing, just announcing that your side has most of the points and picking a suit based on your promise of support for the unbid spade suit. With the minimum takeout double we started with, it\'s a close call whether to bid again. On the one hand, your hand is better having heard your partner\'s enthusiasm, but again, you don\'t actually have much extra for your double. Both a (conservative) pass and an (aggressive) bid of 3S could be right.',
+          'It\'s not likely to come up, but for the doubler\'s partner to show a strong interest in game, that is, 13 or more points, they should “cue-bid”, i.e. bid the opponent\'s suit, to show a hand of opening strength or more. In this case, a bid of 2H from partner is how she could show such a strong hand. Note that this bid doesn\'t suggest playing in the opponent\'s heart suit, but rather shows an opening hand and usually confirms an interest in the unbid major, in this case spades.',
+        ] },
+      { id: '13.7', name: 'Double, then bid your own suit',
+        quote: 'A takeout double can also be used to show a very strong hand with its own suit.',
+        text: ['Note that a takeout double can also be used to show a very strong hand with its own suit, typically at least 17+ HCP and a decent 5-card or longer suit. The doubler shows this hand by bidding the suit at her next turn.'] },
+    ],
+  },
+  {
     n: 5, title: 'Responding to NT', date: '7 June 2021', introFold: 'Background: conventional bids',
     intro: [
       { h: 'Review' },
@@ -527,7 +599,7 @@ export const LESSONS: Lesson[] = [
         text: [
           'The high-card requirements for entering the auction are reduced, compared to opening the bidding. You could consider bidding over the opponents with as few as 10 points.',
           'You should have a somewhat better suit to “overcall”, i.e., enter the auction after the opponents have opened. At least 5 cards long, and preferably with some good cards in the suit. This latter consideration should be eased up for major suits, especially spades, as your side has an advantage if you can compete in the higher-ranking suits.',
-          'When opening the bidding, you will typically open all hands with 13 HCP, but when overcalling, this imperative is less of a factor. You might well pass over the opponents\' opening bid with a directionless hand of 13 HCP or even more, although we will find a way below to bid some of those hands.',
+          'When opening the bidding, you will typically open all hands with 13 HCP, but when overcalling, this imperative is less of a factor. You might well pass over the opponents\' opening bid with a directionless hand of 13 HCP or even more, although the takeout double (see Bidding Over the Opponents) handles many of those hands.',
         ] },
       { id: '7.2', name: 'When to pass',
         quote: 'Don\'t try to get into the bidding in most cases with substantial length and/or strength in the opponents\' suit(s).',
@@ -542,7 +614,7 @@ export const LESSONS: Lesson[] = [
       { id: '7.4', name: 'How high should we compete? (Count your trumps)',
         quote: 'With 8 trumps together, be willing to compete to the 2-level; with 9, to the 3-level.',
         text: [
-          'Once both sides are bidding, the question is less “how many points do we have?” and more “how many trumps do we have between us?” A handy guide: with 8 trumps together, be willing to compete to the 2-level; with 9, to the 3-level. With only 8, think twice before bidding at the 3-level, and let the opponents have the last word. To count, add what partner has promised to what you hold: an overcall promises 5 cards, and a takeout double (coming up later) usually promises 4 in an unbid major.',
+          'Once both sides are bidding, the question is less “how many points do we have?” and more “how many trumps do we have between us?” A handy guide: with 8 trumps together, be willing to compete to the 2-level; with 9, to the 3-level. With only 8, think twice before bidding at the 3-level, and let the opponents have the last word. To count, add what partner has promised to what you hold: an overcall promises 5 cards, and a takeout double (see Bidding Over the Opponents) usually promises 4 in an unbid major.',
           'This guide has a name, the Law of Total Tricks (or just “the Law”), and there\'s a reason it works. You don\'t need the reason to use it, but if you\'re curious, open the box below.',
           { fold: 'Why does this work? (more advanced)', text: [
             'Picture both sides playing in their own best trump suit: we\'re in hearts, say, and they\'re in spades. Now add the tricks we\'d take in hearts to the tricks they\'d take in spades.',
@@ -553,38 +625,18 @@ export const LESSONS: Lesson[] = [
         ] },
       { id: '7.5', name: 'Balanced, 15-17, their suit stopped',
         part: 'The 1NT overcall',
-        partIntro: ['Some good hands don\'t fit the general principles above: a strong balanced hand, or an opening hand with no long suit of its own. Two special calls handle them. The first is the 1NT overcall.'],
+        partIntro: ['Some good hands don\'t fit the general principles above. An opening hand with no long suit of its own calls for a takeout double, from Bidding Over the Opponents. A strong balanced hand calls for the 1NT overcall.'],
         quote: 'An overcall of 1NT shows the same general hand as an opening 1NT bid, with the proviso that you promise some strength in opener\'s suit.',
         text: [
           'An overcall of 1NT shows the same general hand as an opening 1NT bid, with the proviso that you promise some strength in opener\'s suit. After all, the opponents have already named a suit that is the most likely line of defensive attack against your possible NT contract, so you want to be able to keep them from running a bunch of tricks in that suit.',
         ] },
-      { id: '7.6', name: 'What the double shows',
+      { id: '7.6', name: 'The takeout double',
         part: 'The takeout double',
-        quote: 'The double of an opening bid is used to show opening bid values and support for the other suits.',
+        quote: 'A double of an opening bid shows opening values and support for the unbid suits.',
         text: [
-          'This is another conventional bid, i.e., a call that means something other than its nominal meaning. It is even more universally played than the Stayman convention we studied earlier, and pops up more often. We will motivate this convention with an example: assume that your right-hand opponent has dealt and opened 1H. What do you bid with this hand?',
-          { pre: 'S: KJ52\nH: 9\nD: AT74\nC: KQ86' },
-          'Nice hand! If RHO had passed, we would have cheerfully opened the hand, probably with 1C. But overcalling is unappealing. We have plenty of points to bid, but no clear direction, and especially no 5-card suit of our own. Notably, and canonically for our purposes, we have strong support in any of the other three suits than the one bid by RHO.',
-          'The solution for this hand type is to Double the opening 1H bid. The nominal purpose of the double is to express skepticism about the viability of the opponent\'s suggested contract with the hope of a big payday in defensive tricks. But that is extremely unlikely at the 1-level, both because you\'ll have to take a lot of tricks on defense to show a profit and because the opponents can cheaply escape to a more playable spot, forewarned that you hold a fistful of their proposed trump suit. So using the double to penalize the opponents at this level is almost entirely worthless. Instead, the double of an opening bid is used to show the hand type above, i.e., opening bid values and support for the other suits. Ideally, this “takeout double” promises 4-card support for any unbid major suit, although if you use it against a minor-suit opening, it could be based on 4 cards in one major and 3 cards in the other.',
+          'The takeout double is covered in its own lesson, Bidding Over the Opponents. In brief: a double of an opening suit bid shows opening values and support for the unbid suits (ideally 4 cards in an unbid major), or a very strong hand with a good suit of its own, which the doubler bids next. If the next player passes, partner must bid: a simple bid shows 0-9 HCP, a jump 10-12, and a cue-bid of the opponent\'s suit 13 or more. With a minimum, the doubler then passes: don\'t tell the story twice.',
+          'A few of the practice hands include takeout doubles, as a reminder that the same rule applies: count your trumps.',
         ] },
-      { id: '7.7', name: 'Partner must bid; don\'t tell the story twice',
-        quote: 'If your left-hand opponent passes your double, partner is absolutely required to bid, even if (especially if) they have no points at all.',
-        text: [
-          'The name “takeout double” points to one very important aspect of the convention: if your left-hand opponent passes your double, partner is absolutely required to bid, even if (especially if) they have no points at all. Allowing the opponents to play a doubled contract at the one-level, especially when you don\'t have their trump suit, is likely to be a disastrous mistake. This in turn means that the doubler needs to tread very carefully in bidding more. For example, with the hand above and facing the following auction:',
-          { auction: ['', '1H', 'Dbl', 'P', '1S', '2H', '?'] },
-          'Be careful! It seems obvious to raise partner\'s suit, but in fact, you must pass. You forced partner to bid and suggested spades with your takeout double. Partner may have 0 HCP and maybe only a 3-card spade suit. Raising partner\'s spades would be an example of “telling the same story twice”, that is, you\'ve already described your hand quite accurately. If there\'s more to be done, it should be up to partner to compete further.',
-        ] },
-      { id: '7.8', name: 'Answering a takeout double',
-        quote: 'After your takeout double, any forced bid by partner shows only 0-9 HCP. With 10 or more HCP, partner should make a more aggressive bid.',
-        text: [
-          'After your takeout double, any forced bid by partner (forced if your LHO passes the double) shows only 0-9 HCP. With 10 or more HCP, partner should make a more aggressive bid, perhaps by jumping a level at her turn, e.g.:',
-          { auction: ['', '1H', 'Dbl', 'P', '2S'] },
-          'Even that is not forcing, just announcing that your side has most of the points and picking a suit based on your promise of support for the unbid spade suit. With the minimum takeout double we started with, it\'s a close call whether to bid again. On the one hand, your hand is better having heard your partner\'s enthusiasm, but again, you don\'t actually have much extra for your double. Both a (conservative) pass and an (aggressive) bid of 3S could be right.',
-          'It\'s not likely to come up, but for the doubler\'s partner to show a strong interest in game, that is, 13 or more points, they should “cue-bid”, i.e. bid the opponent\'s suit, to show a hand of opening strength or more. In this case, a bid of 2H from partner is how she could show such a strong hand. Note that this bid doesn\'t suggest playing in the opponent\'s heart suit, but rather shows an opening hand and usually confirms an interest in the unbid major, in this case spades.',
-        ] },
-      { id: '7.9', name: 'Double, then bid your own suit',
-        quote: 'A takeout double can also be used to show a very strong hand with its own suit.',
-        text: ['Note that a takeout double can also be used to show a very strong hand with its own suit, typically at least 17+ HCP and a decent 5-card or longer suit. The doubler shows this hand by bidding the suit at her next turn.'] },
     ],
   },
   {
@@ -910,7 +962,8 @@ export const CATALOG: CatalogEntry[] = [
   { n: 4, title: 'Playing With Finesse', summary: 'Capturing an opponent\'s high card by leading toward your own, and knowing when not to.', builds: [3] },
   { n: 5, title: 'Responding to NT (Stayman)', summary: 'Finding a 4-4 major fit after partner opens 1NT or 2NT.', builds: [2] },
   { n: 6, title: 'Opening Leads', summary: 'Choosing the first card on defense: reading the auction, partner\'s suit, sequences, and leads against no-trump and suit contracts.', builds: [2, 5] },
-  { n: 7, title: 'Competitive Bidding', summary: 'Bidding after the opponents open: overcalls, the 1NT overcall, takeout doubles, and how high to compete by counting your trumps.', builds: [2, 6] },
+  { n: 7, title: 'Competitive Bidding', summary: 'Bidding after the opponents open: overcalls, the 1NT overcall, and how high to compete by counting your trumps.', builds: [13, 6] },
+  { n: 13, title: 'Bidding Over the Opponents', summary: 'Getting into the auction when the opponents open: overcalls in a suit and in no-trump, and the takeout double.', builds: [2] },
   { n: 8, title: 'Five-Card Majors', summary: 'Opening 1♥ or 1♠ promises five cards: what changes for opening bids, responses and opener\'s rebids.', builds: [2, 5] },
   { n: 9, title: 'Jacoby Transfers', summary: 'Responding to 1NT or 2NT with a five-card major, so the no-trump opener plays the hand.', builds: [5, 8] },
   { n: 10, title: 'Preemptive Bidding', summary: 'Weak opening bids with long suits: 3- and 4-level preempts, weak twos, the strong 2♣ opening, and preempts over the opponents\' openings.', builds: [7, 9] },
@@ -935,8 +988,9 @@ export const SYSTEM: SysItem[] = [
   { from: 2, head: 'How high to bid', text: 'About 25 combined points for a game in 3NT, 4♥ or 4♠.' },
   { from: 5, head: 'Stayman', text: ['Over 1NT, 2♣ asks opener for a 4-card major: 8+ HCP and at least one 4- or 5-card major.', 'Opener bids 2♥ (also with both majors), 2♠, or 2♦ with no major.', 'Over 2NT, 3♣ is Stayman (4+ HCP).'] },
   { from: 5, until: 9, head: 'Other responses to 1NT', text: ['2♦, 2♥ or 2♠: fewer than 8 points and a 5- or 6-card suit; opener must pass.', '2NT: 8-9, balanced, no 4-card major.', '3NT: 10-14, balanced, no 4-card major.', '3♥ or 3♠: 8-9 points and a 6-card major, inviting game.', '4♥ or 4♠: 6+ cards, usually 10+ points; opener must pass.'] },
+  { from: 13, until: 7, head: 'Overcalls', text: ['A suit overcall: an opening hand and a good 5+ card suit.', '1NT overcall: 15-17 balanced, with a stopper in their suit.', 'If they open your best suit, stay out of their way.'] },
   { from: 7, head: 'Overcalls', text: ['A suit overcall: about 10+ points and a good 5+ card suit (spades can be a little weaker).', '1NT overcall: 15-17 balanced, with a stopper in their suit.', 'Raising an overcall: the fit matters more than points; with 4-card support, raise with as few as 5 or 6.'] },
-  { from: 7, head: 'Takeout doubles', text: ['Double of an opening suit bid: opening values and support for the unbid suits (ideally 4 cards in an unbid major), or a very strong hand (17+) with its own suit, bid next.', 'Partner must bid if the next player passes: a simple bid shows 0-9 HCP, a jump 10-12, a cue-bid of their suit 13+.', 'The doubler then passes a minimum: don\'t tell the story twice.'] },
+  { from: 13, head: 'Takeout doubles', text: ['Double of an opening suit bid: opening values and support for the unbid suits (ideally 4 cards in an unbid major), or a very strong hand (17+) with its own suit, bid next.', 'Partner must bid if the next player passes: a simple bid shows 0-9 HCP, a jump 10-12, a cue-bid of their suit 13+.', 'The doubler then passes a minimum: don\'t tell the story twice.'] },
   { from: 7, head: 'How high to compete', text: 'Count your trumps together: with 8, compete to the 2-level; with 9, to the 3-level.' },
   { from: 9, head: 'Jacoby transfers', text: ['Over 1NT, 2♦ shows 5+ hearts and 2♥ shows 5+ spades, any strength. Opener must bid the next suit up.', 'Then responder passes (weak), bids 2NT (five cards, 8-9), raises to 3 (six cards, 8-9), bids 3NT (five cards, 10+; opener chooses), raises to 4 (six cards, 10+), or bids a new suit (natural, forcing to game).', 'Over 2NT, 3♦ and 3♥ are transfers the same way.'] },
   { from: 9, head: 'Other responses to 1NT', text: ['Pass: 7 or fewer points with no 5-card major, including a weak hand with long diamonds.', '2NT: 8-9, balanced, no 4-card major.', '3NT: 10-14, balanced, no 4-card major.'] },
@@ -946,4 +1000,7 @@ export const SYSTEM: SysItem[] = [
   { from: 10, head: 'Jump overcalls', text: 'A jump overcall (2♠ over 1♦, 3♦ over 1♠) is preemptive: like a weak two or a 3-level preempt, with a good suit.' },
 ];
 /** The agreements in force for a hand from lesson n. */
-export function systemFor(n: number): SysItem[] { return SYSTEM.filter(x => x.from <= n && (x.until === undefined || n < x.until)); }
+// Lesson numbers are IDs, not course order: Bidding Over the Opponents (13) is a Beginning lesson, so its system sits between Lessons 4 and 5.
+const STAGE: Record<number, number> = { 13: 4.5 };
+const stage = (n: number) => STAGE[n] ?? n;
+export function systemFor(n: number): SysItem[] { const k = stage(n); return SYSTEM.filter(x => stage(x.from) <= k && (x.until === undefined || k < stage(x.until))); }

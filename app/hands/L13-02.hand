@@ -1,0 +1,76 @@
+# Bidding Over the Opponents (lesson 13), Mike's overcall example 2 turned around (South's cards are his): East opens 1S, South's best suit. Stay out of their way: pass. West raises, and South's spades sit over East's: 2S goes down.
+title: They bid your suit: stay out
+id: L13-02
+type: exercise
+lesson: 13
+concepts: 13.2
+student: S
+board: 14
+
+deal:            # spades  hearts  diamonds  clubs
+  N  6      T962    QJ2     KJ854
+  E  AJ94   AJ3     965     A76
+  S  KQT75  85      AK4     T93
+  W  832    KQ74    T873    Q2
+
+auction:
+  E 1S     = 13+ points, 4+ spades
+  S Pass*  = They bid your suit: stay out of their way
+     key: An opening hand and a good five-card suit, but East has just opened your suit. You can't overcall 1♠, and there's nothing else to bid. Pass, and let them get into trouble.
+     not X: A takeout double promises support for every unbid suit, including hearts, and asks partner to bid. Is that your hand?
+     not 1NT: A 1NT overcall promises 15 to 17. You have 12, and the spades are better kept quiet. Is there anything to bid?
+     not 2D: An overcall wants a good five-card suit. Your diamonds are only three long. What's left?
+     not *: East has bid your best suit. What does the lesson say to do?
+  W 2S     = 6-9 points, 3+ spades
+  N Pass   = Not enough to bid
+  E Pass   = A minimum opening
+  S Pass   = Happy to defend
+
+auction recap:
+  East opened 1♠, your best suit, so you passed. West raised to 2♠, and
+  everyone passed. Remember that East might have only four spades. East is
+  declarer, and so you, South, will lead to the first trick.
+
+lead planning:
+  declarer: 13-15 = East opened, then passed West's raise: a minimum.
+  dummy: 6-9 = West's single raise showed 6 to 9.
+  partner: 0-8 = 40, minus your 12, East's 13 or so and West's 6 to 9, leaves very little.
+  remind: You hold five trumps, with good ones. Don't waste them.
+
+play:
+  1   S DA*  W D3   N D2   E D5
+      DA key: A-K at the top: lead the ace, keep the lead, and look at dummy.
+      DA not D: Right suit! From A-K, lead the ace.
+      DA not S: Your trumps will take tricks on their own. Leading one only helps declarer draw them. Is there a better start?
+      DA not H: Leading from two small hearts doesn't set up anything. Do you have a stronger suit to start?
+      DA not C: Leading from 10-9-3 is fine but slow. Can you start with a suit that keeps the lead?
+      note: Your ♦A wins.
+  2   S DK   W D7   N DJ   E D6
+      note: Cash the ♦K, then try a third diamond.
+  3   S D4   W D8   N DQ   E D9
+      note: Partner's ♦Q wins the third diamond.
+  4   N S6   E S4   S ST   W S2
+      note: Partner leads a trump through declarer, and your ♠10 wins.
+  5   S SK   W S3   N H2   E SA
+      note: Lead trumps yourself, so declarer can't ruff his losers in dummy.
+  6   E HA   S H5   W H4   N H6
+  7   E CA   S C3   W C2   N C4
+  8   E C7   S C9   W CQ   N CK
+      note: Partner's ♣K wins.
+  9   N CJ   E C6   S CT   W S8
+      note: Dummy ruffs.
+  10  W HK   N H9   E H3   S H8
+  11  W HQ   N HT   E HJ   S S5
+      note: You ruff.
+  12  S SQ   W H7   N C5   E S9
+      note: Your ♠Q wins.
+  13  S S7   W DT   N C8   E SJ
+      note: 6 tricks: 2♠ is down two.
+
+play recap:
+  Declarer's plan: draw trumps and take his winners. But with your K-Q-10
+  sitting over his trumps, he could never draw them all.
+
+  The key moment was your pass. When the opponents bid your best suit,
+  stay out of their way. Sometimes, as here, they get into trouble on
+  their own.
