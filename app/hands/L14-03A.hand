@@ -1,0 +1,58 @@
+# Card Combinations (lesson 14), Example 3A: bad line, good line pair with L14-03B (same deal).
+# QJ3 opposite AT874, need 5 tricks; East has K965, ducks the Q and covers the J. Careless line: after the A, lead the 10 from hand.
+# Dummy has exactly one side entry (the SK).
+title: One more trip to dummy
+id: L14-03A
+type: example
+lesson: 14
+concepts: 14.3
+line: bad
+twin: L14-03B
+student: S
+board: 6
+dealer: E
+vulnerable: EW
+
+deal:            # spades  hearts  diamonds  clubs
+  N  K962   A4     8752   QJ3
+  E  T743   632    KQ     K965
+  S  AQ5    85     AJ3    AT874
+  W  J8     KQJT97 T964   2
+
+auction:
+  E Pass
+  S 1NT    = 15-17 points, balanced
+  W Pass
+  N 3NT    = 10+ points: game
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You opened 1NT and partner raised to game. You are declarer, and West will
+  lead to the first trick. This is a demonstration: watch.
+
+play:
+  1   W HK  N HA  E H2  S H5
+  2   N CQ  E C5  S C4  W C2
+  3   N CJ  E CK  S CA  W D6
+      note: The queen won, and on the jack East covered and West showed out. East still holds ♣9 and ♣6 behind your ♣T8. Which hand should lead the next club? In this run declarer just leads from hand. Watch the next two tricks.
+  4   S CT  W D9  N C3  E C6
+  5   S C8  W DT  N D2  E C9
+      note: The 10 won, but East still had the 9, and declarer had to lead the next club from hand. East's 9 won, and she leads a heart back: once dummy's ♥A was gone, West's hearts were ready to run. The next club needed to come from dummy, through East.
+  6   E H6  S H8  W H9  N H4
+  7   W HQ  N S2  E H3  S D3
+  8   W HJ  N D5  E S3  S S5
+  9   W HT  N S6  E S4  S C7
+  10  W H7  N D7  E S7  S DJ
+  11  W SJ  N S9  E ST  S SQ
+  12  S SA  W S8  N SK  E DQ
+  13  S DA  W D4  N D8  E DK
+
+play recap:
+  7 tricks: 3NT down two.
+  You handled the finesse well: the queen, then the jack, and East's king was
+  caught. The careless moment came after that. East still had the ♣9 behind
+  your ♣T8, and the club you needed was a lead from dummy through her. Leading
+  the 10 from your own hand let her 9 win a trick, and West's hearts did the
+  rest. Next, the same deal again.

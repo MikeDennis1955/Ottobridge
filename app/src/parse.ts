@@ -220,6 +220,8 @@ export function parseHand(src: string): ParseResult {
     student: seat('student', 'S'), dealer: head['dealer'] || !board ? seat('dealer') : boardDealer(board),
     vulnerable: head['vulnerable'] || !board ? vulMap[vul] ?? (err(undefined, 'vulnerable must be none, NS, EW or both'), 'none') : boardVul(board),
     board: board || undefined,
+    line: head['line'] === 'bad' || head['line'] === 'good' ? head['line'] : undefined,
+    twin: head['twin'] || undefined,
     deal, auction, auctionRecap: block('auction recap'), planning, leadPlan, play, playRecap: block('play recap'),
   };
   for (const k of Object.keys(sections))

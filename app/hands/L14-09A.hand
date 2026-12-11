@@ -1,0 +1,58 @@
+# Card Combinations (lesson 14), Example 9A: bad line, good line pair with L14-09B (same deal).
+# Mike's avoidance hand (North's SPADE 3 removed: his draft gave North 14 cards). Nine-card club fit missing the Q. Careless line: K then A (nine never) leaves West's Q to win and cash hearts.
+title: Keep West off lead
+id: L14-09A
+type: example
+lesson: 14
+concepts: 14.9
+line: bad
+twin: L14-09B
+student: S
+board: 24
+dealer: W
+vulnerable: none
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A9     73     AQ754  KJ92
+  E  KQT863 65     JT32   3
+  S  J5     A84    K96    AT764
+  W  742    KQJT92 8      Q85
+
+auction:
+  W 2H     = A weak two-bid: a good 6-card heart suit and not much else. (The opponents' tool; see Preemptive Bidding.)
+  N 3D     = An opening hand and a good diamond suit
+  E Pass
+  S 3NT    = A heart stopper and enough for game
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  West opened a weak 2♥, partner overcalled 3♦, and you bid 3NT with your
+  heart stopper. You are declarer, and West will lead to the first trick. This
+  is a demonstration: watch.
+
+play:
+  1   W HK  N H3  E H6  S H4
+  2   W HQ  N H7  E H5  S HA
+      note: You ducked the first heart and won the second. West has four good hearts and East has none, so West is the one opponent who must not get in. Now the clubs: nine, missing the queen. In this run declarer follows nine never and plays for the drop. Watch the next two tricks.
+  3   S C4  W C5  N CK  E C3
+  4   N C2  E S3  S CA  W C8
+      note: East shows out, so West still has the ♣Q, and another club would let him in to run his hearts. Declarer tries the diamonds instead, but they split 4-1 and give only four tricks. That's eight, and in the end West's queen wins a club.
+  5   S D6  W D8  N DA  E D2
+  6   N D4  E D3  S DK  W S2
+  7   S D9  W S4  N DQ  E DT
+  8   N D5  E DJ  S H8  W S7
+  9   E SK  S S5  W H2  N SA
+  10  N D7  E S6  S SJ  W H9
+  11  N CJ  E S8  S C6  W CQ
+  12  W HJ  N C9  E ST  S C7
+  13  W HT  N S9  E SQ  S CT
+
+play recap:
+  8 tricks: 3NT down one.
+  Nothing unusual happened: a 3-1 club split and a 4-1 diamond split. But
+  together they meant you needed one more trick from the clubs, and the only
+  way to get it was to let West in. With nine cards, playing for the drop is
+  usually right. Here the right question was a different one: which opponent
+  can hurt you? Next, the same deal again.

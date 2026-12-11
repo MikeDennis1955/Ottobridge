@@ -1,0 +1,75 @@
+# Card Combinations (lesson 14), exercise for Example 9. AJ53 opposite KT42, a two-way finesse for the Q. West has the long hearts, so finesse so that only East can win. West has Q86.
+title: Only East may win
+id: L14-09C
+type: exercise
+lesson: 14
+concepts: 14.9
+student: S
+board: 25
+dealer: N
+vulnerable: EW
+
+deal:            # spades  hearts  diamonds  clubs
+  N  Q62    832    A54    AJ53
+  E  J8753  T7     QJ8    Q97
+  S  AK4    A64    K73    KT42
+  W  T9     KQJ95  T962   86
+
+auction:
+  N Pass
+  E Pass
+  S 1NT    = 15-17 points, balanced
+     not *: 17 points and a balanced hand: what does the lesson open?
+  W Pass
+  N 3NT    = 10+ points: game
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  Partner passed, you opened 1NT, and partner raised to game. You are
+  declarer, because you bid no-trump first, and so West will lead to the
+  first trick.
+
+planning:
+  winners: 8
+  spades: 3 = The ace, king and queen.
+  hearts: 1 = The ace.
+  diamonds: 2 = The ace and king.
+  clubs: 2 = The ace and king. A third if you can deal with the queen.
+  remind: You need 9 tricks. Count the obvious winners in each suit.
+  remind: Which opponent can hurt you if he gets the lead?
+play:
+  1   W HK  N H2  E H7  S H4*
+      note: Duck the first heart.
+      H4 key: Duck. If East started with only two hearts, she'll have none left after the next round.
+      H4 not HA: If you win now, East keeps a heart to lead back to West whenever she gets in. Duck once.
+  2   W HQ  N H3  E HT  S HA
+      note: Eight tricks on top, and the ninth has to come from clubs. You can finesse for the queen either way. Which opponent can hurt you if he gets in?
+  3   S C2  W C6  N CJ* E CQ
+      CJ key: West played low, so the jack goes in. If it loses, it loses to East, and East can't hurt you.
+      CJ not CA: The ace hopes the queen falls. But the jack can lose only to East, who has no hearts to lead. Finesse into the safe hand.
+      note: The jack loses to East's queen. That's fine: she has no hearts left, so she can't reach West's winners.
+  4   E SJ  S S4  W S9  N SQ
+  5   N DA  E D8  S D3  W D2
+  6   N CA  E C7  S C4  W C8
+      note: The ace, and next the king drops East's 9, so your 10 will be good too. Three club tricks make nine.
+  7   N D5  E DJ  S DK  W D6
+  8   S SA  W ST  N S2  E S3
+  9   S CK  W H5  N C3  E C9
+  10  S SK  W H9  N S6  E S5
+  11  S CT  W D9  N C5  E S7
+  12  S H6  W HJ  N H8  E S8
+  13  W DT  N D4  E DQ  S D7
+
+play recap:
+  9 tricks: 3NT made.
+  The plan: eight tricks on top and the ninth from clubs, where you could
+  finesse for the queen in either direction. The hearts decided it. After
+  your duck, East had no hearts left, so she could win a club trick safely,
+  but West could not be allowed in. Leading toward dummy's jack meant that
+  only East could win the queen. Here she had it, and the finesse lost, but
+  she couldn't hurt you. If you had finessed the other way, leading from
+  dummy toward your king and 10, the finesse would have won here, but on
+  another day West's queen would have won, and his hearts would have beaten
+  the contract.

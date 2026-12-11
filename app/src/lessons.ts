@@ -1,7 +1,7 @@
 // Lesson text for the student's lesson pages. Mike's text, verbatim from the lesson PDFs,
 // split at his own headings and assigned to the concept ids used in the .hand files.
 // Blocks: a plain string is a paragraph; {list: [...]} is a bullet list; {h: '...'} a small heading.
-export type Block = string | { list: string[] } | { h: string } | { sub: string } | { pre: string } | { auction: string[] } | { note: string } | { ol: string[] } | { aside: string; text: string[] } | { fold: string; text: string[] }; // aside: a boxed sidebar in Mike's text // auction: calls in order, North deals
+export type Block = string | { demo: string } | { list: string[] } | { h: string } | { sub: string } | { pre: string } | { auction: string[] } | { note: string } | { ol: string[] } | { aside: string; text: string[] } | { fold: string; text: string[] }; // aside: a boxed sidebar in Mike's text // auction: calls in order, North deals
 export interface Concept { id: string; name: string; quote: string; text: Block[]; practice?: Block[]; part?: string; partIntro?: Block[] } // part: a major heading that opens a group of concepts
 export interface Lesson { conceptsSub?: boolean; n: number; title: string; date?: string; introFold?: string; intro: Block[]; concepts: Concept[]; outro?: Block[]; practiceIntro?: Block[]; body?: Block[] } // practiceIntro: lead-in above the Practice button at the end
 
@@ -365,6 +365,199 @@ export const LESSONS: Lesson[] = [
           'In a trump contract there is one more kind of finesse. Say dummy has A Q J 4 in a side suit and you have none, with trumps still left in both hands. Cash the ace, then lead the queen from dummy. If East covers with the king, ruff it, and dummy\'s jack is now a winner. If East plays low, throw a loser from your hand instead. If East has the king, the queen wins. If West has it, the queen loses, but you threw a loser on it, so it cost you nothing. This is a “ruffing finesse”. Like any finesse, it works when the missing honor sits in front of the cards you lead toward, here East\'s king, which has to play before your hand.',
         ] },
     ],
+  },
+  // Card Combinations: a Beginning lesson (no conventions), taught after Playing With Finesse. Mike's text (draft 2026-12-09, with agreed edits).
+  // {demo: id} blocks start a bad line, good line pair (the same deal played twice).
+  {
+    "n": 14,
+    "title": "Card Combinations",
+    "practiceIntro": [
+      {
+        "h": "The practice hands"
+      },
+      "In every practice hand for this lesson you are declarer, and you play the cards for both your hand and dummy. The demonstrations from the lesson come first in each group, so you can watch them again, followed by hands where the choices are yours. When dummy comes down, the table pauses and asks you to count, as before. Then, before you touch the key suit, ask the three questions: how many tricks do I need from it, where must the missing cards be, and which hand do I need to be in?"
+    ],
+    "intro": [
+      "In Playing With Finesse, we saw how the position of the opponents' cards, relative to our own, matters a lot to our success. But an equally important, if more subtle, feature of those hands was managing the entries that enable us to get to the correct hand to exploit those positional advantages. We can't lead toward that AQJ to take a finesse unless we've won the previous trick in the opposite hand. This is the problem of “transportation”, the ability to control which hand you are leading from at any point in the play. To these conceptual tools of card position and lead control, we add a third concept in this lesson: timing. As you progress in your skill at dummy play, these themes will come to dominate your approach to the play of the hand.",
+      "The title of this lesson refers to the “correct” way to play specific card holdings between your hand and dummy. Correct is in quotes because, despite what you are likely to conclude from this lesson, there is in general no correct way to play a specific suit without the context of an entire hand, and in particular what you need from a particular suit. How many winners or losers did your quick count suggest in this suit? What are the risks that you face on the hand? Do you need a suit to provide the maximum potential number of tricks? Transportation back and forth? Quick discards? All of these considerations affect your play of that suit and can't be assumed without considering the hand as a whole. We will demonstrate this in some of the examples that follow by showing how the play of the suit depends on broader considerations about the whole hand.",
+      "Finally, if you imagine memorizing all of these combinations, just don't. There are far too many of them, even if we're only offering a dozen or so here. The point you should always be thinking about as you go through these examples is the reasoning behind them, and applying these principles to other suit holdings. As with so much of bridge, understanding the logic is much more useful than memorization.",
+      "As you work through the examples and exercises, you should always ask yourself the following questions, in order:",
+      {
+        "ol": [
+          "**How many tricks do I need from this suit?** (Not always “all of them.”)",
+          "**Which missing cards matter, and where must they be for me to get those tricks?** Then play as if they are there.",
+          "**Which hand do I need to be in, and when?** Plan the order of the honors so you end up on the right side."
+        ]
+      },
+      {
+        "note": "**Bad line, good line.** Most of the examples in this lesson play through the same hand twice, once with the key misplay and then properly on the replay, with notes explaining why the correct technique saved the hand. The cards and the defenders' plays are the same both times; only declarer's choices change. Press the yellow-edged button to watch, and use Next or Autoplay at the table."
+      }
+    ],
+    "concepts": [
+      {
+        "id": "14.1",
+        "name": "Example 1: AQ5 opposite KJ862",
+        "part": "Playing honors in the correct order",
+        "quote": "When holding suits of different lengths between your hand and dummy, prefer to play the honors in the shorter hand first to unblock the suit.",
+        "text": [
+          "Consider the following card combination:",
+          {
+            "pre": "North: AQ5\nSouth: KJ862\nNeed: 5 tricks from this suit"
+          },
+          "From one standpoint, the AKQJ are all equivalent. But there are two issues. If you play one of South's honor cards first, then when you follow up with the A and Q, you'll be stuck in dummy, unable to cash the last two tricks in your hand. If you don't have a separate way to return to your hand, those tricks are lost. And if the suit breaks badly, say one opponent holds the T974, you won't be able to overtake the Q with the K, because that makes the ten into a winner for the opponents. The problem is that playing an honor from South's hand first leaves us stuck in dummy. We say the suit is “blocked”.",
+          "However, if we first lead to the A, and then play the Q and then dummy's 5, we'll be back in South's hand to cash our tricks. Playing the honor cards in the correct order unblocks the suit and allows for easy transportation back to the long hand. This leads to our first general principle:",
+          {
+            "note": "**When holding suits of different lengths between your hand and dummy, prefer to play the honors in the shorter hand first to unblock the suit.**"
+          },
+          {
+            "demo": "L14-01A"
+          }
+        ]
+      },
+      {
+        "id": "14.2",
+        "name": "Example 2: A82 opposite KQT75",
+        "quote": "Don't assume that suits will break evenly. Your play should preserve options, where possible, to succeed even when suits break badly.",
+        "text": [
+          "This suit seems nearly identical, but with a slight twist.",
+          {
+            "pre": "North: A82\nSouth: KQT75\nNeed: 5 tricks"
+          },
+          "The Q that was in dummy moves over to declarer, and the J has been demoted to the T. But this presents a new challenge. In the previous example you could pick up the whole suit, playing your cards in the correct order, any time the suit breaks either 3-2 or 4-1. But missing the J, you could be sunk by a 4-1 break. If West has the J and three others, there's nothing you can do to avoid losing a trick. But if East holds the J and three others, you could finesse against that J, if you play the honors carefully.",
+          "The key is realizing when you'll know about that bad break, and planning the play so as to preserve the finessing position when that information emerges. Here, we play a top honor from South first and then cross to dummy's A. If West shows out on the second round, we know East has the J and can take the marked finesse to win all 5 tricks. If we win dummy's A on either the first round of the suit or the third round, we will not be able to run that finesse. A second general principle:",
+          {
+            "note": "**Don't assume that suits will break evenly. Your play should preserve options, where possible, to succeed even when suits break badly.**"
+          },
+          {
+            "demo": "L14-02A"
+          }
+        ]
+      },
+      {
+        "id": "14.3",
+        "name": "Example 3: QJ3 opposite AT874",
+        "quote": "If you can lead an honor from the short hand to run the finesse, then if it wins you can repeat the finesse immediately.",
+        "text": [
+          "Sometimes you need to repeat a finesse. With plenty of transportation, that's usually not a problem, although in a trump contract there's always a risk that relying on transportation in side suits to take finesses will allow the opponents to trump in on those side suits. But transportation is usually a limited resource, and using it to repeat finesses may foreclose other important uses of those entries. If you can lead an honor from the short hand to run the finesse, then if it wins you can repeat the finesse immediately. We saw examples of this technique in Playing With Finesse. Here's another that combines the missing honor (the J, in that case) in the previous example with this technique.",
+          {
+            "pre": "North: QJ3\nSouth: AT874\nNeed: 5 tricks"
+          },
+          "On this hand, you're in dummy and need to play the suit for 5 tricks. Lead the Q. If East holds the K, she should duck, and the Q wins. You're still in dummy, so you repeat the finesse by leading the J. This time East covers with her K and you win your A, with West showing out. So far so good! East still holds the 9, and your T8 sit over it, but now you're in the wrong hand: the card that has to lead through East is dummy's last one, the 3. You need one more way into dummy in another suit. Cross over, lead the 3, and you can beat whatever East plays as cheaply as possible.",
+          "If instead you'd led the T after winning the A, you'd have been fine with a 3-2 break, but when East turns up with K9xx you'd have lost the ability to finesse against the 9 and would have to concede a trick in the suit. Notice that even when you handle the suit perfectly, it can still depend on an entry somewhere else in the hand. (If East covers the Q right away, dummy's J becomes your way back, and you won't need the outside entry.)",
+          {
+            "demo": "L14-03A"
+          }
+        ]
+      },
+      {
+        "id": "14.4",
+        "name": "Example 4: AK752 opposite 64",
+        "part": "Timing (Quack quack!)",
+        "partIntro": [
+          "For novice declarers, the scariest thing is to lose a trick. But unless you're declaring a grand slam, losing tricks is inevitable. The key is knowing which tricks to lose, when to lose them, and to whom. These things matter, and tactically losing a trick is often a necessary element of gaining more tricks in return. Here are some examples."
+        ],
+        "quote": "When trying to take all available tricks in a suit, if we have to lose one along the way, it's better to lose it earlier.",
+        "text": [
+          {
+            "pre": "North: AK752\nSouth: 64\nNeed: 4 tricks"
+          },
+          "For the novice, it is hardly conceivable that this combination could generate four tricks. Two, yes, but other than the A and K, it's hard to see how those spot cards can take more. But if the missing 6 cards are divided evenly (each opponent holds 3), we could play the A and K and one more. The opponents would win the third round, but dummy's remaining spot cards would be good. Note that relying on a 3-3 break is unwise, since it only happens about one time in three, but if we need the tricks, this is how we would approach them.",
+          "But what if dummy's other entries are depleted? We can't get back to dummy to cash those carefully established tricks! We're going to have to lose a trick in this suit eventually, but if we duck the first round (play low from both hands), we still have transportation back to the A and K and (fingers crossed) can take the last 2 tricks in the suit. The first advantage of this line of play is that with limited or uncertain entries to dummy, this may be the only way we will be able to take 4 tricks. A less obvious advantage is that this method keeps us in control of the suit in case that 3-3 break doesn't materialize. We lose the first round, and if the subsequent A and K don't clear the suit, we're still in control of the lead and can move on to a more promising alternative.",
+          "This is a matter of timing. By controlling when we lose the trick, we can improve our chances of success. We enshrine this as another sound principle:",
+          {
+            "note": "**When trying to take all available tricks in a suit, if we have to lose one along the way, it's better to lose it earlier. This will sometimes involve ducking an early round of the suit to maintain transportation or to maintain control of the hand later.**"
+          },
+          {
+            "demo": "L14-04A"
+          }
+        ]
+      },
+      {
+        "id": "14.5",
+        "name": "Example 5: AK532 opposite 84",
+        "quote": "The correct play of any suit depends on how that suit fits into the needs of your contract.",
+        "text": [
+          "Now the opposite of the last example.",
+          {
+            "pre": "North: AK532\nSouth: 84\nNeed: 2 tricks"
+          },
+          "So far, all of our examples have sought the maximum possible number of tricks in the suit in question. But often the need is to minimize the losers, or to use dummy's winners for other purposes. In a trump contract, it would usually be wrong to duck the first round in the hand above. You are seeking to minimize losers, and losing a trick in that suit might be silly. This is to emphasize the point above that the correct play of any suit depends on how that suit fits into the needs of your contract. Don't take the lesson to imply that with this holding, it's always right to duck a round first.",
+          "The same goes in no-trump. In the demonstration below you need only two diamond tricks, and losing the lead would let the opponents run their long suit. Ducking a round, as in Example 4, would hand them the lead for nothing.",
+          {
+            "demo": "L14-05A"
+          }
+        ]
+      },
+      {
+        "id": "14.6",
+        "name": "Example 6: K942 opposite A76",
+        "quote": "Duck a round early, then cash the honors so the suit ends in the hand with the long card.",
+        "text": [
+          {
+            "pre": "North: K942\nSouth: A76\nNeed: 3 tricks"
+          },
+          "As with the previous example, we have 7 cards in the combined suit with the A and K. **If we need 3 tricks** in the suit, we will have to find the opponents' 6 cards evenly split. The correct play is usually to duck a round early, for the same reasons as in Example 4. When we get back in, we'll cash the A and K and hope the last card in dummy is good. Note that once again the order matters. If we cashed the K and then the A, we would need some other way to get to dummy to cash the winner we established. But just as in Example 4, we will need to decide whether trying for a third trick in this suit is the right approach to the hand before we lose a trick that we don't really need to.",
+          {
+            "demo": "L14-06A"
+          }
+        ]
+      },
+      {
+        "id": "14.7",
+        "name": "Finesse or drop? The rule",
+        "part": "Eight ever, nine never",
+        "quote": "With 8 cards missing the Q, finesse (eight ever). With 9 cards, play for the drop (nine never).",
+        "text": [
+          "This is a useful mnemonic for how to handle the situation where your side holds 8 or 9 cards in a suit missing the Q. The rule addresses whether you should finesse for the Q, or play the A and K hoping for a drop. With 8 cards, finessing works about half the time, whereas playing for the drop is going to work about a third of the time. So merely as a question of which approach is better at maximizing the trick yield of this suit, finessing is better. (When is it better to finesse with 8 cards missing the Q? Ever.) But with 9 cards missing the Q, the advantage goes to playing for the drop, by a fairly small percentage. (When to finesse with 9 cards missing the Q? Never.)"
+        ]
+      },
+      {
+        "id": "14.8",
+        "name": "Ever and never are overstated",
+        "quote": "Any indication that one opponent or the other is more likely to hold the missing Q tilts the odds toward the finesse.",
+        "text": [
+          "Both Ever and Never are substantially overstated, though. For example, holding AJ73 opposite KT82 as trumps, it might be better, depending on the whole hand, to play the A and K, and if the Q has not appeared, you'll be in control to move on to something else. Additionally, drawing a third round of trumps spends two of your trumps to take one of theirs, and it may be better to abandon the suit and try to score as many tricks by ruffing as possible.",
+          "On the flip side, the very slight edge of playing for the drop in the case of a 9-card suit means that any indication that one opponent or the other is more likely to hold the missing Q tilts the odds toward the finesse. For instance, if West has opened a weak two-bid, he holds six cards in his suit and East holds most of the rest; East is more likely to hold your missing Q. A more accurate slogan than Eight Ever, Nine Never is Eight Usually, but not Always, Nine Not in most situations, but Sometimes. More accurate, but not as catchy."
+        ]
+      },
+      {
+        "id": "14.9",
+        "name": "Example 9: Keep the dangerous opponent off lead",
+        "part": "Avoid trouble",
+        "partIntro": [
+          "Avoidance play is a significant subject in its own right, and properly treated as a more advanced topic. But at the basic level, it just means identifying one opponent or the other as a risk and arranging to keep them off the lead. Here's an example:"
+        ],
+        "quote": "Identify the opponent who can hurt you, and arrange that only the other one can win the trick you have to lose.",
+        "text": [
+          {
+            "pre": "North: ♠A9  ♥73  ♦AQ754  ♣KJ92\nSouth: ♠J5  ♥A84  ♦K96  ♣AT764"
+          },
+          "West deals and opens a weak 2H (a strong 6-card suit and not much else; see Preemptive Bidding), and you end up declaring 3NT. West leads the K of hearts. This looks like a great contract: 4 or 5 clubs, 5 diamonds if that suit breaks evenly, and a couple of aces on the side. What could go wrong?",
+          "First of all, duck this trick! If you take it, West's 5 remaining hearts can score as soon as their side gets on lead. You can afford to win the second heart, because that will at least exhaust East of her hearts, so that she won't be able to harm you by returning West's heart suit.",
+          "The key suit on the hand is clubs. Following the Eight Ever, Nine Never rule, you lead to the K of clubs (all following suit) and then back toward your AT. Alas, East shows out, and you can't play another round without letting West win his Q and cash his hearts. So you try diamonds, and to your horror (but not surprise), West shows out on the second round of diamonds. Now you can't come to 9 tricks.",
+          "The solution to this unfortunate layout is to spurn the Nine Never rule and finesse so that only East can win the missing Q of clubs. Cash your A first (if East happens to hold a singleton Q, that earns an overtrick), then lead toward dummy's KJ and play the J if West follows low. It's more likely than not to lose to East, but she can't hurt you. Meanwhile, you've established at least 4 clubs and 3 diamonds, and a heart and a spade. Congratulations! You've navigated a bit of a minefield, keeping the dangerous opponent off the lead.",
+          {
+            "demo": "L14-09A"
+          }
+        ]
+      },
+      {
+        "id": "14.10",
+        "name": "Example 10: Q63 opposite J75",
+        "part": "Just no...",
+        "quote": "Some card combinations should just be left alone: let the opponents break the suit.",
+        "text": [
+          "Some card combinations should just be left alone. If you can maneuver the opponents into leading the suit, you have some positional protection. If you have to lead the suit, that protection disappears. Here's a canonical case:",
+          {
+            "pre": "North: Q63\nSouth: J75\nNeed: 1 trick"
+          },
+          "If you break this suit (lead it first), you're unlikely to take a trick, whereas if the opponents break the suit, you're guaranteed to win a trick, regardless of how the opponents' A and K are divided. If you do absolutely need to develop a trick in this suit, lead toward the Q, and when you get in after that loses, lead back toward the J. This will work whenever one defender holds the A and K in the same hand, but we can discount that holding in West's hand, because he would very likely have led one of those honors in the first place."
+        ]
+      }
+    ],
+    "outro": [
+      "[The Play of the Hand at Contract Bridge](https://www.amazon.com/dp/0064632091), by Louis Watson, is widely considered the definitive work on the subject. Of relevance to the subject of this lesson, it provides a comprehensive catalog of card combinations and the correct way to play them."
+    ]
   },
   {
     n: 13, title: 'Bidding Over the Opponents',
@@ -963,6 +1156,7 @@ export const CATALOG: CatalogEntry[] = [
   { n: 5, title: 'Responding to NT (Stayman)', summary: 'Finding a 4-4 major fit after partner opens 1NT or 2NT.', builds: [2] },
   { n: 6, title: 'Opening Leads', summary: 'Choosing the first card on defense: reading the auction, partner\'s suit, sequences, and leads against no-trump and suit contracts.', builds: [2, 5] },
   { n: 7, title: 'Competitive Bidding', summary: 'Bidding after the opponents open: overcalls, the 1NT overcall, and how high to compete by counting your trumps.', builds: [13, 6] },
+  { n: 14, title: 'Card Combinations', summary: 'Playing a suit for the tricks you need: which honor first, when to lose a trick on purpose, eight ever nine never, and suits to leave alone.', builds: [4] },
   { n: 13, title: 'Bidding Over the Opponents', summary: 'Getting into the auction when the opponents open: overcalls in a suit and in no-trump, and the takeout double.', builds: [2] },
   { n: 8, title: 'Five-Card Majors', summary: 'Opening 1♥ or 1♠ promises five cards: what changes for opening bids, responses and opener\'s rebids.', builds: [2, 5] },
   { n: 9, title: 'Jacoby Transfers', summary: 'Responding to 1NT or 2NT with a five-card major, so the no-trump opener plays the hand.', builds: [5, 8] },
@@ -1001,6 +1195,6 @@ export const SYSTEM: SysItem[] = [
 ];
 /** The agreements in force for a hand from lesson n. */
 // Lesson numbers are IDs, not course order: Bidding Over the Opponents (13) is a Beginning lesson, so its system sits between Lessons 4 and 5.
-const STAGE: Record<number, number> = { 13: 4.5 };
+const STAGE: Record<number, number> = { 14: 4.4, 13: 4.5 };
 const stage = (n: number) => STAGE[n] ?? n;
 export function systemFor(n: number): SysItem[] { const k = stage(n); return SYSTEM.filter(x => stage(x.from) <= k && (x.until === undefined || k < stage(x.until))); }
