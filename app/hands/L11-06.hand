@@ -1,0 +1,94 @@
+# Managing Trumps 1: cross-ruff against a trump lead. Responder (South) declares 4S. Cash the heart ace first, then ruff hearts in hand and diamonds in dummy. Any further trump lead, or a low heart before the ace, costs the contract.
+title: They led a trump
+id: L11-06
+type: exercise
+lesson: 11
+concepts: 11.3
+student: S
+board: 5
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AQ76    A8532   4       K73
+  E  932     JT7     KJ85    AJT
+  S  KJ85    4       A9762   852
+  W  T4      KQ96    QT3     Q964
+
+auction:
+  N 1H     = 13+ points, at least five hearts
+  E Pass
+  S 1S     = 6+ points, four or more spades
+     not *: 8 points and four spades: show your major.
+  W Pass
+  N 2S     = 13-16 points and four spades
+  E Pass
+  S 3S     = Invitational: bid game with a maximum
+     key: Count again now that you have a fit. A singleton heart and four trumps lift your 8 points to about 11. Partner's raise shows 13-16, so game is possible but not certain: invite.
+     not Pass: You have found a fit. Now your singleton counts: with four trumps, add 3 points for it. Game is possible.
+     not 4S: Tempting, but careful: the singleton and the long diamonds are partly the same value counted twice. Invite, and let partner decide.
+     not *: Partner has raised your spades. How much is your hand worth now?
+  W Pass
+  N 4S     = Accepting: a good hand for spades
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  Partner opened 1♥ and raised your 1♠ to 2♠. Counting your singleton,
+  you invited with 3♠, and partner, with a singleton diamond and good
+  trumps, accepted. You are declarer, because you bid spades first, and so West
+  will lead to the first trick.
+
+planning:
+  trumps out: 5
+  winners: 9-11
+  spades: 7 = Eight trumps, if each one ruffs by itself. West's trump lead took one from each hand: seven left.
+  hearts: 1-2 = Dummy's ace, and maybe a small one at the end. Dummy's other small hearts get ruffed in your hand.
+  diamonds: 1 = Your ace. Your small diamonds get ruffed in dummy.
+  clubs: 0-1 = Dummy's king, only if East has the ace.
+  remind: You need 10 tricks in 4♠. Count winners: each trump that ruffs separately is a trick.
+  remind: West led a trump. Every trump that goes on a trump lead is one less ruff.
+
+play:
+  1   W S4  N S6  E S2  S S5
+      note: West leads a trump, often good defense when dummy may ruff. Dummy's six wins.
+  2   N HA*  E H7  S H4  W H6
+      note: The plan: cash the ♥A, then ruff hearts in your hand and diamonds in dummy. Don't lead another trump.
+      HA key: Cash the ace now, then ruff back and forth.
+      HA not H2: Cash the ace first. If you ruff a small heart now, the ace may never score: once the defenders run out of hearts, they'll ruff it.
+      HA not H3: Cash the ace first. If you ruff a small heart now, the ace may never score: once the defenders run out of hearts, they'll ruff it.
+      HA not H5: Cash the ace first. If you ruff a small heart now, the ace may never score: once the defenders run out of hearts, they'll ruff it.
+      HA not H8: Cash the ace first. If you ruff a small heart now, the ace may never score: once the defenders run out of hearts, they'll ruff it.
+      HA not S7: No more trumps! Every round of trumps takes one from each hand, and you need them all to ruff separately.
+      HA not SQ: No more trumps! Every round of trumps takes one from each hand, and you need them all to ruff separately.
+      HA not SA: No more trumps! Every round of trumps takes one from each hand, and you need them all to ruff separately.
+  3   N H2  E HT  S S8  W H9
+      note: Ruff a heart in your hand. Use a low trump while both defenders still have hearts.
+  4   S DA  W D3  N D4  E D5
+      note: Cash your ♦A, your other side winner.
+  5   S D2  W DT  N S7  E D8
+      note: Ruff a diamond in dummy, low again.
+  6   N H3  E HJ  S SJ  W HQ
+      note: Third round of hearts. Ruff high now: the defenders are running out.
+  7   S D6  W DQ  N SQ  E DJ
+      note: And ruff a diamond high in dummy.
+  8   N H5  E S3  S SK  W HK
+      note: East is out of hearts and ruffs, but you overruff with the king.
+  9   S D7  W C4  N C3  E DK
+      note: West is out of diamonds. Don't ruff with dummy's ace: it's a winner anyway, and you'll want it to catch East's last trump. Throw a club, and let East's king win.
+  10  E S9  S C2  W ST  N SA
+      note: East leads his last trump. Dummy's ace takes it, and West's ten too.
+  11  N H8  E CT  S C5  W C6
+      note: No trumps are left, so dummy's last heart is good.
+  12  N C7  E CJ  S C8  W C9
+  13  E CA  S D9  W CQ  N CK
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  The plan: cash the ♥A and ♦A, then ruff hearts in your hand and diamonds
+  in dummy. Ten tricks: the two aces and eight trumps.
+
+  West's trump lead was the right defense: it took one trump from each hand.
+  From then on you had none to spare. Lead one more trump, and you're a
+  trick short. Ruff a small heart before cashing the ace, and the ace gets
+  ruffed later. You ruffed low while both defenders still followed, and high
+  once they were running out.

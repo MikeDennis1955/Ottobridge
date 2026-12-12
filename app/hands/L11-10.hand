@@ -1,0 +1,80 @@
+# Managing Trumps 1: ruff two diamonds in dummy, low on the second round (East still follows) and with the queen on the third (East is out). West's preempt warns that East is short in diamonds.
+title: Low first, high later
+id: L11-10
+type: exercise
+lesson: 11
+concepts: 11.2
+student: S
+board: 12
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A742    Q54     6       Q8642
+  E  JT5     T93     98      AKJ53
+  S  Q63     AKJ762  A54     7
+  W  K98     8       KQJT732 T9
+
+auction:
+  W 3D     = A preempt: seven diamonds, a weak hand
+  N Pass
+  E Pass
+  S 3H     = An overcall: a good hand and a good heart suit
+     key: 14 points and six good hearts. Over a preempt you have to bid at the three level, but this hand is worth it.
+     not Pass: Too good to pass. With six strong hearts and 14 points, bid 3♥.
+     not Dbl: A takeout double asks partner to pick a suit. With six good hearts and only three spades, bid your own suit.
+     not *: West has shown seven diamonds and a weak hand. You have six strong hearts. What now?
+  W Pass
+  N 4H     = Game: heart support and a singleton diamond
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  West preempted with 3♦, and you overcalled 3♥. Partner, with three
+  trumps and a singleton diamond, raised to game. You are declarer, because
+  you bid hearts first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 5
+  spades: 2 = Dummy's ace covers one of your three.
+  hearts: 0 = Ace, king, jack, and dummy's queen.
+  diamonds: 2 = The ace, then two small ones.
+  clubs: 1 = Your singleton.
+  remind: You can afford three losers in 4♥. Count them suit by suit in your own hand.
+  remind: Dummy has one diamond and three trumps. West's preempt showed seven diamonds: how many does that leave East?
+
+play:
+  1   W DK  N D6  E D8  S DA
+      note: West leads the king of his long suit. Win your ace.
+  2   S D4  W DQ  N H4*  E D9
+      note: The plan: ruff both your small diamonds in dummy before drawing trumps. Ruff the first one low.
+      H4 key: Ruff low. East still has a diamond: he follows to this round, so a low trump is safe. Save dummy's queen for later.
+      H4 not HQ: Not yet: East still has a diamond, so a low trump is safe now. Save the queen for the next round, when East will be out.
+  3   N H5  E H3  S HJ  W H8
+      note: Back to your hand with a trump. West's singleton falls.
+  4   S D5  W D2  N HQ  E H9
+      note: Now ruff with the queen. East is out of diamonds: a low trump would be overruffed.
+  5   N SA  E S5  S S3  W S8
+      note: Cash the ♠A while you're in dummy.
+  6   N CQ  E CK  S C7  W C9
+      note: Dummy's job is done. Lead a club: you have one to lose.
+  7   E CA  S H2  W CT  N C2
+      note: East's ace is ruffed.
+  8   S HA  W D3  N S2  E HT
+      note: Draw the last trump.
+  9   S SQ  W SK  N S4  E ST
+      note: Give up your two spade losers.
+  10  W DJ  N C4  E C3  S H6
+  11  S S6  W S9  N S7  E SJ
+  12  E CJ  S H7  W D7  N C6
+  13  S HK  W DT  N C8  E C5
+      note: 10 tricks: 4♥ made.
+
+play recap:
+  The plan: ruff both small diamonds in dummy, then draw trumps. You lost
+  two spades and a club.
+
+  West's preempt showed seven diamonds, so East had at most two. On the
+  second round East still followed, and a low trump was enough. On the third
+  round East was out, and only the queen was safe from an overruff. Ruff low
+  early, high late: that's the order that keeps both ruffs.
