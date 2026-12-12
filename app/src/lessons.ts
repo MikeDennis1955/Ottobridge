@@ -904,7 +904,7 @@ export const LESSONS: Lesson[] = [
     practiceIntro: [
       { h: 'The practice hands' },
       'You declare every hand from the South seat. After dummy comes down, the planning pause asks you to count: your losers, or on cross-ruff hands your winners. Then decide what dummy\'s trumps are for before you touch the trump suit.',
-      'Some hands want trumps drawn at once, some want ruffs first, and a few are cross-ruffs. They are mixed together on purpose: the skill is telling them apart. Three of the four problems above are among the hands.',
+      'Some hands want trumps drawn at once, some want ruffs first, and a few are cross-ruffs. They are mixed together on purpose: the skill is telling them apart. A few of the problems above turn up again, in disguise.',
     ],
     intro: [
       'Beginning players tend to think of no-trump contracts as scarier than trump contracts, especially after their first experience of watching helplessly as the opponents cash tricks in a long suit they\'ve established. But for all the security that the trump suit provides, no-trump contracts are, in principle, easier to play. The goal is clear: establish and cash the necessary winners before the opponents can establish their own suit. In contrast, a trump suit provides a real security blanket, but at the cost of substantially more options about how to approach the hand. This lesson and Managing Trumps 2 focus on how to think about a trump contract, and this especially means how to manage the trump suit.',
