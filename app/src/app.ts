@@ -1056,6 +1056,10 @@ function studentPick(choice: string) {
   const st = L.steps[S.step];
   // the 4th card of a trick, when the student leads next: the card picker opens at once (the trick stays on view)
   if (st.kind === 'card' && st.c === 3 && !pickNeedsReading(L, S.step) && !scriptedBreak(L, S.step) && toolsAt(L, S.step + 1)) { S.carry = S.step; S.step++; render(); return; }
+  // a right call with nothing to read: the bidding box also moves on to the next player's call (Mike, 2026-12-13)
+  if (st.kind === 'call' && sameCallText(choice, L.script!.auction[st.i].call) && !scriptedBreak(L, S.step) && S.step < L.steps.length - 1) {
+    const from = S.step; go(S.step + 1); if (S.carry < 0 && S.step === from + 1) { S.carry = from; render(); } return;
+  }
   render();
   if (st.kind === 'card' && !cardNeedsReading(L, S.step)) flowOn();
 }
@@ -1071,8 +1075,8 @@ function carryHTML(L: Loaded): string {
   if (S.carry < 0 || S.carry !== S.step - 1) return '';
   const s = L.script!, st = L.steps[S.carry];
   if (st.kind === 'call') {
-    const a = s.auction[st.i];
-    return `<div class="carry"><div class="headline">${SEAT_NAME[a.seat]} ${callHTML(a.call)}</div>${a.meaning ? `<div class="meaning">${prose(a.meaning)}</div>` : ''}${a.key ? `<div class="key"><div class="lbl">Key point</div>${prose(a.key)}</div>` : ''}</div>`;
+    const a = s.auction[st.i], mine = S.picks.has(S.carry);
+    return `<div class="carry">${mine ? `<div class="verdict yes"><b>Your call, ${callHTML(a.call)}: right</b></div>` : `<div class="headline">${SEAT_NAME[a.seat]} ${callHTML(a.call)}</div>`}${a.meaning ? `<div class="meaning">${prose(a.meaning)}</div>` : ''}${a.key ? `<div class="key"><div class="lbl">Key point</div>${prose(a.key)}</div>` : ''}</div>`;
   }
   if (st.kind === 'card') {
     const tr = s.play[st.t], pc = tr.cards[st.c], w = st.c === 3 ? L.derived!.winners[st.t] : null;
@@ -1165,6 +1169,7 @@ function renderStudentCard(L: Loaded, pos: Pos) {
       parts.push(carryHTML(L) + `<div class="headline">Your call</div><p class="muted">Tap a call. Hover over or tap any call in the auction to see what it means.</p>${biddingBox(L, st.i)}`);
     } else {
       const pick = S.picks.get(S.step);
+      parts.push(carryHTML(L));
       if (pick !== undefined) {
         parts.push(sameCallText(pick, a.call)
           ? `<div class="verdict yes"><b>Right: ${callHTML(a.call)}</b></div>`
@@ -1174,7 +1179,7 @@ function renderStudentCard(L: Loaded, pos: Pos) {
       if (a.key) parts.push(`<div class="key"><div class="lbl">Key point</div>${prose(a.key)}</div>`);
     }
   } else if (st.kind === 'auctionRecap') {
-    parts.push(`<div class="headline">Auction recap</div><p>${prose(s.auctionRecap)}</p>`);
+    parts.push(carryHTML(L) + `<div class="headline">Auction recap</div><p>${prose(s.auctionRecap)}</p>`);
   } else if (st.kind === 'planning') {
     const p = s.planning!, qs = planQuestions(L);
     parts.push(`<div class="headline">Stop and plan</div><p class="muted">Dummy is down. Before you play a card from it:</p>`);
