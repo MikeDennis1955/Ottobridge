@@ -1,0 +1,70 @@
+# Lesson 15 (from Mike's second responsive-double example, disguised): 1H-1S-2H, a responsive double with both minors; partner picks clubs.
+title: Both minors after an overcall
+id: L15-20
+type: exercise
+lesson: 15
+concepts: 15.6
+student: S
+board: 20
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KQJ85   963      A4       Q74
+  E  T943    T42      QT52     K3
+  S  7       K8       KJ963    AT852
+  W  A62     AQJ75    87       J96
+
+auction:
+  W 1H     = 13+ points, 5+ hearts
+  N 1S     = An overcall: 5+ good spades, about 10+ points
+  E 2H     = A raise: 3 hearts, a weak hand
+  S X*     = Responsive double: values to compete, both minors
+     key: You have 11 points, five of each minor and a singleton spade. Double: partner picks a minor.
+     not 3C: You have two suits. A double lets partner choose the one she likes better.
+     not 3D: You have two suits. A double lets partner choose the one she likes better.
+     not 2S: A singleton is no support for partner's spades.
+     not Pass: 11 points and two long suits: your side should compete.
+     not *: You have 11 points, five clubs and five diamonds, and partner overcalled spades. Which call shows both minors?
+  W Pass   = Nothing extra
+  N 3C     = Clubs: three of them, and only two diamonds
+     key: Partner chooses clubs.
+  E Pass
+  S Pass*  = Done
+     key: Partner has picked the suit, and your double has told your story.
+     not 3D: Partner chose clubs. Don't argue.
+     not *: Partner chose clubs. Anything to add?
+  W Pass
+
+auction recap:
+  West opened 1♥, partner overcalled 1♠, and East raised hearts. Your
+  responsive double showed the values to compete and both minors, and
+  partner chose clubs. Partner is declarer, and so East will lead to the
+  first trick.
+
+play:
+  1   E HT  S H8  W H5  N H3
+      note: East leads the ♥10, his partner's suit. West keeps his A-Q over dummy's king, and the 10 wins.
+  2   E ST  S S7  W SA  N S5
+      note: East switches to a spade. West wins the ace.
+  3   W HA  N H6  E H2  S HK
+      note: West's ♥A drops dummy's king.
+  4   W HQ  N H9  E H4  S C2
+      note: Dummy ruffs the third heart.
+  5   S CA  W C6  N C4  E C3
+      note: Declarer's plan: draw trumps, then run the spades.
+  6   S CT  W C9  N C7  E CK
+      note: East wins the ♣K.
+  7   E DQ  S D3  W D7  N DA
+  8   N CQ  E D2  S C5  W CJ
+      note: That's all the trumps.
+  9   N SK  E S3  S D6  W S2
+  10  N SQ  E S4  S D9  W S6
+  11  N SJ  E S9  S DJ  W H7
+  12  N S8  E D5  S DK  W D8
+  13  N D4  E DT  S C8  W HJ
+      note: 9 tricks: 3♣ made.
+
+play recap:
+  Partner lost two hearts, the ♠A and the ♣K: 3♣ made.
+
+  Your responsive double showed values and both minors, and let partner
+  choose. With three clubs and two diamonds, she chose clubs.

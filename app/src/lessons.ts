@@ -899,6 +899,92 @@ export const LESSONS: Lesson[] = [
       ] },
     ],
   },
+  {
+    n: 15, title: 'Double Trouble',
+    practiceIntro: [
+      { h: 'The practice hands' },
+      'You sit South in every hand. The hands come in three kinds, mixed together:',
+      { list: [
+        '**Partner opens, they overcall.** You decide between a negative double and a bid of your own.',
+        '**You open, partner doubles.** You answer partner\'s negative double, or you make a support double of your own.',
+        '**The opponents open.** Partner overcalls or doubles, the opponents raise, and you decide whether a responsive double fits.',
+      ] },
+      'When partner plays the hand, you watch from dummy\'s seat, or press Claim to skip to the result. Now and then a contract goes down even though the bidding was right: the opponents would have done better in their own suit.',
+    ],
+    intro: [
+      'In the Beginning lesson Bidding Over the Opponents, we introduced the takeout double: a competitive use of a double of an opponent\'s opening bid to show a hand that is not interested in penalizing the opponent but rather has support for the unbid suits in a hand of opening strength. Part of our justification for that usage is that the opportunities to earn large defensive bonuses at low levels are quite rare. The takeout double applies to many more situations that don\'t offer great alternatives for entering the auction when the opponents open.',
+      'The same applies to the three types of double we introduce in this lesson: Negative, Responsive, and Support doubles. All are fairly low-level and none of them suggest penalizing the opponents. Instead, like the takeout double, they are used to solve particular problems in competitive bidding. All of these conventional uses of the double share the property of using the double to convey information that would be difficult to convey in a single bid using standard methods, just as a takeout double uses one bid to show three suits at once.',
+      'Unlike the takeout double, however, these conventional uses of the double are not common among casual players. They are included as part of the Intermediate bidding lessons because they are common among club and tournament bridge players, and part of the purpose of the Intermediate lessons is to enable you to feel comfortable in that milieu, should you venture into the world of duplicate. You can play a fine game of casual bridge without these, so if that\'s the limit of your bridge aspirations, this lesson may not be for you. Then again, you won\'t know if you don\'t try….',
+    ],
+    concepts: [
+      { id: '15.1', name: 'The negative double: four in the major',
+        part: 'Negative doubles',
+        quote: 'Use Dbl here (negative double) to show precisely 4 spades. A direct 1S response, in contrast, would promise five or more.',
+        text: [
+          'The oldest and most common of these conventions is the negative double. We will begin with a bidding problem. As usual, you are sitting South, holding:',
+          { pre: 'S: KT83\nH: 72\nD: QT\nC: A9432' },
+          'Partner deals and opens 1D and East overcalls 1H. You have 9 HCP, not quite enough for a 2C response, and anyway you don\'t want to pass up the chance to show your 4-card spade suit. So 1S seems clear. But East\'s overcall has given you a way of distinguishing between a 4-card spade suit and a 5+ card spade suit. **Use Dbl here (negative double) to show precisely 4 spades.** A direct 1S response, in contrast, would promise five or more. The double hints at the club suit, although you might do it without a genuine club suit if you\'re prepared to retreat to partner\'s first suit if you don\'t actually hold real clubs.',
+          'Here\'s a more formal definition. When partner opens the bidding in one of a suit and the next player overcalls (up to 3S, in most partnership agreements), a Double by you promises support for the other two suits and usually lacks either the suit length or the HCP to bid freely on your own. When you have room to bid a major suit at the 1-level, the negative double shows exactly 4 cards in that major, while bidding the suit directly promises 5 or more. It suggests at least 4 cards in an unbid minor too, although that is not a strict requirement. You would not make a negative double with reasonable support for partner\'s major suit opening, but rather find a way to show that support.',
+          'When both majors are unbid, as after 1C and a 1D overcall, the double shows both of them: four cards in each.',
+        ] },
+      { id: '15.2', name: 'Not enough to bid your suit',
+        quote: 'Your hand and suit are not good enough for a 2H call, but you would like to bid something. Double to show this hand.',
+        text: [
+          'When the overcall takes away the room to show your major at the 1-level, the double can hide a 5-card suit that you are not strong enough to bid at the 2-level. For example, you hold:',
+          { pre: 'S: J5\nH: QT963\nD: AJ9\nC: J72' },
+          'West deals and passes and partner opens 1D. East overcalls 1S, to you. This is a good hand for a negative double. Your hand and suit are not good enough for a 2H call, but you would like to bid something. Double to show this hand. If partner rebids 2C, you will retreat to 2D.',
+        ] },
+      { id: '15.3', name: 'Five cards: just bid it',
+        quote: 'This sequence promises at least 5S and partner can be comfortable raising your suit with 3-card support.',
+        text: [
+          'With a 5-card major you can show at the 1-level, bid it, just as you would without the overcall. You hold:',
+          { pre: 'S: KJ943\nH: 83\nD: QJ6\nC: 643' },
+          'Partner deals and opens 1C and East overcalls 1H. Here, you should compete with 1S, just as you would have done without the overcall. The difference is that this sequence promises at least 5S and partner can be comfortable raising your suit with 3-card support.',
+          'And remember: with support for partner\'s major, raise it. Support is the first thing partner wants to hear about.',
+        ] },
+      { id: '15.4', name: 'Higher overcalls need more',
+        quote: 'The high-card requirements vary with the level that the opponent\'s overcall forces the auction to.',
+        text: [
+          'The high-card requirements vary with the level that the opponent\'s overcall forces the auction to. If the auction allows room to bid at the 1-level, the double can be made with as little as 7-8 points. If the overcall forces the auction to the 2-level, you\'ll need an extra 2-3 points for your negative double, and if the overcall is 2S or 3C, for example, you need pretty close to an opening bid to demand that partner compete.',
+        ] },
+      { id: '15.5', name: 'Opener answers the double',
+        quote: 'Opener should rarely try to convert the negative double to a penalty double by passing, and then only with a strong holding in the opponent\'s suit.',
+        text: [
+          'Like the takeout double, partner should understand that you are not trying to penalize the opponents, and indeed you could even be void in the overcalled suit. Opener should rarely try to convert the negative double to a penalty double by passing, and then only with a strong holding in the opponent\'s suit. Opener answers the double much as she would answer a takeout double: bid the major partner showed if you have four of them (jumping with extra values), or describe your hand some other way. Here are a few examples from opener\'s seat.',
+          { pre: 'S: Q5\nH: AJT\nD: KQ43\nC: J985' },
+          'As South, you deal and open 1C. West overcalls 1H and partner doubles. You can\'t support her spades, but a simple rebid of 1NT conveys your hand: hearts well-stopped, a minimum balanced hand, and fewer than four spades.',
+          { pre: 'S: KJT2\nH: 4\nD: AK754\nC: AQJ' },
+          'On this gem, you deal and open 1D, West overcalls 1H, and partner doubles. Bid 4S! Partner\'s double shows 4 spades and at least 7-8 pts. That looks like a pretty good game contract.',
+        ] },
+      { id: '15.6', name: 'Responsive doubles',
+        part: 'Responsive doubles',
+        quote: 'Your bid announces that your side likely has the balance of high cards and you\'re not enthusiastic about partner\'s suit.',
+        text: [
+          'These are similar to the negative double in that they suggest some specific alternatives for competition, but arise in a slightly different set of circumstances. When your LHO opens the bidding and partner either overcalls or makes a takeout double and then RHO raises her partner\'s suit, a double tends to deny the ability to support partner\'s suit (implicit from the takeout double, explicit if she overcalled) or shows uncertainty about the direction of the hand. It shows strength comparable to or slightly higher than the negative double. Because of the presumptive misfit, partner is somewhat more likely to convert the responsive double to a penalty double by passing. **Your bid announces that your side likely has the balance of high cards and you\'re not enthusiastic about partner\'s suit.**',
+          { pre: 'S: JT7\nH: Q8\nD: A832\nC: AT92' },
+          'West deals and opens 1H, partner doubles, and East raises to 2H. Double. You\'re not enthusiastic about partner\'s 4-card spade suit, and her takeout double promises support for at least one, usually both, of the minors. Your hand, together with partner\'s double, indicates your side has the balance of points, and you should be able to compete in a minor suit.',
+          { pre: 'S: 6\nH: A9\nD: QT742\nC: AJ852' },
+          'West deals and opens 1H, partner overcalls 1S, and East raises her partner to 2H. It\'s less clear if one side has a majority of points here, since North\'s one-level overcall could be made with as little as 9 or 10 HCP, but it\'s at least close. Make a responsive double here suggesting competition in one of the minor suits.',
+        ] },
+      { id: '15.7', name: 'Support doubles',
+        part: 'Support doubles',
+        quote: 'We can show 3-card support for partner\'s suit with a double. If we raise spades directly, we promise 4-card support.',
+        text: [
+          'We adopted the 5-card major style to make it easier for responder to raise with 3-card support. A similar problem attaches to the ability of opener to raise responder\'s major suits. Here\'s an example:',
+          { pre: 'S: QT3\nH: 63\nD: AK832\nC: AT6' },
+          'You deal and open 1D, West passes, partner responds 1S and East comes in with 2H. If East had passed, we might have rebid 1NT here, perhaps casting a fond eye on our spade support. But we can\'t tell whether partner has a 5-card spade suit with which we can compete. **We can show 3-card support for partner\'s suit with a double.** If we raise spades directly, we promise 4-card support, and if we do anything else we\'re denying as many as 3 cards in support of spades. Partner will rebid her spades with 5 or find something else to bid with only 4.',
+        ] },
+      { id: '15.8', name: 'After a support double',
+        quote: 'With the knowledge that your side has 9 spades, you should compete to 3S.',
+        text: [
+          { pre: 'S: QJT854\nH: 94\nD: A5\nC: 975' },
+          'Partner (North) opens 1D, East passes and you respond 1S. West comes in with 2C and partner makes a support double, promising 3 spades with you. East raises to 3C. With the knowledge that your side has 9 spades, you should compete to 3S. Partner should not treat your bid as invitational, but recognize that you are merely competing to the level corresponding to your combined trump lengths, in accordance with The Law.',
+        ] },
+    ],
+    outro: [
+      'These doubles, like the takeout double itself, are all examples of using the double to expand and clarify our holdings in competitive bidding situations. They also help us to navigate those auctions in line with the recommendations in the Competitive Bidding lesson by helping us to uncover how many combined trumps we hold in the auction.',
+    ],
+  },
 ];
 
 // The full course, for the home page. A lesson is playable once it is in LESSONS and has hands.
@@ -916,6 +1002,7 @@ export const CATALOG: CatalogEntry[] = [
   { n: 10, title: 'Preemptive Bidding', summary: 'Weak opening bids with long suits: 3- and 4-level preempts, weak twos, the strong 2♣ opening, and preempts over the opponents\' openings.', builds: [7, 9] },
   { n: 11, title: 'Managing Trumps 1' },
   { n: 12, title: 'Managing Trumps 2' },
+  { n: 15, title: 'Double Trouble', summary: 'Three doubles that don\'t ask to penalize: negative doubles after partner opens, responsive doubles after partner overcalls or doubles, and support doubles to show three-card support.', builds: [7, 8] },
 ];
 
 // --- Our system: the bidding agreements in force at each lesson (shown from the ☰ menu, and given to Ask Claude) ---
@@ -944,6 +1031,9 @@ export const SYSTEM: SysItem[] = [
   { from: 10, head: 'Weak two bids', text: ['2♦, 2♥ or 2♠: a decent 6-card suit and about 5-10 HCP. With 11 HCP and a good suit, open at the 1-level instead.', '2NT response: asks for a feature (a side ace or king). Opener bids the feature\'s suit, or rebids the suit without one.', 'A new suit response is not forcing: responder is choosing the contract.'] },
   { from: 10, head: 'The strong 2♣ opening', text: ['2♣: 22+ points, artificial and forcing. It says nothing about clubs.', 'Responder usually bids 2♦, waiting.', 'Any bid short of game is forcing, except opener\'s 2NT rebid (balanced 22-23: Stayman and transfers apply) and a later rebid of opener\'s own suit.'] },
   { from: 10, head: 'Jump overcalls', text: 'A jump overcall (2♠ over 1♦, 3♦ over 1♠) is preemptive: like a weak two or a 3-level preempt, with a good suit.' },
+  { from: 15, head: 'Negative doubles', text: ['Partner opens one of a suit and the next player overcalls (up to 3♠): your double is for takeout, showing the unbid suits.', 'With room to bid a major at the 1-level, the double shows exactly 4 cards in it; bidding the major shows 5+. Over 1♦ or 1♥ after a minor opening, the double shows both majors.', 'About 7-8+ points when partner can answer at the 1-level, 2-3 more at the 2-level, close to an opening hand over 2♠ or 3♣.', 'With support for partner\'s major, raise instead. Opener rarely passes the double, and only with a strong holding in their suit.'] },
+  { from: 15, head: 'Responsive doubles', text: 'LHO opens, partner overcalls or doubles, and RHO raises: your double shows values for competing without support for partner\'s suit, usually the two unbid suits.' },
+  { from: 15, head: 'Support doubles', text: ['You open, partner responds 1 of a major, and RHO overcalls (up to 2 of partner\'s suit): double shows exactly 3-card support. A raise shows 4.', 'Responder then rebids a 5-card suit at the level the trump count allows, or bids something else with only 4.'] },
 ];
 /** The agreements in force for a hand from lesson n. */
 export function systemFor(n: number): SysItem[] { return SYSTEM.filter(x => x.from <= n && (x.until === undefined || n < x.until)); }

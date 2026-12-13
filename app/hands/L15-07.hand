@@ -1,0 +1,81 @@
+# Lesson 15 (from Mike's KJ943 example, disguised): five spades after 1C-(1H): bid 1S, and partner raises with three.
+title: Five spades: just bid them
+id: L15-07
+type: exercise
+lesson: 15
+concepts: 15.3
+student: S
+board: 7
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AQ4     J63      K72      KT84
+  E  7       AKQT85   98       A762
+  S  KJ852   74       Q63      J95
+  W  T963    92       AJT54    Q3
+
+auction:
+  S Pass*  = 7 HCP
+     key: Seven points: pass.
+     not *: Seven points. Enough to open?
+  W Pass   = 7 HCP
+  N 1C     = 13+ points, usually 4+ clubs
+  E 1H     = An overcall: 6 good hearts
+  S 1S*    = Five or more spades
+     key: Five spades: bid them, just as you would without the overcall. Over their overcall, 1♠ promises five, so partner can raise with three.
+     not X: A negative double shows exactly four spades. You have five: tell partner by bidding them.
+     not Pass: You have 7 points and five spades. Partner wants to hear about them.
+     not *: You have five spades and 7 points. What shows five?
+  W Pass
+  N 2S     = 3-card support, a minimum opening
+     key: Partner raises with three spades: your 1♠ promised five.
+  E Pass
+  S Pass*  = A minimum: done
+     key: You have 7 points opposite a minimum raise. Pass.
+     not 3S: Partner's raise shows a minimum, and you have only 7 points.
+     not *: Partner raised to 2♠. Anything more to say with 7 points?
+  W Pass
+
+auction recap:
+  Partner opened 1♣ and East overcalled 1♥. With five spades, you bid them:
+  after their overcall, 1♠ promised five, so partner could raise with
+  three. You are declarer, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 4-6
+  spades: 0 = Your K-J-8-5-2 opposite dummy's A-Q-4.
+  hearts: 2 = Two small hearts, in East's suit.
+  diamonds: 1-2 = Your Q-6-3 opposite dummy's K-7-2: the ace and jack are out.
+  clubs: 1-2 = Your J-9-5 opposite dummy's K-10-8-4: the ace and queen are out.
+  remind: You can afford five losers in 2♠. Count them suit by suit in your own hand.
+
+play:
+  1   W H9  N H3  E HQ  S H4
+      note: West leads the ♥9, his partner's suit. East wins the queen.
+  2   E HK  S H7  W H2  N H6
+  3   E HA  S SJ  W D4  N HJ
+      note: You ruff the third heart. Use the jack: West may be out of hearts too.
+  4   S SK  W S3  N S4  E S7
+      note: Start drawing trumps.
+  5   S CJ  W C3  N C4  E CA
+      note: Knock out the ♣A while you still have trumps to stop the hearts.
+  6   E HT  S S8  W S9  N SQ
+      note: East leads another heart. You ruff, West overruffs, and dummy's queen overruffs him.
+  7   N SA  E C2  S S2  W S6
+      note: The ♠A. West still has the 10, and he can keep it for now.
+  8   N CK  E C6  S C5  W CQ
+      note: Dummy's ♣K drops West's queen.
+  9   N CT  E C7  S C9  W ST
+      note: West ruffs with his ♠10, the trump trick he was always going to get.
+  10  W DA  N D2  E D8  S D3
+  11  W DJ  N D7  E D9  S DQ
+  12  S D6  W D5  N DK  E H5
+  13  N C8  E H8  S S5  W DT
+      note: 8 tricks: 2♠ made.
+
+play recap:
+  The plan: knock out the ♣A, draw trumps, and take your clubs and
+  diamonds. You lost two hearts, the ♣A, a trump and the ♦A: 2♠ made.
+
+  The bidding was the point. Over their overcall, 1♠ promised five spades,
+  so partner could raise with three.

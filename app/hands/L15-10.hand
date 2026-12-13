@@ -1,0 +1,84 @@
+# Lesson 15: opener with six diamonds, two hearts and a minimum answers the negative double with 2D.
+title: No hearts to show
+id: L15-10
+type: exercise
+lesson: 15
+concepts: 15.5
+student: S
+board: 10
+
+deal:            # spades  hearts  diamonds  clubs
+  N  932     KQ84     T5       QJ73
+  E  T4      AT52     K843     T96
+  S  K5      73       AQJ962   K84
+  W  AQJ876  J96      7        A52
+
+auction:
+  E Pass   = 7 HCP
+  S 1D*    = 13+ points, 6 diamonds
+     key: 13 HCP and six diamonds: open 1♦.
+     not 2D: A 2♦ opening is a weak two: under an opening hand. You have 13 HCP.
+     not *: 13 HCP and six diamonds. What do you open?
+  W 1S     = An overcall: 6 spades, a fair hand
+  N X      = Negative double: 4+ hearts (no room to bid them at the 1-level)
+     key: Partner's double shows hearts. With five good ones and 10+ points she could bid 2♥.
+  E Pass
+  S 2D*    = Six diamonds, a minimum, no four hearts
+     key: You don't have four hearts, and you have a minimum hand. Rebid your six diamonds.
+     not 2H: 2♥ would show four hearts. You have two.
+     not 1NT: 1NT shows a spade stopper. Your ♠K-5 sits in front of West's spades and is no stopper.
+     not Pass: The double asks you to bid. You'd need a strong spade holding to pass for penalty.
+     not 3D: A jump shows extra values. You have a minimum.
+     not *: Partner showed hearts. You have two hearts and six diamonds, and a minimum. What now?
+  W Pass
+  N Pass   = A minimum double, no diamond fit to speak of
+  E Pass
+
+auction recap:
+  You opened 1♦, West overcalled 1♠, and partner's negative double showed
+  hearts. With only two hearts and a minimum, you rebid your six diamonds,
+  and partner passed. You are declarer, and so West will lead to the first
+  trick.
+
+planning:
+  trumps out: 5
+  losers: 5-6
+  spades: 1 = Your K-5. West overcalled, so he probably has the ace.
+  hearts: 2 = Two small hearts.
+  diamonds: 1 = Your A-Q-J-9-6-2 opposite dummy's 10-5: the king is out.
+  clubs: 1-2 = Your K-8-4 opposite dummy's Q-J-7-3: the ace is out.
+  remind: You can afford five losers in 2♦. Count them suit by suit in your own hand.
+
+play:
+  1   W SA  N S2  E S4  S S5
+      note: West leads the ♠A, from his long spades.
+  2   W CA  N C3  E C6  S C4
+      note: West cashes the ♣A.
+  3   W SQ  N S3  E ST  S SK
+      note: West leads another spade, and your king wins.
+  4   S DA  W D7  N D5  E D3
+      note: Draw trumps, the ace first.
+  5   S DQ  W C2  N DT  E DK
+      note: East wins the ♦K.
+  6   E HA  S H3  W H6  N H4
+      note: East switches to hearts.
+  7   E HT  S H7  W H9  N HQ
+      note: Dummy's queen wins.
+  8   N HK  E H2  S C8  W HJ
+      note: Dummy's king wins too. Throw a club.
+  9   N H8  E H5  S D2  W C5
+      note: Dummy's ♥8 is good, but you ruff it to get back to your hand and draw East's last trump.
+  10  S DJ  W S6  N C7  E D4
+  11  S D9  W S7  N S9  E D8
+      note: That's all the trumps.
+  12  S CK  W S8  N CJ  E C9
+      note: Your ♣K, then dummy's clubs.
+  13  S D6  W SJ  N CQ  E CT
+      note: 9 tricks: 2♦ made with an overtrick.
+
+play recap:
+  The plan: draw trumps and take your winners. You lost a spade, a club, a
+  diamond and a heart: 2♦ made with an overtrick.
+
+  The bidding was the point. Partner's double showed hearts. You had two,
+  so you rebid your six diamonds, the cheapest honest bid with a minimum.

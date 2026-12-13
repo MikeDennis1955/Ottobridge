@@ -1,0 +1,71 @@
+# Lesson 15 (from Mike's support-double example, disguised): 1C-P-1H-(1S)-X with three hearts; partner rebids 2H with five.
+title: Three of partner's hearts
+id: L15-11
+type: exercise
+lesson: 15
+concepts: 15.7
+student: S
+board: 11
+
+deal:            # spades  hearts  diamonds  clubs
+  N  9542    AJ972    K8       J5
+  E  AKJ87   64       QJ7      T96
+  S  63      QT3      AT6      AK832
+  W  QT      K85      95432    Q74
+
+auction:
+  S 1C*    = 13+ points, 5 clubs
+     key: 13 HCP and five clubs.
+     not *: 13 HCP and five clubs. What do you open?
+  W Pass
+  N 1H     = 6+ points, 4+ hearts
+  E 1S     = An overcall: 5+ spades
+  S X*     = Support double: exactly three hearts
+     key: Three hearts, and partner may have only four. Double to show exactly three; a raise would promise four.
+     not 2H: A raise now promises four hearts. With three, double.
+     not 1NT: Your two small spades are no stopper, and you'd hide your heart support.
+     not 2C: Showing your clubs denies three hearts. You have three: tell partner.
+     not Pass: You have three hearts for partner. Can you show them?
+     not *: Partner may have only four hearts. You have three. Which call shows exactly three?
+  W Pass   = 7 HCP, only two spades
+  N 2H     = Five hearts: an eight-card fit
+     key: Partner has five hearts. With only four, she would have bid something else.
+  E Pass
+  S Pass*  = A minimum
+     key: You have a minimum opening and partner made the cheapest bid. A partscore is the place.
+     not 3H: Partner's 2♥ was the cheapest bid she had. With your minimum, game is unlikely.
+     not *: Partner has five hearts. Anything more to say with a minimum?
+  W Pass
+
+auction recap:
+  You opened 1♣, partner responded 1♥, and East overcalled 1♠. Your support
+  double showed exactly three hearts, and partner, with five, bid 2♥.
+  Partner is declarer, and so East will lead to the first trick.
+
+play:
+  1   E SA  S S3  W ST  N S2
+      note: East leads the ♠A, from his overcall suit.
+  2   E SK  S S6  W SQ  N S4
+  3   E SJ  S H3  W H5  N S5
+      note: Dummy ruffs the third spade. West overruffs, but that was his natural trump trick: his ♥K was always going to score.
+  4   W D9  N D8  E D7  S DT
+      note: West switches to a diamond. Dummy's 10 wins.
+  5   S HQ  W H8  N H2  E H4
+      note: Declarer's plan: draw trumps, then take the club and diamond winners.
+  6   S HT  W HK  N HA  E H6
+      note: Declarer's ace takes West's king.
+  7   N S9  E S7  S C2  W D2
+  8   N CJ  E C6  S CK  W C4
+  9   S CA  W C7  N C5  E C9
+  10  S DA  W D3  N DK  E DJ
+  11  S C8  W CQ  N H7  E CT
+  12  N HJ  E S8  S C3  W D4
+  13  N H9  E DQ  S D6  W D5
+      note: 10 tricks: 2♥ made with two overtricks.
+
+play recap:
+  Partner lost three spade tricks: 2♥ made with two overtricks.
+
+  Your support double told partner about three hearts, and with five she
+  knew of an eight-card fit. Without it, partner couldn't tell whether to
+  bid hearts again.

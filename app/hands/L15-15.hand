@@ -1,0 +1,78 @@
+# Lesson 15 (from Mike's KJT2 "gem", disguised): opener with 18 HCP and four spades jumps to 4S after partner's negative double.
+title: A gem: jump to game
+id: L15-15
+type: exercise
+lesson: 15
+concepts: 15.5
+student: S
+board: 15
+
+deal:            # spades  hearts  diamonds  clubs
+  N  K863    742      Q73      A95
+  E  752     QT95     T94      T82
+  S  AJT4    6        AKJ62    KQ4
+  W  Q9      AKJ83    85       J763
+
+auction:
+  S 1D*    = 13+ points, 5 diamonds
+     key: 18 HCP and five diamonds. Too strong for 1NT, and unbalanced: open 1♦.
+     not 1NT: 1NT shows a balanced 15-17. You have 18 and a singleton.
+     not 2C: 2♣ shows 22+ points. You have 18.
+     not *: 18 HCP and five diamonds. What do you open?
+  W 1H     = An overcall: 5+ hearts
+  N X      = Negative double: exactly four spades
+  E 2H     = A raise: 4 hearts, a weak hand
+  S 4S*    = Game: partner has four spades
+     key: Partner's double shows four spades and at least 7 or 8 points. You have four spades, 18 HCP and a singleton heart: bid game.
+     not 2S: The cheapest bid shows a minimum. You have 18 HCP and a singleton.
+     not 3S: A jump to 3♠ invites. With 18 points and a singleton opposite partner's 7 or more, you don't need her help.
+     not Pass: Partner's double showed four spades. You have four too, and a strong hand. Bid!
+     not *: Partner has shown four spades. You have four, 18 HCP and a singleton heart. How high?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  You opened 1♦, West overcalled 1♥, and partner doubled to show four
+  spades. Even after East's raise, you knew enough: four spades each, and
+  your 18 points opposite her 7 or more. You bid game. You are declarer,
+  and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 2-3
+  spades: 0-1 = Your A-J-10-4 opposite dummy's K-8-6-3: the queen is out.
+  hearts: 0 = Your singleton heart: dummy can't ruff, but you have trumps to ruff with.
+  diamonds: 0 = Your A-K-J-6-2 opposite dummy's Q-7-3.
+  clubs: 1 = Your K-Q-4 opposite dummy's A-9-5.
+  remind: You can afford three losers in 4♠. Count them suit by suit in your own hand.
+
+play:
+  1   W HA  N H2  E H5  S H6
+      note: West leads the ♥A, from his overcall suit.
+  2   W HK  N H4  E H9  S S4
+      note: You ruff the second heart.
+  3   S SA  W S9  N S3  E S2
+      note: Draw trumps, the ace first.
+  4   S SJ  W SQ  N SK  E S5
+      note: West covers your jack with the queen, and dummy's king wins.
+  5   N S8  E S7  S ST  W H3
+      note: That's all the trumps.
+  6   S DA  W D5  N D3  E D4
+      note: Now run the diamonds.
+  7   S DK  W D8  N D7  E D9
+  8   S DJ  W C3  N DQ  E DT
+  9   N CA  E C2  S C4  W C6
+  10  N C9  E C8  S CQ  W C7
+  11  S D6  W H8  N C5  E HT
+  12  S CK  W CJ  N H7  E CT
+  13  S D2  W HJ  N S6  E HQ
+      note: 12 tricks: 4♠ made with two overtricks.
+
+play recap:
+  The plan: draw trumps and run the diamonds. You lost only the first
+  heart.
+
+  The auction was the point. Partner's double promised four spades and at
+  least 7 or 8 points, and your 18 with a singleton made game a good bet.
+  No need to invite: you bid it.

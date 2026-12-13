@@ -1,0 +1,79 @@
+# Lesson 15: responder with five spades and 12 points after a support double (1C-P-1S-(2D)-X): bid game.
+title: Partner has three: bid game
+id: L15-05
+type: exercise
+lesson: 15
+concepts: 15.8
+student: S
+board: 5
+
+deal:            # spades  hearts  diamonds  clubs
+  N  K82     A6       Q74      AJ853
+  E  9643    JT52     T8       K64
+  S  AQJ75   K84      63       Q92
+  W  T       Q973     AKJ952   T7
+
+auction:
+  N 1C     = 13+ points, usually 4+ clubs
+  E Pass
+  S 1S*    = 6+ points, 4+ spades
+     key: Five good spades: show them.
+     not *: Partner opened and you have five spades. What's your response?
+  W 2D     = An overcall: 6 diamonds, a fair hand
+  N X      = Support double: exactly three spades
+     key: Partner's double shows exactly three spades. With four she would raise.
+  E Pass
+  S 4S*    = Game: eight spades and enough points
+     key: Five spades and partner's three make eight, and your 12 opposite her opening make game. Bid it.
+     not 2S: Partner promised three spades, so you have an eight-card fit, and your 12 points opposite an opening make game. Why stop in a partscore?
+     not 3S: 12 points opposite an opening hand is game, and the double found your eight-card fit. Bid it yourself.
+     not Pass: Partner's double isn't for penalty: it shows three spades. You have a fit and enough for game.
+     not 3NT: You know about an eight-card spade fit. Which game makes the most of it?
+     not *: Partner has shown three spades. You have five, and 12 points. How high?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  You responded 1♠ and West overcalled 2♦. Partner's support double showed
+  exactly three spades, so you knew about eight trumps, and your 12 points
+  opposite an opening bid were enough for game. You are declarer, and so
+  West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 2-3
+  spades: 0 = Your A-Q-J-7-5 opposite dummy's K-8-2.
+  hearts: 0 = Your K-8-4 opposite dummy's A-6: dummy can ruff your third heart.
+  diamonds: 2 = Two small diamonds, in West's suit.
+  clubs: 0-1 = Your Q-9-2 opposite dummy's A-J-8-5-3: the king is out.
+  remind: You can afford three losers in 4♠. Count them suit by suit in your own hand.
+
+play:
+  1   W DA  N D4  E D8  S D3
+      note: West leads the ♦A, from his overcall suit.
+  2   W DK  N D7  E DT  S D6
+  3   W DJ  N DQ  E S3  S S5
+      note: Dummy's queen covers West's jack. East ruffs, and you overruff.
+  4   S SA  W ST  N S2  E S4
+      note: Draw trumps.
+  5   S SQ  W D2  N S8  E S6
+  6   S SJ  W H3  N SK  E S9
+      note: Dummy's king draws East's last trump.
+  7   N CA  E C4  S C2  W C7
+      note: Now the clubs: dummy's ace, then the jack.
+  8   N CJ  E C6  S C9  W CT
+  9   N C8  E CK  S CQ  W D5
+      note: East wins the ♣K. The rest of dummy's clubs are good.
+  10  E HJ  S H4  W H7  N HA
+  11  N C5  E H2  S H8  W H9
+  12  N C3  E H5  S HK  W D9
+  13  N H6  E HT  S S7  W HQ
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  The plan: draw trumps and set up dummy's clubs. You lost two diamonds
+  and the ♣K: 4♠ made.
+
+  Partner's support double told you about three spades. With five of your
+  own and 12 points opposite an opening bid, game was the right bid.

@@ -1,0 +1,78 @@
+# Lesson 15: no support double with two hearts. Opener rebids 1NT with a spade stopper after 1C-P-1H-(1S).
+title: Only two of partner's hearts
+id: L15-02
+type: exercise
+lesson: 15
+concepts: 15.7
+student: S
+board: 2
+
+deal:            # spades  hearts  diamonds  clubs
+  N  742     KT853    Q8       Q92
+  E  AQT63   94       K54      J63
+  S  KJ5     Q7       A963     KT84
+  W  98      AJ62     JT72     A75
+
+auction:
+  E Pass   = 10 HCP: not enough to open
+  S 1C     = 13+ points; with four of each minor, open 1♣
+  W Pass
+  N 1H     = 6+ points, 4+ hearts
+  E 1S     = An overcall: 5+ spades
+  S 1NT*   = 12-14, balanced, a spade stopper, fewer than three hearts
+     key: A minimum balanced hand with the ♠K-J behind East's spades: 1NT, just as you planned. Your two hearts are no support for partner.
+     not X: A support double promises exactly three hearts. You have two.
+     not 2H: A raise promises four hearts, and you have two.
+     not Pass: You have a stopper in East's spades and a balanced hand. Is there a bid that says so?
+     not 2C: Your clubs are only four cards. With the ♠K-J, is there a more descriptive bid?
+     not *: You have two hearts, a balanced minimum and the ♠K-J. What describes that?
+  W Pass   = Only two spades
+  N Pass   = 7 HCP: no game
+     key: Partner has 7 points; with your 12 to 14, game is out of reach.
+  E Pass
+
+auction recap:
+  You opened 1♣ and partner responded 1♥. East's 1♠ gave you a choice:
+  double would have promised three hearts, a raise four. With two hearts,
+  a balanced minimum and the ♠K-J, you bid 1NT. You are declarer, and so
+  West will lead to the first trick.
+
+planning:
+  winners: 6-9
+  spades: 1-2 = Your jack won the first trick. Your king may win another later.
+  hearts: 2-3 = Your Q-7 opposite dummy's K-10-8-5-3: the ace and jack are out.
+  diamonds: 1-2 = Your A-9-6-3 opposite dummy's Q-8: the king is out.
+  clubs: 2 = Your K-10-8-4 opposite dummy's Q-9-2: the ace is out.
+  remind: In 1NT you need seven tricks.
+
+play:
+  1   W S9  N S2  E S3  S SJ
+      note: West leads the ♠9, his partner's suit. East plays low, and your jack wins.
+  2   S HQ  W H2  N H3  E H4
+      note: The plan: set up dummy's hearts. Your queen first: the high card from the short side.
+  3   S H7  W H6  N HT  E H9
+      note: West ducks again, and dummy's 10 wins.
+  4   N S7  E SA  S S5  W S8
+      note: Dummy leads a spade. East takes the ace.
+  5   E CJ  S C4  W C5  N CQ
+      note: East switches to clubs. Dummy's queen wins.
+  6   N HK  E C3  S D3  W HA
+      note: West takes the ♥A at last.
+  7   W CA  N C2  E C6  S C8
+  8   W HJ  N H5  E D4  S D6
+      note: West's ♥J wins too.
+  9   W DJ  N D8  E D5  S DA
+  10  S CK  W C7  N C9  E S6
+  11  S SK  W D2  N S4  E ST
+  12  S CT  W D7  N H8  E SQ
+  13  S D9  W DT  N DQ  E DK
+      note: 8 tricks: 1NT made with an overtrick.
+
+play recap:
+  The plan: set up dummy's hearts and take your black-suit winners. You
+  lost a spade, two hearts, a club and a diamond: 1NT made with an
+  overtrick.
+
+  With only two hearts, you had no support to show. A support double would
+  have promised three, so you bid 1NT: a balanced minimum with spades
+  stopped.

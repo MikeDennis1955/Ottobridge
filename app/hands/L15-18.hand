@@ -1,0 +1,70 @@
+# Lesson 15: opener with four-card support raises directly after 1D-P-1S-(2C); a double would show only three.
+title: Four-card support: raise
+id: L15-18
+type: exercise
+lesson: 15
+concepts: 15.7
+student: S
+board: 18
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AQ953   K84      64       J73
+  E  62      J73      T2       AKQT54
+  S  KJ84    A6       AQ753    92
+  W  T7      QT952    KJ98     86
+
+auction:
+  E Pass   = 10 HCP, six clubs: no weak two in clubs
+  S 1D*    = 13+ points, 5 diamonds
+     key: 14 HCP and five diamonds.
+     not 1S: Opening 1♠ promises five spades. You have four.
+     not *: 14 HCP, five diamonds and four spades. What do you open?
+  W Pass
+  N 1S     = 6+ points, 4+ spades
+  E 2C     = An overcall: 6 good clubs
+  S 2S*    = A raise: four spades
+     key: With four spades, raise. A support double would promise exactly three.
+     not X: A support double shows exactly three spades. You have four: raise.
+     not 3S: A jump shows extra values. You have 14, a modest opening.
+     not 2D: You have four spades for partner. Support comes first.
+     not *: Partner responded 1♠ and you have four of them. What now?
+  W Pass
+  N 4S     = Game: a fit and enough points
+     key: Partner knows about a fit of at least eight and has enough for game.
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You opened 1♦, partner responded 1♠, and East overcalled 2♣. With four
+  spades you raised directly; a double would have shown only three. Partner
+  bid game. Partner is declarer, and so East will lead to the first trick.
+
+play:
+  1   E CA  S C2  W C6  N C3
+      note: East leads the ♣A, from his overcall suit.
+  2   E CK  S C9  W C8  N C7
+  3   E CQ  S SJ  W S7  N CJ
+      note: Dummy ruffs the third club.
+  4   S SK  W ST  N S3  E S2
+      note: Declarer draws trumps, starting with dummy's king.
+  5   S S8  W H2  N S5  E S6
+  6   S DA  W D8  N D4  E D2
+      note: Declarer's plan: set up dummy's long diamonds, ruffing in her own hand.
+  7   S HA  W H5  N H4  E H3
+  8   S DQ  W DK  N D6  E DT
+      note: West wins the ♦K.
+  9   W DJ  N S9  E C4  S D3
+      note: Declarer ruffs West's diamond.
+  10  N HK  E H7  S H6  W H9
+  11  N H8  E HJ  S S4  W HT
+  12  S D7  W D9  N SQ  E C5
+  13  N SA  E CT  S D5  W HQ
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  Partner lost two clubs and the ♦K: 4♠ made.
+
+  Your direct raise showed four spades. Partner, with five, knew of nine
+  trumps and enough points for game. A support double would have shown
+  only three.

@@ -1,0 +1,64 @@
+# Lesson 15: with three-card support for partner's 1S, raise rather than make a negative double for hearts.
+title: Support comes first
+id: L15-12
+type: exercise
+lesson: 15
+concepts: 15.3
+student: S
+board: 12
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AQJ84   K5       A732     96
+  E  92      Q4       QJ6      AKJT75
+  S  K73     J862     K95      Q84
+  W  T65     AT973    T84      32
+
+auction:
+  W Pass   = 4 HCP
+  N 1S     = 13+ points, 5+ spades
+  E 2C     = An overcall: 6 good clubs
+  S 2S*    = A raise: 3+ spades, 6-9 points
+     key: Partner's 1♠ promised five and you have three: an eight-card fit. Raise: support is the first thing partner wants to hear.
+     not X: A negative double would show hearts. But you have spade support, and that's better news.
+     not 3S: A jump raise shows four spades and an opening hand. You have three and 9 points.
+     not Pass: You have 9 points and three spades. Tell partner about the fit.
+     not *: Partner opened 1♠ and you have three spades and 9 points. What now?
+  W Pass   = Only two clubs
+  N Pass   = Nothing extra
+  E Pass
+
+auction recap:
+  Partner opened 1♠ and East overcalled 2♣. You had four hearts, but with
+  three spades a raise was the better call: partner's five spades and your
+  three make eight. Partner is declarer, and so East will lead to the first
+  trick.
+
+play:
+  1   E CA  S C4  W C2  N C6
+      note: East leads the ♣A, from his overcall suit.
+  2   E CK  S C8  W C3  N C9
+  3   E CJ  S CQ  W S5  N S8
+      note: West ruffs the third club, and declarer overruffs.
+  4   N SA  E S2  S S3  W S6
+      note: Declarer's plan: draw trumps, take the diamonds, and lead toward the ♥K.
+  5   N SQ  E S9  S S7  W ST
+      note: That's all the trumps.
+  6   N DA  E D6  S D5  W D4
+  7   N D7  E DJ  S DK  W D8
+  8   S HJ  W H3  N HK  E H4
+      note: Declarer leads toward the ♥K. West ducks his ace, and the king wins.
+  9   N D3  E DQ  S D9  W DT
+      note: East wins the ♦Q.
+  10  E HQ  S H2  W H7  N H5
+  11  E CT  S SK  W H9  N D2
+  12  S H8  W HT  N S4  E C5
+  13  N SJ  E C7  S H6  W HA
+      note: 9 tricks: 2♠ made with an overtrick.
+
+play recap:
+  Partner lost two clubs, a diamond and a heart: 2♠ made with an
+  overtrick.
+
+  You had four hearts, but three-card support for partner's five-card
+  major comes first. Your raise told partner about the eight-card fit in
+  one bid.

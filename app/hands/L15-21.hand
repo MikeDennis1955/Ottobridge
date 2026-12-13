@@ -1,0 +1,69 @@
+# Lesson 15 (from Mike's QT963 example, disguised): five hearts but not enough for 2H after 1D-(1S): double. Partner rebids 1NT.
+title: Five hearts, not enough for 2♥
+id: L15-21
+type: exercise
+lesson: 15
+concepts: 15.2
+student: S
+board: 21
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A64     Q4       AT873    KJ8
+  E  KQJ97   A7       Q96      T54
+  S  853     KT962    KJ5      Q7
+  W  T2      J853     42       A9632
+
+auction:
+  N 1D     = 13+ points, usually 4+ diamonds
+  E 1S     = An overcall: 5+ good spades
+  S X*     = Negative double: hearts, not enough to bid them at the 2-level
+     key: 2♥ would show five hearts and 10+ points. You have the hearts but only 9 points. Double: it shows hearts and values, and fits a weaker hand.
+     not 2H: A new suit at the 2-level needs about 10+ points and a good suit. Your hearts are K-10-x-x-x and you have 9. Is there a lighter way to show them?
+     not 1NT: 1NT needs a spade stopper. You have three small spades.
+     not 2D: You'd hide your hearts. Is there a call that shows them?
+     not Pass: You have 9 points opposite partner's opening. Get into the auction.
+     not *: You have five hearts and 9 points, and East's 1♠ took away your 1♥ bid. Which call shows hearts?
+  W Pass
+  N 1NT    = 12-14, balanced, a spade stopper
+     key: Partner has a balanced minimum and the ♠A, with only two hearts.
+  E Pass
+  S Pass*  = No game
+     key: Your 9 points and partner's 12 to 14 don't make game.
+     not 2H: A fair shot too. But partner has shown a balanced hand with a spade stopper, and 1NT is a fine spot.
+     not 2NT: With 9 points opposite 12 to 14, game is unlikely.
+     not *: Partner showed a balanced minimum with a spade stopper. Anything more to say with 9 points?
+  W Pass
+
+auction recap:
+  Partner opened 1♦ and East overcalled 1♠, taking away your 1♥ response.
+  2♥ would have needed a better hand, so you doubled to show hearts.
+  Partner had only two hearts and a spade stopper, and bid 1NT. Partner is
+  declarer, and so East will lead to the first trick.
+
+play:
+  1   E SK  S S3  W S2  N SA
+      note: East leads the ♠K, top of his sequence. Declarer wins the ace.
+  2   N DA  E D6  S D5  W D2
+      note: Declarer's plan: set up the diamonds.
+  3   N DT  E D9  S DJ  W D4
+  4   S DK  W C2  N D3  E DQ
+      note: East's queen falls, and the diamonds are all good.
+  5   S HK  W H3  N H4  E HA
+      note: Declarer leads a heart. East wins the ace and cashes his spades.
+  6   E SQ  S S5  W ST  N S4
+  7   E SJ  S S8  W C3  N S6
+  8   E S9  S H2  W H5  N C8
+  9   E S7  S H6  W C6  N CJ
+  10  E CT  S C7  W CA  N CK
+      note: West takes the ♣A.
+  11  W HJ  N HQ  E H7  S H9
+  12  N D8  E C4  S HT  W H8
+  13  N D7  E C5  S CQ  W C9
+      note: 7 tricks: 1NT made.
+
+play recap:
+  Partner lost four spades, the ♥A and the ♣A: 1NT made.
+
+  East's 1♠ took away your 1♥ response, and 2♥ needed a better hand. Your
+  double showed hearts at a lower cost, and partner's 1NT showed the spade
+  stopper.

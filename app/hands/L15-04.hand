@@ -1,0 +1,84 @@
+# Lesson 15: negative double at the 2-level (1H-(2C)-X) with four spades and 12 HCP, then 3NT.
+title: Double at the two level
+id: L15-04
+type: exercise
+lesson: 15
+concepts: 15.4
+student: S
+board: 4
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A5      AQT84    KJ84     63
+  E  J9      K72      T5       AKJT98
+  S  KQ84    J3       A962     Q75
+  W  T7632   965      Q73      42
+
+auction:
+  W Pass   = 2 HCP
+  N 1H     = 13+ points, 5+ hearts
+  E 2C     = An overcall: 6 clubs, a good hand
+  S X*     = Negative double: four spades, values to compete at the 2-level
+     key: Four spades and 12 points. 2♠ would show five spades and a better hand, so double: four spades, and enough for the 2-level.
+     not 2S: After their 2♣, bidding 2♠ shows five spades. You have four. Which call shows four?
+     not 2NT: Your ♣Q is a doubtful stopper, and you haven't shown your spades yet. Is there a call that keeps both options open?
+     not 3NT: Maybe, but partner might have four spades. Is there a call that finds out first?
+     not Pass: 12 points opposite an opening bid: your side is headed for game. Don't let East's overcall shut you out.
+     not *: You have four spades and 12 points, and East has taken away your 1♠ bid. Which call shows four spades?
+  W Pass
+  N 2D     = Four diamonds; not four spades
+     key: Partner shows diamonds. He doesn't have four spades, or he'd have bid them.
+  E Pass
+  S 3NT*   = Game: enough points, and a club stopper
+     key: Your 12 and partner's opening make game. No spade fit, and your ♣Q sits behind East's clubs: 3NT.
+     not 2S: Partner has told you he doesn't have four spades. Four-three isn't a fit.
+     not 2NT: 12 points opposite an opening bid is enough for game. Why only invite?
+     not 3D: You have four diamonds, but 3NT needs only nine tricks. With the ♣Q-x-x sitting behind East, try for the easier game.
+     not *: You have 12 points opposite an opening bid and East's clubs are covered. What game?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Partner opened 1♥ and East overcalled 2♣. At the 2-level, your negative
+  double needed a little more than the 7 or 8 points it takes at the
+  1-level; you had 12. Partner showed diamonds, not spades, and you bid
+  3NT with clubs covered. You are declarer, and so West will lead to the
+  first trick.
+
+planning:
+  winners: 8-10
+  spades: 3 = Your K-Q-8-4 opposite dummy's A-5: the ace, king and queen.
+  hearts: 1-2 = Your J-3 opposite dummy's A-Q-10-8-4: the ace, and more only if a finesse works.
+  diamonds: 3-4 = Your A-9-6-2 opposite dummy's K-J-8-4: the queen is out.
+  clubs: 0-1 = Your Q-7-5 behind East's clubs: the queen may win the third round.
+  remind: In 3NT you need nine tricks. East overcalled in clubs. Which defender do you want to keep off lead?
+
+play:
+  1   W C4  N C3  E CK  S C5
+      note: West leads a club, his partner's suit. East wins the king; your queen has to wait.
+  2   E CA  S C7  W C2  N C6
+  3   E CJ  S CQ  W S2  N H4
+      note: Your queen wins the third club. East has three more clubs to cash, and the ♥K may be his way in.
+  4   S DA  W D3  N D4  E D5
+      note: The plan: keep East off lead. Take your spades and diamonds, and finesse the diamonds so that only West can win.
+  5   S SK  W S3  N S5  E S9
+  6   S D2  W D7  N DJ  E DT
+      note: Lead toward dummy's K-J and play the jack. If it lost, it would lose to West, who has no clubs left. Today it wins.
+  7   N HA  E H2  S H3  W H5
+      note: Take the ♥A: a heart finesse would lose to the dangerous hand.
+  8   N DK  E H7  S D6  W DQ
+      note: West's queen falls.
+  9   N SA  E SJ  S S4  W S6
+  10  N D8  E C8  S D9  W H6
+  11  S SQ  W S7  N H8  E C9
+  12  S S8  W ST  N HT  E CT
+  13  W H9  N HQ  E HK  S HJ
+      note: 9 tricks: 3NT made.
+
+play recap:
+  The plan: keep East off lead. You took the diamond finesse into the safe
+  hand and left the hearts alone. 3NT made.
+
+  The auction found it. Your negative double showed four spades and enough
+  for the 2-level, partner showed diamonds instead, and with no spade fit
+  3NT was the game.
