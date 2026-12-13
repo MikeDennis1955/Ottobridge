@@ -40,6 +40,7 @@ const S = {
   mode: (!PUBLIC && lsGet('bridge-mode') === 'review' ? 'review' : 'student') as 'student' | 'review',
   help: lsGet('bridge-help') !== 'off',
   picks: new Map<number, string>(),
+  carry: -1,                             // student mode: the step just revealed on the way to the student's own turn, shown above the tools
   auto: new Set<number>(),               // steps the student let Autoplay or Claim play for them      // step index -> what the student chose
   plan: { vals: {} as Record<string, string>, checked: false },
   lp: { vals: {} as Record<string, string>, checked: false },   // lead pause answers (defensive hands)
@@ -658,7 +659,7 @@ function renderChecksBadge(L: Loaded) {
 // previous trick has been gathered up, so the centre is empty.
 function shownPosition(L: Loaded, pend: boolean): Pos {
   const pos = position(L, pend && S.step > 0 ? S.step - 1 : S.step), st = L.steps[S.step];
-  if (pend && st.kind === 'card' && st.c === 0 && st.t > 0) { pos.trick = null; pos.cleared = st.t - 1; }
+  if (pend && st.kind === 'card' && st.c === 0 && st.t > 0 && S.carry !== S.step - 1) { pos.trick = null; pos.cleared = st.t - 1; }
   return pos;
 }
 
@@ -945,7 +946,7 @@ const allVisible = () => S.mode === 'review' && S.showAll;
 function selectHand(i: number) { S.cur = i; askReset(); restart(); }
 function restart() {
   if (S.playing) { clearTimeout(S.playing); S.playing = 0; }
-  S.picks.clear(); S.auto.clear(); S.plan = { vals: {}, checked: false }; S.lp = { vals: {}, checked: false }; S.step = 0; $('#tabbody').innerHTML = ''; render();
+  S.picks.clear(); S.auto.clear(); S.carry = -1; S.plan = { vals: {}, checked: false }; S.lp = { vals: {}, checked: false }; S.step = 0; $('#tabbody').innerHTML = ''; render();
 }
 /** The student makes every one of their own calls (not in Example hands), plus any call marked *. */
 function studentCalls(s: HandScript, i: number): boolean {
@@ -1052,8 +1053,34 @@ function sameCardKey(a: string, b: Card) { const c = parseCardSafe(a); return !!
 function studentPick(choice: string) {
   const L = S.hands[S.cur]; if (!pendingAt(L, S.step)) return;
   S.picks.set(S.step, choice);
+  const st = L.steps[S.step];
+  // the 4th card of a trick, when the student leads next: the card picker opens at once (the trick stays on view)
+  if (st.kind === 'card' && st.c === 3 && !pickNeedsReading(L, S.step) && !scriptedBreak(L, S.step) && toolsAt(L, S.step + 1)) { S.carry = S.step; S.step++; render(); return; }
   render();
-  if (L.steps[S.step].kind === 'card' && !cardNeedsReading(L, S.step)) flowOn();
+  if (st.kind === 'card' && !cardNeedsReading(L, S.step)) flowOn();
+}
+/** The student's own card left something to read: a verdict on a key card, or a nudge after a lead in another suit. */
+function pickNeedsReading(L: Loaded, i: number): boolean {
+  const st = L.steps[i]; if (st.kind !== 'card') return true;
+  const pc = L.script!.play[st.t].cards[st.c], pick = S.picks.get(i);
+  if (pc.key || pc.studentDecides) return true;
+  return pick !== undefined && !cardRightAt(L, i, pick); // the script's card replaced theirs: let them see that
+}
+/** The call or card revealed on the way to the student's turn, shown above the bidding box or card picker. */
+function carryHTML(L: Loaded): string {
+  if (S.carry < 0 || S.carry !== S.step - 1) return '';
+  const s = L.script!, st = L.steps[S.carry];
+  if (st.kind === 'call') {
+    const a = s.auction[st.i];
+    return `<div class="carry"><div class="headline">${SEAT_NAME[a.seat]} ${callHTML(a.call)}</div>${a.meaning ? `<div class="meaning">${prose(a.meaning)}</div>` : ''}${a.key ? `<div class="key"><div class="lbl">Key point</div>${prose(a.key)}</div>` : ''}</div>`;
+  }
+  if (st.kind === 'card') {
+    const tr = s.play[st.t], pc = tr.cards[st.c], w = st.c === 3 ? L.derived!.winners[st.t] : null;
+    const head = st.c === 3 ? (w ? `${SEAT_NAME[pc.seat]} plays <span class="cardtxt">${cardText(pc.card)}</span>. ${SEAT_NAME[w]} wins the trick.` : '')
+      : `${SEAT_NAME[pc.seat]} ${st.c === 0 ? 'leads' : 'plays'} <span class="cardtxt">${cardText(pc.card)}</span>`;
+    return `<div class="carry">${head ? `<div class="headline">${head}</div>` : ''}${pc.key ? `<div class="key"><div class="lbl">Key point</div>${prose(pc.key)}</div>` : ''}${st.c === 3 && tr.note ? `<div class="note">${prose(tr.note)}</div>` : ''}</div>`;
+  }
+  return '';
 }
 /** After a card, is there something on screen worth stopping for? A wrong key card, a lead nudge, a key point, or a trick note. */
 function cardNeedsReading(L: Loaded, i: number): boolean {
@@ -1135,7 +1162,7 @@ function renderStudentCard(L: Loaded, pos: Pos) {
   } else if (st.kind === 'call') {
     const a = s.auction[st.i];
     if (pend) {
-      parts.push(`<div class="headline">Your call</div><p class="muted">Tap a call. Hover over or tap any call in the auction to see what it means.</p>${biddingBox(L, st.i)}`);
+      parts.push(carryHTML(L) + `<div class="headline">Your call</div><p class="muted">Tap a call. Hover over or tap any call in the auction to see what it means.</p>${biddingBox(L, st.i)}`);
     } else {
       const pick = S.picks.get(S.step);
       if (pick !== undefined) {
@@ -1180,6 +1207,7 @@ function renderStudentCard(L: Loaded, pos: Pos) {
   } else if (st.kind === 'card') {
     const tr = s.play[st.t], pc = tr.cards[st.c];
     if (pend) {
+      parts.push(carryHTML(L));
       parts.push(isDefLead(L, S.step)
         ? `<div class="headline">Your opening lead</div><p class="muted">Tap the card you want to lead. After the lead, dummy goes down and the hand plays itself, stopping when you have a decision to make.</p>`
         : `<div class="headline">Your play</div><p class="muted">Tap a card in ${pc.seat === s.student ? 'your hand' : 'dummy (' + SEAT_NAME[pc.seat] + ')'}. Cards you can't play are dimmed.</p>`);
@@ -1282,8 +1310,26 @@ function go(i: number) {
     if (i > S.step) for (let k = S.step; k < i; k++) if (pendingAt(L, k)) { i = k; break; }
     if (!S.help) { const dir = i >= S.step ? 1 : -1; while (L.steps[i]?.kind === 'planning' || L.steps[i]?.kind === 'leadPlan') i += dir; }
   }
+  S.carry = -1;
+  // One press per call or card (Mike, 2026-12-12): the Next that shows the opponents' last call or card before the
+  // student's turn also opens the student's bidding box or card picker; that call or card shows above the tools.
+  // A scripted break (a key point, a trick note, a pause) still stops there first (Mike, 2026-12-13).
+  if (S.mode === 'student' && !S.playing && i > S.step && i < L.steps.length - 1 && !pendingAt(L, i)
+    && !scriptedBreak(L, i) && toolsAt(L, i + 1)) { S.carry = i; i++; }
   S.step = Math.max(0, Math.min(i, L.steps.length - 1));
   render();
+}
+/** A call or card the script stops at: a key point, a trick note or a pause. Anything else is not a call or card. */
+function scriptedBreak(L: Loaded, i: number): boolean {
+  const s = L.script!, st = L.steps[i];
+  if (st?.kind === 'call') { const a = s.auction[st.i]; return !!(a.key || a.pause); }
+  if (st?.kind === 'card') { const tr = s.play[st.t], pc = tr.cards[st.c]; return !!(pc.key || pc.pause || (st.c === 3 && tr.note)); }
+  return true;
+}
+/** The student's bidding box or card picker is due at this step. */
+function toolsAt(L: Loaded, i: number): boolean {
+  const k = L.steps[i]?.kind;
+  return (k === 'call' || k === 'card') && pendingAt(L, i);
 }
 function nextTrick(dir: 1 | -1) {
   const L = S.hands[S.cur]; let i = S.step + dir;
