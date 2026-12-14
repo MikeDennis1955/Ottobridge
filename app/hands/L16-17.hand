@@ -1,0 +1,92 @@
+# Lesson 16: cue bid finds the heart control, then RKC: 1S-3S-4D-4H-4NT-5D-6S.
+title: A worry about hearts
+id: L16-17
+type: exercise
+lesson: 16
+concepts: 16.7
+student: S
+board: 18
+
+deal:            # spades  hearts  diamonds  clubs
+  N  Q754    AK4      J3       QJ52
+  E  T9      QT875    97       AT76
+  S  AKJ86   63       AKQ5     K4
+  W  32      J92      T8642    983
+
+auction:
+  E Pass   = 9 HCP
+  S 1S     = 13+ points, 5+ spades
+     key: 20 HCP and five spades: open 1♠.
+  W Pass
+  N 3S     = 4+ spades, an opening hand or better: forcing to game
+     key: Spades are agreed and you're in a game force. Slam is possible, but you have two small hearts.
+  E Pass
+  S 4D*    = Cue bid: the ♦A (and no ♣A)
+     key: Before asking for key cards, find out about hearts. Cue-bid your ♦A. It also says you don't have the ♣A, since you skipped 4♣.
+     not 4NT: Key cards won't tell you whether the opponents can take two hearts. Cue-bid first.
+     not 4S: You have 20 points opposite a game-forcing raise. Explore for slam before you settle.
+     not 4C: Cue bids show first-round control, an ace or a void. Your ♣K is second-round control. Which ace can you show?
+     not *: Your worry is two small hearts. How can you show a control and invite partner to show hers?
+  W Pass
+  N 4H     = Cue bid: the ♥A
+     key: Partner has the ♥A. Your heart worry is gone.
+  E Pass
+  S 4NT*   = Key-card Blackwood
+     key: Hearts are covered. Now count key cards: you have three (♠A, ♠K, ♦A). Ask for partner's.
+     not 6S: Probably right, but 4NT tells you whether two key cards are missing. Ask.
+     not 4S: Partner has the heart control you needed. Keep going.
+     not *: Partner's 4♥ covered your heart worry. What's the next question?
+  W Pass
+  N 5D     = One key card
+     key: One key card: the ♥A she already showed. The ♣A is missing, and your ♣K means you lose only one club.
+  E Pass
+  S 6S*    = Small slam
+     key: Four key cards of five, and hearts controlled. The ♣A is the only missing ace, and your ♣K stops a second club loser. Bid 6♠.
+     not 5S: Only the ♣A is missing, and your ♣K covers the second round. Bid the slam.
+     not 7S: The ♣A is missing.
+     not *: One key card is missing: the ♣A. Is that enough to stop you?
+  W Pass
+  N Pass   = The captain has spoken
+  E Pass
+
+auction recap:
+  You opened 1♠ and partner made a game-forcing raise. You cue-bid the
+  ♦A, partner cue-bid the ♥A, and that took care of your heart worry.
+  Then 4NT found one key card in partner's hand, so only the ♣A was
+  missing: 6♠. You are declarer, and so West will lead to the first
+  trick.
+
+planning:
+  trumps out: 4
+  losers: 1
+  spades: 0 = Nine trumps with the ace, king, queen and jack.
+  hearts: 0 = Your 6-3 opposite dummy's A-K-4: the third heart can be ruffed in your hand.
+  diamonds: 0 = Your A-K-Q-5 opposite dummy's J-3: dummy can ruff your fourth diamond.
+  clubs: 1 = East took the ♣A at trick 1. Your ♣K and dummy's Q-J are winners now.
+  remind: You can afford one loser in 6♠, and the ♣A was it.
+
+play:
+  1   W C9  N C2  E CA  S C4
+      note: West leads a club, and East takes the ace: the missing key card.
+  2   E HQ  S H3  W H2  N HA
+  3   N S4  E ST  S SA  W S2
+      note: The plan: draw trumps, take your diamonds and ruff the fourth one in dummy.
+  4   S SK  W S3  N S5  E S9
+  5   S DA  W D2  N D3  E D7
+  6   S DK  W D4  N DJ  E D9
+  7   S DQ  W D6  N C5  E H5
+  8   S D5  W D8  N S7  E H7
+      note: Dummy ruffs your last diamond.
+  9   N HK  E H8  S H6  W H9
+  10  N H4  E HT  S S6  W HJ
+  11  S CK  W C3  N CJ  E C6
+  12  S S8  W C8  N SQ  E C7
+  13  N CQ  E CT  S SJ  W DT
+      note: 12 tricks: 6♠ made.
+
+play recap:
+  The plan: draw trumps, cash the diamonds and ruff the last one in dummy.
+  The ♣A was the only trick for the defense: 6♠ made.
+
+  Blackwood alone couldn't tell you about hearts. The cue bids did: once
+  partner showed the ♥A, key cards were the only question left.

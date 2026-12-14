@@ -1,0 +1,90 @@
+# Lesson 16: RKC queen ask. One key card missing; partner denies the trump Q; stop in 5S.
+title: Asking for the queen
+id: L16-13
+type: exercise
+lesson: 16
+concepts: 16.6
+student: S
+board: 14
+
+deal:            # spades  hearts  diamonds  clubs
+  N  J985    K64      A83      KQ4
+  E  3       8732     T975     J652
+  S  AK764   AQ5      KQJ      73
+  W  QT2     JT9      642      AT98
+
+auction:
+  E Pass   = 1 HCP
+  S 1S     = 13+ points, 5+ spades
+     key: 19 HCP and five spades: open 1♠.
+  W Pass
+  N 3S     = 4+ spades, an opening hand or better: forcing to game
+     key: Partner has four spades and an opening hand. With your 19, slam is possible.
+  E Pass
+  S 4NT*   = Key-card Blackwood (spades are trumps)
+     key: 19 opposite 13 or more is 32 or more, with a spade fit. Ask for key cards.
+     not 4S: Your 19 points opposite an opening hand put slam in range. Ask before you settle.
+     not 6S: You hold three key cards. If partner has none, two are missing. Ask first.
+     not *: Slam is possible. How do you check for missing key cards?
+  W Pass
+  N 5D     = One key card (or four)
+     key: One key card. With your three, that's four: one ace is missing. Now the trump queen matters. Missing an ace and the ♠Q, slam would need the queen to fall.
+  E Pass
+  S 5H*    = Do you have the ♠Q?
+     key: One key card is missing already. If the ♠Q is missing too, slam would depend on luck in trumps. Ask: the next step up, 5♥, asks for the trump queen.
+     not 6S: One ace is missing. If the ♠Q is missing too, you could lose two tricks. Is there a way to find out?
+     not 5S: You could sign off, but one question might find a slam. Is there a call that asks about the ♠Q?
+     not 5NT: 5NT asks for kings and promises all five key cards. One is missing.
+     not *: One key card is missing. What else would you like to know before bidding a slam?
+  W Pass
+  N 5S     = No ♠Q
+     key: Partner bids trumps at the lowest level: no queen.
+  E Pass
+  S Pass*  = Stop: an ace and the trump queen are missing
+     key: An ace is missing, and so is the ♠Q. With nine trumps, you would need the queen to fall, and the ace is already a sure loser. Pass.
+     not 6S: You're missing an ace and the trump queen. Slam would need the queen to drop, about a coin flip. Stay at the five level.
+     not *: Partner has denied the ♠Q, and one ace is missing. Is slam a good bet?
+  W Pass
+
+auction recap:
+  You opened 1♠ and partner made a game-forcing raise. Your 4NT found one
+  key card in partner's hand, one short of all five. Your 5♥ asked for the
+  ♠Q, and partner's 5♠ said no. Missing an ace and the trump queen, you
+  passed. You are declarer, and so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 1-2
+  spades: 0-1 = Nine trumps, missing the queen. If they split 2-2, the queen falls under your ace and king.
+  hearts: 0 = Your queen won the first trick. Your A-5 opposite dummy's K-6 are good.
+  diamonds: 0 = Your K-Q-J opposite dummy's A-8-3.
+  clubs: 1 = Your 7-3 opposite dummy's K-Q-4: the ace is out.
+  remind: You can afford two losers in 5♠. The ♣A is one. Play the ace and king of trumps and see whether the queen falls.
+
+play:
+  1   W HJ  N H4  E H2  S HQ
+      note: West leads the ♥J, and your queen wins.
+  2   S SA  W S2  N S5  E S3
+      note: The plan: cash the ace and king of trumps, hoping the queen drops.
+  3   S SK  W ST  N S8  E H3
+      note: East shows out. West has the ♠Q, guarded. Slam would have gone down.
+  4   S DK  W D2  N D3  E D5
+  5   S DQ  W D4  N D8  E D7
+  6   S DJ  W D6  N DA  E D9
+  7   N SJ  E H7  S S4  W SQ
+      note: Let West have his trump trick now.
+  8   W CA  N C4  E C2  S C3
+      note: And the ♣A. That's two losers, as expected.
+  9   W C8  N CK  E C5  S C7
+  10  N H6  E H8  S HA  W H9
+  11  S H5  W HT  N HK  E C6
+  12  N CQ  E CJ  S S6  W C9
+  13  S S7  W CT  N S9  E DT
+      note: 11 tricks: 5♠ made.
+
+play recap:
+  The plan: cash the top trumps and hope the queen falls. It didn't: West
+  had Q-10-2. You lost the ♠Q and the ♣A: 5♠ made.
+
+  The queen ask paid off. Missing an ace and the trump queen, you stopped
+  one level short, and that was exactly where the hand belonged.

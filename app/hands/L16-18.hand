@@ -1,0 +1,66 @@
+# Lesson 16: partner cue-bids 4C (slam try); student has no ace to show and signs off in 4H.
+title: Nothing to cue-bid
+id: L16-18
+type: exercise
+lesson: 16
+concepts: 16.7
+student: S
+board: 17
+
+deal:            # spades  hearts  diamonds  clubs
+  N  84      AKT76    K4       AQJ3
+  E  AJT2    92       A953     852
+  S  KQ7     QJ85     QJ6      K94
+  W  9653    43       T872     T76
+
+auction:
+  N 1H     = 13+ points, 5+ hearts
+  E Pass
+  S 3H     = 4+ hearts, an opening hand or better: forcing to game
+     key: Four hearts and 13 points: a game-forcing raise.
+  W Pass
+  N 4C     = Cue bid: the ♣A, and interest in slam
+     key: Partner cue-bids 4♣: she has the ♣A and is interested in slam. She's asking whether you can show a control.
+  E Pass
+  S 4H*    = Back to game: no ace to show
+     key: You have no ace to cue-bid: 4♦ or 4♠ would show one. Your points are kings and queens. The weakest call is game: 4♥.
+     not 4D: A cue bid of 4♦ would show the ♦A. You have the queen and jack.
+     not 4S: 4♠ would show the ♠A. You have the king, which is second-round control, not first.
+     not 4NT: You have no extras: 13 points, and no aces. Let partner judge.
+     not *: Partner's 4♣ is a slam try. You have no ace to show. What's the weakest call?
+  W Pass
+  N Pass   = No slam: no controls in spades or diamonds
+     key: You skipped past 4♦ and 4♠, so you have no first-round control there. Partner has none either. Two aces are missing: she passes.
+  E Pass
+
+auction recap:
+  Partner opened 1♥ and you made a game-forcing raise. Her 4♣ was a
+  cue bid: the ♣A and slam interest. With no ace to show, you signed off
+  in 4♥, and partner passed. North is declarer, and so East will lead to
+  the first trick.
+
+play:
+  1   E C8  S C4  W C6  N CJ
+      note: East leads a club, and partner's jack wins.
+  2   N HA  E H2  S H5  W H3
+      note: Partner's plan: draw trumps and knock out the two missing aces.
+  3   N HK  E H9  S H8  W H4
+  4   N S4  E S2  S SK  W S3
+  5   S D6  W D2  N DK  E DA
+  6   E SA  S S7  W S5  N S8
+      note: The defense has the two aces your auction told you were missing.
+  7   E SJ  S SQ  W S6  N C3
+  8   S DQ  W D7  N D4  E D3
+  9   S DJ  W D8  N H6  E D5
+  10  N CA  E C2  S C9  W C7
+  11  N CQ  E C5  S CK  W CT
+  12  S HQ  W DT  N H7  E ST
+  13  S HJ  W S9  N HT  E D9
+      note: 11 tricks: 4♥ made with an overtrick.
+
+play recap:
+  Partner drew trumps and gave up the ♠A and ♦A: 4♥ made with an
+  overtrick.
+
+  Partner's 4♣ asked whether you could help. Without an ace to show, the
+  right answer was 4♥, and the two missing aces proved it.

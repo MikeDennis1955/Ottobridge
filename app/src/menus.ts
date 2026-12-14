@@ -12,8 +12,7 @@ export const MENUS: Menu[] = [
   {
     key: 'int-bidding', title: 'Intermediate Bidding',
     goal: 'For players who want to try duplicate or play with a regular partner at a club. We add Stayman, switch to five-card majors, and add the other conventions you will see on almost every convention card. Each lesson adds to our system card, and the ☰ menu shows the card as it stands at that lesson. When you finish, you should be able to fill out a standard convention card with a partner, understand the opponents\' bids, and handle the auctions that come up at a club game.',
-    lessons: [8, 5, 7, 9, 10, 15],
-    planned: ['Slam Bidding'],
+    lessons: [8, 5, 7, 9, 10, 15, 16],
   },
   {
     key: 'int-play', title: 'Intermediate Play',

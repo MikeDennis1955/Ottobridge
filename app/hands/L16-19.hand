@@ -1,0 +1,80 @@
+# Lesson 16: the lesson's grand slam force example. 2C-2D-2S-3S-5NT-7S.
+title: Two of the top three
+id: L16-19
+type: exercise
+lesson: 16
+concepts: 16.8
+student: S
+board: 19
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AQ5     9742     8643     92
+  E  762     JT53     KQ9      JT6
+  S  KJT843  AKQ      A        AKQ
+  W  9       86       JT752    87543
+
+auction:
+  S 2C     = 22+ points: strong and artificial
+     key: 26 HCP: open 2♣.
+  W Pass
+  N 2D     = Waiting: says nothing about diamonds
+  E Pass
+  S 2S     = 5+ spades; forcing
+     key: Show your suit.
+  W Pass
+  N 3S     = Spade support
+     key: Partner raises: she has spade support. Spades are trumps.
+  E Pass
+  S 5NT*   = Grand slam force: bid 7♠ with two of the ace, king and queen of spades
+     key: You have every outside trick you need: the ♥A-K-Q, ♦A and ♣A-K-Q. The only question is trumps. You have the king; if partner has the ace and queen, seven is cold. Jump to 5NT, the grand slam force.
+     not 4NT: Key cards would tell you about the ♠A, but not the ♠Q. The grand slam force asks exactly the question you care about.
+     not 6S: Six is safe, but if partner holds the ♠A-Q you can make seven. Ask.
+     not 7S: If partner's spades are something like 9-7-5, the defense takes the ♠A. Ask first.
+     not 4S: You have 26 points opposite a raise. Game is far too low.
+     not *: Your only worry is the trump suit. Which bid asks partner about the top spade honors?
+  W Pass
+  N 7S     = Yes: two of the top three spade honors
+     key: Partner has the ♠A and ♠Q.
+  E Pass
+  S Pass   = Grand slam reached
+  W Pass
+
+auction recap:
+  You opened 2♣, partner waited with 2♦, and then raised your spades.
+  Your jump to 5NT asked one question: does she hold two of the top three
+  trumps? She did, and bid 7♠. You are declarer, and so West will lead to
+  the first trick.
+
+planning:
+  trumps out: 4
+  losers: 0
+  spades: 0 = Your K-J-10-8-4-3 opposite dummy's A-Q-5.
+  hearts: 0 = Your A-K-Q.
+  diamonds: 0 = Your ace won the first trick.
+  clubs: 0 = Your A-K-Q.
+  remind: You need all thirteen tricks. Draw trumps and cash your winners.
+
+play:
+  1   W DJ  N D3  E D9  S DA
+      note: West leads a diamond, and your ace wins.
+  2   S SK  W S9  N S5  E S2
+      note: The plan: draw trumps, then cash everything.
+  3   S SJ  W D2  N SQ  E S6
+  4   N SA  E S7  S S3  W C3
+      note: Trumps are drawn.
+  5   N H2  E H3  S HA  W H6
+  6   S CA  W C4  N C2  E C6
+  7   S HK  W H8  N H4  E H5
+  8   S CK  W C5  N C9  E CT
+  9   S HQ  W D5  N H7  E HJ
+  10  S CQ  W C7  N D4  E CJ
+  11  S ST  W D7  N D6  E HT
+  12  S S8  W C8  N H9  E DQ
+  13  S S4  W DT  N D8  E DK
+      note: 13 tricks: 7♠ made.
+
+play recap:
+  The plan: draw trumps and cash your winners. Thirteen tricks: 7♠ made.
+
+  Partner's whole contribution was the ♠A-Q, and that was all you needed.
+  The grand slam force asked about exactly those two cards.

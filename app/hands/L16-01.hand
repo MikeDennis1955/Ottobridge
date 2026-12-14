@@ -1,0 +1,77 @@
+# Lesson 16: no slam try with a minimum. 1S-3S-4S.
+title: Nothing extra to show
+id: L16-01
+type: exercise
+lesson: 16
+concepts: 16.2
+student: S
+board: 2
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJ64    Q87      K53      KJ4
+  E  952     AJ43     T8       A965
+  S  KQ873   K6       QJ4      Q82
+  W  T       T952     A9762    T73
+
+auction:
+  E Pass   = 9 HCP: not enough to open
+  S 1S     = 13+ points, 5+ spades
+  W Pass
+  N 3S     = 4+ spades, an opening hand or better: forcing to game
+     key: Partner has four spades and an opening hand. You're going to game. The only question is whether to look higher.
+  E Pass
+  S 4S*    = Game, and no interest in slam
+     key: You have 13 points, a bare opening bid. Partner's raise shows 13 or more, so together you have about 26 to 30: plenty for game, not enough for slam. Bid 4♠.
+     not 4NT: 4NT would ask for key cards. But you have nothing extra: 26 to 30 points together is a game, not a slam, whatever the answer.
+     not 3NT: You have found a nine-card spade fit. Play in it.
+     not Pass: Partner's 3♠ is forcing to game. Bid it.
+     not *: Partner's raise is forcing to game, and you have a minimum opening. What's the simplest way to finish the auction?
+  W Pass
+  N Pass   = A balanced 14: no slam interest of his own
+     key: Partner has a little extra but nothing to get excited about. He's happy with game.
+  E Pass
+
+auction recap:
+  You opened 1♠ and partner made a game-forcing raise. Slam needs about 32
+  or 33 points between you, and with a bare opening bid you knew you didn't
+  have them. The weakest action after a game-forcing raise is simply to
+  bid game. You are declarer, and so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 3
+  spades: 0 = Nine spades between you, missing only small ones and the 10.
+  hearts: 1 = Your king won the first trick. The ace is out, so you lose one heart.
+  diamonds: 1 = Your Q-J-4 opposite dummy's K-5-3: the ace is out.
+  clubs: 1 = Your Q-8-2 opposite dummy's K-J-4: the ace is out.
+  remind: You can afford three losers in 4♠. Draw trumps first, then knock out the minor-suit aces.
+
+play:
+  1   W H2  N H7  E HJ  S HK
+      note: West leads a heart. East plays the jack, and your king wins.
+  2   S SK  W ST  N S4  E S2
+      note: The plan: draw trumps, then drive out the two minor-suit aces. You have three losers, and three is what 4♠ can afford.
+  3   S SQ  W D2  N S6  E S5
+  4   S S3  W C3  N SJ  E S9
+      note: Trumps are drawn.
+  5   N D3  E D8  S DQ  W DA
+      note: Now knock out the ♦A.
+  6   W H9  N HQ  E HA  S H6
+      note: East takes the ♥A.
+  7   E DT  S D4  W D6  N DK
+  8   N C4  E C5  S CQ  W C7
+  9   S DJ  W D7  N D5  E H3
+  10  S C2  W CT  N CJ  E CA
+      note: East takes the ♣A, the defense's third trick.
+  11  E H4  S S7  W H5  N H8
+  12  S C8  W D9  N CK  E C9
+  13  N SA  E C6  S S8  W HT
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  The plan: draw trumps, then knock out the minor-suit aces. You lost one
+  trick in each of hearts, diamonds and clubs: 4♠ made.
+
+  The bidding was the easy part. With a bare opening bid, you had nothing
+  extra to show, so you bid game and let partner decide whether to go on.
+  He didn't.

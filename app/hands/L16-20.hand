@@ -1,0 +1,73 @@
+# Lesson 16: grand slam force, answer "no". 1H-3H-4H-5NT-6H (partner has only the ace).
+title: Only one of the three
+id: L16-20
+type: exercise
+lesson: 16
+concepts: 16.8
+student: S
+board: 20
+
+deal:            # spades  hearts  diamonds  clubs
+  N  J5      AT975    J8       KQ72
+  E  T982    K2       T732     943
+  S  AKQ     J863     AKQ4     A5
+  W  7643    Q4       965      JT86
+
+auction:
+  W Pass   = 4 HCP
+  N 1H     = 13+ points, 5+ hearts
+     key: 11 HCP, five hearts and two doubletons: 13 points, an opening bid.
+  E Pass
+  S 3H     = 4+ hearts, an opening hand or better: forcing to game
+     key: Four hearts and a huge hand. Raise to 3♥ first: it sets trumps and forces to game, with no upper limit.
+  W Pass
+  N 4H     = A minimum: nothing extra to show
+     key: Partner has a minimum opening. That's fine: you have plenty for both of you.
+  E Pass
+  S 5NT*   = Grand slam force: bid 7♥ with two of the ace, king and queen of hearts
+     key: You have every outside ace, and the ♠K-Q and ♦K-Q too. Your only problem is the trump suit: J-8-6-3. Ask with 5NT whether partner holds two of the top three hearts.
+     not 4NT: Key cards would show you whether partner has the ♥A and ♥K, but not the queen. The grand slam force asks exactly about the top trumps.
+     not 6H: Six is safe enough, but if partner has two of the top three hearts, seven is laydown. Ask.
+     not 7H: With your J-8-6-3 of hearts, you need partner to hold two of the top three. Ask first.
+     not Pass: You have 23 points. Partner's minimum still leaves you with 36 between you.
+     not *: You're sure of slam, and the only question is the trump honors. Which bid asks about them?
+  W Pass
+  N 6H     = No: fewer than two of the top three hearts
+     key: Partner has only one of the ace, king and queen.
+  E Pass
+  S Pass*  = Settle for the small slam
+     key: Partner has only one top heart. The defense holds the other two, so you will probably lose a trump trick. Six it is.
+     not 7H: Partner has only one of the ace, king and queen. With two trump honors out, a trump loser is likely.
+     not 7NT: Partner's answer said one top heart is all she has. Thirteen tricks aren't there.
+     not *: Partner's 6♥ said "no." What's the contract?
+  W Pass
+
+auction recap:
+  Partner opened 1♥ and you made a game-forcing raise. Partner's 4♥ showed
+  a minimum. Your jump to 5NT asked about the top three hearts, and her
+  6♥ said she held only one. You passed. North is declarer, and so East
+  will lead to the first trick.
+
+play:
+  1   E ST  S SA  W S3  N S5
+      note: East leads a spade. Partner's plan: draw trumps, losing one, then take her winners.
+  2   S H3  W H4  N HA  E H2
+  3   N H5  E HK  S H6  W HQ
+      note: East's king and West's queen fall together: one trump loser, as the grand slam force warned.
+  4   E S9  S SK  W S4  N SJ
+  5   S SQ  W S6  N C2  E S8
+  6   S CA  W C6  N C7  E C3
+  7   S C5  W C8  N CK  E C4
+  8   N CQ  E C9  S D4  W CT
+  9   N D8  E D2  S DA  W D5
+  10  S DK  W D6  N DJ  E D3
+  11  S DQ  W D9  N H7  E D7
+  12  N HT  E S2  S H8  W S7
+  13  N H9  E DT  S HJ  W CJ
+      note: 12 tricks: 6♥ made.
+
+play recap:
+  Partner lost one trump trick and took the rest: 6♥ made.
+
+  The grand slam force told you partner held only one of the top three
+  hearts. Seven would have gone down; six was just right.

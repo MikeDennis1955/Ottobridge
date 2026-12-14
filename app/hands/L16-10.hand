@@ -1,0 +1,71 @@
+# Lesson 16: student answers RKC with 5S (two key cards and the trump queen). Partner bids 6H.
+title: Count the king of trumps
+id: L16-10
+type: exercise
+lesson: 16
+concepts: 16.5
+student: S
+board: 9
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KQ4     AJ963    AK54     7
+  E  T963    T2       Q7       KT632
+  S  A85     KQ74     J62      QJ5
+  W  J72     85       T983     A984
+
+auction:
+  N 1H     = 13+ points, 5+ hearts
+  E Pass
+  S 3H     = 4+ hearts, an opening hand or better: forcing to game
+     key: Four hearts and 13 points: a game-forcing raise.
+  W Pass
+  N 4NT    = Key-card Blackwood (hearts are trumps)
+     key: Partner asks for key cards: the four aces and the ♥K.
+  E Pass
+  S 5S*    = Two key cards, with the ♥Q
+     key: Your key cards: the ♠A and the ♥K, the king of trumps. That's two. And you hold the ♥Q as well. Two with the queen is 5♠.
+     not 5H: 5♥ shows two key cards without the trump queen. You have the ♥Q. Is there a step that says so?
+     not 5D: 5♦ shows one key card. Don't forget the ♥K: the king of trumps counts as a key card.
+     not 5C: 5♣ shows none or three. Count the ♠A and the ♥K.
+     not 6H: Partner asked a question. Answer it, and let her decide.
+     not *: Partner's 4NT asks for key cards: four aces and the ♥K. Count yours, and remember the trump queen.
+  W Pass
+  N 6H     = Small slam: one key card missing
+     key: Partner has two key cards herself. With yours, four of five: one ace is missing, so no grand slam.
+  E Pass
+  S Pass   = Partner is the captain
+  W Pass
+
+auction recap:
+  Partner opened 1♥ and you raised to game. Her 4NT asked for key cards,
+  and your 5♠ showed two, the ♠A and the ♥K, with the ♥Q too. Partner had
+  two more and bid 6♥. North is declarer, and so East will lead to the
+  first trick.
+
+play:
+  1   E ST  S S5  W S2  N SK
+      note: East leads a spade. Partner's plan: draw trumps, take her side-suit winners, and ruff a diamond in dummy.
+  2   N HA  E H2  S H4  W H5
+  3   N H3  E HT  S HK  W H8
+      note: Trumps are drawn in two rounds.
+  4   S SA  W S7  N S4  E S3
+  5   S S8  W SJ  N SQ  E S6
+  6   N DA  E D7  S D2  W D3
+  7   N DK  E DQ  S D6  W D8
+      note: East's queen falls, so dummy's jack is good.
+  8   N D4  E C2  S DJ  W D9
+  9   S H7  W C4  N H9  E C3
+  10  N D5  E C6  S HQ  W DT
+      note: Dummy ruffs the last diamond.
+  11  S C5  W CA  N C7  E CT
+      note: The ♣A is the one trick for the defense.
+  12  W C9  N HJ  E CK  S CJ
+  13  N H6  E S9  S CQ  W C8
+      note: 12 tricks: 6♥ made.
+
+play recap:
+  Partner drew trumps, cashed her winners and ruffed the last diamond in
+  dummy. The ♣A was the only trick for the defense: 6♥ made.
+
+  Your answer was the key: the ♥K counts as a key card, and holding the
+  queen too put you on 5♠.

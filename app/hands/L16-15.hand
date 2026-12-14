@@ -1,0 +1,96 @@
+# Lesson 16: RKC 5S (two + Q) gives all five key cards and the queen; 5NT asks kings; 6D (one); count 13 tricks: 7S.
+title: Counting to thirteen
+id: L16-15
+type: exercise
+lesson: 16
+concepts: 16.6
+student: S
+board: 15
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KQ75    J63      K95      A52
+  E  932     T942     QJ6      QJ8
+  S  AJ864   AKQ5     A7       K3
+  W  T       87       T8432    T9764
+
+auction:
+  S 1S     = 13+ points, 5+ spades
+     key: 21 HCP but unbalanced, and not quite a 2♣ opening. Open 1♠.
+  W Pass
+  N 3S     = 4+ spades, an opening hand or better: forcing to game
+     key: A game-forcing raise opposite your 21 points: slam for sure, maybe more.
+  E Pass
+  S 4NT*   = Key-card Blackwood (spades are trumps)
+     key: You have three key cards: the ♠A, ♥A and ♦A. Find out how many partner has.
+     not 6S: Slam is very likely, but a grand slam might be there too. Ask for key cards first.
+     not 4S: 21 opposite a game-forcing raise is at least 34 points. Don't stop at game.
+     not *: You have a big hand opposite a game-forcing raise. How do you start looking for slam?
+  W Pass
+  N 5S     = Two key cards, with the ♠Q
+     key: Two key cards and the trump queen. With your three, that's all five, plus the queen.
+  E Pass
+  S 5NT*   = All the key cards and the queen are ours. How many kings?
+     key: All five key cards and the ♠Q. A grand slam is possible, so ask about kings with 5NT.
+     not 6S: You have all the key cards and the trump queen. Before settling for six, see whether partner has a king that makes thirteen tricks.
+     not 7S: Maybe, but count first. A king in partner's hand could be the thirteenth trick. One more question tells you.
+     not 7NT: Count your tricks first. One more question tells you whether partner has the kings you need.
+     not *: Your side holds all five key cards and the trump queen. What's the next question?
+  W Pass
+  N 6D     = One king (not counting the ♠K)
+     key: One king outside spades. Partner's two key cards were the ♠K and the ♣A, so the king must be the ♦K.
+  E Pass
+  S 7S*    = Grand slam: count thirteen tricks
+     key: Count: five spades, four hearts (the ♥A-K-Q, and partner's jack or a ruff for the fourth), the ♦A-K and the ♣A-K. Thirteen. Bid 7♠.
+     not 6S: You can count thirteen tricks: five spades, four hearts, two diamonds and two clubs. Bid the grand slam.
+     not 7NT: In no-trump the fourth heart needs a 3-3 split. In spades, dummy can ruff it. Play in your fit.
+     not 6NT: You can count thirteen tricks in spades. Why stop at twelve?
+     not *: You know about every ace, the ♠K-Q and the ♦K. Count your tricks. How high?
+  W Pass
+  N Pass   = The captain has spoken
+  E Pass
+
+auction recap:
+  You opened 1♠ and partner made a game-forcing raise. Over 4NT she showed
+  two key cards with the ♠Q, giving you all five and the queen. Over 5NT
+  she showed one king, the ♦K. You counted thirteen tricks and bid 7♠.
+  You are declarer, and so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 0
+  spades: 0 = Nine trumps with the ace, king, queen and jack.
+  hearts: 0 = Your queen won the first trick. Your A-K-5 opposite dummy's J-6: if the hearts don't split 3-3, dummy ruffs your last one.
+  diamonds: 0 = Your A-7 opposite dummy's K-9-5.
+  clubs: 0 = Your K-3 opposite dummy's A-5-2.
+  remind: You can afford no losers in 7♠. Draw trumps, but keep a trump in dummy for the fourth heart.
+
+play:
+  1   W H8  N H3  E H2  S HQ
+      note: West leads a heart, and your queen wins.
+  2   S SA  W ST  N S5  E S2
+      note: The plan: draw trumps, then take your hearts, ruffing the fourth in dummy if you need to.
+  3   S S4  W D2  N SK  E S3
+  4   N SQ  E S9  S S6  W D3
+      note: Trumps are drawn, and dummy still has a spade left for a ruff.
+  5   N H6  E H4  S HA  W H7
+  6   S HK  W C4  N HJ  E H9
+      note: West shows out. East still has the ♥10, so your 5 isn't good...
+  7   S H5*  W C6  N S7  E HT
+      H5 key: ...so ruff it in dummy. That's the thirteenth trick.
+      H5 not SJ: Trumps are already drawn. Your last heart loses to East's 10 unless dummy ruffs it. Which card gives dummy that chance?
+      H5 not S8: Trumps are already drawn. Your last heart loses to East's 10 unless dummy ruffs it. Which card gives dummy that chance?
+  8   N DK  E D6  S D7  W D4
+  9   N C2  E C8  S CK  W C7
+  10  S DA  W D8  N D5  E DJ
+  11  S C3  W C9  N CA  E CJ
+  12  N C5  E CQ  S SJ  W CT
+  13  S S8  W DT  N D9  E DQ
+      note: 13 tricks: 7♠ made.
+
+play recap:
+  The plan: draw trumps, keeping one in dummy, and ruff your fourth heart
+  there. The hearts split 4-2, so the ruff was the thirteenth trick: 7♠
+  made.
+
+  The auction told you everything. Key cards, then the queen, then the
+  kings: when you could count thirteen tricks, you bid them.

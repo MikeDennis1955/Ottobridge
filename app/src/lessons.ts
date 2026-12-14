@@ -985,6 +985,99 @@ export const LESSONS: Lesson[] = [
       'These doubles, like the takeout double itself, are all examples of using the double to expand and clarify our holdings in competitive bidding situations. They also help us to navigate those auctions in line with the recommendations in the Competitive Bidding lesson by helping us to uncover how many combined trumps we hold in the auction.',
     ],
   },
+  {
+    n: 16, title: 'Slam Bidding',
+    practiceIntro: [
+      { h: 'The practice hands' },
+      'You sit South in every hand. Sometimes you are the captain, asking the questions; sometimes partner asks and you answer. Whenever 4NT asks for key cards in these hands, it is Roman Key-Card Blackwood, and you can hover over any call (or tap it) to see what it means.',
+      'Not every hand is a slam. Some are about stopping in time: in game, or at the five level when two key cards are missing. And now and then a well-bid slam goes down, because the cards lie badly. When partner plays the hand, you watch from dummy\'s seat, or press Claim to skip to the result.',
+    ],
+    intro: [
+      'One of the most exciting things that will happen to you in your bridge career is bidding and making slams. Recall that a small slam is a successful contract to take 12 tricks, and a grand slam is a contract to take all 13 tricks. Because these are relatively rare, our bidding methods have focused on the much more common part score and game hands, and in fact the framework of constructive bidding is mostly focused on assessing whether our side has the values for game and a good strain to play in.',
+      'But the bonuses for slams are huge, and it is useful to have some tools in our box to assess the feasibility of those contracts, even if they are unusual. For a small slam, bonuses are 500 or 750, depending on vulnerability, and grand slam bonuses are twice as high. This is on top of the game bonuses that those contracts can earn. A vulnerable grand slam pays more than 2,000 points, and it is deflating to settle for a game when that type of payoff is available.',
+      'An obvious risk of bidding a slam is that the opponents will be able to cash the tricks to beat it right off the top. Maybe they can take two aces, or perhaps the AK of trumps. It would be nice to have tools that minimize or avoid these risks. Welcome to slam bidding!',
+    ],
+    concepts: [
+      { id: '16.1', name: 'Blackwood: how many aces?',
+        part: 'Blackwood',
+        quote: 'This convention uses 4NT to ask partner how many aces she has.',
+        text: [
+          'To avoid bidding a slam off two aces, we could use this convention to determine how many aces we have on the way to bidding a small slam. An extension of the idea helps us to determine the count of our kings if we learn we have all the aces and are considering a grand slam. **This convention uses 4NT to ask partner how many aces she has.** Partner responds bidding "up the line" at the 5-level to show the number of aces: 5C shows 0 aces, 5D shows 1, 5H shows 2, and 5S shows 3. After the 4NT ask and partner\'s answer, a bid of 5NT asks how many kings, and is a probe toward a grand slam. The same schedule is used at the 6-level to show the number of kings.',
+          'Here\'s a hand and an auction. The opponents are silent throughout.',
+          { pre: 'S: QJ3\nH: AJ73\nD: KQ64\nC: 82\n\nPartner   You\n1H        3H   (forcing heart raise, 4 trumps)\n4NT       5D   (aces? one ace)\n5NT       6D   (kings? one king)\n6H        Pass' },
+          'On this auction, you made a game-forcing raise of partner\'s hearts, and she was so excited she decided to explore for slam using Blackwood. She found you with one ace and decided to look for a grand slam (evidently she has the other 3 aces). Your one king was not enough, and she settled for the small slam.',
+        ] },
+      { id: '16.2', name: 'Enough for slam? Who\'s the captain?',
+        quote: 'The 4NT bidder becomes the captain, asking questions and basing the final contract on the answers he hears.',
+        text: [
+          'How many combined points do you need to try for a slam? Usually at least 30 for a small slam. I would expect partner to have about 18-20 points on the hand above. The total required points can vary with the degree of fit and distributional values, but 32 or so is generally the range you\'re looking for to start this discussion. Some points about Blackwood:',
+          { list: [
+            'We use 4NT for this purpose because it is in most cases an idle bid. 3NT is game, so why bid 4NT? There are situations where 4NT is natural, so be alert to those. Over a NT opening bid, a response of 4NT shows a balanced hand large enough that the combined hands have about 32 points between them (about 16 points in response to 1NT, and 11-12 in response to an opening of 2NT). In these situations, 4NT is not Blackwood.',
+            'In the Stayman lesson, we introduced the concept of "captain" of the auction. In that case it referred to the responder to an opening NT, since responder has such a specific read on opener\'s hand. Responder may ask some questions (like 2C) or show invitational values asking opener to go to game with a maximum or settle for a part score with a minimum, but opener is not really asked to go off on her own. Blackwood is the same way. **The 4NT bidder becomes the captain, asking questions and basing the final contract on the answers he hears.**',
+            'Don\'t use Blackwood if you won\'t know what to do over the answer. In particular, you should generally be prepared to move on to a small slam if your hands have at least 3 aces between them.',
+          ] },
+          'And when you have no extra values, don\'t start at all. Bidding game is a perfectly good answer to the question "slam?"',
+        ] },
+      { id: '16.3', name: 'The quantitative 4NT',
+        part: 'Slams in no-trump',
+        quote: 'If partner opens 1NT, a jump to 4NT is NOT Blackwood, but is invitational to 6NT.',
+        text: [
+          'In an auction that starts with no-trump, 4NT has a different job: it is called a quantitative raise. We haven\'t discussed this treatment because we\'ve avoided the subject of slam bidding until now, but **if partner opens 1NT, a jump to 4NT is NOT Blackwood, but is invitational to 6NT.** It shows a balanced 16 points, more or less, so the combined values are around 31-33. Partner is invited to bid slam holding a "good" 1NT or pass the 4NT bid with a "bad" 1NT bid. Compare with the use of the 2NT response to 1NT to invite game. Similarly, a 4NT response to 2NT shows a balanced 11-12 and is invitational to slam.',
+          'With more than that (say 18 or so opposite 1NT, or 13 or more opposite 2NT), you don\'t need to invite: just bid 6NT.',
+        ] },
+      { id: '16.4', name: 'Gerber: 4C asks for aces',
+        quote: 'Since we\'re using 4NT for a different purpose on NT auctions, we need some way to ask for aces. We use 4C for this purpose.',
+        text: [
+          'An adjunct to Blackwood, or more precisely a replacement for it in NT auctions, is another ace-asking convention, Gerber. **Since we\'re using 4NT for a different purpose on NT auctions, we need some way to ask for aces. We use 4C for this purpose:** a jump to 4C directly over partner\'s 1NT or 2NT. The NT bidder\'s responses go up the line, same as Blackwood, except that they start with diamonds instead of clubs. So a reply of 4D to a Gerber inquiry shows 0 or 4 aces, 4H shows 1 ace, 4S shows 2, and 4NT shows 3. We combine the 0 or 4 responses, confident that the Gerber bidder will be able to tell the difference. Just like with Blackwood, a continuation to 5C promises all the aces and asks about kings, with the same response schedule.',
+          'Most pairs play both Gerber and Blackwood, but restrict Gerber to those NT auctions, and we will follow that practice.',
+        ] },
+      { id: '16.5', name: 'Roman Key-Card Blackwood',
+        part: 'Roman Key-Card Blackwood (RKC)',
+        quote: 'Within the RKC framework, there are potentially 5 "key cards": the four aces and the king of the agreed trump suit.',
+        text: [
+          'Today most club and tournament players use a variation on Blackwood that probes for more information than just the number of aces, because it counts the K of the agreed trump suit as an ace and also allows the discovery of the Q of trumps. This is more complex, of course, but it does make slam bidding more precise. One thing that is clear is that you have to have a clear idea about the trump suit for it to work. Obviously the ideal situation is where you have a single suit in consideration as trumps, such as 1H - 3H auctions. But rules are useful for otherwise ambiguous situations. Here are some suggestions:',
+          { list: [
+            'When only one suit has been bid naturally, that suit is trumps for RKC purposes.',
+            'When one partner has shown considerable length, maybe by making a preempt in the first place or with a length-showing rebid of her own suit, that should be the RKC trump suit.',
+          ] },
+          '**Within the RKC framework, there are potentially 5 "key cards": the four aces and the king of the agreed trump suit.** This convention also seeks information about the Q of trumps, or extra length beyond that already promised, which might make up for the absence of the Q. When partner uses RKC (4NT), we reply as follows:',
+          { pre: '5C   0 or 3 key cards\n5D   1 or 4 key cards\n5H   2 key cards, without the trump Q or extra length\n5S   2 key cards, with the trump Q or extra unpromised length' },
+          'Here\'s an auction using RKC. You are South and you dealt. The opponents are passing.',
+          { pre: 'S: AQT72\nH: KQ85\nD: 6\nC: AK3\n\nYou       Partner\n1S        3S\n4NT       5S\n6S        Pass' },
+          'You have a powerhouse, but not enough for a 2C opening, so you open 1S. Partner jumps to 3S showing at least 4 spades and an opening hand. Slam seems like a real possibility, but to check if you\'re off 2 key cards, you bid 4NT (RKC). Partner responds 5S, showing 2 key cards and the Q of trumps. But wait! You have the trump Q. Partner must have a fifth trump for her raise. Bid 6S with confidence.',
+          'RKC is a sophisticated bidding tool. We will be using it in our exercises, but as always, you can hover over a bid to ask what it means. We\'re including it here not because you will likely see it in a casual game but to prepare those of you who migrate to the big boy games.',
+        ] },
+      { id: '16.6', name: 'Asking for the queen and the kings',
+        quote: 'After a response of 5C or 5D, the RKC bidder can check for the Q (or extra length) by bidding the next suit in the sequence.',
+        text: [
+          '**After a response of 5C or 5D, the RKC bidder can check for the Q (or extra length) by bidding the next suit in the sequence** (5D over the 5C response or 5H over the 5D response), skipping the trump suit itself: with hearts as trumps, 5H would be a signoff, so 5S asks instead. Responder rebids the trump suit at the minimum available level to deny that holding, and virtually any other bid to show the Q.',
+          'Once you know your side holds all five key cards and the trump Q, 5NT asks for kings, just as in Blackwood: 6C shows none, 6D one, 6H two, 6S three. The king of trumps has already been counted as a key card, so it isn\'t counted again.',
+        ] },
+      { id: '16.7', name: 'Cue bids',
+        part: 'Cue bids',
+        quote: 'A new suit usually shows a first-round control (A or void) in that suit and importantly, denies a first-round control in any intervening suits.',
+        text: [
+          'Sometimes we need to find out which suits are controlled. After all, learning that we have 3 of the 4 aces (or 4 of 5 key cards) doesn\'t keep the opponents from cashing the AK in a side suit. An alternate approach to slam investigation is the use of "cue bids", which for these purposes are bids in suits other than the agreed trump suit. Note that this doesn\'t apply to lower-level auctions, where new suits are sometimes bid as a way of exploring for a game fit. To use a cue bid to investigate slam, we must already be in a game-forcing auction with a clearly agreed trump suit. When those conditions are met, **a new suit usually shows a first-round control (A or void) in that suit and importantly, denies a first-round control in any intervening suits.** If that suit is bid again, or if the initial bidder has a chance to go back and bid one of the suits she originally skipped, she shows second-round control (K or singleton). By this method, a partnership can sometimes avoid a slam with a side suit in which the opponents can cash the AK.',
+          'Note that if we initiate a cue-bidding slam investigation, the weakest thing either partner can do is to simply bid game in the agreed suit. On the other hand, any 4NT bid in such a sequence is RKC.',
+          'Here\'s an example of using cue bids to investigate slam. Partner deals and opens, and again the opponents are passing.',
+          { pre: 'S: AKJT642\nH: J7\nD: A\nC: KQ8\n\nPartner   You\n1D        1S\n2C        3S   (forcing)\n4C        4D\n4S        Pass' },
+          'As soon as partner opened, you should be thinking about a slam. Your 3S rebid sets the suit and is game-forcing. Partner cooperates by cue-bidding 4C, showing a first-round control in clubs, necessarily the A since she bid the suit. Your 4D bid shows the A of that suit. Partner\'s 4S went past 4H, so she has no heart control either, and she settled for game. With your J7, you pass: it sounds like you\'re off two heart tricks.',
+        ] },
+      { id: '16.8', name: 'The grand slam force',
+        part: 'Grand slam force',
+        quote: 'Once a trump suit is determined, a leap to 5NT specifically asks partner to bid 7 of the suit with two of the top three cards in trumps.',
+        text: [
+          'This is an obscure one, but you should be familiar with it. **Once a trump suit is determined, a leap to 5NT specifically asks partner to bid 7 of the suit with two of the top three cards in trumps.** Without them, partner bids 6 of the suit. Here\'s a hand.',
+          { pre: 'S: KJT843\nH: AKQ\nD: A\nC: AKQ\n\nYou       Partner\n2C        2D\n2S        3S\n5NT       7S\nPass' },
+          'Strong and artificial 2C, 2D waiting, 2S, 3S (spade support), 5NT (grand slam force), "Yes, I\'ve got them both." Partner held nothing but the A-Q-x of spades, but that\'s all you need for a grand slam.',
+          'We\'ll see this on one or two hands in the exercises, but don\'t spend too much time worrying about it. Note that if the exercises use Blackwood, it will be the RKC variety.',
+        ] },
+    ],
+    outro: [
+      { h: 'Conclusion' },
+      'Slams aren\'t that common. Small slams arise in maybe 8-10% of hands, and grand slams more like 1-2% of the time. But the payoffs are so large that you can\'t afford to ignore them or just wing it when they come along. These techniques provide a good start to getting to good slams and avoiding bad ones. The important tools in this set are Blackwood (straight up or RKC) and the use of cue bids.',
+    ],
+  },
 ];
 
 // The full course, for the home page. A lesson is playable once it is in LESSONS and has hands.
@@ -1003,6 +1096,7 @@ export const CATALOG: CatalogEntry[] = [
   { n: 11, title: 'Managing Trumps 1' },
   { n: 12, title: 'Managing Trumps 2' },
   { n: 15, title: 'Double Trouble', summary: 'Three doubles that don\'t ask to penalize: negative doubles after partner opens, responsive doubles after partner overcalls or doubles, and support doubles to show three-card support.', builds: [7, 8] },
+  { n: 16, title: 'Slam Bidding', summary: 'Tools for bidding slams and staying out of bad ones: Blackwood and Roman Key-Card Blackwood, the quantitative 4NT and Gerber in no-trump auctions, cue bids, and the grand slam force.', builds: [8, 10] },
 ];
 
 // --- Our system: the bidding agreements in force at each lesson (shown from the ☰ menu, and given to Ask Claude) ---
@@ -1034,6 +1128,7 @@ export const SYSTEM: SysItem[] = [
   { from: 15, head: 'Negative doubles', text: ['Partner opens one of a suit and the next player overcalls (up to 3♠): your double is for takeout, showing the unbid suits.', 'With room to bid a major at the 1-level, the double shows exactly 4 cards in it; bidding the major shows 5+. Over 1♦ or 1♥ after a minor opening, the double shows both majors.', 'About 7-8+ points when partner can answer at the 1-level, 2-3 more at the 2-level, close to an opening hand over 2♠ or 3♣.', 'With support for partner\'s major, raise instead. Opener rarely passes the double, and only with a strong holding in their suit.'] },
   { from: 15, head: 'Responsive doubles', text: 'LHO opens, partner overcalls or doubles, and RHO raises: your double shows values for competing without support for partner\'s suit, usually the two unbid suits.' },
   { from: 15, head: 'Support doubles', text: ['You open, partner responds 1 of a major, and RHO overcalls (up to 2 of partner\'s suit): double shows exactly 3-card support. A raise shows 4.', 'Responder then rebids a 5-card suit at the level the trump count allows, or bids something else with only 4.'] },
+  { from: 16, head: 'Slam bidding', text: ['4NT asks for key cards (Roman Key-Card Blackwood): the four aces and the king of trumps. Answers: 5♣ 0 or 3, 5♦ 1 or 4, 5♥ 2 without the trump queen, 5♠ 2 with the queen (or extra trump length).', 'After 5♣ or 5♦, the next suit up (skipping the trump suit) asks for the trump queen. Bid trumps at the lowest level without it; any other bid shows it.', 'With all the key cards and the queen, 5NT asks for kings outside trumps: 6♣ 0, 6♦ 1, 6♥ 2, 6♠ 3.', 'Over partner\'s 1NT or 2NT, 4NT is not Blackwood: it invites 6NT (about 16 opposite 1NT, 11-12 opposite 2NT). A jump to 4♣ is Gerber: 4♦ 0 or 4 aces, 4♥ 1, 4♠ 2, 4NT 3; then 5♣ asks for kings.', 'Cue bids: with trumps agreed in a game-forcing auction, a new suit shows the ace (or a void) there and denies one in any suit skipped. Bidding game is the weakest call.', 'Grand slam force: with trumps agreed, a jump to 5NT asks partner to bid 7 with two of the top three trump honors, 6 without.'] },
 ];
 /** The agreements in force for a hand from lesson n. */
 export function systemFor(n: number): SysItem[] { return SYSTEM.filter(x => x.from <= n && (x.until === undefined || n < x.until)); }

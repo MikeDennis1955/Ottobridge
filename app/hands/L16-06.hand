@@ -1,0 +1,58 @@
+# Lesson 16: 13 HCP opposite a 2NT opening (20-21): bid 6NT directly.
+title: Enough to bid it yourself
+id: L16-06
+type: exercise
+lesson: 16
+concepts: 16.3
+student: S
+board: 5
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AK4     KQ85     AJ7      K95
+  E  QJT2    T43      T53      842
+  S  87      AJ6      KQ642    QJ3
+  W  9653    972      98       AT76
+
+auction:
+  N 2NT    = 20-21 HCP, balanced
+  E Pass
+  S 6NT*   = Slam: 13 HCP opposite 20-21 makes 33 or more
+     key: Partner has 20 or 21 and you have 13: at least 33 together. No need to invite. Bid the slam.
+     not 4NT: 4NT over 2NT invites slam with 11 or 12. With 13, you know you're there. Why ask?
+     not 3NT: 3NT is game, but you have enough for slam. 33 points between two balanced hands usually make twelve tricks.
+     not 4C: 4♣ (Gerber) asks for aces. With 33 or more points together, you can't be missing two aces. Just bid it.
+     not 3D: Your diamonds are good, but with a balanced hand and 33 points, 6NT is the natural target.
+     not *: Partner's 2NT shows 20 or 21. Add your 13. Is that game, an invitation, or slam?
+  W Pass
+  N Pass   = South chose the contract
+  E Pass
+
+auction recap:
+  Partner opened 2NT, 20 or 21 points. With 13, you could count at least
+  33 between you, enough for a small slam in no-trump, so you bid it
+  directly. North is declarer, and so East will lead to the first trick.
+
+play:
+  1   E SQ  S S7  W S3  N SK
+      note: East leads the ♠Q. Partner's plan: run dummy's diamonds, then knock out the ♣A.
+  2   N DA  E D3  S D2  W D8
+  3   N DJ  E D5  S D4  W D9
+      note: High cards from the short side first: the ace, then the jack.
+  4   N D7  E DT  S DK  W S5
+  5   S DQ  W S6  N S4  E S2
+  6   S D6  W C6  N C5  E C2
+  7   S CQ  W CA  N C9  E C4
+      note: West takes the ♣A. That's the only trick for the defense.
+  8   W S9  N SA  E SJ  S S8
+  9   N CK  E C8  S C3  W C7
+  10  N HK  E H3  S H6  W H2
+  11  N HQ  E H4  S HJ  W H7
+  12  N H5  E HT  S HA  W H9
+  13  S CJ  W CT  N H8  E ST
+      note: 12 tricks: 6NT made.
+
+play recap:
+  Partner ran five diamond tricks and gave up only the ♣A: 6NT made.
+
+  The auction was one bid. Partner's 2NT promised 20 or 21, your 13 made
+  at least 33, and that is enough to bid the slam without asking.

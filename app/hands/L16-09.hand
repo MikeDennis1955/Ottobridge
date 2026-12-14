@@ -1,0 +1,85 @@
+# Lesson 16: the lesson's RKC example. 1S-3S-4NT-5S (two key cards + Q, or extra length); you hold the Q, so partner has a fifth trump.
+title: Two key cards and the queen
+id: L16-09
+type: exercise
+lesson: 16
+concepts: 16.5
+student: S
+board: 10
+
+deal:            # spades  hearts  diamonds  clubs
+  N  K9843   A62      KQ7      54
+  E  J6      T73      AJ84     JT76
+  S  AQT72   KQ85     6        AK3
+  W  5       J94      T9532    Q982
+
+auction:
+  E Pass   = 8 HCP
+  S 1S     = 13+ points, 5+ spades
+     key: 18 HCP and a singleton: a powerhouse, but not enough for 2♣. Open 1♠.
+  W Pass
+  N 3S     = 4+ spades, an opening hand or better: forcing to game
+     key: Partner has four or more spades and at least an opening hand. With your 18 points and a singleton, slam is in the air.
+  E Pass
+  S 4NT*   = Key-card Blackwood (spades are trumps)
+     key: Slam looks likely. Before you bid it, make sure you aren't off two key cards. Bid 4NT.
+     not 4S: Your 18 points and a singleton opposite a game-forcing raise make slam likely. Don't stop in game without asking.
+     not 6S: Partner might have only one key card. Ask first.
+     not *: You have a powerhouse opposite a game-forcing raise. How do you check for missing key cards?
+  W Pass
+  N 5S     = Two key cards, plus the ♠Q or extra trump length
+     key: Two key cards, and the trump queen or an extra trump. But you hold the ♠Q yourself, so partner must have five spades.
+  E Pass
+  S 6S*    = Small slam
+     key: You have two key cards (♠A and ♣A) and partner has two: one missing. Partner's 5♠ shows the queen or extra length, and you have the queen, so she has a fifth spade: ten trumps. Bid 6♠ with confidence.
+     not 5NT: 5NT asks for kings and promises all five key cards. One is missing.
+     not 7S: One key card is missing. The opponents will take it.
+     not Pass: Partner's 5♠ answered your question. Now choose the contract: is one missing key card enough to stop you?
+     not *: Your side holds four of the five key cards, and ten trumps. What's the contract?
+  W Pass
+  N Pass   = The captain has spoken
+  E Pass
+
+auction recap:
+  You opened 1♠ and partner made a game-forcing raise. Your 4NT asked for
+  key cards. Partner's 5♠ showed two, with the queen or an extra trump.
+  You had the queen, so she had a fifth spade, and with only one key card
+  missing you bid 6♠. You are declarer, and so West will lead to the first
+  trick.
+
+planning:
+  trumps out: 3
+  losers: 1
+  spades: 0 = Ten trumps with the ace, king and queen.
+  hearts: 0 = Your K-Q-8-5 opposite dummy's A-6-2: three winners, and dummy can ruff the fourth if you need it.
+  diamonds: 0 = East's ace won the first trick, and dummy's K-Q are good now.
+  clubs: 0 = Your A-K-3 opposite dummy's 5-4: you can ruff the third club in dummy, or throw it on a diamond.
+  remind: You can afford one loser in 6♠, and the ♦A was it.
+
+play:
+  1   W DT  N D7  E DA  S D6
+      note: West leads the ♦10, and East takes the ace: the missing key card.
+  2   E CJ  S CA  W C2  N C4
+      note: The plan: draw trumps, then throw your losers on dummy's ♦K-Q.
+  3   S SA  W S5  N S3  E S6
+  4   S S2  W D2  N SK  E SJ
+      note: Trumps are drawn.
+  5   N DK  E D4  S C3  W D3
+      note: Throw a club on the ♦K...
+  6   N DQ  E D8  S H5  W D5
+      note: ...and a heart on the ♦Q.
+  7   N HA  E H3  S H8  W H4
+  8   N H2  E H7  S HK  W H9
+  9   S HQ  W HJ  N H6  E HT
+  10  S CK  W C8  N C5  E C6
+  11  S SQ  W C9  N S4  E C7
+  12  S ST  W CQ  N S8  E CT
+  13  S S7  W D9  N S9  E DJ
+      note: 12 tricks: 6♠ made.
+
+play recap:
+  The plan: draw trumps and use dummy's ♦K-Q for discards. The ♦A was the
+  only trick for the defense: 6♠ made.
+
+  The auction did the hard work. Partner's 5♠ showed the queen or an extra
+  trump; holding the queen yourself, you knew she had a fifth spade.
