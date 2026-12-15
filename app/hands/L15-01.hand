@@ -43,26 +43,27 @@ play:
   1   E HA  S H3  W H4  N H2
       note: East leads the ♥A from his overcall suit.
   2   E HQ  S H5  W HT  N H7
-  3   E CT  S C4  W C2  N CJ
-      note: East switches to a club. Declarer's jack wins.
-  4   N SA  E S5  S S3  W S2
-      note: Declarer's plan: draw trumps, then drive out the ♣A and run the clubs.
-  5   N SQ  E S9  S S7  W S6
-  6   N S8  E C5  S SK  W SJ
+  3   E CT  S CQ  W CA  N C3
+      note: East switches to the ♣10. Dummy covers with the queen: the honor from the short side first. West wins the ace.
+  4   W S2  N S4  E S5  S S7
+      note: West switches to a trump. Declarer's plan: draw trumps, then run the clubs.
+  5   S SK  W S6  N S8  E S9
+  6   S ST  W SJ  N SQ  E C5
       note: That's all the trumps.
-  7   S DA  W D2  N D5  E D8
-  8   S D9  W D4  N DK  E DJ
-  9   N CK  E C7  S CQ  W CA
-      note: Declarer drives out the ♣A.
-  10  W HK  N S4  E H6  S H8
-      note: West's ♥K is ruffed, and the clubs are good.
-  11  N C9  E H9  S D3  W C8
-  12  N C6  E HJ  S D6  W D7
-  13  N C3  E DQ  S ST  W DT
+  7   N CK  E C7  S C4  W C2
+      note: Now the clubs. With dummy's queen already gone, nothing blocks them.
+  8   N CJ  E H6  S D3  W C8
+  9   N C9  E D8  S D6  W D2
+  10  N C6  E H9  S H8  W D4
+  11  N DK  E DJ  S D9  W D7
+  12  N D5  E DQ  S DA  W DT
+  13  S S3  W HK  N SA  E HJ
       note: 10 tricks: 2♠ made with two overtricks.
 
 play recap:
   Partner lost two hearts and the ♣A: 2♠ made with two overtricks.
+  Covering East's ♣10 with dummy's queen, the honor from the short side,
+  kept the clubs from blocking.
 
   The double did the work. 1♠ would have promised five spades; your double
   showed exactly four, and when West raised, partner knew she could bid

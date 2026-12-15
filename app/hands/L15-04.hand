@@ -51,7 +51,7 @@ planning:
   hearts: 1-2 = Your J-3 opposite dummy's A-Q-10-8-4: the ace, and more only if a finesse works.
   diamonds: 3-4 = Your A-9-6-2 opposite dummy's K-J-8-4: the queen is out.
   clubs: 0-1 = Your Q-7-5 behind East's clubs: the queen may win the third round.
-  remind: In 3NT you need nine tricks. East overcalled in clubs. Which defender do you want to keep off lead?
+  remind: In 3NT you need nine tricks. East overcalled in clubs. If he gets the lead, what will he cash?
 
 play:
   1   W C4  N C3  E CK  S C5
@@ -60,12 +60,12 @@ play:
   3   E CJ  S CQ  W S2  N H4
       note: Your queen wins the third club. East has three more clubs to cash, and the ♥K may be his way in.
   4   S DA  W D3  N D4  E D5
-      note: The plan: keep East off lead. Take your spades and diamonds, and finesse the diamonds so that only West can win.
+      note: The plan: you have eight sure tricks. A red-suit finesse could give you a ninth, but either one loses to East if it fails, and East has clubs to cash. Choose one finesse and take it.
   5   S SK  W S3  N S5  E S9
   6   S D2  W D7  N DJ  E DT
-      note: Lead toward dummy's K-J and play the jack. If it lost, it would lose to West, who has no clubs left. Today it wins.
+      note: Lead toward dummy's K-J and play the jack. If it lost, it would lose to East's queen, and East would cash his clubs. Today West has the queen, and the jack wins.
   7   N HA  E H2  S H3  W H5
-      note: Take the ♥A: a heart finesse would lose to the dangerous hand.
+      note: Take the ♥A. With nine tricks in sight, there's no need to risk a heart finesse into East.
   8   N DK  E H7  S D6  W DQ
       note: West's queen falls.
   9   N SA  E SJ  S S4  W S6
@@ -76,8 +76,10 @@ play:
       note: 9 tricks: 3NT made.
 
 play recap:
-  The plan: keep East off lead. You took the diamond finesse into the safe
-  hand and left the hearts alone. 3NT made.
+  The plan: find a ninth trick in a red suit. The diamond finesse worked,
+  so you left the hearts alone. 3NT made. A finer line combines two
+  chances: cash the ♦A and ♦K, and if the queen hasn't fallen, try the
+  heart finesse.
 
   The auction found it. Your negative double showed four spades and enough
   for the 2-level, partner showed diamonds instead, and with no spade fit

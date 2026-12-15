@@ -62,14 +62,14 @@ play:
   5   N CA  E C9  S C2  W C3
   6   N DK  E DT  S D3  W DJ
       note: Dummy's ♦K. The diamonds break 3-3, so your 6 is good too.
-  7   N CJ  E CK  S C5  W C6
-      note: East wins the ♣K.
+  7   N C4  E CK  S C5  W C6
+      note: A low club from dummy, toward your queen. East wins the king, and now dummy's jack and your queen are both good.
   8   E ST  S SJ  W SA  N S4
       note: West takes the ♠A.
   9   W HQ  N H7  E H4  S HT
       note: West's ♥Q wins, but now your ♥J is good.
-  10  W H9  N C4  E H6  S HJ
-  11  S CQ  W CT  N C7  E S3
+  10  W H9  N C7  E H6  S HJ
+  11  S CQ  W CT  N CJ  E S3
   12  S C8  W H5  N S8  E S5
   13  S D6  W H8  N SK  E S9
       note: 10 tricks: 3NT made with an overtrick.

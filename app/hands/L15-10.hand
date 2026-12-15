@@ -50,35 +50,33 @@ planning:
   remind: You can afford five losers in 2♦. Count them suit by suit in your own hand.
 
 play:
-  1   W SA  N S2  E S4  S S5
-      note: West leads the ♠A, from his long spades.
-  2   W CA  N C3  E C6  S C4
-      note: West cashes the ♣A.
-  3   W SQ  N S3  E ST  S SK
-      note: West leads another spade, and your king wins.
-  4   S DA  W D7  N D5  E D3
+  1   W D7  N D5  E D3  S D9
+      note: West leads his singleton trump, a safe lead that gives nothing away. Your 9 wins.
+  2   S DA  W C2  N DT  E D4
       note: Draw trumps, the ace first.
-  5   S DQ  W C2  N DT  E DK
+  3   S DQ  W C5  N S2  E DK
       note: East wins the ♦K.
-  6   E HA  S H3  W H6  N H4
-      note: East switches to hearts.
-  7   E HT  S H7  W H9  N HQ
-      note: Dummy's queen wins.
-  8   N HK  E H2  S C8  W HJ
-      note: Dummy's king wins too. Throw a club.
-  9   N H8  E H5  S D2  W C5
-      note: Dummy's ♥8 is good, but you ruff it to get back to your hand and draw East's last trump.
-  10  S DJ  W S6  N C7  E D4
-  11  S D9  W S7  N S9  E D8
-      note: That's all the trumps.
-  12  S CK  W S8  N CJ  E C9
-      note: Your ♣K, then dummy's clubs.
-  13  S D6  W SJ  N CQ  E CT
-      note: 9 tricks: 2♦ made with an overtrick.
+  4   E HA  S H3  W H6  N H4
+      note: East cashes the ♥A.
+  5   E ST  S S5  W S6  N S3
+      note: East switches to a spade, through your king. His 10 wins.
+  6   E CT  S C4  W CA  N C3
+      note: West takes the ♣A.
+  7   W SA  N S9  E S4  S SK
+      note: West's ♠A drops your king.
+  8   W SQ  N C7  E H2  S D2
+      note: You ruff the ♠Q.
+  9   S DJ  W S7  N H8  E D8
+      note: Draw East's last trump.
+  10  S CK  W S8  N CJ  E C6
+  11  S H7  W H9  N HQ  E H5
+  12  N HK  E HT  S C8  W HJ
+  13  N CQ  E C9  S D6  W SJ
+      note: 8 tricks: 2♦ made.
 
 play recap:
-  The plan: draw trumps and take your winners. You lost a spade, a club, a
-  diamond and a heart: 2♦ made with an overtrick.
+  The plan: draw trumps and take your winners. You lost a diamond, a
+  heart, two spades and a club: 2♦ made.
 
   The bidding was the point. Partner's double showed hearts. You had two,
   so you rebid your six diamonds, the cheapest honest bid with a minimum.
