@@ -17,7 +17,7 @@ auction:
   W Pass   = 7 HCP
   N 1NT    = 15-17 HCP, balanced
   E Pass
-  S 4NT*   = Quantitative: 16 HCP, balanced, inviting 6NT
+  S 4NT*   = Quantitative, NOT Blackwood: 16 HCP, balanced, inviting 6NT
      key: You have 16, balanced. Partner's 15 to 17 gives you 31 to 33: slam if she's at the top of her range. Invite with 4NT. Over 1NT, 4NT is not Blackwood.
      not 3NT: 3NT would show 10 to 14. With 16, slam is possible if partner has a maximum.
      not 6NT: 16 plus partner's 15 is only 31. Let her decide: invite.

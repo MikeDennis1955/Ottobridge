@@ -1,82 +1,70 @@
-# Lesson 16: Gerber shows partner has one ace; two are missing; sign off in 4S.
-title: Two aces short
+# Lesson 16: student answers RKC with 5C (three key cards). Partner, with one, bids 6S.
+title: Three of them
 id: L16-08
 type: exercise
 lesson: 16
-concepts: 16.4
+concepts: 16.5
 student: S
-board: 8
+board: 12
 
 deal:            # spades  hearts  diamonds  clubs
-  N  83      KJ74     AJ73     KQJ
-  E  A64     T62      982      T876
-  S  KQJT975 AQ       KQ4      5
-  W  2       9853     T65      A9432
+  N  QJT75   KQ2      AKQ4     6
+  E  9       T43      T852     Q9743
+  S  K864    A75      J3       A852
+  W  A32     J986     976      KJT
 
 auction:
-  W Pass   = 7 HCP
-  N 1NT    = 15-17 HCP, balanced
+  W Pass   = 9 HCP
+  N 1S     = 13+ points, 5+ spades
   E Pass
-  S 4C*    = Gerber: how many aces?
-     key: Seven strong spades and 17 points opposite 1NT: slam is likely, as long as you aren't missing two aces. Over 1NT, ask with 4♣ (Gerber).
-     not 4NT: Over 1NT, 4NT is not Blackwood: it invites 6NT with a balanced hand. To ask for aces here, use 4♣.
-     not 4S: Game is safe, but slam is possible. Find out about aces first.
-     not 6S: You hold only one ace. If partner has only one too, the opponents can take two tricks at once.
-     not 2H: A transfer would get you to spades, but you want to know about aces first. Is there a direct way to ask?
-     not *: You have a long, strong suit and slam values opposite 1NT, but only one ace. How do you ask partner for aces over 1NT?
+  S 3S     = 4+ spades, an opening hand or better: forcing to game
+     key: Four spades, 12 HCP and a doubleton: 13 points, enough for a game-forcing raise.
   W Pass
-  N 4H     = One ace
-     key: Partner has one ace. You have one. The opponents have the other two.
+  N 4NT    = Key-card Blackwood (spades are trumps)
+     key: Partner asks for key cards: the four aces and the ♠K.
   E Pass
-  S 4S*    = Signoff: two aces are missing
-     key: Two aces are missing, so slam is out. Bid 4♠: partner will pass, because you are the captain.
-     not 5C: 5♣ asks for kings, and promises that your side holds all four aces. You have two.
-     not 6S: The opponents hold two aces. They can take both before you get started.
-     not 5S: Five is one level too high: you need eleven tricks for no extra score. Stop in game.
-     not Pass: 4♥ was partner's answer, not a suggestion. You want spades.
-     not *: Your side has two aces out of four. Is slam safe? If not, what is the cheapest game?
+  S 5C*    = Three key cards (or none)
+     key: You have the ♥A, the ♣A and the ♠K: three key cards. 5♣ shows none or three; partner will know which.
+     not 5D: 5♦ shows one or four. Count again: two aces and the king of trumps.
+     not 5H: 5♥ shows two. Don't forget the ♠K: the king of trumps counts.
+     not 5S: 5♠ shows two key cards with the queen. You have three, and no ♠Q.
+     not *: Partner asks for key cards: four aces and the ♠K. Count yours.
   W Pass
-  N Pass   = The captain has spoken
+  N 6S     = Small slam: one key card missing
+     key: Partner has one key card. Your three make four, so one is missing: six, not seven.
   E Pass
+  S Pass   = Partner is the captain
+  W Pass
 
 auction recap:
-  Partner opened 1NT. With seven strong spades and slam values, you used
-  Gerber to ask for aces. Partner had one, you had one: two missing, so
-  you stopped in 4♠. You are declarer, and so West will lead to the first
-  trick.
-
-planning:
-  trumps out: 4
-  losers: 2
-  spades: 1 = Your K-Q-J-10-9-7-5 opposite dummy's 8-3: the ace is out.
-  hearts: 0 = Your A-Q opposite dummy's K-J-7-4.
-  diamonds: 0 = Your queen won the first trick. Your K-4 and dummy's A-J-7 are good.
-  clubs: 1 = Your singleton opposite dummy's K-Q-J: the ace is out.
-  remind: You can afford three losers in 4♠. You have two: the two missing aces.
+  Partner opened 1♠ and you made a game-forcing raise. Over her 4NT you
+  showed three key cards with 5♣. With one of her own, she knew one was
+  missing and bid 6♠. North is declarer, and so East will lead to the
+  first trick.
 
 play:
-  1   W DT  N D3  E D2  S DQ
-      note: West leads the ♦10. Your queen wins.
-  2   S SK  W S2  N S3  E SA
-      note: The plan: knock out the ♠A and draw trumps. The ♣A is the only other trick you lose.
-  3   E D9  S DK  W D5  N D7
-  4   S SQ  W H3  N S8  E S4
-  5   S SJ  W H5  N H4  E S6
+  1   E H3  S H5  W HJ  N HQ
+      note: East leads a heart. Partner's plan: knock out the ♠A, draw trumps, then run the diamonds.
+  2   N SQ  E S9  S S4  W SA
+      note: West takes the ♠A, the missing key card.
+  3   W H6  N HK  E H4  S H7
+  4   N SJ  E C3  S S6  W S2
+  5   N ST  E C4  S S8  W S3
       note: Trumps are drawn.
-  6   S C5  W C2  N CK  E C6
-  7   N CQ  E C7  S D4  W CA
-      note: West takes the ♣A: the second missing ace.
-  8   W H8  N H7  E HT  S HQ
-  9   S HA  W H9  N HJ  E H2
-  10  S ST  W C3  N CJ  E H6
-  11  S S9  W C4  N DJ  E C8
-  12  S S7  W C9  N HK  E CT
-  13  S S5  W D6  N DA  E D8
-      note: 11 tricks: 4♠ made with an overtrick.
+  6   N D4  E D2  S DJ  W D6
+      note: Dummy's jack first, the high card from the short side.
+  7   S D3  W D7  N DA  E D5
+  8   N DK  E D8  S C2  W D9
+  9   N DQ  E DT  S C5  W H8
+  10  N H2  E HT  S HA  W H9
+  11  S CA  W CT  N C6  E C7
+  12  S C8  W CJ  N S5  E C9
+  13  N S7  E CQ  S SK  W CK
+      note: 12 tricks: 6♠ made.
 
 play recap:
-  The plan: knock out the ♠A and draw trumps. You lost the two aces the
-  auction warned you about, and nothing else: 4♠ made with an overtrick.
+  Partner knocked out the ♠A, drew trumps and ran the diamonds. The ♠A
+  was the only trick for the defense: 6♠ made.
 
-  Eleven tricks, one short of a slam. Gerber told you so before you had
-  to find out the hard way.
+  Your 5♣ said "none or three." Partner, looking at an opening bid in your
+  hand, knew it was three.

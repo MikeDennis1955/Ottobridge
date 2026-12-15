@@ -1,58 +1,71 @@
-# Lesson 16: 13 HCP opposite a 2NT opening (20-21): bid 6NT directly.
-title: Enough to bid it yourself
+# Lesson 16: student answers RKC with 5S (two key cards and the trump queen). Partner bids 6H.
+title: Count the king of trumps
 id: L16-06
 type: exercise
 lesson: 16
-concepts: 16.3
+concepts: 16.5
 student: S
-board: 5
+board: 9
 
 deal:            # spades  hearts  diamonds  clubs
-  N  AK4     KQ85     AJ7      K95
-  E  QJT2    T43      T53      842
-  S  87      AJ6      KQ642    QJ3
-  W  9653    972      98       AT76
+  N  KQ4     AJ963    AK54     7
+  E  T963    T2       Q7       KT632
+  S  A85     KQ74     J62      QJ5
+  W  J72     85       T983     A984
 
 auction:
-  N 2NT    = 20-21 HCP, balanced
+  N 1H     = 13+ points, 5+ hearts
   E Pass
-  S 6NT*   = Slam: 13 HCP opposite 20-21 makes 33 or more
-     key: Partner has 20 or 21 and you have 13: at least 33 together. No need to invite. Bid the slam.
-     not 4NT: 4NT over 2NT invites slam with 11 or 12. With 13, you know you're there. Why ask?
-     not 3NT: 3NT is game, but you have enough for slam. 33 points between two balanced hands usually make twelve tricks.
-     not 4C: 4♣ (Gerber) asks for aces. With 33 or more points together, you can't be missing two aces. Just bid it.
-     not 3D: Your diamonds are good, but with a balanced hand and 33 points, 6NT is the natural target.
-     not *: Partner's 2NT shows 20 or 21. Add your 13. Is that game, an invitation, or slam?
+  S 3H     = 4+ hearts, an opening hand or better: forcing to game
+     key: Four hearts and 13 points: a game-forcing raise.
   W Pass
-  N Pass   = South chose the contract
+  N 4NT    = Key-card Blackwood (hearts are trumps)
+     key: Partner asks for key cards: the four aces and the ♥K.
   E Pass
+  S 5S*    = Two key cards, with the ♥Q
+     key: Your key cards: the ♠A and the ♥K, the king of trumps. That's two. And you hold the ♥Q as well. Two with the queen is 5♠.
+     not 5H: 5♥ shows two key cards without the trump queen. You have the ♥Q. Is there a step that says so?
+     not 5D: 5♦ shows one key card. Don't forget the ♥K: the king of trumps counts as a key card.
+     not 5C: 5♣ shows none or three. Count the ♠A and the ♥K.
+     not 6H: Partner asked a question. Answer it, and let her decide.
+     not *: Partner's 4NT asks for key cards: four aces and the ♥K. Count yours, and remember the trump queen.
+  W Pass
+  N 6H     = Small slam: one key card missing
+     key: Partner has two key cards herself. With yours, four of five: one ace is missing, so no grand slam.
+  E Pass
+  S Pass   = Partner is the captain
+  W Pass
 
 auction recap:
-  Partner opened 2NT, 20 or 21 points. With 13, you could count at least
-  33 between you, enough for a small slam in no-trump, so you bid it
-  directly. North is declarer, and so East will lead to the first trick.
+  Partner opened 1♥ and you raised to game. Her 4NT asked for key cards,
+  and your 5♠ showed two, the ♠A and the ♥K, with the ♥Q too. Partner had
+  two more and bid 6♥. North is declarer, and so East will lead to the
+  first trick.
 
 play:
-  1   E SQ  S S7  W S3  N SK
-      note: East leads the ♠Q. Partner's plan: run dummy's diamonds, then knock out the ♣A.
-  2   N DA  E D3  S D2  W D8
-  3   N DJ  E D5  S D4  W D9
-      note: High cards from the short side first: the ace, then the jack.
-  4   N D7  E DT  S DK  W S5
-  5   S DQ  W S6  N S4  E S2
-  6   S D6  W C6  N C5  E C2
-  7   S CQ  W CA  N C9  E C4
-      note: West takes the ♣A. That's the only trick for the defense.
-  8   W S9  N SA  E SJ  S S8
-  9   N CK  E C8  S C3  W C7
-  10  N HK  E H3  S H6  W H2
-  11  N HQ  E H4  S HJ  W H7
-  12  N H5  E HT  S HA  W H9
-  13  S CJ  W CT  N H8  E ST
-      note: 12 tricks: 6NT made.
+  1   E ST  S S5  W S2  N SK
+      note: East leads a spade. Partner's plan: draw trumps, take her side-suit winners, and ruff a diamond in dummy.
+  2   N HA  E H2  S H4  W H5
+  3   N H3  E HT  S HK  W H8
+      note: Trumps are drawn in two rounds.
+  4   S SA  W S7  N S4  E S3
+  5   S S8  W SJ  N SQ  E S6
+  6   N DA  E D7  S D2  W D3
+  7   N DK  E DQ  S D6  W D8
+      note: East's queen falls, so dummy's jack is good.
+  8   N D4  E C2  S DJ  W D9
+  9   S H7  W C4  N H9  E C3
+  10  N D5  E C6  S HQ  W DT
+      note: Dummy ruffs the last diamond.
+  11  S C5  W CA  N C7  E CT
+      note: The ♣A is the one trick for the defense.
+  12  W C9  N HJ  E CK  S CJ
+  13  N H6  E S9  S CQ  W C8
+      note: 12 tricks: 6♥ made.
 
 play recap:
-  Partner ran five diamond tricks and gave up only the ♣A: 6NT made.
+  Partner drew trumps, cashed her winners and ruffed the last diamond in
+  dummy. The ♣A was the only trick for the defense: 6♥ made.
 
-  The auction was one bid. Partner's 2NT promised 20 or 21, your 13 made
-  at least 33, and that is enough to bid the slam without asking.
+  Your answer was the key: the ♥K counts as a key card, and holding the
+  queen too put you on 5♠.
