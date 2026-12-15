@@ -928,7 +928,7 @@ export const LESSONS: Lesson[] = [
         quote: 'Sometimes there are things that have to be done before you approach the trump suit.',
         text: [
           'Sometimes there are things that have to be done before you approach the trump suit. Consider this hand:',
-          { pre: 'Dummy (North)\n  ♠ A K 7\n  ♥ J 9 2\n  ♦ K J T 7\n  ♣ K Q 6\n\nYou (South)\n  ♠ 4\n  ♥ T 5\n  ♦ Q 9 8 6 5 2\n  ♣ A 9 7 4' },
+          { pre: 'Dummy (North)\n  ♠ A K 7\n  ♥ J 9 2\n  ♦ J T 7 2\n  ♣ K Q 6\n\nYou (South)\n  ♠ 4\n  ♥ T 5\n  ♦ K Q 9 8 6 5\n  ♣ A 9 7 4' },
           'Contract: 5♦. Opening lead: the ♣J.',
           'Good thing West didn\'t lead a heart, as the opponents could have cashed two hearts immediately and then sat back to set the contract with the trump ace. As we size up potential losers, there appear to be two in hearts, the fourth round of clubs, and the trump ace. (You can ruff the third round of hearts.) The good news is that you rate to make this contract on the club lead, unless you lead trumps at trick 2. One of those heart losers can be discarded on the second spade winner, and the fourth club can certainly be ruffed in dummy if necessary.',
           'However, if you attack trumps immediately, the opponents will win the ace of trumps and rectify the effects of their unlucky lead by cashing their heart winners at once. To foil this, cash the ♠A and ♠K right away and discard one of your heart losers before you lead trumps. After that, the hand is easy.',

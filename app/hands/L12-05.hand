@@ -70,7 +70,7 @@ play:
   5   S SA  W S5  N S2  E S6
       note: Now draw trumps...
   6   S S8  W S3  N SK  E ST
-      note: ...ending in dummy with the king. That was the last trump out.
+      note: ...ending in dummy with the king. That was the last trump out. Notice the card you led: the ♠8, not the ♠4. Keep your 4: once the opponents' trumps are gone, it can get you back to dummy's ♠7, a second way in.
   7   N D4  E DJ  S S9  W C6
       note: Ruff dummy's fourth diamond. East's last one falls: dummy's ♦3 is a winner.
   8   S S4  W C7  N S7  E H7

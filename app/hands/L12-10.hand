@@ -5,7 +5,7 @@ type: exercise
 lesson: 12
 concepts: 12.4
 student: S
-board: 22
+board: 31
 
 deal:            # spades  hearts  diamonds  clubs
   N  A87642  KQJ     986     7
@@ -14,22 +14,21 @@ deal:            # spades  hearts  diamonds  clubs
   W  T3      8       KQJ7    QJT985
 
 auction:
-  E Pass   = Nothing to say
   S 1H*    = 13+ points, five or more hearts
      key: 12 points and seven hearts: 12 + 7 + 4 = 23 by the Rule of 20. Open 1♥.
      not 3H: A preempt shows a weak hand. With 12 points and two aces outside, open at the one level.
      not Pass: Add your two longest suits to your points: 12 + 7 + 4 = 23. Open!
      not *: 12 points and seven hearts. What's the opening bid?
-  W 3C     = Preemptive: a long club suit, weak
-  N 3S     = Five or more spades, forcing
-  E 5C     = Raising the preempt: taking away your bidding room
+  W 2C     = An overcall: a good six-card club suit
+  N 2S     = 10+ points and five or more spades: forcing
+  E 5C     = Five clubs and a weak hand, not vulnerable: taking away your bidding room
   S 5H*    = Seven hearts: we'd rather play than defend
-     key: Seven hearts and partner has values. Don't let them buy it in 5♣: bid 5♥.
+     key: Seven hearts, and partner has 10 or more. Don't let them buy it in 5♣: bid 5♥.
      not Pass: Your side has the values, and you have seven hearts. Do you want to let East play 5♣?
-     not X: A fair shot too: they may be going down. We'd bid 5♥ with seven trumps.
+     not X: A fair shot too: they may well be going down. We'd bid 5♥ with seven trumps.
      not *: You have seven hearts. Bid them!
   W Pass   = Nothing to say
-  N 6H     = Slam: three top hearts, the ♠A, and a singleton club
+  N 6H     = Slam: partner bid 5♥ without the K-Q-J, so a long suit; and the A-sixth of spades
   E Pass   = Nothing to say
   S Pass*  = Partner has chosen the contract
      key: Partner, with great heart support, went on to slam. Pass.
@@ -37,11 +36,13 @@ auction:
   W Pass   = Nothing to say
 
 auction recap:
-  You opened 1♥, and the opponents bid lots of clubs. Partner showed
-  spades, and after East jumped to 5♣ you bid your hearts again. Partner,
-  with the K-Q-J of hearts, the ♠A and a singleton club, bid the slam.
-  You are declarer, because you bid hearts first, and so West will lead
-  to the first trick.
+  You opened 1♥, West overcalled 2♣, and partner showed spades. East,
+  not vulnerable against vulnerable, jumped to 5♣ to make life hard. You
+  bid 5♥ anyway, and partner went on to slam. Her reasoning: you were
+  willing to bid at the five level without the K-Q-J of hearts, so your
+  hearts must be long, and her A-sixth of spades is likely to be worth
+  more than it looks. You are declarer, because you bid hearts first, and
+  so West will lead to the first trick.
 
 planning:
   trumps out: 3

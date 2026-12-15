@@ -71,17 +71,18 @@ play:
       note: East leads a spade, and West's ♠J wins.
   6   W C2  N C3  E CA  S C5
       note: West switches to clubs. East's ace wins.
-  7   E D2  S H5  W D6  N D9
-      note: East leads a diamond. Ruff it in your hand, so you can draw East's last trump with dummy's king.
-  8   S HJ  W C4  N HK  E H9
-      note: Now draw East's last trump with the king, and you're in dummy.
-  9   N DQ  E D3  S C6  W D7
+  7   E D2  S C6  W D6  N D9
+      note: East leads a diamond. Dummy's ♦9 is a winner, so let it win, and throw a club from your hand.
+  8   N HK  E H9  S H5  W C4
+      note: Now draw East's last trump with the king. You're in dummy, ready to run the diamonds.
+  9   N DQ  E D3  S S8  W D7
       note: Run the diamonds, throwing your losers.
-  10  N DJ  E S6  S S8  W D8
-  11  N DT  E C7  S CK  W C9
-      note: You can ruff the clubs from here, so the ♣K can go.
-  12  N CJ  E CQ  S H7  W CT
-  13  S HT  W SQ  N C8  E ST
+  10  N DJ  E S6  S CK  W D8
+      note: The ♣Q is still out, and you can ruff clubs from here, so the ♣K can go.
+  11  N DT  E C7  S H7  W C9
+      note: You have only trumps left.
+  12  S HJ  W CT  N C8  E ST
+  13  S HT  W SQ  N CJ  E CQ
       note: 10 tricks: 4♥ made.
 
 play recap:

@@ -48,6 +48,7 @@ planning:
   clubs: 0 = Your singleton opposite dummy's A-K-Q-5-4. Dummy's ♣K-Q are spare winners.
   remind: In 4♠ you can afford three losers.
   remind: What happens if the spade finesse loses?
+  remind: The plan: throw two hearts on dummy's ♣K-Q before you touch trumps. Then the spade finesse can't cost you the contract.
 
 play:
   1   W CJ  N CA  E C2  S C6
