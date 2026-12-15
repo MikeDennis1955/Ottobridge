@@ -52,31 +52,35 @@ planning:
 play:
   1   W D7  N D5  E D3  S D9
       note: West leads his singleton trump, a safe lead that gives nothing away. Your 9 wins.
-  2   S DA  W C2  N DT  E D4
-      note: Draw trumps, the ace first.
-  3   S DQ  W C5  N S2  E DK
-      note: East wins the ♦K.
-  4   E HA  S H3  W H6  N H4
-      note: East cashes the ♥A.
-  5   E ST  S S5  W S6  N S3
+  2   S H3  W H6  N HQ  E HA
+      note: Don't cash the ♦A yet. East probably has the ♦K, so keep the finesse open: a heart toward dummy makes an entry for a trump lead from there. East takes the ace.
+  3   E ST  S S5  W S6  N S2
       note: East switches to a spade, through your king. His 10 wins.
-  6   E CT  S C4  W CA  N C3
-      note: West takes the ♣A.
-  7   W SA  N S9  E S4  S SK
+  4   E HT  S H7  W H9  N HK
+      note: Dummy's ♥K wins. Now lead a trump from dummy.
+  5   N DT  E D4  S D2  W C2
+      note: The ♦10 runs, and West shows out: East started with K-8-4-3. His king will still score, because dummy has no more trumps to lead.
+  6   N CQ  E C6  S C4  W CA
+      note: A club toward your king. West takes the ace.
+  7   W SA  N S3  E S4  S SK
       note: West's ♠A drops your king.
-  8   W SQ  N C7  E H2  S D2
+  8   W SQ  N S9  E H2  S D6
       note: You ruff the ♠Q.
-  9   S DJ  W S7  N H8  E D8
-      note: Draw East's last trump.
-  10  S CK  W S8  N CJ  E C6
-  11  S H7  W H9  N HQ  E H5
-  12  N HK  E HT  S C8  W HJ
-  13  N CQ  E C9  S D6  W SJ
+  9   S DA  W C5  N C3  E D8
+  10  S DQ  W S7  N H4  E DK
+      note: East's ♦K wins.
+  11  E CT  S C8  W S8  N CJ
+      note: Dummy's ♣J wins, and your ♣K is good too.
+  12  N C7  E C9  S CK  W SJ
+  13  S DJ  W HJ  N H8  E H5
       note: 8 tricks: 2♦ made.
 
 play recap:
-  The plan: draw trumps and take your winners. You lost a diamond, a
-  heart, two spades and a club: 2♦ made.
+  The plan: draw trumps without cashing the ace, keeping the finesse
+  against East's likely ♦K. A heart gave you an entry to dummy for the
+  trump lead. With four trumps East still scored his king, but against
+  K-x-x the finesse saves a trick. You lost a diamond, a heart, two spades
+  and a club: 2♦ made.
 
   The bidding was the point. Partner's double showed hearts. You had two,
   so you rebid your six diamonds, the cheapest honest bid with a minimum.
