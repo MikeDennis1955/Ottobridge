@@ -57,25 +57,27 @@ play:
       note: West takes the ♥A.
   4   W DQ  N D5  E D6  S D4
       note: West cashes his ♦Q.
-  5   W CT  N C3  E C4  S C2
-      note: West switches to a club. East keeps his A-Q over dummy's K-J and lets the 10 win.
-  6   W DJ  N D8  E D7  S H3
-      note: You ruff the third diamond.
-  7   S HT  W H9  N HK  E S3
-      note: That's all the trumps.
-  8   N SA  E S6  S S5  W S9
-  9   N SK  E S7  S S8  W SJ
-  10  N CK  E CA  S C6  W C5
-      note: Dummy's ♣K loses to the ace, and East has the queen too.
-  11  E CQ  S C9  W D9  N C7
-  12  E C8  S H5  W DT  N CJ
-  13  S H7  W SQ  N S4  E ST
+  5   W CT  N CJ*  E CQ  S C2
+      CJ key: Cover the 10 with the jack. If East has the queen, your 9 moves up.
+      CJ not C3: If dummy plays low, East can let West's 10 win, and your 9 never moves up. Cover an honor with an honor.
+      note: West switches to the ♣10. Dummy covers with the jack, and East wins the queen. Now your 9 has moved up.
+  6   E CA  S C6  W C5  N C3
+      note: East cashes the ♣A.
+  7   E C4  S C9  W H9  N C7
+      note: A third club. Your 9 is high now, but West ruffs it with his last trump.
+  8   W DJ  N D8  E D7  S H3
+      note: You ruff West's diamond.
+  9   S H7  W D9  N HK  E S3
+  10  N CK  E C8  S S5  W DT
+  11  N SA  E S6  S S8  W S9
+  12  N S4  E S7  S H5  W SJ
+  13  S HT  W SQ  N SK  E ST
       note: 8 tricks: 3♥ down one.
 
 play recap:
   The plan: draw trumps and hope for something in clubs. East held both
-  the ♣A and ♣Q behind dummy's K-J, so you lost three clubs, a heart and a
-  diamond: 3♥ down one.
+  the ♣A and ♣Q behind dummy's K-J, and West ruffed your good ♣9, so you
+  lost a heart, a diamond, two clubs and a club ruff: 3♥ down one.
 
   Your 3♥ was still right. Nine trumps say compete to the 3-level, and
   East-West would have made 3♦. Down one costs less than letting them

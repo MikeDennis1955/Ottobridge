@@ -51,14 +51,15 @@ play:
   6   E DQ  S D2  W D3  N DA
       note: Declarer's plan: draw trumps and take the diamonds.
   7   N SA  E S3  S S4  W S6
-  8   N SK  E S9  S S8  W SJ
-      note: That's all the trumps.
-  9   N D4  E D7  S DJ  W D5
-      note: Declarer leads toward dummy's ♦K-J. East plays low, and the jack wins.
-  10  S DK  W H4  N H9  E D8
-  11  S CQ  W C4  N S5  E D9
-  12  N ST  E HT  S SQ  W H6
-  13  S D6  W HK  N S7  E DT
+      note: The ♠A first.
+  8   N S5  E S9  S SQ  W SJ
+      note: Then over to dummy's queen, not the king. If West had J-x-x-x, East would show out now, and declarer's K-10 would still sit over West's jack for a finesse. Today West's jack falls, and that's all the trumps.
+  9   S DK  W D5  N D4  E D7
+      note: Dummy's ♦K and ♦J win: East's queen went under the ace.
+  10  S DJ  W H4  N H9  E D8
+  11  S CQ  W C4  N S7  E D9
+  12  N SK  E HT  S S8  W H6
+  13  N ST  E DT  S D6  W HK
       note: 8 tricks: 2♠ made.
 
 play recap:

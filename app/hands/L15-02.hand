@@ -56,22 +56,23 @@ play:
       note: Dummy leads a spade. East takes the ace.
   5   E CJ  S C4  W C5  N CQ
       note: East switches to clubs. Dummy's queen wins.
-  6   N HK  E C3  S D3  W HA
-      note: West takes the ♥A at last.
-  7   W CA  N C2  E C6  S C8
-  8   W HJ  N H5  E D4  S D6
-      note: West's ♥J wins too.
-  9   W DJ  N D8  E D5  S DA
-  10  S CK  W C7  N C9  E S6
-  11  S SK  W D2  N S4  E ST
-  12  S CT  W D7  N H8  E SQ
-  13  S D9  W DT  N DQ  E DK
+  6   N C2  E C3  S C8  W CA
+      note: Leave the hearts for now: leading the ♥K works only if they break evenly. Drive out the ♣A instead, and let the opponents open the red suits for you.
+  7   W HA  N H5  E D4  S D3
+      note: West cashes the ♥A.
+  8   W C7  N C9  E C6  S CT
+      note: West leads another club. Your 10 wins, and your clubs are good.
+  9   S DA  W D2  N D8  E D5
+  10  S SK  W D7  N S4  E S6
+  11  S CK  W DT  N H8  E ST
+  12  S D9  W DJ  N DQ  E DK
+  13  E SQ  S D6  W HJ  N HK
       note: 8 tricks: 1NT made with an overtrick.
 
 play recap:
-  The plan: set up dummy's hearts and take your black-suit winners. You
-  lost a spade, two hearts, a club and a diamond: 1NT made with an
-  overtrick.
+  The plan: set up tricks in hearts and clubs, and let the opponents lead
+  the red suits to you. You lost two spades, a heart, a club and a
+  diamond: 1NT made with an overtrick.
 
   With only two hearts, you had no support to show. A support double would
   have promised three, so you bid 1NT: a balanced minimum with spades

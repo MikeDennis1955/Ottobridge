@@ -64,11 +64,13 @@ play:
   5   N DQ  E D9  S D8  W S5
   6   N DJ  E H2  S H3  W H6
   7   N D6  E C4  S H7  W S8
-  8   N C7  E C8  S C9  W CA
-      note: West wins the ♣A.
+  8   N C7  E CT  S C9*  W CA
+      C9 key: Play low. If East had the ♣A he would have taken dummy's king, so West has it. Keep your queen for later.
+      C9 not CQ: Who has the ♣A? East didn't take dummy's king when he could. Your queen would only fall to West's ace.
+      note: East splits his honors and plays the 10. West took no chance to win dummy's ♣K, and East would have, so West has the ace. Covering would only feed your queen to it.
   9   W HT  N HA  E H4  S HJ
       note: West switches to a heart. Dummy's ace wins.
-  10  N C3  E CT  S CQ  W H9
+  10  N C3  E C8  S CQ  W H9
       note: Your ♣Q is your ninth trick.
   11  S SK  W SA  N S7  E S6
   12  W SQ  N H5  E CJ  S S4
