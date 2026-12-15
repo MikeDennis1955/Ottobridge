@@ -1,9 +1,9 @@
-# Lesson 16: RKC queen ask. One key card missing; partner denies the trump Q; stop in 5S.
-title: Asking for the queen
+# Lesson 16: South cue-bids 4H (minor-suit worry); North takes over with RKC, asks for the queen; South denies; stop in 5S.
+title: No queen to show
 id: L16-11
 type: exercise
 lesson: 16
-concepts: 16.6
+concepts: 16.6, 16.7
 student: S
 board: 14
 
@@ -21,36 +21,43 @@ auction:
   N 3S     = 4+ spades, an opening hand or better: forcing to game
      key: Partner has four spades and an opening hand. With your 19, slam is possible.
   E Pass
-  S 4NT*   = Key-card Blackwood (spades are trumps)
-     key: 19 opposite 13 or more is 32 or more, with a spade fit. Ask for key cards.
-     not 4S: Your 19 points opposite an opening hand put slam in range. Ask before you settle.
-     not 6S: You hold three key cards. If partner has none, two are missing. Ask first.
-     not *: Slam is possible. How do you check for missing key cards?
+  S 4H*    = Cue bid: the ♥A; no ace in clubs or diamonds
+     key: Slam is possible, but your two small clubs could lose two fast tricks. Cue-bid 4♥: it shows the ♥A and a good hand, and by skipping 4♣ and 4♦ it says you don't control the minors.
+     not 4NT: Key cards won't tell you about clubs. If partner's ace is the ♦A and she has nothing in clubs, the defense cashes two clubs. Show partner your worry instead.
+     not 4S: Your 19 points opposite an opening hand put slam in range. Look for it below game.
+     not 6S: You could lose two club tricks off the top. Find out more first.
+     not *: Your worry is clubs. How can you show your ace and leave the minors to partner?
   W Pass
-  N 5D     = One key card (or four)
-     key: One key card. With your three, that's four: one ace is missing. Now the trump queen matters. Missing an ace and the ♠Q, slam would need the queen to fall.
+  N 4NT    = Key-card Blackwood (spades are trumps)
+     key: Partner holds the ♦A and the ♣K-Q, so the minors are covered. She takes over and asks for key cards.
   E Pass
-  S 5H*    = Do you have the ♠Q?
-     key: One key card is missing already. If the ♠Q is missing too, slam would depend on luck in trumps. Ask: the next step up, 5♥, asks for the trump queen.
-     not 6S: One ace is missing. If the ♠Q is missing too, you could lose two tricks. Is there a way to find out?
-     not 5S: You could sign off, but one question might find a slam. Is there a call that asks about the ♠Q?
-     not 5NT: 5NT asks for kings and promises all five key cards. One is missing.
-     not *: One key card is missing. What else would you like to know before bidding a slam?
+  S 5C*    = Three key cards (or none)
+     key: You have the ♠A, the ♠K and the ♥A: three key cards. 5♣ shows none or three; partner will know which.
+     not 5D: 5♦ shows one or four. Count again: the ace and king of trumps, and the ♥A.
+     not 5H: 5♥ shows two. Don't forget the ♠K: the king of trumps counts.
+     not 5S: 5♠ shows two key cards with the queen. You have three, and no ♠Q.
+     not *: Partner asks for key cards: four aces and the ♠K. Count yours.
   W Pass
-  N 5S     = No ♠Q
-     key: Partner bids trumps at the lowest level: no queen.
+  N 5D     = Do you have the ♠Q?
+     key: With her one key card, four of five: one ace is missing. Now the trump queen matters, so partner asks with the next step up.
   E Pass
-  S Pass*  = Stop: an ace and the trump queen are missing
-     key: An ace is missing, and so is the ♠Q. With nine trumps, you would need the queen to fall, and the ace is already a sure loser. Pass.
-     not 6S: You're missing an ace and the trump queen. Slam would need the queen to drop, about a coin flip. Stay at the five level.
-     not *: Partner has denied the ♠Q, and one ace is missing. Is slam a good bet?
+  S 5S*    = No ♠Q
+     key: You don't hold the ♠Q. Say so by bidding trumps at the lowest level.
+     not 6S: You don't have the queen. Partner is the captain: answer her question and let her decide.
+     not 5H: Any bid other than 5♠ shows the ♠Q. You don't have it.
+     not *: Partner's 5♦ asks for the ♠Q. How do you say no?
   W Pass
+  N Pass   = Stop: an ace and the trump queen are missing
+     key: An ace is missing, and so is the ♠Q. Slam would need the queen to fall.
+  E Pass
 
 auction recap:
-  You opened 1♠ and partner made a game-forcing raise. Your 4NT found one
-  key card in partner's hand, one short of all five. Your 5♥ asked for the
-  ♠Q, and partner's 5♠ said no. Missing an ace and the trump queen, you
-  passed. You are declarer, and so West will lead to the first trick.
+  You opened 1♠ and partner made a game-forcing raise. Your 4♥ cue bid
+  showed a good hand and warned that you had no ace in the minors.
+  Partner, with the ♦A and the ♣K-Q, took over with 4NT. Your 5♣ showed
+  three key cards, one short of all five. Partner's 5♦ asked for the ♠Q,
+  and your 5♠ said no. Missing an ace and the trump queen, she passed.
+  You are declarer, and so West will lead to the first trick.
 
 planning:
   trumps out: 4
@@ -86,5 +93,10 @@ play recap:
   The plan: cash the top trumps and hope the queen falls. It didn't: West
   had Q-10-2. You lost the ♠Q and the ♣A: 5♠ made.
 
-  The queen ask paid off. Missing an ace and the trump queen, you stopped
-  one level short, and that was exactly where the hand belonged.
+  The cue bid and the queen ask paid off. Missing an ace and the trump
+  queen, your side stopped one level short.
+
+  A small slam on a 50-50 chance is not wrong: the scoring almost exactly
+  balances the risk and the reward. This one was worse than that, since
+  the queen falls only when trumps split 2-2, about 40% of the time. A
+  grand slam needs much better odds, about two chances in three.

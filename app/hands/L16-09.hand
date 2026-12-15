@@ -1,9 +1,9 @@
-# Lesson 16: bad weather. Right auction (RKC, one key card missing, 6H); slam needs clubs 3-3 or the spade finesse. Both fail: down one. Test clubs first.
+# Lesson 16: bad weather. Right auction (cue bids for club control, then RKC, 6H); slam needs clubs 3-3 or the spade finesse. Both fail: down one. Test clubs first.
 title: Two chances, in the right order
 id: L16-09
 type: exercise
 lesson: 16
-concepts: 16.5
+concepts: 16.5, 16.7
 student: S
 board: 11
 
@@ -20,17 +20,27 @@ auction:
   N 3H     = 4+ hearts, an opening hand or better: forcing to game
      key: A game-forcing raise. Your 17 and partner's 13 or more come to 30 or more, with a good heart fit.
   E Pass
+  S 3S*    = Cue bid: the ♠A, and interest in slam
+     key: Slam is possible, but your clubs worry you: two or three fast losers there if partner has nothing in them. Cue-bid 3♠ to show your ace and give partner room to show club control.
+     not 4NT: Key cards won't tell you about clubs. If partner's one key card is the ♦A, the defense could cash two clubs. Is there a way to ask about controls first?
+     not 4H: Your extras opposite a game-forcing raise make slam worth exploring. Look for it below game.
+     not 6H: Slam might fail at once with two club losers. Find out more first.
+     not *: Your worry is the club suit. How can you find out whether partner controls it?
+  W Pass
+  N 4C     = Cue bid: the ♣A
+     key: Partner shows club control. Had she skipped 4♣ to bid 4♦ or 4♥, she would have denied it, and you would stop in 4♥.
+  E Pass
   S 4NT*   = Key-card Blackwood (hearts are trumps)
-     key: With 30 or more points and a nine-card fit, slam is possible. Check key cards first: you have three (♠A, ♥A, ♥K).
-     not 4H: Your extras opposite a game-forcing raise make slam worth exploring. Ask about key cards before you settle.
-     not 6H: If partner has no key cards, two are missing. Ask first.
-     not *: Slam is possible. How do you check that you aren't missing two key cards?
+     key: Clubs are covered. Now check key cards: you have three (♠A, ♥A, ♥K).
+     not 4H: Partner controls clubs, and your extras make slam worth exploring. Ask about key cards before you settle.
+     not 6H: If partner's ace is her only key card, fine, but check that two aren't missing. Ask first.
+     not *: Clubs are controlled. What do you still need to know?
   W Pass
   N 5D     = One key card (or four)
-     key: Partner has one key card. With your three, that's four of five: one ace is missing.
+     key: Partner has one key card, the ♣A she cue-bid. With your three, that's four of five: one ace is missing.
   E Pass
   S 6H*    = Small slam: one key card missing
-     key: Four key cards of five. With one ace missing and a good fit, bid the slam.
+     key: Four key cards of five, and clubs are controlled. Bid the slam.
      not 5H: Only one key card is missing. With a nine-card fit and 32 points, slam is a good bet.
      not 5NT: 5NT asks for kings and promises all five key cards. One is missing.
      not 7H: An ace is missing. Twelve tricks is the limit.
@@ -40,9 +50,11 @@ auction:
   E Pass
 
 auction recap:
-  You opened 1♥ and partner made a game-forcing raise. Your 4NT found
-  that she held one key card. With four of five between you, you bid 6♥.
-  You are declarer, and so West will lead to the first trick.
+  You opened 1♥ and partner made a game-forcing raise. With slam in view
+  but two small clubs, you cue-bid 3♠, and partner's 4♣ showed club
+  control. Then your 4NT found one key card. With four of five between
+  you, you bid 6♥. You are declarer, and so West will lead to the first
+  trick.
 
 planning:
   trumps out: 4

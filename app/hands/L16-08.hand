@@ -8,9 +8,9 @@ student: S
 board: 12
 
 deal:            # spades  hearts  diamonds  clubs
-  N  QJT75   KQ2      AKQ4     6
+  N  QT754   KQ2      AKQ4     6
   E  9       T43      T852     Q9743
-  S  K864    A75      J3       A852
+  S  KJ86    A75      J3       A852
   W  A32     J986     976      KJT
 
 auction:
@@ -18,7 +18,7 @@ auction:
   N 1S     = 13+ points, 5+ spades
   E Pass
   S 3S     = 4+ spades, an opening hand or better: forcing to game
-     key: Four spades, 12 HCP and a doubleton: 13 points, enough for a game-forcing raise.
+     key: Four spades and 13 HCP: enough for a game-forcing raise. (Count the doubleton ♦J at less than full value.)
   W Pass
   N 4NT    = Key-card Blackwood (spades are trumps)
      key: Partner asks for key cards: the four aces and the ♠K.
@@ -45,21 +45,21 @@ auction recap:
 play:
   1   E H3  S H5  W HJ  N HQ
       note: East leads a heart. Partner's plan: knock out the ♠A, draw trumps, then run the diamonds.
-  2   N SQ  E S9  S S4  W SA
+  2   N SQ  E S9  S S6  W SA
       note: West takes the ♠A, the missing key card.
   3   W H6  N HK  E H4  S H7
-  4   N SJ  E C3  S S6  W S2
-  5   N ST  E C4  S S8  W S3
+  4   N ST  E C3  S S8  W S2
+  5   N S5  E C4  S SJ  W S3
       note: Trumps are drawn.
-  6   N D4  E D2  S DJ  W D6
+  6   S DJ  W D6  N D4  E D2
       note: Dummy's jack first, the high card from the short side.
   7   S D3  W D7  N DA  E D5
   8   N DK  E D8  S C2  W D9
   9   N DQ  E DT  S C5  W H8
   10  N H2  E HT  S HA  W H9
   11  S CA  W CT  N C6  E C7
-  12  S C8  W CJ  N S5  E C9
-  13  N S7  E CQ  S SK  W CK
+  12  S C8  W CJ  N S7  E C9
+  13  N S4  E CQ  S SK  W CK
       note: 12 tricks: 6♠ made.
 
 play recap:
