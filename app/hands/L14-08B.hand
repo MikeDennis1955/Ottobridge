@@ -1,0 +1,73 @@
+# Card Combinations (lesson 14), nine never overridden (Mike's note): West opened a weak two, so East is more likely to hold the missing trump Q. AKJ432 opposite 765: finesse.
+title: Nine never, unless...
+id: L14-08B
+type: exercise
+lesson: 14
+concepts: 14.8
+student: S
+board: 20
+dealer: W
+vulnerable: both
+
+deal:            # spades  hearts  diamonds  clubs
+  N  652    765    J84    AJ93
+  E  K3     QT9    6532   KQ54
+  S  74     AKJ432 AKQ    62
+  W  AQJT98 8      T97    T87
+
+auction:
+  W 2S     = A weak two-bid: a good 6-card spade suit and not much else. (The opponents' tool; see Preemptive Bidding.)
+  N Pass
+  E Pass
+  S 4H     = Game: a strong hand with six good hearts
+     not *: 17 points and six good hearts: partner needs very little for game. Bid it.
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  West opened a weak 2♠, showing six spades. With a strong hand and a long,
+  strong heart suit, you jumped to game. You are declarer, and West will lead
+  to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 3-4
+  spades: 2 = Two small ones. After that you can ruff.
+  hearts: 0-1 = Missing the queen.
+  diamonds: 0 = The ace, king and queen.
+  clubs: 1 = Your second club.
+  remind: You can afford 3 losers. Count them in your hand.
+  remind: Nine hearts, missing the queen. What did West's opening bid tell you?
+play:
+  1   W SA  N S2  E S3  S S4
+  2   W SQ  N S5  E SK  S S7
+  3   E CK  S C2  W C7  N CA
+      note: You've lost two spades, and you have a club loser, so you can't afford to lose to the ♥Q. You're in dummy for the only time, so this is your chance to lead toward your hearts.
+  4   N H5  E H9  S HJ* W H8
+      note: East plays low.
+      HJ key: Nine never, but not here. West showed six spades, so East holds more of the other cards, including, probably, the ♥Q. Finesse.
+      HJ not HA: Normally right with nine cards, but West's weak two-bid showed six spades, so East has more room for the queen. Here the finesse is the better bet.
+      HJ not HK: Normally right with nine cards, but West's weak two-bid showed six spades, so East has more room for the queen. Here the finesse is the better bet.
+  5   S HA  W S8  N H6  E HT
+      note: The jack won, and West shows out. Now the ace...
+  6   S HK  W S9  N H7  E HQ
+      note: ...and the king drops the queen.
+  7   S DA  W D7  N D4  E D2
+      note: Now your diamond winners.
+  8   S DK  W D9  N D8  E D3
+  9   S DQ  W DT  N DJ  E D5
+  10  S C6  W C8  N CJ  E CQ
+      note: Give up the club you always had to lose.
+  11  E C5  S H4  W CT  N C9
+  12  S H3  W ST  N S6  E D6
+  13  S H2  W SJ  N C3  E C4
+      note: 10 tricks: 4♥ made.
+
+play recap:
+  With nine trumps missing the queen, the drop is only a little better than
+  the finesse, so it takes very little to tip the balance. West's weak two
+  showed six spades: that left him seven other cards against East's eleven
+  or twelve, so East was much more likely to hold the ♥Q. You took the
+  finesse at your one chance to lead from dummy, and it won. Eight usually,
+  nine not in most situations, but sometimes.

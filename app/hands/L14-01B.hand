@@ -1,0 +1,57 @@
+# Card Combinations (lesson 14), Example 1B: the good line of the pair (same deal as L14-01A).
+# AQ5 opposite KJ862, need 5 tricks: dummy's honors first, ending in the long hand.
+title: Stuck in dummy, played properly
+id: L14-01B
+type: example
+lesson: 14
+concepts: 14.1
+line: good
+twin: L14-01A
+student: S
+board: 1
+dealer: N
+vulnerable: none
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AK     AK7    AQ5    QJT93
+  E  643    QT43   743    K85
+  S  752    852    KJ862  74
+  W  QJT98  J96    T9     A62
+
+auction:
+  N 2C     = 22+ points and 5+ clubs. Partner must respond.
+  E Pass
+  S 2NT    = The usual answer to a strong two-bid: nothing much to show.
+  W Pass
+  N 3NT    = Game. North has a balanced hand and plenty of stoppers.
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  The same deal, the same auction, the same opening lead. This time watch the
+  order of the diamond honors.
+
+play:
+  1   W SQ  N SA  E S3  S S2
+      note: Same deal, played properly. Your hand has no way in except diamonds, so plan the whole suit before you touch it: dummy's honors go first, so the last diamond trick is won in your hand. Watch the next three tricks.
+  2   N DA  E D3  S D2  W D9
+  3   N DQ  E D4  S D6  W DT
+  4   N D5  E D7  S DK  W C2
+      note: Ace, queen, then the little 5 across to your king: you are in the right hand, with the ♦J and ♦8 still to cash. This is where the careless line went wrong. There, dummy won this trick with the queen and the suit was blocked.
+  5   S DJ  W C6  N C3  E H3
+  6   S D8  W H6  N C9  E C5
+  7   S H2  W H9  N HA  E H4
+  8   N HK  E HT  S H5  W HJ
+  9   N SK  E S4  S S5  W S8
+  10  N CQ  E C8  S C4  W CA
+  11  W SJ  N CJ  E S6  S S7
+  12  W ST  N CT  E HQ  S H8
+  13  W S9  N H7  E CK  S C7
+
+play recap:
+  9 tricks: 3NT made.
+  Same cards, same split, one trick more. The rule: when one hand is shorter
+  in the suit, play its high cards first, so the suit ends in the long hand.
+  Here dummy's ace and queen went first, and the little 5 carried you across
+  to the king, jack and 8.

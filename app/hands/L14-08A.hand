@@ -1,0 +1,75 @@
+# Card Combinations (lesson 14), nine never: AKJ43 opposite 7652 in trumps, missing the Q. Play for the drop; West has Q8.
+title: Nine never
+id: L14-08A
+type: exercise
+lesson: 14
+concepts: 14.7
+student: S
+board: 17
+dealer: N
+vulnerable: none
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KQ6    7652   J94    853
+  E  T8543  T9     A32    QT6
+  S  A72    AKJ43  KQ5    92
+  W  J9     Q8     T876   AKJ74
+
+auction:
+  N Pass
+  E Pass
+  S 1H     = 13+ points and 4+ hearts
+     not *: 17 points: open the bidding, in your longest suit.
+  W Pass
+  N 2H     = 6-9 points and 3+ hearts
+  E Pass
+  S 4H     = Game: 17 points and a fit opposite 6-9
+     not *: Partner has 6-9 and a heart fit, and you have 17 with five good hearts. That should be enough for game.
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  You opened 1♥, partner raised to 2♥, and you went on to game. You are
+  declarer, because you bid hearts first, and so West will lead to the first
+  trick.
+
+planning:
+  trumps out: 4
+  losers: 3-4
+  spades: 0 = The ace, king and queen.
+  hearts: 0-1 = Missing the queen.
+  diamonds: 1 = The ace.
+  clubs: 2 = Two small ones. After that you can ruff.
+  remind: You can afford 3 losers. Count them in your hand.
+  remind: Nine hearts, missing the queen: finesse, or play for the drop?
+play:
+  1   W CA  N C3  E C6  S C2
+  2   W CK  N C5  E CT  S C9
+  3   W SJ  N SQ  E S3  S S2
+      note: Two clubs lost, and the ♦A still to lose, so you can't afford a trump loser. You have nine hearts missing the queen: nine never. Play the ace and king and hope the queen falls.
+  4   N H2  E H9  S HA* W H8
+      note: Win with the ace.
+      HA key: Nine never: the ace, then the king.
+      HA not HJ: With nine cards, the queen falls under the ace and king a little more often than a finesse wins. Nine never: play the ace and king.
+  5   S HK  W HQ  N H5  E HT
+      note: The queen falls, and the trumps are drawn.
+  6   S DK  W D6  N D4  E DA
+      note: Now knock out the ♦A, the loser you always had.
+  7   E CQ  S H3  W C4  N C8
+  8   S DQ  W D7  N D9  E D2
+      note: Cash your winners.
+  9   S D5  W D8  N DJ  E D3
+  10  N SK  E S4  S S7  W S9
+  11  N S6  E S5  S SA  W C7
+  12  S HJ  W CJ  N H6  E S8
+  13  S H4  W DT  N H7  E ST
+      note: 10 tricks: 4♥ made.
+
+play recap:
+  You had three losers you couldn't avoid, so you needed to avoid a trump
+  loser. With nine hearts missing the queen, playing for the drop is a little
+  better than the finesse: nine never. Here West had the queen doubleton, and
+  it fell under the king. A finesse of the jack would have lost to it. On
+  another day the finesse wins and the drop doesn't; the rule just picks the
+  better bet when you have nothing else to go on.
