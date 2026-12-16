@@ -1,0 +1,76 @@
+# Bidding Over the Opponents (lesson 13), Mike's 1NT-overcall example 4 from his lesson text (South's cards and East's 1S are his). Seventeen balanced, but nothing in spades and no suit of your own: pass. West raises, and South defends 2S, which goes down one.
+title: A nice hand, but no stopper
+id: L13-05
+type: exercise
+lesson: 13
+concepts: 13.3, 13.2
+student: S
+board: 13
+
+deal:            # spades  hearts  diamonds  clubs
+  N  532    743     A974    T73
+  E  AKQJ9  T52     J3      Q42
+  S  T7     AQJ     KQ65    AJ95
+  W  864    K986    T82     K86
+
+auction:
+  N Pass   = Not enough to open
+  E 1S     = 13+ points, 4+ spades
+  S Pass*  = No spade stopper and no suit of your own
+     key: Seventeen points and balanced, but you can't stop East's spades, and you have no five-card suit. You must pass.
+     not 1NT: A 1NT overcall promises a stopper in their suit. With 10-7 of spades, could you stop East from running them?
+     not X: A takeout double promises support for every unbid suit. That's not quite you: you'd want four hearts. Is there anything else to bid?
+     not 2D: An overcall wants a good five-card suit. Your diamonds are only four long. What's left?
+     not *: No stopper in spades and no five-card suit. What does the lesson say to do?
+  W 2S     = 6-9 points, 3+ spades
+  N Pass   = Not enough to bid
+  E Pass   = A minimum opening
+  S Pass   = Still nothing to bid
+
+auction recap:
+  Partner passed, East opened 1♠, and you had to pass: no spade stopper
+  and no suit of your own. West raised to 2♠ and everyone passed. East
+  is declarer, and so you, South, will lead to the first trick.
+
+lead planning:
+  declarer: 13-15 = East opened, then passed West's raise: a minimum.
+  dummy: 6-9 = West's single raise showed 6 to 9.
+  partner: 0-5 = 40, minus your 17, East's 13 or so and West's 6 to 9, leaves very little.
+  remind: You have strength in every side suit. Which lead gives away the least?
+
+play:
+  1   S DK*  W D2   N D9   E D3
+      DK key: K-Q at the top: lead the king. It's safe, and it may set up your queen.
+      DK not D: Right suit! From K-Q, lead the king.
+      DK not H: Leading away from A-Q-J could hand declarer a trick with the king. Is there a safer start?
+      DK not C: Leading away from A-J could hand declarer a trick. Is there a safer start?
+      DK not S: A trump lead isn't silly, but your K-Q of diamonds is a ready-made start. Which is better?
+      note: Your ♦K wins.
+  2   S DQ   W D8   N D4   E DJ
+      note: And so does your ♦Q.
+  3   S ST   W S4   N S2   E SJ
+      note: A trump gives nothing away.
+  4   E SA   S S7   W S6   N S3
+      note: Declarer draws trumps.
+  5   E SK   S D5   W S8   N S5
+  6   E SQ   S C5   W H6   N H3
+  7   E HT   S HJ   W HK   N H4
+      note: Declarer leads toward dummy's ♥K. Dummy's king wins.
+  8   W DT   N DA   E H2   S D6
+      note: Partner's ♦A wins.
+  9   N D7   E S9   S C9   W C6
+      note: Declarer ruffs.
+  10  E CQ   S CJ   W C8   N C3
+      note: East's queen wins.
+  11  E C4   S CA   W CK   N C7
+  12  S HA   W H8   N H7   E H5
+  13  S HQ   W H9   N CT   E C2
+      note: 7 tricks: 2♠ is down one.
+
+play recap:
+  Declarer's plan: draw trumps and set up a heart or club trick. Your
+  strength in every side suit was too much for him.
+
+  The key moment was your pass. A lovely 17 points, but with no spade
+  stopper and no suit of your own, there was nothing safe to bid. Let the
+  opponents play, and defend.
