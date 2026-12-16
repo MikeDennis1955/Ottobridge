@@ -632,6 +632,78 @@ export const LESSONS: Lesson[] = [
     ],
   },
   {
+    n: 13, title: 'Bidding Over the Opponents',
+    practiceIntro: [
+      { h: 'The practice hands' },
+      'In this lesson the opponents get into the auction too, so the hands come in two kinds:',
+      { list: [
+        '**Some you declare.** Your side wins the auction, you play the hand from South, and the planning pause before trick one works as before.',
+        '**Some you defend.** East-West win the auction, East is declarer, and you, South, make the opening lead. After the lead the hand plays itself, stopping only when there is a card for you to choose.',
+      ] },
+      'Either way, the bidding is the main event.',
+    ],
+    intro: [
+      'In Otto-World, the opponents\' cards are evenly divided, finesses win (mostly), and the opponents are quiet during the auction. In real life, not so much, particularly that last bit. On average, the opponents open the bidding half the time. That doesn\'t mean your side has to shut up. This lesson begins the discussion of a few options you have for competing after the opponents open the bidding. We continue the discussion in greater depth in the Competitive Bidding lesson (Intermediate).',
+    ],
+    concepts: [
+      { id: '13.1', name: 'A good suit and an opening hand',
+        part: 'Overcall in a suit',
+        quote: 'For now, we\'ll agree that an overcall shows a good 5-card suit or longer and a hand of opening strength.',
+        text: [
+          'When the opponent to your right has the temerity to open 1 of a suit, you can bid over her opening bid with a suit of your own. This is called an “overcall”. For now, we\'ll agree that it shows a good 5-card suit or longer and a hand of opening strength. A couple of examples:',
+          { pre: 'S: 5\nH: KJ8\nD: AQJ982\nC: QT4' },
+          'Partner deals and passes, and your right-hand opponent (RHO) opens 1S. You have an opening hand and a very nice suit. Overcall 2D.',
+          { pre: 'S: KQT75\nH: 85\nD: AK4\nC: T93' },
+          'Your RHO deals and opens 1C. You have an obvious 1S overcall. The same would be true for an opening bid of 1D or 1H.',
+        ] },
+      { id: '13.2', name: 'When they bid your suit, stay out of their way',
+        quote: 'When an opponent is bidding your best suit, stay out of their way.',
+        text: [
+          'But with the second hand above, you should not overcall 1S if RHO opens 1S, obviously! This example illustrates two important points about overcalling:',
+          { list: ['When an opponent is bidding your best suit, stay out of their way.', 'Sometimes you won\'t be able to get into the auction, even with quite a decent hand.'] },
+          'In the next sections we\'ll see some other tools we might use to get into the auction.',
+        ] },
+      { id: '13.3', name: 'Balanced, 15-17, their suit stopped',
+        part: 'Overcall in NT',
+        quote: 'An overcall of 1NT shows the same hand as an opening bid of 1NT, with one important additional requirement: something that can “stop” the opponents from running their suit.',
+        text: [
+          'When RHO opens 1 of a suit, an overcall of 1NT shows the same hand as an opening bid of 1NT (15-17 HCP, balanced distribution), with one important additional requirement: you should have something in the way of high cards that can “stop” the opponents from running their suit at NT. This could be the A or K of their suit, or even Qxx.',
+          { pre: 'S: AJT\nH: K974\nD: KT\nC: AQ92' },
+          'Over an opening of 1S by RHO, you can bid exactly what you were going to bid anyway, 1NT. You have spades solidly stopped.',
+          { pre: 'S: T7\nH: AQJ\nD: KQ65\nC: AJ95' },
+          'Same situation. RHO opens 1S and you have just as nice a hand as before. But because you can\'t stop the run of the spade suit, and don\'t have a suit of your own, you must pass. 😒',
+        ] },
+      { id: '13.4', name: 'What the double shows',
+        part: 'The takeout double',
+        partIntro: ['This is a new idea: your first convention! So far, all of our bids have been natural, in that they convey something specific related to the suit (or NT) attached to the bid. In the case of a suit bid, you\'re offering a long suit or showing support for a suit bid by partner. A notrump bid shows scattered values in a balanced hand. In contrast, a conventional bid is generally unrelated to the associated strain (suit or NT). Rather than pointing at a potential contract, it asks a pre-agreed question (How many aces do you have? Do you have a 4-card major?) or maybe instructs partner to do something specific at their next turn (Bid spades). Note the use of the word “pre-agreed”. A convention has to be discussed and agreed to by both partners. Well, except this one. It is played pretty universally and requires no specific discussion.'],
+        quote: 'The double of an opening bid is used to show opening bid values and support for the other suits.',
+        text: [
+          'The takeout double is conventional in that rather than conveying enthusiasm about defending, it says rather the opposite. We will motivate this convention with an example: assume that your right-hand opponent has dealt and opened 1H. What do you bid with this hand?',
+          { pre: 'S: KJ52\nH: 9\nD: AT74\nC: KQ86' },
+          'Nice hand! If RHO had passed, we would have cheerfully opened the hand, probably with 1C. But overcalling is unappealing. We have plenty of points to bid, but no clear direction, and especially no 5-card suit of our own. Notably, and canonically for our purposes, we have strong support in any of the other three suits than the one bid by RHO.',
+          'The solution for this hand type is to Double the opening 1H bid. The nominal purpose of the double is to express skepticism about the viability of the opponent\'s suggested contract with the hope of a big payday in defensive tricks. But that is extremely unlikely at the 1-level, both because you\'ll have to take a lot of tricks on defense to show a profit and because the opponents can cheaply escape to a more playable spot, forewarned that you hold a fistful of their proposed trump suit. So using the double to penalize the opponents at this level is almost entirely worthless. Instead, the double of an opening bid is used to show the hand type above, i.e., opening bid values and support for the other suits. Ideally, this “takeout double” promises 4-card support for any unbid major suit, although if you use it against a minor-suit opening, it could be based on 4 cards in one major and 3 cards in the other.',
+        ] },
+      { id: '13.5', name: 'Partner must bid; don\'t tell the story twice',
+        quote: 'If your left-hand opponent passes your double, partner is absolutely required to bid, even if (especially if) they have no points at all.',
+        text: [
+          'The name “takeout double” points to one very important aspect of the convention: if your left-hand opponent passes your double, partner is absolutely required to bid, even if (especially if) they have no points at all. Allowing the opponents to play a doubled contract at the one-level, especially when you don\'t have their trump suit, is likely to be a disastrous mistake. This in turn means that the doubler needs to tread very carefully in bidding more. For example, with the hand above and facing the following auction:',
+          { auction: ['', '1H', 'Dbl', 'P', '1S', '2H', '?'] },
+          'Be careful! It seems obvious to raise partner\'s suit, but in fact, you must pass. You forced partner to bid and suggested spades with your takeout double. Partner may have 0 HCP and maybe only a 3-card spade suit. Raising partner\'s spades would be an example of “telling the same story twice”, that is, you\'ve already described your hand quite accurately. If there\'s more to be done, it should be up to partner to compete further.',
+        ] },
+      { id: '13.6', name: 'Answering a takeout double',
+        quote: 'After your takeout double, any forced bid by partner shows only 0-9 HCP. With 10 or more HCP, partner should make a more aggressive bid.',
+        text: [
+          'After your takeout double, any forced bid by partner (forced if your LHO passes the double) shows only 0-9 HCP. With 10 or more HCP, partner should make a more aggressive bid, perhaps by jumping a level at her turn, e.g.:',
+          { auction: ['', '1H', 'Dbl', 'P', '2S'] },
+          'Even that is not forcing, just announcing that your side has most of the points and picking a suit based on your promise of support for the unbid spade suit. With the minimum takeout double we started with, it\'s a close call whether to bid again. On the one hand, your hand is better having heard your partner\'s enthusiasm, but again, you don\'t actually have much extra for your double. Both a (conservative) pass and an (aggressive) bid of 3S could be right.',
+          'It\'s not likely to come up, but for the doubler\'s partner to show a strong interest in game, that is, 13 or more points, they should “cue-bid”, i.e. bid the opponent\'s suit, to show a hand of opening strength or more. In this case, a bid of 2H from partner is how she could show such a strong hand. Note that this bid doesn\'t suggest playing in the opponent\'s heart suit, but rather shows an opening hand and usually confirms an interest in the unbid major, in this case spades.',
+        ] },
+      { id: '13.7', name: 'Double, then bid your own suit',
+        quote: 'A takeout double can also be used to show a very strong hand with its own suit.',
+        text: ['Note that a takeout double can also be used to show a very strong hand with its own suit, typically at least 17+ HCP and a decent 5-card or longer suit. The doubler shows this hand by bidding the suit at her next turn.'] },
+    ],
+  },
+  {
     n: 5, title: 'Responding to NT', date: '7 June 2021', introFold: 'Background: conventional bids',
     intro: [
       { h: 'Review' },
@@ -1036,7 +1108,7 @@ export const LESSONS: Lesson[] = [
     intro: [
       { h: 'Review and prelude' },
       'Our bidding system has been largely silent about opening bids above the level of 2. While you might suppose that such opening bids would be based on even stronger hands than our current 2-level openings, the truth is nearer the opposite. **Opening suit bids above the 2-level tend to be weak!** They are based on long and strong suits and will in most cases fall short of opening bid strength. The purpose is to disrupt the smooth communication of the opponents and prevent them from finding suitable contracts, especially game or even slam contracts that might otherwise be available if they had the space to explore properly. The first part of this lesson describes the requirements for such an opening bid, generally called a “preempt”.',
-      'At the same time, our current methods (“strong two-bids”) reserve most of an entire level of bidding for hands that come up very infrequently. Other than quizzes, I don\'t think one of these 23+ HCP monsters has arisen even once in our actual play. We will therefore follow the course of virtually all modern bidders and treat most of the 2-level openings like a smaller-scale 3-level preemptive structure. The second half of the lesson focuses on these “weak two bids”. We also have to discuss some way to handle the rare but important times when you really have one of those strong hands.',
+      'At the same time, our current methods (“strong two-bids”) reserve most of an entire level of bidding for hands that come up very infrequently. We will therefore follow the course of virtually all modern bidders and treat most of the 2-level openings like a smaller-scale 3-level preemptive structure. The second half of the lesson focuses on these “weak two bids”. We also have to discuss some way to handle the rare but important times when you really have one of those strong hands.',
     ],
     concepts: [
       { id: '10.1', name: 'Opening three of a suit',
@@ -1144,6 +1216,76 @@ export const LESSONS: Lesson[] = [
       ] },
     ],
   },
+  {
+    n: 12, title: 'Managing Trumps 2',
+    practiceIntro: [
+      { h: 'The practice hands' },
+      'You are declarer in every practice hand, playing from South with partner\'s hand as dummy. When dummy comes down, the table pauses and asks you to count your losers. Then ask the question this lesson is about: is there a good reason not to draw trumps right away?',
+      'Sometimes there is, and sometimes there isn\'t. A few hands are here to remind you that drawing trumps is still the default, so don\'t learn “never draw trumps” from this set. The three hands from the lesson text are among them. The last hand, the long game from the lesson text, is a stretch: take your time over it.',
+    ],
+    intro: [
+      'This lesson continues the discussion from the previous one. By the order in which we discussed things there, you may have inferred that drawing trumps right away is usually correct, and so it is. Drawing trumps is the default plan in a trump contract: it should always be considered, and only postponed for a good reason.',
+      'This lesson is a tour of some of those good reasons. In each example below, declarer has a job that must be done before the opponents\' trumps are drawn, or while they are being drawn. None of this argues against drawing trumps. It argues for counting your losers, and asking what else needs doing, before you start.',
+    ],
+    concepts: [
+      { id: '12.1', name: 'Drawing trumps is still the default',
+        part: 'The default, and the exceptions',
+        quote: 'Drawing trumps is the default plan: always consider it, and postpone it only for a good reason.',
+        text: [
+          'In Managing Trumps 1 we drew trumps first whenever dummy\'s trumps had no other job, whenever we feared a ruff, and whenever we had trumps to spare. That hasn\'t changed. Before you postpone drawing trumps, you should be able to name the job that can\'t wait. In this lesson the jobs are:',
+          { list: [
+            'getting rid of a loser before the opponents get the lead,',
+            'using dummy\'s trumps as entries, to reach dummy when you need to be there,',
+            'setting up dummy\'s long suit, which also needs dummy\'s trumps as entries.',
+          ] },
+          'If you can\'t name a job like that, draw trumps. A few of the practice hands look like exceptions and aren\'t.',
+        ] },
+      { id: '12.2', name: 'Discard a loser before you give up the lead',
+        part: 'First things first',
+        quote: 'Sometimes there are things that have to be done before you approach the trump suit.',
+        text: [
+          'Sometimes there are things that have to be done before you approach the trump suit. Consider this hand:',
+          { pre: 'Dummy (North)\n  ♠ A K 7\n  ♥ J 9 2\n  ♦ J T 7 2\n  ♣ K Q 6\n\nYou (South)\n  ♠ 4\n  ♥ T 5\n  ♦ K Q 9 8 6 5\n  ♣ A 9 7 4' },
+          'Contract: 5♦. Opening lead: the ♣J.',
+          'Good thing West didn\'t lead a heart, as the opponents could have cashed two hearts immediately and then sat back to set the contract with the trump ace. As we size up potential losers, there appear to be two in hearts, the fourth round of clubs, and the trump ace. (You can ruff the third round of hearts.) The good news is that you rate to make this contract on the club lead, unless you lead trumps at trick 2. One of those heart losers can be discarded on the second spade winner, and the fourth club can certainly be ruffed in dummy if necessary.',
+          'However, if you attack trumps immediately, the opponents will win the ace of trumps and rectify the effects of their unlucky lead by cashing their heart winners at once. To foil this, cash the ♠A and ♠K right away and discard one of your heart losers before you lead trumps. After that, the hand is easy.',
+          'The pattern to look for: a trump suit that will give up the lead, a suit where the opponents can take tricks as soon as they get in, and a quick discard on dummy\'s winners. When you see all three, take the discard first.',
+        ] },
+      { id: '12.3', name: 'Trumps as entries',
+        part: 'Need a ride?',
+        quote: 'You will sometimes need entries to dummy in order to exploit possible positional advantages, such as taking finesses.',
+        text: [
+          'One of the challenges of dummy play is to think about how dummy and declarer\'s hands can best complement each other. You will sometimes need entries to dummy in order to exploit possible positional advantages, such as taking finesses. The technical word for managing your entries is “transportation”: the ability to use your high cards to control where the lead needs to be.',
+          { pre: 'Dummy (North)\n  ♠ K Q 5\n  ♥ 9 8 5\n  ♦ 7 6 3\n  ♣ J T 4 2\n\nYou (South)\n  ♠ A J 9 7 4 2\n  ♥ J T 2\n  ♦ A Q J\n  ♣ A' },
+          'Contract: 4♠. Opening lead: the ♥K.',
+          'This time the defense cashes their three heart winners right away and then gets out with a club to your ace, leaving you no room to lose anything more. What now? Counting losers, in addition to the three you\'ve already lost, there\'s only one potential loser, in diamonds. If East holds the ♦K, you can finesse against it twice by leading from dummy. But if you draw trumps immediately, you might not be able to return to dummy to lead diamonds twice.',
+          'The correct play is to lead the ♠A first and then a small spade to dummy\'s queen. If the opponents each had two trumps, this completes the drawing of trumps, but more often than not the suit won\'t break that way. Even if a trump is still out, lead a small diamond from dummy now, intending to finesse the queen. This could lose, of course, if West holds the ♦K, but it\'s your only realistic chance, and it\'s a 50-50 shot. Assuming the ♦Q wins, lead a third round of trumps to dummy\'s king, and then repeat the diamond finesse.',
+          'Note that if you draw three rounds of trumps before taking the diamond finesse, you\'ll only be able to finesse once, and will almost certainly lose the setting trick to the ♦K. Dummy\'s trumps were your only way back to dummy, so they had a job to do besides drawing trumps.',
+        ] },
+      { id: '12.4', name: 'Setting up dummy\'s long suit',
+        part: 'The long game',
+        quote: 'We\'re using dummy\'s trump suit as a stepping stone to establish and then cash long-suit winners in the dummy.',
+        text: [
+          'In the previous hand we wove the drawing of trumps together with another project: getting to dummy to take two finesses. This hand has a similar theme, except that here we\'re using dummy\'s trump suit as a stepping stone to establish and then cash long-suit winners in dummy.',
+          { pre: 'Dummy (North)\n  ♠ A 8 7 6 4 2\n  ♥ K Q J\n  ♦ 9 8 6\n  ♣ 7\n\nYou (South)\n  ♠ 5\n  ♥ A T 9 7 6 3 2\n  ♦ A 4 3 2\n  ♣ A' },
+          'Contract: 6♥. Opening lead: the ♦K. (See if you can solve the hand before reading on.)',
+          'After a spirited auction with the opponents bidding lots of clubs, you end up in 6♥. Your only losers are in diamonds, but there are two or maybe three of them: too many! How can we dispose of these diamonds?',
+          'The answer is to create extra winners in dummy\'s long spade suit. To do so, you\'ll need to lead spades from dummy, ruffing in your hand, several times, to exhaust the opponents\' spades. Then dummy\'s remaining two or three spades can be played to discard diamonds from your hand. This process is called “establishing” a side suit. As in the last hand, we interleave the drawing of trumps with the ruffing of spades.',
+          'So win the diamond lead with your ace, immediately lead to dummy\'s ♠A, and ruff a spade in your hand. Lead a trump to dummy and ruff a third spade. If both opponents have followed to three rounds of spades, dummy\'s last three spades are good. Use a second and, if necessary, a third round of trumps to draw the last of the opponents\' trumps, ending in dummy, and cash your spade winners to dump your losing diamonds. The rest are yours.',
+          'If, as is likely, the spades break 4-2 rather than 3-3, play a second round of trumps to dummy, ruff dummy\'s fourth spade high, and dummy\'s last two spades are established. Then lead a third trump to dummy to cash those winning spades. You\'ll still have one diamond loser, but you can afford it and still score up your slam. As with the previous hand, note that drawing even a single round of trumps before starting on the spades would likely leave you one entry short to establish dummy\'s spades and then use them.',
+        ] },
+    ],
+    outro: [
+      { h: 'Summary' },
+      'Drawing the opponents\' trumps early is generally a sound strategy: it\'s always embarrassing to watch the defenders use your trump suit to ruff your winners. So drawing trumps is the default. But your trumps have other uses too, and some of them can\'t wait. In this lesson:',
+      { list: [
+        '**First things first.** When the trump suit will give up the lead, and the opponents have tricks ready to cash when they get in, take your discard before you touch trumps.',
+        '**Trumps as entries.** When dummy has no other way in, dummy\'s trumps may be the entries you need, for a finesse, or to lead toward your honors. Use them for that job as you draw trumps, rather than spending them all at once.',
+        '**The long game.** Dummy\'s trumps can be the stepping stones for setting up and then cashing dummy\'s long suit. Start on the long suit before dummy\'s trumps are gone.',
+      ] },
+      'Together with the reasons from Managing Trumps 1 (ruffing losers in the short hand, and the cross-ruff), these are the main reasons to postpone drawing trumps. In every case, the question at trick 1 is the same: count your losers, then ask whether there is a job that has to be done before, or while, you draw trumps. If there isn\'t, draw them.',
+    ],
+  },
 ];
 
 // The full course, for the home page. A lesson is playable once it is in LESSONS and has hands.
@@ -1162,7 +1304,7 @@ export const CATALOG: CatalogEntry[] = [
   { n: 9, title: 'Jacoby Transfers', summary: 'Responding to 1NT or 2NT with a five-card major, so the no-trump opener plays the hand.', builds: [5, 8] },
   { n: 10, title: 'Preemptive Bidding', summary: 'Weak opening bids with long suits: 3- and 4-level preempts, weak twos, the strong 2♣ opening, and preempts over the opponents\' openings.', builds: [7, 9] },
   { n: 11, title: 'Managing Trumps 1' },
-  { n: 12, title: 'Managing Trumps 2' },
+  { n: 12, title: 'Managing Trumps 2', summary: 'When to postpone drawing trumps: discarding a loser first, using dummy\'s trumps as entries, and setting up dummy\'s long suit.', builds: [3, 4, 11] },
 ];
 
 // --- Our system: the bidding agreements in force at each lesson (shown from the ☰ menu, and given to Ask Claude) ---
