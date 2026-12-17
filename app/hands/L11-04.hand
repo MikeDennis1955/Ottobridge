@@ -1,0 +1,87 @@
+# Managing Trumps 1: Mike's problem 1a, turned around and played in 4H by South. Draw trumps first (four rounds: East has four), then run dummy's spades for two club discards. Spades before trumps lets East ruff the third round.
+title: Dummy's long spades
+id: L11-04
+type: exercise
+lesson: 11
+concepts: 11.1
+student: S
+board: 7
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AQ762   KQ2     J9      A82
+  E  T5      9876    AK86    Q93
+  S  KJ4     AJT53   Q7      J75
+  W  983     4       T5432   KT64
+
+auction:
+  S 1H     = 13+ points, at least five hearts
+     not *: 12 high-card points, five hearts and a doubleton: open 1♥.
+  W Pass
+  N 1S     = 6+ points, four or more spades
+  E Pass
+  S 1NT    = A balanced minimum, 13-14
+     key: A minimum with no second suit and no four spades: rebid 1NT.
+     not 2H: A rebid of your suit usually shows six. With five, a balanced minimum rebids 1NT.
+     not 2S: Raising partner's spades shows four. You have three.
+     not *: Partner bid spades. What does your hand look like now?
+  W Pass
+  N 4H     = Game, in hearts
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You opened 1♥ and rebid 1NT. Partner knows you have five hearts, and
+  with three of them and 16 points, bid the heart game. You are declarer,
+  because you bid hearts first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 4
+  spades: 0 = King and jack, with dummy's ace and queen.
+  hearts: 0 = Ace and jack, with dummy's king and queen.
+  diamonds: 2 = Ace and king are both missing.
+  clubs: 2 = Only dummy's ace.
+  remind: You can afford three losers in 4♥. Count them suit by suit in your own hand.
+  remind: Four losers, one too many. Where can two of your clubs go?
+
+play:
+  1   W D3  N D9  E DK  S D7
+      note: West leads a low diamond. East wins the king.
+  2   E DA  S DQ  W D2  N DJ
+      note: East cashes the ace too.
+  3   E C3  S C5  W CT  N CA
+      note: East switches to a club. Dummy's ace wins.
+  4   N HK*  E H6  S H3  W H4
+      note: The plan: draw trumps, then run the spades and throw two clubs away. Start with dummy's king and queen, the high cards from the short side.
+      HK key: Draw trumps first. Dummy's long spades will take care of your club losers, but only if nobody can ruff them.
+      HK not S2: The spades are your plan, but count the defenders' trumps first. If one of them is short in spades, he will ruff a spade winner. Draw trumps, then run the spades.
+      HK not S6: The spades are your plan, but count the defenders' trumps first. If one of them is short in spades, he will ruff a spade winner. Draw trumps, then run the spades.
+      HK not S7: The spades are your plan, but count the defenders' trumps first. If one of them is short in spades, he will ruff a spade winner. Draw trumps, then run the spades.
+      HK not SQ: The spades are your plan, but count the defenders' trumps first. If one of them is short in spades, he will ruff a spade winner. Draw trumps, then run the spades.
+      HK not SA: The spades are your plan, but count the defenders' trumps first. If one of them is short in spades, he will ruff a spade winner. Draw trumps, then run the spades.
+  5   N HQ  E H7  S H5  W D4
+      note: West shows out. East started with four trumps, and still has two.
+  6   N H2  E H8  S HA  W D5
+      note: Keep counting. One more round to go.
+  7   S HJ  W DT  N C2  E H9
+      note: East's last trump falls. Trumps are drawn.
+  8   S SK  W S3  N S2  E S5
+      note: Now the spades: king and jack from your hand first, the high cards from the short side.
+  9   S SJ  W S8  N S6  E ST
+  10  S S4  W S9  N SA  E D6
+      note: East shows out. With his trumps gone, he can't ruff.
+  11  N SQ  E D8  S C7  W C4
+      note: Dummy's spades are good. Throw a club.
+  12  N S7  E C9  S CJ  W C6
+      note: And another.
+  13  N C8  E CQ  S HT  W CK
+      note: Ruff the last club. 11 tricks: 4♥ made with an overtrick.
+
+play recap:
+  The plan: draw trumps, then run dummy's spades to throw two clubs away.
+
+  Dummy's trumps had no other job to do, so there was no reason to wait.
+  Counting paid off: East had four trumps and only two spades. Play the
+  spades before trumps, and East ruffs the third one. You would lose two
+  diamonds, a spade ruff and a club, and go down.

@@ -1,0 +1,92 @@
+# Managing Trumps 1: draw trumps even though you must lose the lead to the trump ace. Dummy's diamonds give a discard, but East is short in diamonds: cash them before trumps and East ruffs.
+title: Knock out the ace first
+id: L11-03
+type: exercise
+lesson: 11
+concepts: 11.1
+student: S
+board: 4
+
+deal:            # spades  hearts  diamonds  clubs
+  N  863     K52     AKQJ    942
+  E  A72     QT87    T9      KT75
+  S  KQJT94  94      82      AJ3
+  W  5       AJ63    76543   Q86
+
+auction:
+  W Pass
+  N 1D     = 13+ points, usually four or more diamonds
+  E Pass
+  S 1S     = 6+ points, four or more spades
+     not *: 11 points and six spades: show your suit.
+  W Pass
+  N 1NT    = A balanced minimum, 13-14
+  E Pass
+  S 4S     = Game in spades
+     key: 11 points opposite 13-14 is enough for game. Partner's 1NT promises at least two spades, so with six you have a fit: bid the game.
+     not 3NT: You have six spades and partner has at least two: at least eight trumps. Play the major-suit game.
+     not 2S: Partner has 13-14, and you have 11: that's game. 2♠ would let partner pass.
+     not 3S: Partner has 13-14, and you have 11: that's game, so bid it. A jump to 3♠ would only invite.
+     not *: You have 11 points and six spades, and partner has 13-14. Is there a game?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Partner opened 1♦ and rebid 1NT, a balanced minimum with at least two
+  spades. With six spades and 11 points, you bid the game. You are
+  declarer, because you bid spades first, and so West will lead to the
+  first trick.
+
+planning:
+  trumps out: 4
+  losers: 5
+  spades: 1 = The ace is missing.
+  hearts: 2 = Dummy's king is one trick at most.
+  diamonds: 0 = Dummy's ace and king cover your two.
+  clubs: 2 = The ace, and nothing else.
+  remind: You can afford three losers in 4♠. Count them suit by suit in your own hand.
+  remind: Dummy's diamonds can take care of a loser. What must you do first?
+
+play:
+  1   W C6  N C2  E CK  S CA
+      note: West leads a club. East's king forces out your ace.
+  2   S SK*  W S5  N S3  E SA
+      note: The plan: knock out the ♠A and draw trumps, then throw a loser on dummy's diamonds.
+      SK key: Draw trumps, even though you must give up the lead to the ace. The diamonds are only safe once the defenders have no trumps left.
+      SK not D2: The diamonds are your plan, but seven are out. If one defender has only two, he ruffs the third round. Knock out the ♠A and draw trumps first.
+      SK not D8: The diamonds are your plan, but seven are out. If one defender has only two, he ruffs the third round. Knock out the ♠A and draw trumps first.
+  3   E CT  S CJ  W CQ  N C4
+      note: East returns West's suit. West's queen wins.
+  4   W HA  N H2  E H7  S H4
+      note: West cashes the ♥A.
+  5   W D7  N DJ  E D9  S D2
+      note: West gets out with a diamond. Dummy wins.
+  6   N S8*  E S2  S S9  W D3
+      note: Back to the trumps. West shows out: East started with three, and still has one.
+      S8 key: Keep drawing. East still has a trump.
+      S8 not DA: Not yet. East still has a trump, and he may be short in diamonds. Finish drawing trumps first.
+      S8 not DK: Not yet. East still has a trump, and he may be short in diamonds. Finish drawing trumps first.
+      S8 not DQ: Not yet. East still has a trump, and he may be short in diamonds. Finish drawing trumps first.
+  7   S SQ  W D4  N S6  E S7
+      note: East's last trump falls. Trumps are drawn.
+  8   S H9  W H3  N HK  E H8
+      note: Over to dummy's ♥K.
+  9   N DA  E DT  S D8  W D5
+      note: East's ten falls: he had only two diamonds. Good thing his trumps are gone.
+  10  N DK  E C5  S C3  W D6
+      note: Throw your club loser.
+  11  N C9  E C7  S S4  W C8
+      note: Ruff your way back to hand.
+  12  S SJ  W H6  N H5  E HT
+  13  S ST  W HJ  N DQ  E HQ
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  The plan: knock out the ♠A and draw trumps, then throw a loser on dummy's
+  diamonds.
+
+  You had to give up the lead to draw trumps, and the defenders took their
+  three tricks. But East had only two diamonds. Cash the diamonds before
+  trumps, and East ruffs the third one. That ruff is a fourth loser, and
+  you go down.
