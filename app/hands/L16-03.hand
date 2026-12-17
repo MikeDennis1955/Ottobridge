@@ -1,0 +1,81 @@
+# Lesson 16: RKC finds two key cards missing; sign off in 5H.
+title: Two key cards missing
+id: L16-03
+type: exercise
+lesson: 16
+concepts: 16.2
+student: S
+board: 3
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KQJ7    Q964     932      A7
+  E  AT92    T2       A854     832
+  S  6       AKJ85    KQJ      KQJ4
+  W  8543    73       T76      T965
+
+auction:
+  S 1H     = 13+ points, 5+ hearts
+     key: 20 points and five hearts: too strong for 1NT, not strong enough for 2♣. Open 1♥.
+  W Pass
+  N 3H     = 4+ hearts, an opening hand or better: forcing to game
+     key: Partner has four hearts and at least an opening hand. Your 20 and his 13 or more put slam in the air.
+  E Pass
+  S 4NT*   = Key-card Blackwood: how many key cards?
+     key: 33 or more points between you and a heart fit: slam is possible. But first make sure you aren't missing two key cards. Bid 4NT.
+     not 4H: Your 20 points opposite an opening hand may make slam. Find out before you settle for game.
+     not 6H: You might be missing two aces. Ask first.
+     not *: You have 20 points opposite a game-forcing raise. How do you check for missing key cards?
+  W Pass
+  N 5D     = One key card (or four)
+     key: One key card. You have two (the ♥A and ♥K), so your side has three of the five. Two are missing.
+  E Pass
+  S 5H*    = Signoff: two key cards are missing
+     key: Two key cards are missing, so the opponents can take two aces against a slam. Stop in 5♥. Partner knows you are the captain and will pass.
+     not 6H: Partner has one key card and you have two. That leaves two aces for the opponents.
+     not 5NT: 5NT asks for kings and promises all the key cards. You are missing two.
+     not Pass: Partner's 5♦ was an answer, not a contract. Bid your suit.
+     not *: Your side has three key cards out of five. Is a slam safe? If not, where do you stop?
+  W Pass
+  N Pass   = The captain has spoken
+  E Pass
+
+auction recap:
+  You opened 1♥ and partner raised to game. With 20 points, you asked for
+  key cards. Partner had one, and you had two: the opponents held two
+  aces, so you stopped in 5♥. You are declarer, and so West will lead to
+  the first trick.
+
+planning:
+  trumps out: 4
+  losers: 2
+  spades: 1 = Your singleton opposite dummy's K-Q-J-7: the ace is out.
+  hearts: 0 = Nine trumps, with the ace, king, queen and jack.
+  diamonds: 1 = Your K-Q-J opposite dummy's 9-3-2: the ace is out.
+  clubs: 0 = Your K-Q-J-4 and dummy's ace.
+  remind: You can afford two losers in 5♥. You have exactly two: the two aces.
+
+play:
+  1   W CT  N CA  E C2  S C4
+      note: West leads a club, and dummy's ace wins.
+  2   N H4  E H2  S HA  W H3
+      note: The plan: draw trumps, then knock out the ♦A. You lose the two aces, and nothing else.
+  3   S HK  W H7  N H6  E HT
+  4   S DK  W D6  N D2  E DA
+  5   E SA  S S6  W S3  N S7
+      note: East cashes the ♠A. That's the second ace, as the auction told you.
+  6   E C8  S CJ  W C5  N C7
+  7   S CQ  W C6  N D3  E C3
+  8   S CK  W C9  N D9  E D4
+  9   S DQ  W D7  N SJ  E D5
+  10  S DJ  W DT  N SQ  E D8
+  11  S H8  W S4  N HQ  E S2
+  12  N SK  E S9  S H5  W S5
+  13  S HJ  W S8  N H9  E ST
+      note: 11 tricks: 5♥ made.
+
+play recap:
+  The plan: draw trumps and knock out the ♦A. You lost the two aces, as
+  the auction predicted: 5♥ made.
+
+  Key-card Blackwood kept you out of a slam you couldn't make. Partner
+  had one key card, you had two, and two aces were out against you.

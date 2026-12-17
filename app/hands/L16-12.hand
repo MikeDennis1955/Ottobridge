@@ -1,0 +1,70 @@
+# Lesson 16: RKC after partner's 3H preempt: the preempter's suit is trumps. 3H-4NT-5D-6H.
+title: Slam after a preempt
+id: L16-12
+type: exercise
+lesson: 16
+concepts: 16.5
+student: S
+board: 13
+
+deal:            # spades  hearts  diamonds  clubs
+  N  5       AQT9862  873      Q6
+  E  JT92    J3       A92      K842
+  S  AKQ7    K4       KQJ6     A93
+  W  8643    75       T54      JT75
+
+auction:
+  N 3H     = A preempt: a strong 7-card heart suit, less than an opening hand
+  E Pass
+  S 4NT*   = Key-card Blackwood: hearts are trumps
+     key: Partner's long hearts are the trump suit. You have three key cards (♠A, ♣A and the ♥K) and tricks everywhere else. If partner has the ♥A, slam is close to certain. Ask.
+     not 4H: Partner's preempt promises a strong seven-card suit with two of the top three honors. You hold the ♥K, so she has the ace and queen. Slam is likely. Check key cards first.
+     not 3NT: You have plenty for game, but much more than that opposite a long, strong suit. Look for slam.
+     not 6H: Probably right, but 4NT costs nothing and tells you whether one or two key cards are missing.
+     not *: Partner's suit is trumps, and you have a huge hand. How do you check key cards?
+  W Pass
+  N 5D     = One key card
+     key: One key card, and it must be the ♥A: partner's preempt promised two of the top three hearts.
+  E Pass
+  S 6H*    = Small slam: the ♦A is missing
+     key: Partner's one key card is the ♥A. You have the other three except the ♦A. One missing: bid 6♥.
+     not 7H: The ♦A is missing. Twelve tricks is the limit.
+     not 5H: Only one key card is missing, and partner's hearts will run. Bid the slam.
+     not 6NT: Partner's hand is worth tricks only with hearts as trumps. Play in her suit.
+     not *: Four key cards out of five. Which slam?
+  W Pass
+  N Pass   = South is the captain
+  E Pass
+
+auction recap:
+  Partner preempted 3♥. With a huge hand, you took the long hearts as
+  trumps and asked for key cards. Partner had one, the ♥A, so only the ♦A
+  was missing, and you bid 6♥. North is declarer, and so East will lead
+  to the first trick.
+
+play:
+  1   E SJ  S SA  W S3  N S5
+      note: East leads a spade. Partner's plan: draw trumps, knock out the ♦A, and use dummy's winners.
+  2   S HK  W H5  N H2  E H3
+  3   S H4  W H7  N HA  E HJ
+      note: Trumps are drawn.
+  4   N D3  E DA  S D6  W D4
+      note: East takes the ♦A, the missing key card.
+  5   E ST  S SK  W S4  N C6
+  6   S SQ  W S6  N D7  E S9
+  7   S DK  W D5  N D8  E D2
+  8   S CA  W C5  N CQ  E C2
+  9   S C3  W C7  N H6  E C4
+  10  N HQ  E C8  S C9  W CT
+  11  N HT  E CK  S DJ  W CJ
+  12  N H9  E D9  S DQ  W DT
+  13  N H8  E S2  S S7  W S8
+      note: 12 tricks: 6♥ made.
+
+play recap:
+  Partner drew trumps, gave up the ♦A and took the rest with her long
+  hearts and dummy's winners: 6♥ made.
+
+  When partner preempts, her suit is the trump suit for key-card
+  purposes. Her 5♦ answer was one key card, and the preempt told you
+  which one.

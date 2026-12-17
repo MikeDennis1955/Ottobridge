@@ -1,0 +1,102 @@
+# Lesson 16: South cue-bids 4H (minor-suit worry); North takes over with RKC, asks for the queen; South denies; stop in 5S.
+title: No queen to show
+id: L16-11
+type: exercise
+lesson: 16
+concepts: 16.6, 16.7
+student: S
+board: 14
+
+deal:            # spades  hearts  diamonds  clubs
+  N  J985    K64      A83      KQ4
+  E  3       8732     T975     J652
+  S  AK764   AQ5      KQJ      73
+  W  QT2     JT9      642      AT98
+
+auction:
+  E Pass   = 1 HCP
+  S 1S     = 13+ points, 5+ spades
+     key: 19 HCP and five spades: open 1♠.
+  W Pass
+  N 3S     = 4+ spades, an opening hand or better: forcing to game
+     key: Partner has four spades and an opening hand. With your 19, slam is possible.
+  E Pass
+  S 4H*    = Cue bid: the ♥A; no ace in clubs or diamonds
+     key: Slam is possible, but your two small clubs could lose two fast tricks. Cue-bid 4♥: it shows the ♥A and a good hand, and by skipping 4♣ and 4♦ it says you don't control the minors.
+     not 4NT: Key cards won't tell you about clubs. If partner's ace is the ♦A and she has nothing in clubs, the defense cashes two clubs. Show partner your worry instead.
+     not 4S: Your 19 points opposite an opening hand put slam in range. Look for it below game.
+     not 6S: You could lose two club tricks off the top. Find out more first.
+     not *: Your worry is clubs. How can you show your ace and leave the minors to partner?
+  W Pass
+  N 4NT    = Key-card Blackwood (spades are trumps)
+     key: Partner holds the ♦A and the ♣K-Q, so the minors are covered. She takes over and asks for key cards.
+  E Pass
+  S 5C*    = Three key cards (or none)
+     key: You have the ♠A, the ♠K and the ♥A: three key cards. 5♣ shows none or three; partner will know which.
+     not 5D: 5♦ shows one or four. Count again: the ace and king of trumps, and the ♥A.
+     not 5H: 5♥ shows two. Don't forget the ♠K: the king of trumps counts.
+     not 5S: 5♠ shows two key cards with the queen. You have three, and no ♠Q.
+     not *: Partner asks for key cards: four aces and the ♠K. Count yours.
+  W Pass
+  N 5D     = Do you have the ♠Q?
+     key: With her one key card, four of five: one ace is missing. Now the trump queen matters, so partner asks with the next step up.
+  E Pass
+  S 5S*    = No ♠Q
+     key: You don't hold the ♠Q. Say so by bidding trumps at the lowest level.
+     not 6S: You don't have the queen. Partner is the captain: answer her question and let her decide.
+     not 5H: Any bid other than 5♠ shows the ♠Q. You don't have it.
+     not *: Partner's 5♦ asks for the ♠Q. How do you say no?
+  W Pass
+  N Pass   = Stop: an ace and the trump queen are missing
+     key: An ace is missing, and so is the ♠Q. Slam would need the queen to fall.
+  E Pass
+
+auction recap:
+  You opened 1♠ and partner made a game-forcing raise. Your 4♥ cue bid
+  showed a good hand and warned that you had no ace in the minors.
+  Partner, with the ♦A and the ♣K-Q, took over with 4NT. Your 5♣ showed
+  three key cards, one short of all five. Partner's 5♦ asked for the ♠Q,
+  and your 5♠ said no. Missing an ace and the trump queen, she passed.
+  You are declarer, and so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 1-2
+  spades: 0-1 = Nine trumps, missing the queen. If they split 2-2, the queen falls under your ace and king.
+  hearts: 0 = Your queen won the first trick. Your A-5 opposite dummy's K-6 are good.
+  diamonds: 0 = Your K-Q-J opposite dummy's A-8-3.
+  clubs: 1 = Your 7-3 opposite dummy's K-Q-4: the ace is out.
+  remind: You can afford two losers in 5♠. The ♣A is one. Play the ace and king of trumps and see whether the queen falls.
+
+play:
+  1   W HJ  N H4  E H2  S HQ
+      note: West leads the ♥J, and your queen wins.
+  2   S SA  W S2  N S5  E S3
+      note: The plan: cash the ace and king of trumps, hoping the queen drops.
+  3   S SK  W ST  N S8  E H3
+      note: East shows out. West has the ♠Q, guarded. Slam would have gone down.
+  4   S DK  W D2  N D3  E D5
+  5   S DQ  W D4  N D8  E D7
+  6   S DJ  W D6  N DA  E D9
+  7   N SJ  E H7  S S4  W SQ
+      note: Let West have his trump trick now.
+  8   W CA  N C4  E C2  S C3
+      note: And the ♣A. That's two losers, as expected.
+  9   W C8  N CK  E C5  S C7
+  10  N H6  E H8  S HA  W H9
+  11  S H5  W HT  N HK  E C6
+  12  N CQ  E CJ  S S6  W C9
+  13  S S7  W CT  N S9  E DT
+      note: 11 tricks: 5♠ made.
+
+play recap:
+  The plan: cash the top trumps and hope the queen falls. It didn't: West
+  had Q-10-2. You lost the ♠Q and the ♣A: 5♠ made.
+
+  The cue bid and the queen ask paid off. Missing an ace and the trump
+  queen, your side stopped one level short.
+
+  A small slam on a 50-50 chance is not wrong: the scoring almost exactly
+  balances the risk and the reward. This one was worse than that, since
+  the queen falls only when trumps split 2-2, about 40% of the time. A
+  grand slam needs much better odds, about two chances in three.

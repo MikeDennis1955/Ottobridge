@@ -1,0 +1,70 @@
+# Lesson 16: student answers RKC with 5C (three key cards). Partner, with one, bids 6S.
+title: Three of them
+id: L16-08
+type: exercise
+lesson: 16
+concepts: 16.5
+student: S
+board: 12
+
+deal:            # spades  hearts  diamonds  clubs
+  N  QT754   KQ2      AKQ4     6
+  E  9       T43      T852     Q9743
+  S  KJ86    A75      J3       A852
+  W  A32     J986     976      KJT
+
+auction:
+  W Pass   = 9 HCP
+  N 1S     = 13+ points, 5+ spades
+  E Pass
+  S 3S     = 4+ spades, an opening hand or better: forcing to game
+     key: Four spades and 13 HCP: enough for a game-forcing raise. (Count the doubleton ♦J at less than full value.)
+  W Pass
+  N 4NT    = Key-card Blackwood (spades are trumps)
+     key: Partner asks for key cards: the four aces and the ♠K.
+  E Pass
+  S 5C*    = Three key cards (or none)
+     key: You have the ♥A, the ♣A and the ♠K: three key cards. 5♣ shows none or three; partner will know which.
+     not 5D: 5♦ shows one or four. Count again: two aces and the king of trumps.
+     not 5H: 5♥ shows two. Don't forget the ♠K: the king of trumps counts.
+     not 5S: 5♠ shows two key cards with the queen. You have three, and no ♠Q.
+     not *: Partner asks for key cards: four aces and the ♠K. Count yours.
+  W Pass
+  N 6S     = Small slam: one key card missing
+     key: Partner has one key card. Your three make four, so one is missing: six, not seven.
+  E Pass
+  S Pass   = Partner is the captain
+  W Pass
+
+auction recap:
+  Partner opened 1♠ and you made a game-forcing raise. Over her 4NT you
+  showed three key cards with 5♣. With one of her own, she knew one was
+  missing and bid 6♠. North is declarer, and so East will lead to the
+  first trick.
+
+play:
+  1   E H3  S H5  W HJ  N HQ
+      note: East leads a heart. Partner's plan: knock out the ♠A, draw trumps, then run the diamonds.
+  2   N SQ  E S9  S S6  W SA
+      note: West takes the ♠A, the missing key card.
+  3   W H6  N HK  E H4  S H7
+  4   N ST  E C3  S S8  W S2
+  5   N S5  E C4  S SJ  W S3
+      note: Trumps are drawn.
+  6   S DJ  W D6  N D4  E D2
+      note: Dummy's jack first, the high card from the short side.
+  7   S D3  W D7  N DA  E D5
+  8   N DK  E D8  S C2  W D9
+  9   N DQ  E DT  S C5  W H8
+  10  N H2  E HT  S HA  W H9
+  11  S CA  W CT  N C6  E C7
+  12  S C8  W CJ  N S7  E C9
+  13  N S4  E CQ  S SK  W CK
+      note: 12 tricks: 6♠ made.
+
+play recap:
+  Partner knocked out the ♠A, drew trumps and ran the diamonds. The ♠A
+  was the only trick for the defense: 6♠ made.
+
+  Your 5♣ said "none or three." Partner, looking at an opening bid in your
+  hand, knew it was three.

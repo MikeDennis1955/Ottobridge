@@ -1,0 +1,63 @@
+# Lesson 16: quantitative 4NT over 1NT (16 balanced); opener with 17 accepts.
+title: Inviting a no-trump slam
+id: L16-04
+type: exercise
+lesson: 16
+concepts: 16.3
+student: S
+board: 4
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJ5     KQ       AK862    964
+  E  93      9874     T94      T875
+  S  KQ4     A63      Q73      KQ32
+  W  T8762   JT52     J5       AJ
+
+auction:
+  W Pass   = 7 HCP
+  N 1NT    = 15-17 HCP, balanced
+  E Pass
+  S 4NT*   = Quantitative, NOT Blackwood: 16 HCP, balanced, inviting 6NT
+     key: You have 16, balanced. Partner's 15 to 17 gives you 31 to 33: slam if she's at the top of her range. Invite with 4NT. Over 1NT, 4NT is not Blackwood.
+     not 3NT: 3NT would show 10 to 14. With 16, slam is possible if partner has a maximum.
+     not 6NT: 16 plus partner's 15 is only 31. Let her decide: invite.
+     not 4C: 4♣ (Gerber) asks for aces. But your problem is points, not aces: you need partner to tell you whether she's minimum or maximum.
+     not 2C: You have no four-card major, so Stayman won't help.
+     not *: You have 16 balanced opposite 1NT. Together that's 31 to 33. Which bid invites slam?
+  W Pass
+  N 6NT    = Accepting: a maximum, 17
+     key: Partner has 17, the top of her range, and a five-card diamond suit. She accepts.
+  E Pass
+  S Pass   = Partner chose the contract
+  W Pass
+
+auction recap:
+  Partner opened 1NT and you invited slam with a quantitative 4NT: 16
+  points, balanced. With a maximum 17, partner accepted. North is
+  declarer, and so East will lead to the first trick.
+
+play:
+  1   E CT  S CK  W CA  N C4
+      note: East leads a club. Partner plays dummy's king, and West takes the ace. Dummy's queen will win a trick later.
+  2   W HJ  N HQ  E H4  S H3
+  3   N D2  E D4  S DQ  W D5
+      note: Partner's plan: run the diamonds, playing the queen from the short side first. Three spades, three hearts, five diamonds and a club make twelve.
+  4   S D3  W DJ  N DK  E D9
+  5   N DA  E DT  S D7  W S2
+      note: The diamonds split 3-2, and all five will take tricks.
+  6   N D8  E H7  S C2  W H2
+  7   N D6  E C5  S C3  W H5
+  8   N HK  E H8  S H6  W HT
+  9   N S5  E S3  S SK  W S6
+  10  S HA  W S7  N C6  E H9
+  11  S CQ  W CJ  N C9  E C7
+  12  S S4  W S8  N SA  E S9
+  13  N SJ  E C8  S SQ  W ST
+      note: 12 tricks: 6NT made.
+
+play recap:
+  Partner ran the diamonds and took her high cards in the other suits. The
+  only trick for the defense was the ♣A: 6NT made.
+
+  Your 4NT didn't ask about aces; it asked partner about her points. With
+  a maximum, she was happy to accept.

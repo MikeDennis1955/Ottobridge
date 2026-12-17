@@ -1,0 +1,98 @@
+# Lesson 16: bad weather. Right auction (cue bids for club control, then RKC, 6H); slam needs clubs 3-3 or the spade finesse. Both fail: down one. Test clubs first.
+title: Two chances, in the right order
+id: L16-09
+type: exercise
+lesson: 16
+concepts: 16.5, 16.7
+student: S
+board: 11
+
+deal:            # spades  hearts  diamonds  clubs
+  N  J4      Q963     QJ5      AKQ7
+  E  T92     T2       T987     JT98
+  S  AQ5     AKJ74    K6       652
+  W  K8763   85       A432     43
+
+auction:
+  S 1H     = 13+ points, 5+ hearts
+     key: 17 HCP and five hearts: open 1♥.
+  W Pass
+  N 3H     = 4+ hearts, an opening hand or better: forcing to game
+     key: A game-forcing raise. Your 17 and partner's 13 or more come to 30 or more, with a good heart fit.
+  E Pass
+  S 3S*    = Cue bid: the ♠A, and interest in slam
+     key: Slam is possible, but your clubs worry you: two or three fast losers there if partner has nothing in them. Cue-bid 3♠ to show your ace and give partner room to show club control.
+     not 4NT: Key cards won't tell you about clubs. If partner's one key card is the ♦A, the defense could cash two clubs. Is there a way to ask about controls first?
+     not 4H: Your extras opposite a game-forcing raise make slam worth exploring. Look for it below game.
+     not 6H: Slam might fail at once with two club losers. Find out more first.
+     not *: Your worry is the club suit. How can you find out whether partner controls it?
+  W Pass
+  N 4C     = Cue bid: the ♣A
+     key: Partner shows club control. Had she skipped 4♣ to bid 4♦ or 4♥, she would have denied it, and you would stop in 4♥.
+  E Pass
+  S 4NT*   = Key-card Blackwood (hearts are trumps)
+     key: Clubs are covered. Now check key cards: you have three (♠A, ♥A, ♥K).
+     not 4H: Partner controls clubs, and your extras make slam worth exploring. Ask about key cards before you settle.
+     not 6H: If partner's ace is her only key card, fine, but check that two aren't missing. Ask first.
+     not *: Clubs are controlled. What do you still need to know?
+  W Pass
+  N 5D     = One key card (or four)
+     key: Partner has one key card, the ♣A she cue-bid. With your three, that's four of five: one ace is missing.
+  E Pass
+  S 6H*    = Small slam: one key card missing
+     key: Four key cards of five, and clubs are controlled. Bid the slam.
+     not 5H: Only one key card is missing. With a nine-card fit and 32 points, slam is a good bet.
+     not 5NT: 5NT asks for kings and promises all five key cards. One is missing.
+     not 7H: An ace is missing. Twelve tricks is the limit.
+     not *: Your side holds four of the five key cards. What's the contract?
+  W Pass
+  N Pass   = The captain has spoken
+  E Pass
+
+auction recap:
+  You opened 1♥ and partner made a game-forcing raise. With slam in view
+  but two small clubs, you cue-bid 3♠, and partner's 4♣ showed club
+  control. Then your 4NT found one key card. With four of five between
+  you, you bid 6♥. You are declarer, and so West will lead to the first
+  trick.
+
+planning:
+  trumps out: 4
+  losers: 2
+  spades: 1 = Your A-Q-5 opposite dummy's J-4. The queen wins only if East has the king, or if you can throw it away.
+  hearts: 0 = Nine trumps with the ace, king, queen and jack.
+  diamonds: 1 = Your K-6 opposite dummy's Q-J-5: the ace is out.
+  clubs: 0 = Dummy's ace won the first trick. Dummy's K-Q-7 and your 6-5 are left. If clubs split 3-3, dummy's 7 is a winner.
+  remind: You can afford one loser in 6♥, and the ♦A is one. You have two chances to get rid of the spade loser. Which one do you try first?
+
+play:
+  1   W C4  N CA  E C8  S C2
+      note: West leads a club, and dummy's ace wins.
+  2   N H3  E H2  S HA  W H5
+      note: The plan: draw trumps, then test the clubs. If they split 3-3, dummy's fourth club takes care of your spade loser. If not, you still have the spade finesse.
+  3   S HK  W H8  N H6  E HT
+  4   S C5*  W C3  N CK  E C9
+      C5 key: Clubs first. If they split 3-3, dummy's fourth club takes your spade loser and you never need the finesse. If they don't, the finesse is still there.
+      C5 not S5: Leading a spade away from your A-Q gives up the finesse: the finesse works by leading toward them, from dummy. And there's a free chance to try first. What could make the finesse unnecessary?
+      C5 not SA: Cashing the ♠A gives up the finesse for the queen. Try the clubs first: if they split 3-3, you won't need the finesse.
+  5   N CQ  E CT  S C6  W S3
+      note: West shows out: the clubs split 4-2, and East's jack stops dummy's 7. First chance gone.
+  6   N SJ  E S2  S S5  W SK
+      note: Second chance: the spade finesse, leading from dummy toward your A-Q. West has the king, and it loses.
+  7   W DA  N D5  E D7  S D6
+      note: West cashes the ♦A: down one.
+  8   W D2  N DQ  E D8  S DK
+  9   S SA  W S6  N S4  E S9
+  10  S H4  W S7  N H9  E ST
+  11  N HQ  E D9  S H7  W D3
+  12  N C7  E CJ  S HJ  W D4
+  13  S SQ  W S8  N DJ  E DT
+      note: 11 tricks: 6♥ down one.
+
+play recap:
+  The plan: test the clubs first, then fall back on the spade finesse.
+  That order gave you two chances instead of one. Clubs split 4-2, and
+  West had the ♠K: 6♥ down one.
+
+  Some days nothing works. The bidding was right and so was the play:
+  with two chances for the twelfth trick, slam was a good bet.

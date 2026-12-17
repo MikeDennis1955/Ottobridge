@@ -1,0 +1,83 @@
+# Lesson 16: the lesson's Blackwood example. 1H-3H-4NT-5D-5NT-6D-6H; student answers both asks. Under RKC the answers are the same.
+title: Partner asks, you answer
+id: L16-02
+type: exercise
+lesson: 16
+concepts: 16.1
+student: S
+board: 1
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AK5     KQT96    A5       A97
+  E  94      42       J932     Q6543
+  S  QJ3     AJ73     KQ64     82
+  W  T8762   85       T87      KJT
+
+auction:
+  N 1H     = 13+ points, 5+ hearts
+  E Pass
+  S 3H     = 4+ hearts, an opening hand or better: forcing to game
+     key: You have four hearts and 13 points: a game-forcing raise.
+  W Pass
+  N 4NT    = Key-card Blackwood: how many key cards (aces, and the ♥K)?
+     key: Partner asks for key cards. She is the captain now; your job is to answer.
+  E Pass
+  S 5D*    = One key card (or four)
+     key: Count your key cards: the four aces and the king of trumps. You have the ♥A, and nothing else: one. Bid 5♦.
+     not 5C: 5♣ shows none (or three). Count again: aces, and the ♥K.
+     not 5H: 5♥ shows two key cards. You have only the ♥A.
+     not 5S: 5♠ shows two key cards and the trump queen. You have one key card, and the queen isn't yours.
+     not 6H: Partner asked a question. Answer it, and let her decide.
+     not Pass: 4NT is a question, not a contract. Answer it.
+     not *: Partner's 4NT asks how many key cards you hold: the four aces and the ♥K. How many do you have?
+  W Pass
+  N 5NT    = All the key cards are ours. How many kings (not counting the ♥K)?
+     key: Partner has the other four key cards. Now she wants to know about kings, with an eye on a grand slam.
+  E Pass
+  S 6D*    = One king
+     key: Kings, not counting the ♥K, which you've already shown: you have the ♦K. One king: 6♦.
+     not 6C: 6♣ shows no kings. You have the ♦K.
+     not 6H: 6♥ would show two kings. Partner asked a question: answer it.
+     not 6S: 6♠ shows three kings. You have one.
+     not *: Partner's 5NT asks how many kings you hold, not counting the ♥K. Count them.
+  W Pass
+  N 6H     = Small slam: one king missing, no grand
+     key: One king short of what she needed for thirteen tricks, partner settles for six.
+  E Pass
+  S Pass   = Partner is the captain
+     key: Partner chose the contract. Pass.
+  W Pass
+
+auction recap:
+  Partner opened 1♥ and you made a game-forcing raise. Her 4NT made her
+  the captain. You answered 5♦ (one key card) and then 6♦ (one king), and
+  she placed the contract in 6♥: all the aces, but not quite enough for
+  thirteen tricks. North is declarer, and so East will lead to the first
+  trick.
+
+play:
+  1   E S9  S S3  W S6  N SA
+      note: East leads a spade. Partner's plan: draw trumps, run the diamonds, and throw a club away.
+  2   N HK  E H2  S H3  W H5
+  3   N HQ  E H4  S H7  W H8
+      note: Trumps are drawn.
+  4   N DA  E D2  S D4  W D7
+  5   N D5  E D3  S DK  W D8
+  6   S DQ  W DT  N C7  E D9
+      note: Partner throws a club on the ♦Q.
+  7   S SQ  W S2  N S5  E S4
+  8   S SJ  W S7  N SK  E C3
+  9   N CA  E C4  S C2  W CT
+  10  N C9  E C5  S C8  W CJ
+      note: The one trick the defense gets.
+  11  W CK  N H6  E C6  S D6
+  12  N HT  E CQ  S HJ  W S8
+  13  S HA  W ST  N H9  E DJ
+      note: 12 tricks: 6♥ made.
+
+play recap:
+  Partner drew trumps, ran the diamonds to get rid of a club, and gave up
+  one club at the end. 6♥ made.
+
+  Your part was to answer her questions accurately: one key card, then
+  one king. The captain did the rest.

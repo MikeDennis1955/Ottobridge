@@ -1,0 +1,71 @@
+# Lesson 16: S opens 1NT with a bare 15; partner's quantitative 4NT; S declines (Pass). 4NT makes 10.
+title: A minimum says no
+id: L16-07
+type: exercise
+lesson: 16
+concepts: 16.3
+student: S
+board: 6
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AQ6     KJ4      Q85      AT53
+  E  7532    9863     KT97     8
+  S  KJ4     Q75      AJ63     KJ2
+  W  T98     AT2      42       Q9764
+
+auction:
+  E Pass   = 3 HCP
+  S 1NT    = 15-17 HCP, balanced
+     key: 15 HCP, balanced: 1NT.
+  W Pass
+  N 4NT    = Quantitative, NOT Blackwood: about 16, balanced, inviting 6NT
+     key: Partner raised your 1NT to 4NT. Over no-trump that isn't Blackwood. It invites slam: about 16 points, balanced.
+  E Pass
+  S Pass*  = Declining: a minimum 1NT
+     key: You have 15, the bottom of your range, and a flat hand full of jacks. With a minimum, decline the invitation: pass and play 4NT.
+     not 6NT: With 15 opposite partner's 16, you have only 31 together. Partner asked you to bid slam with a maximum. Do you have one?
+     not 5C: Over 1NT, partner's 4NT is not Blackwood. It asks how good your 1NT is, not how many aces you hold.
+     not 5NT: You have a minimum. Partner is asking you to choose between 4NT and 6NT. Which fits a minimum?
+     not *: Partner's 4NT invites 6NT. You have 15, the bottom of your 15-17 range. Accept or decline?
+  W Pass
+
+auction recap:
+  You opened 1NT and partner invited slam with 4NT, showing about 16
+  points. With a bare 15 and a flat hand, you declined by passing. You are
+  declarer, and so West will lead to the first trick.
+
+planning:
+  winners: 9-11
+  spades: 3 = Your K-J-4 opposite dummy's A-Q-6.
+  hearts: 1-2 = Your Q-7-5 opposite dummy's K-J-4: the ace is out.
+  diamonds: 1-3 = Your A-J-6-3 opposite dummy's Q-8-5: the king is out.
+  clubs: 3-4 = Your jack won the first trick. Your K-2 and dummy's A-10-5-3 may take three more if you guess where the queen is.
+  remind: In 4NT you need ten tricks. Twelve would take a lot of luck.
+
+play:
+  1   W C6  N C3  E C8  S CJ
+      note: West leads a club, and your jack wins. West likely has the queen.
+  2   S H5  W H2  N HK  E H3
+      note: The plan: knock out the ♥A, then go after the clubs.
+  3   N H4  E H6  S HQ  W HA
+  4   W ST  N SQ  E S2  S S4
+  5   N HJ  E H8  S H7  W HT
+  6   N C5  E D7  S CK  W C4
+      note: East shows out of clubs! West started with five, including the queen.
+  7   S C2  W C7  N CT  E S3
+      note: So finesse dummy's 10. West's queen is trapped.
+  8   N CA  E S5  S D3  W C9
+  9   N SA  E S7  S SJ  W S8
+  10  N S6  E D9  S SK  W S9
+  11  S DA  W D2  N D5  E DT
+  12  S D6  W D4  N DQ  E DK
+  13  E H9  S DJ  W CQ  N D8
+      note: 10 tricks: 4NT made.
+
+play recap:
+  The plan: knock out the ♥A, then set up the clubs. When East showed out,
+  the club finesse was a sure thing. You lost the ♥A, the ♦K and East's
+  last heart: 4NT made.
+
+  Twelve tricks were never in sight. Your pass of 4NT, with the bottom of
+  your range, kept you out of a slam that would have gone two down.
