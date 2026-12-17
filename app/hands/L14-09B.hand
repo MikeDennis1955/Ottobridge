@@ -1,0 +1,58 @@
+# Card Combinations (lesson 14), Example 9B: the good line of the pair (same deal as L14-09A).
+# The good line: duck one heart, cash the club A, then finesse so that only East (no hearts left) can win the Q.
+title: Keep West off lead, played properly
+id: L14-09B
+type: example
+lesson: 14
+concepts: 14.9
+line: good
+twin: L14-09A
+student: S
+board: 24
+dealer: W
+vulnerable: none
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A9     73     AQ754  KJ92
+  E  KQT863 65     JT32   3
+  S  J5     A84    K96    AT764
+  W  742    KQJT92 8      Q85
+
+auction:
+  W 2H     = A weak two-bid: a good 6-card heart suit and not much else. (The opponents' tool; see Preemptive Bidding.)
+  N 3D     = An opening hand and a good diamond suit
+  E Pass
+  S 3NT    = A heart stopper and enough for game
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  The same deal, the same auction, the same opening lead. This time watch
+  the clubs.
+
+play:
+  1   W HK  N H3  E H6  S H4
+  2   W HQ  N H7  E H5  S HA
+      note: Same deal, played properly. West has four good hearts and East has none, so if you must lose a club, lose it to East. Cash the ace, then finesse the jack: if it loses, it loses to safe East. Watch the next three tricks.
+  3   S CA  W C5  N C2  E C3
+  4   S C4  W C8  N CJ  E S3
+  5   N CK  E S6  S C6  W CQ
+      note: The finesse won and the king dropped West's queen. Five club tricks, and West never got in. Had the finesse lost to East, you would still have been safe.
+  6   N C9  E S8  S C7  W H2
+  7   N DA  E D2  S D6  W D8
+  8   N D4  E D3  S DK  W S2
+  9   S CT  W H9  N D5  E ST
+  10  S D9  W HT  N DQ  E DT
+  11  N SA  E SQ  S S5  W S4
+  12  N D7  E DJ  S H8  W HJ
+  13  E SK  S SJ  W S7  N S9
+
+play recap:
+  10 tricks: 3NT made with an overtrick.
+  The plan came from the hearts: East couldn't hurt you, West could. So you
+  played the clubs to keep West off lead. If East had held the queen, she
+  would have won the jack, but she'd have had no heart to lead, and you'd
+  still have four clubs, three diamonds, a heart and a spade. Here West had
+  it, and the jack won. When the danger comes from one opponent only, ask
+  which way to play the suit so that only the safe opponent can win.

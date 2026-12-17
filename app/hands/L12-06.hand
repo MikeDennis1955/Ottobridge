@@ -1,0 +1,92 @@
+# Managing Trumps 2: lead toward K-Q-3 twice from dummy. Dummy's only entries are the SK and SQ; cash the SA, then use one trump honor for each heart lead.
+title: Twice toward the honors
+id: L12-06
+type: exercise
+lesson: 12
+concepts: 12.3
+student: S
+board: 14
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KQ4     864     J852    853
+  E  T32     AJ2     763     KQ94
+  S  AJ8765  KQ3     A4      A2
+  W  9       T975    KQT9    JT76
+
+auction:
+  E Pass   = Nothing to say
+  S 1S*    = 13+ points, five or more spades
+     key: 18 points and six spades: open 1♠.
+     not 1NT: 1NT is for balanced hands of 15-17. You have 18 and six spades.
+     not *: 18 points and six spades. What's the opening bid?
+  W Pass   = Nothing to say
+  N 2S     = 6-9 points and three or more spades
+  E Pass   = Nothing to say
+  S 4S*    = Game
+     key: Your 18 plus partner's 6 to 9 is at least 24, with six spades: bid game.
+     not 3S: Even if partner has only 6, you have 24 and a six-card suit. Is there any need to invite?
+     not *: 18 points, and partner raised. What's the final contract?
+  W Pass   = Nothing to say
+  N Pass   = Nothing to add
+  E Pass   = Nothing to say
+
+auction recap:
+  You opened 1♠, partner raised, and with 18 points you bid game. You are
+  declarer, because you bid spades first, and so West will lead to the
+  first trick.
+
+planning:
+  trumps out: 4
+  losers: 2-4
+  spades: 0 = Nine trumps, with the A-K-Q.
+  hearts: 1-2 = Your K-Q-3 opposite three small: the ace is out. If East has it, leading toward your K-Q twice from dummy gives you two tricks.
+  diamonds: 0-1 = Your A-4 opposite dummy's J-8-5-2. West's ♦K lead suggests he has the queen too, so dummy's jack may become a trick.
+  clubs: 1 = Your A-2 opposite dummy's 8-5-3: the second round.
+  remind: In 4♠ you can afford three losers.
+  remind: How many times can you get to dummy?
+
+play:
+  1   W DK  N D2  E D3  S DA
+      note: Two to four losers: a diamond, a club, and one or two hearts. West's ♦K lead says he has the queen too. So lead a diamond back toward dummy's jack: either the jack wins, or West takes his queen and the jack is a winner later. Then the hearts: if East has the ♥A, leading toward your K-Q twice from dummy gives you two heart tricks. Dummy's ways in are the ♠K and ♠Q.
+      pause
+  2   S D4*  W D9  N DJ  E D6
+      note: Lead a diamond toward the jack. West plays low, and the jack wins.
+      D4 key: West's ♦K lead marks him with the queen. Leading toward dummy's jack makes it a trick whatever West does.
+      D4 not *: West led the ♦K, so he very likely has the queen too. Can dummy's ♦J take a trick?
+  3   N SK  E S2  S S5  W S9
+      note: You're in dummy. Draw a round of trumps with the king...
+  4   N H8*  E H2  S HQ  W H5
+      note: ...and lead toward your K-Q while you're here. The queen wins.
+      H8 key: Lead toward your honors while you're in dummy. You can come back with the ♠Q for a second heart lead.
+      H8 not SQ: Drawing trumps with the ♠Q now uses up dummy's last way in. You want to lead hearts from dummy twice.
+      H8 not *: You're in dummy, and you'll want to lead hearts from here twice. Where should you start?
+  5   S SA  W C6  N S4  E S3
+      note: Cash the ♠A. West shows out: East has one trump left.
+  6   S S6  W H7  N SQ  E ST
+      note: Back to dummy with the ♠Q, drawing East's last trump.
+  7   N H6*  E HJ  S HK  W H9
+      note: Lead toward your king again. It wins: East has the ace.
+      H6 key: Lead toward your king a second time. If East has the ace, the king wins.
+      H6 not *: You're in dummy for the last time. What did you come here to do?
+  8   S CA  W C7  N C3  E C4
+      note: Cash the ♣A.
+  9   S C2  W CT  N C5  E C9
+      note: Now give up the tricks you have to lose: a club...
+  10  W DT  N D5  E D7  S S7
+      note: ...ruff West's diamond...
+  11  S H3  W HT  N H4  E HA
+      note: ...and give up a heart to East's ace.
+  12  E CQ  S S8  W CJ  N C8
+      note: Ruff the club. The last trump is yours.
+  13  S SJ  W DQ  N D8  E CK
+      note: 11 tricks: 4♠ made with an overtrick.
+
+play recap:
+  The plan: make dummy's ♦J a trick, then use dummy's ♠K and ♠Q as two
+  ways in, and lead toward your heart honors from dummy each time.
+
+  West's lead of the ♦K told you where the queen was, so dummy's jack was
+  worth a trick. And if you had drawn three rounds of trumps at once,
+  you'd have reached dummy only once, and East's ♥A would have taken one
+  of your heart honors. Here the trumps were your rides to dummy, so they
+  did double duty.

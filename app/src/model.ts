@@ -85,6 +85,8 @@ export interface HandScript {
   dealer: Seat;
   vulnerable: Vulnerability;
   board?: number;          // duplicate board number; sets dealer and vulnerability
+  line?: 'bad' | 'good';            // a "bad line, good line" demo pair: the same deal played twice
+  twin?: string;                    // id of the other hand of the pair
   deal: Deal;
   auction: ScriptedCall[];
   auctionRecap?: string;

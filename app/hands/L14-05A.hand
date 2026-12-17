@@ -1,0 +1,55 @@
+# Card Combinations (lesson 14), Example 5A: bad line, good line pair with L14-05B (same deal).
+# AK532 opposite 84 in 3NT, need only 2 tricks from the suit, and West's spades run once the ♠A is gone. Careless line: duck a diamond, as in Example 4.
+title: Don't duck this one
+id: L14-05A
+type: example
+lesson: 14
+concepts: 14.5
+line: bad
+twin: L14-05B
+student: S
+board: 11
+dealer: S
+vulnerable: none
+
+deal:            # spades  hearts  diamonds  clubs
+  N  853    AQ6    AK532  72
+  E  T6     J93    QJ7    T9864
+  S  A72    K852   84     AKQ3
+  W  KQJ94  T74    T96    J5
+
+auction:
+  S 1NT    = 15-17 points, balanced
+  W Pass
+  N 3NT    = 10+ points: game
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You opened 1NT and partner raised to game. You are declarer, and West will
+  lead to the first trick. This is a demonstration: watch.
+
+play:
+  1   W SK  N S3  E S6  S SA
+      note: Count: the ♠A, three hearts, three clubs, and dummy's ♦A and ♦K make nine. But with your ♠A gone, West's spades are ready to run. Dummy's diamonds look just like Example 4's, so in this run declarer ducks a diamond, as there. Watch the next four tricks closely.
+  2   S D4  W DT  N D2  E D7
+  3   W SQ  N S5  E ST  S S2
+  4   W SJ  N S8  E H3  S S7
+  5   W S9  N C2  E C4  S H2
+      note: The duck gave West the lead, and he is running his spades. With the diamond, that's four tricks for the defense, and West still has one more spade. In Example 4 you needed four diamond tricks, so losing one was the price. Here two were enough, and the duck gave away the lead.
+  6   W S4  N D3  E C6  S C3
+  7   W HT  N H6  E H9  S HK
+  8   S CA  W C5  N C7  E C8
+  9   S CK  W CJ  N D5  E C9
+  10  S CQ  W H4  N HQ  E CT
+  11  S H8  W H7  N HA  E HJ
+  12  N DA  E DJ  S D8  W D6
+  13  N DK  E DQ  S H5  W D9
+
+play recap:
+  8 tricks: 3NT down one.
+  In Example 4 the duck cost nothing: you needed four diamond tricks, and the
+  third round was going to be lost anyway. Here you needed only two, and you
+  couldn't afford to lose the lead. Before you duck, ask question 1: how many
+  tricks do I need from this suit? Here, two.

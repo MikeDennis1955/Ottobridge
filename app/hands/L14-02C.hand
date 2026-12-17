@@ -1,0 +1,78 @@
+# Card Combinations (lesson 14), exercise for Example 2. K32 opposite AQT54 (Mike's refinement, 2026-12-02): cash from the tenace hand first, then cross to the lone K, so you are in dummy if West shows out. East has J987.
+title: Ready for the bad split
+id: L14-02C
+type: exercise
+lesson: 14
+concepts: 14.2
+student: S
+board: 4
+dealer: W
+vulnerable: both
+
+deal:            # spades  hearts  diamonds  clubs
+  N  974    8652   K32    976
+  E  53     QT9    J987   Q853
+  S  A82    AK4    AQT54  AJ
+  W  KQJT6  J73    6      KT42
+
+auction:
+  W Pass
+  N Pass
+  E Pass
+  S 2NT    = 21-23 points, balanced
+     not *: 22 points and a balanced hand: what does the lesson open?
+  W Pass
+  N 3NT    = 4+ points: enough for game opposite 21-23
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You opened 2NT and partner raised to game. You are declarer, because you
+  bid no-trump first, and so West will lead to the first trick.
+
+planning:
+  winners: 8-9
+  spades: 1 = The ace.
+  hearts: 2 = The ace and king.
+  diamonds: 4-5 = Five if they split 3-2, or if East has four to the jack and you're ready for it.
+  clubs: 1 = The ace.
+  remind: You need 9 tricks. Count the obvious winners in each suit.
+  remind: Which diamond could stop you, and where would it have to be for you to catch it?
+play:
+  1   W SK  N S4  E S3  S SA
+      note: Four tricks outside diamonds, so you need all five diamonds. Only the jack can stop you. Dummy's ♦K is its only way in. If someone shows out on the second round of diamonds, which hand do you want to be in?
+  2   S DA* W D6  N D2  E D7
+      note: Start with the ace from your hand.
+      DA key: A high diamond from the hand with the ace and queen first, keeping dummy's king for the second round. The queen would do as well.
+      DA not D4: If dummy's king wins the first round, where will you be when you learn about a bad split? Start with your own ace or queen.
+  3   S D4  W H3  N DK  E D8
+      note: West shows out! East started with four diamonds to the jack and has ♦J9 left. You're in dummy, right where you need to be.
+  4   N D3* E D9  S DT  W H7
+      note: Lead through East and finesse the 10.
+      DT key: The 10 is enough: it beats East's 9, and the jack is the only card still out.
+      DT not DQ: East still has the jack. If you play the queen, her jack wins the next round. Finesse the 10.
+  5   S DQ  W C2  N H2  E DJ
+      note: The queen drops the jack.
+  6   S D5  W C4  N H5  E C3
+      note: Five diamond tricks. Now the rest of your winners.
+  7   S HA  W HJ  N H6  E H9
+  8   S HK  W S6  N H8  E HT
+  9   S CA  W CT  N C6  E C5
+      note: Nine tricks. The defenders take the rest.
+  10  S CJ  W CK  N C7  E C8
+  11  W SQ  N S9  E S5  S S2
+  12  W SJ  N S7  E CQ  S S8
+  13  W ST  N C9  E HQ  S H4
+      note: 9 tricks: 3NT made.
+
+play recap:
+  The plan: four tricks outside diamonds, so you needed all five diamonds,
+  and only the jack could stop you. With ♦K32 opposite ♦AQT54, cash a high
+  diamond from your hand first, then cross to the king. If anyone shows out on
+  the second round, you find out while you're in dummy. Here West showed out,
+  and the finesse of the 10 caught East's jack. Starting with dummy's king
+  ("short side first") would have left you in your own hand at the moment
+  West showed out, with no way back to dummy, and the contract would have
+  failed. This is the exception to short side first: when the only missing
+  honor is the jack, start with the hand that holds the ace and queen.

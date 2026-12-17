@@ -1,0 +1,85 @@
+# Card Combinations (lesson 14), eight ever overridden (Mike's note): AJ73 opposite KT82 in trumps with a crossruff available. Play the A and K, then crossruff; a trump finesse is a guess, and if it loses they draw dummy's ruffing trumps.
+title: Eight usually, but not always
+id: L14-07B
+type: exercise
+lesson: 14
+concepts: 14.8
+student: S
+board: 16
+dealer: W
+vulnerable: EW
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KT82   A8643  7      K85
+  E  Q96    52     QT83   A763
+  S  AJ73   7      AK654  942
+  W  54     KQJT9  J92    QJT
+
+auction:
+  W Pass
+  N Pass
+  E Pass
+  S 1D     = 13+ points (12 high-card points and a singleton) and 4+ diamonds
+     not *: With 4 spades and 5 diamonds, open the longer suit.
+  W Pass
+  N 1H     = 6+ points and 4+ hearts
+  E Pass
+  S 1S     = Your second suit: 4 spades
+     not *: Show partner your 4 spades: you may have a fit there.
+  W Pass
+  N 4S     = Game: 4 spades, and enough to go all the way opposite an opening bid
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You opened 1♦, partner bid 1♥, you showed your spades, and partner jumped to
+  game. You are declarer, because you bid spades first, and so West will lead
+  to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 3-4
+  spades: 0-1 = Missing the queen.
+  hearts: 0 = The ace, then ruff dummy's other hearts in your hand.
+  diamonds: 0 = The ace and king, then ruff the rest in dummy.
+  clubs: 3 = Three small ones, unless dummy's king scores.
+  remind: You can afford 3 losers. How will your trumps be used: to draw theirs, or to ruff?
+  remind: Dummy is short in diamonds and you are short in hearts.
+play:
+  1   W HK  N HA  E H2  S H7
+      note: Dummy has one diamond and you have one heart. What are your trumps for on this hand, and how many rounds of trumps can you afford to draw?
+  2   N S2  E S6  S SA  W S4
+      note: A trump to your ace.
+  3   S S3  W S5  N SK* E S9
+      note: Then a trump to dummy's king.
+      SK key: Eight ever, but not here. Take the ace and king and stop. A finesse would be a pure guess (you could finesse either way), and if it lost, the defenders would lead another trump and cut down your ruffs.
+      SK not ST: If the finesse loses, the winner leads a trump, and that's one fewer ruff for you. The ace and king, then crossruff, doesn't need a guess.
+  4   N D7  E D3  S DA  W D2
+      note: The queen didn't fall, so one trump is still out. Leave it there. Cash your side winners first: dummy's diamond to your ace...
+  5   S DK  W D9  N C5  E D8
+      note: ...and the king, throwing a club from dummy.
+  6   S D6  W DJ  N S8  E DT
+      note: Now crossruff: a diamond ruffed in dummy...
+  7   N H8  E H5  S S7  W H9
+      note: ...a heart ruffed in your hand...
+  8   S D5  W HT  N ST  E DQ
+      note: ...and another diamond ruffed in dummy.
+  9   N H6  E C3  S SJ  W HJ
+      note: Ruff high, with the jack, so the defenders' last trump can't beat it.
+  10  S D4  W CT  N H3  E SQ
+      note: East ruffs with the queen, the defenders' only trump trick.
+  11  E CA  S C2  W CJ  N C8
+  12  E C7  S C4  W CQ  N CK
+  13  N H4  E C6  S C9  W HQ
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  Eight ever is a rule about drawing trumps, and on this hand you didn't
+  want to draw them all: you wanted your trumps for ruffing. The ace and king
+  took two rounds, and the queen stayed out. Rather than guess which way to
+  finesse, you left her there and crossruffed: diamonds ruffed in dummy,
+  hearts in your hand, with the jack when the last ruff could be overruffed.
+  East's queen made one trick, two clubs made two more, and the rest were
+  yours. If you had finessed the 10, East would have won the queen and led
+  another trump, and you'd have been a ruff short.
