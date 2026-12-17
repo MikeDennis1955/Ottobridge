@@ -1,0 +1,77 @@
+# Card Combinations (lesson 14), eight ever: AKJ43 opposite 652 in trumps, missing the Q. Cash the ace, cross to dummy, finesse the J. East has Q98.
+title: Eight ever
+id: L14-07A
+type: exercise
+lesson: 14
+concepts: 14.7
+student: S
+board: 15
+dealer: S
+vulnerable: NS
+
+deal:            # spades  hearts  diamonds  clubs
+  N  QJ7    652    K53    9643
+  E  6432   Q98    T987   Q7
+  S  AK5    AKJ43  A62    52
+  W  T98    T7     QJ4    AKJT8
+
+auction:
+  S 1H     = 13+ points and 4+ hearts
+     not *: 19 points: open the bidding, in your longest suit.
+  W Pass
+  N 2H     = 6-9 points and 3+ hearts
+  E Pass
+  S 4H     = Game: 19 points opposite at least 6
+     not *: Partner has at least 6, you have 19: enough for game.
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  You opened 1♥, partner raised to 2♥, and you went on to game. You are
+  declarer, because you bid hearts first, and so West will lead to the first
+  trick.
+
+planning:
+  trumps out: 5
+  losers: 3-4
+  spades: 0 = The ace and king, and dummy's queen and jack.
+  hearts: 0-1 = Missing the queen. No loser if you can catch it.
+  diamonds: 1 = Your third diamond.
+  clubs: 2 = Two small ones. After that you can ruff.
+  remind: You can afford 3 losers. Count them in your hand.
+  remind: How will you play the trumps to avoid losing to the queen?
+play:
+  1   W CA  N C3  E C7  S C2
+  2   W CK  N C4  E CQ  S C5
+  3   W DQ  N D3  E D7  S DA
+      note: Win with the ace and keep dummy's ♦K as a way in. You've lost two clubs and must lose a diamond, so you can't afford to lose a trump. You have eight hearts, missing the queen: eight ever, finesse.
+  4   S HA* W H7  N H2  E H8
+      note: First cash the ace, in case West has the queen alone.
+      HA key: The ace first. If the queen is alone, it falls now.
+  5   S S5  W S8  N SJ  E S2
+      note: Now over to dummy, so you can lead toward your ♥KJ.
+  6   N H5  E H9  S HJ* W HT
+      note: East plays low, so finesse the jack.
+      HJ key: Eight ever: finesse. With eight cards, the queen sits behind your king and jack more often than it falls.
+      HJ not HK: With eight hearts, the queen falls under the ace and king less often than a finesse wins. Eight ever: try the jack.
+  7   S HK  W CT  N H6  E HQ
+      note: The king draws East's queen. No trump loser.
+  8   S SA  W S9  N S7  E S3
+      note: Now your other winners.
+  9   S SK  W ST  N SQ  E S4
+  10  S D2  W D4  N DK  E D8
+  11  N C6  E D9  S H3  W C8
+      note: Ruff a club in your hand.
+  12  S D6  W DJ  N D5  E DT
+      note: Give up the diamond you always had to lose.
+  13  W CJ  N C9  E S6  S H4
+      note: 10 tricks: 4♥ made.
+
+play recap:
+  The plan: two clubs and a diamond to lose, so no trump loser. With eight
+  hearts missing the queen, the finesse is the better bet: eight ever. You
+  cashed the ace first in case the queen was alone, then crossed to dummy to
+  lead toward your king and jack. East had the queen, and the finesse won.
+  It won't always: a finesse loses about half the time. But playing for the
+  queen to drop works less often still.

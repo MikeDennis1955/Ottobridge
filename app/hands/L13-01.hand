@@ -1,0 +1,75 @@
+# Bidding Over the Opponents (lesson 13), Mike's overcall example 1 from his lesson text (South's cards and the start of the auction are his). Partner deals and passes, East opens 1S: overcall 2D with an opening hand and a very nice suit. Everyone passes; 2D makes with an overtrick.
+title: An opening hand and a fine suit
+id: L13-01
+type: exercise
+lesson: 13
+concepts: 13.1
+student: S
+board: 1
+
+deal:            # spades  hearts  diamonds  clubs
+  N  K862   Q962    3       K982
+  E  QJT93  AT7     KT7     AJ
+  S  5      KJ8     AQJ982  QT4
+  W  A74    543     654     7653
+
+auction:
+  N Pass   = Not enough to open
+  E 1S     = 13+ points, 4+ spades
+  S 2D*    = Overcall: an opening hand and a good 5+ card suit
+     key: Thirteen points and six diamonds headed by the A-Q-J: an opening hand and a very nice suit. Overcall 2♦.
+     not X: A takeout double asks partner to pick a suit, and he'd usually pick hearts or clubs. You have one suit you love. Which call names it?
+     not Pass: You'd have opened this hand, and your diamonds are excellent. Can you show them?
+     not 3D: A plain overcall already shows an opening hand and a good suit. Why go a level higher?
+     not *: An opening hand and six good diamonds. Which call shows that?
+  W Pass   = Not enough to raise spades
+  N Pass   = Nothing to add
+  E Pass   = A minimum opening, nothing more to say
+
+auction recap:
+  Partner passed, East opened 1♠ and you overcalled 2♦: an opening hand
+  and a good suit. Nobody else had anything to add. You are declarer, and
+  so West will lead to the first trick.
+
+planning:
+  trumps out: 6
+  losers: 3-5
+  spades: 1 = Your singleton. Dummy's king may win a trick later, but your 5 is a loser.
+  hearts: 1 = The ace is missing.
+  diamonds: 0-1 = The king is missing.
+  clubs: 1-2 = The ace is missing, and maybe the jack too.
+  remind: You can afford five losers in 2♦. Count them suit by suit in your own hand.
+  remind: How many trumps are out?
+
+play:
+  1   W SA   N S2   E SQ   S S5
+      note: West leads his partner's suit, and his ace wins.
+  2   W D4   N D3   E D7   S D8
+      note: West switches to a trump. Your ♦8 wins.
+  3   S DA   W D5   N S6   E DT
+      note: Draw trumps.
+  4   S DQ   W D6   N H2   E DK
+      note: East's king wins.
+  5   E HA   S H8   W H3   N H6
+  6   E SJ   S D2   W S4   N S8
+      note: You ruff.
+  7   S HK   W H4   N H9   E H7
+      note: Your ♥K is good now that the ace is gone.
+  8   S HJ   W H5   N HQ   E HT
+      note: Over to dummy's ♥Q.
+  9   N SK   E S3   S C4   W S7
+      note: Dummy's ♠K wins, and you throw away a club.
+  10  N C2   E CJ   S CQ   W C3
+  11  S CT   W C5   N CK   E CA
+      note: East's ace falls under dummy's king. Dummy's clubs are good now.
+  12  E ST   S D9   W C6   N C8
+      note: You ruff.
+  13  S DJ   W C7   N C9   E S9
+      note: 9 tricks: 2♦ made with an overtrick.
+
+play recap:
+  The plan: draw trumps, set up your hearts, and use dummy's ♠K to get rid
+  of a club. You lost a spade, a heart, a diamond and a club.
+
+  The key moment was the overcall. With an opening hand and six strong
+  diamonds, 2♦ told partner exactly what you had.

@@ -1,0 +1,59 @@
+# Card Combinations (lesson 14), Example 4A: bad line, good line pair with L14-04B (same deal).
+# AK752 opposite 64, need 4 tricks, dummy has no other entry. Careless line: A, K and a third round strands dummy's long cards.
+title: Losing a trick on purpose
+id: L14-04A
+type: example
+lesson: 14
+concepts: 14.4
+line: bad
+twin: L14-04B
+student: S
+board: 8
+dealer: W
+vulnerable: none
+
+deal:            # spades  hearts  diamonds  clubs
+  N  765    8742   AK752  3
+  E  32     QT95   QJ8    8764
+  S  AK4    AK3    64     AQJ52
+  W  QJT98  J6     T93    KT9
+
+auction:
+  W Pass
+  N Pass
+  E Pass
+  S 2NT    = 21-23 points, balanced
+  W Pass
+  N 3NT    = 4+ points: enough for game opposite 21-23
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  Partner passed, and you opened 2NT. Partner raised you to game with 7
+  points. You are declarer, and West will lead to the first trick. This is a
+  demonstration: watch.
+
+play:
+  1   W SQ  N S5  E S2  S SK
+      note: Seven tricks on top, and dummy's diamonds can make nine if they split 3-3. You must lose one round of diamonds, and dummy has no way in except diamonds. In this run declarer cashes the ace and king first. Watch the next three tricks closely.
+  2   S D4  W D3  N DA  E D8
+  3   N DK  E DJ  S D6  W D9
+  4   N D2  E DQ  S H3  W DT
+      note: The diamonds split 3-3, so dummy's ♦75 are winners. But East won the third round, and dummy has no other way in. Those two tricks are stranded, and the defenders' spades will beat you. Losing a diamond wasn't the problem: losing it last was.
+  5   E S3  S SA  W S8  N S6
+  6   S CQ  W CK  N C3  E C4
+  7   W SJ  N S7  E C6  S S4
+  8   W ST  N D5  E C7  S C2
+  9   W S9  N D7  E C8  S C5
+  10  W H6  N H2  E H5  S HA
+  11  S HK  W HJ  N H4  E H9
+  12  S CA  W C9  N H7  E HT
+  13  S CJ  W CT  N H8  E HQ
+
+play recap:
+  8 tricks: 3NT down one.
+  You didn't lose an extra trick: the third round of diamonds was always going
+  to be lost. You lost it at the wrong time. After the ace and king, the
+  trick you gave up was dummy's last chance to get in, and the two good
+  diamonds stayed in dummy. Next, the same deal again.

@@ -1,0 +1,73 @@
+# Card Combinations (lesson 14), exercise for Example 4. AK854 opposite 73 with no entry to dummy: duck the first round.
+title: Give it up early
+id: L14-04C
+type: exercise
+lesson: 14
+concepts: 14.4
+student: S
+board: 9
+dealer: N
+vulnerable: EW
+
+deal:            # spades  hearts  diamonds  clubs
+  N  762    985    AK854  63
+  E  53     KJT432 QT2    74
+  S  AK4    AQ7    73     AK852
+  W  QJT98  6      J96    QJT9
+
+auction:
+  N Pass
+  E Pass
+  S 2NT    = 21-23 points, balanced
+     not *: 21 points and a balanced hand (a five-card minor is fine): what does the lesson open?
+  W Pass
+  N 3NT    = 4+ points: enough for game opposite 21-23
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You opened 2NT and partner raised to game. You are declarer, because you
+  bid no-trump first, and so West will lead to the first trick.
+
+planning:
+  winners: 7
+  spades: 2 = The ace and king.
+  hearts: 1 = The ace.
+  diamonds: 2 = The ace and king. Two more if they split 3-3, as long as you can reach them.
+  clubs: 2 = The ace and king.
+  remind: You need 9 tricks. Count the obvious winners in each suit.
+  remind: Dummy's only way in is diamonds. When should you lose the diamond trick you can't avoid?
+play:
+  1   W SQ  N S2  E S3  S SK
+      note: Seven tricks on top. Dummy's diamonds can bring in two more if they split 3-3, but you'll have to lose one round, and dummy has no way in except diamonds. Which round should you lose?
+  2   S D3  W D6  N D4* E D2
+      note: Duck the first diamond: low from both hands.
+      D4 key: Duck. Dummy keeps the ace and king as its way back in.
+      D4 not DA: With the ace and king gone, who will win the third round, and how will you get back to dummy's last two diamonds? Duck the first round instead.
+      D4 not DK: With the ace and king gone, who will win the third round, and how will you get back to dummy's last two diamonds? Duck the first round instead.
+  3   W SJ  N S6  E S5  S SA
+      note: West knocks out your last spade stopper. That's fine, as long as you don't lose the lead again.
+  4   S D7  W D9  N DA  E DT
+      note: Now a diamond to the ace...
+  5   N DK  E DQ  S C2  W DJ
+      note: ...and the king. Everyone followed three times, so dummy's last two diamonds are winners, and you're in dummy to cash them.
+  6   N D8  E H2  S C5  W H6
+  7   N D5  E H3  S H7  W S8
+      note: Four diamond tricks.
+  8   N H5  E H4  S HA  W S9
+      note: Back to your hand with a heart for your last winners.
+  9   S CA  W C9  N C3  E C4
+  10  S CK  W CT  N C6  E C7
+      note: Nine tricks. The clubs split 4-2, so the defenders take the rest.
+  11  S C8  W CJ  N H8  E HT
+  12  W CQ  N H9  E HJ  S S4
+  13  W ST  N S7  E HK  S HQ
+
+play recap:
+  The plan: seven tricks on top and two more from dummy's diamonds if they
+  split 3-3. You had to lose one diamond along the way. Losing it on the
+  first round meant that dummy still held the ace and king, so the last
+  diamond was won in dummy, and dummy's two long cards could be cashed. If
+  you had played the ace, king and another, the long diamonds would have been
+  winners with no way to reach them. Lose the trick you have to lose early.

@@ -1,0 +1,56 @@
+# Card Combinations (lesson 14), Example 2B: the good line of the pair (same deal as L14-02A).
+# A82 opposite KQT75: a top honor from the long hand first, then over to the ace, so you are in dummy when you learn about a 4-1 split.
+title: The jack that got away, played properly
+id: L14-02B
+type: example
+lesson: 14
+concepts: 14.2
+line: good
+twin: L14-02A
+student: S
+board: 3
+dealer: S
+vulnerable: EW
+
+deal:            # spades  hearts  diamonds  clubs
+  N  8643   865    A82    743
+  E  T92    KJ7    J964   865
+  S  AK7    AQ4    KQT75  A2
+  W  QJ5    T932   3      KQJT9
+
+auction:
+  S 2NT    = 21-23 points, balanced
+  W Pass
+  N 3NT    = 4+ points: enough for game opposite 21-23
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  The same deal, the same auction, the same opening lead. This time watch
+  which hand wins the second diamond.
+
+play:
+  1   W CK  N C3  E C5  S CA
+      note: Same deal, played properly. You need all five diamonds, and a bad split will show on the second round. So plan to win that round in dummy, with the ace, where you can still lead through East. Start with the king from your hand. Watch the next three tricks.
+  2   S DK  W D3  N D2  E D4
+  3   S D5  W H2  N DA  E D6
+  4   N D8  E D9  S DT  W H3
+      note: West showed out on the second round, but this time you were in dummy. You led through East, your 10 covered her 9, and the queen will drop her jack: five diamond tricks.
+  5   S DQ  W H9  N C4  E DJ
+  6   S D7  W HT  N C7  E C6
+  7   S SA  W S5  N S3  E S2
+  8   S SK  W SJ  N S4  E S9
+  9   S HA  W C9  N H5  E H7
+  10  S S7  W SQ  N S6  E ST
+  11  W CQ  N S8  E C8  S C2
+  12  W CJ  N H6  E HJ  S H4
+  13  W CT  N H8  E HK  S HQ
+
+play recap:
+  9 tricks: 3NT made.
+  The rule: don't assume the suit will split nicely. Ask where the bad split
+  could be caught, and arrange to be in the right hand when you find out. With
+  ♦A82 opposite ♦KQT75, a top honor from your hand first, then over to the
+  ace, keeps a finesse against East's jack. If West had held the four
+  diamonds, nothing would have worked, and nothing was lost by trying.

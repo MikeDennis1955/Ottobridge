@@ -1,0 +1,71 @@
+# Card Combinations (lesson 14), exercise for Example 1. KQ3 opposite AJ652 with no entry to dummy: cash the short hand's honors first.
+title: Short side first
+id: L14-01C
+type: exercise
+lesson: 14
+concepts: 14.1
+student: S
+board: 2
+dealer: E
+vulnerable: NS
+
+deal:            # spades  hearts  diamonds  clubs
+  N  862    J73    AJ652  94
+  E  43     T982   974    QJT7
+  S  AK5    AK4    KQ3    K632
+  W  QJT97  Q65    T8     A85
+
+auction:
+  E Pass
+  S 2NT    = 21-23 points, balanced
+     not *: 22 points and a balanced hand: what does the lesson open?
+  W Pass
+  N 3NT    = 4+ points: enough for game opposite 21-23
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You opened 2NT and partner raised to game. You are declarer, because you
+  bid no-trump first, and so West will lead to the first trick.
+
+planning:
+  winners: 9
+  spades: 2 = The ace and king.
+  hearts: 2 = The ace and king.
+  diamonds: 5 = All five, if they split 3-2 and you play them in the right order.
+  clubs: 0 = The king needs the ace in front of it, and dummy can't lead toward it.
+  remind: You need 9 tricks. Count the obvious winners in each suit.
+  remind: Dummy's only way in is diamonds. Which diamond honors should go first?
+play:
+  1   W SQ  N S2  E S3  S SK
+      note: Five diamonds, two spades and two hearts make nine. Dummy has no way in except diamonds. Before you touch them: which hand must win the last diamond trick?
+  2   S DK* W D8  N D2  E D4
+      note: Start with the king.
+      DK key: The honors from the short side first.
+      DK not D3: Where will you be when dummy's ace wins? Dummy would have to lead the next diamond to your king and queen, and dummy's last two would be stranded. Play your honors first.
+  3   S DQ  W DT  N D5  E D7
+      note: Then the queen. Now your little 3 crosses to dummy.
+  4   S D3  W S7  N DA  E D9
+      note: Over to the ace. Everyone followed twice, so dummy's diamonds are all good.
+  5   N DJ  E C7  S C2  W C5
+      note: Cash the diamonds while you're in dummy.
+  6   N D6  E H2  S C3  W C8
+  7   N H3  E H8  S HA  W H5
+      note: Back to your hand with a heart, and cash the rest of your winners.
+  8   S HK  W H6  N H7  E H9
+  9   S SA  W S9  N S6  E S4
+      note: Nine tricks. The defenders take the rest.
+  10  S C6  W CA  N C4  E CT
+  11  W SJ  N S8  E CJ  S S5
+  12  W ST  N C9  E HT  S H4
+  13  W HQ  N HJ  E CQ  S CK
+      note: 9 tricks: 3NT made.
+
+play recap:
+  The plan: five diamonds, two spades and two hearts. With ♦KQ3 opposite
+  ♦AJ652, your hand is the short side, so its honors go first: the king, the
+  queen, and then the little 3 over to the ace. Starting with the 3 to the ace
+  would have left dummy leading the second round to your king and queen, with
+  dummy's last two diamonds stranded and the contract down. Same rule as
+  Example 1, with the long suit in dummy this time.
