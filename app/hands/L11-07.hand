@@ -1,0 +1,85 @@
+# Managing Trumps 1: count the trumps. Trumps split 4-1; after three rounds East still has the ten, which can ruff a diamond. Draw a fourth round with the jack, then run the diamonds.
+title: Count them out
+id: L11-07
+type: exercise
+lesson: 11
+concepts: 11.1
+student: S
+board: 8
+
+deal:            # spades  hearts  diamonds  clubs
+  N  953     K84     AKQ72   63
+  E  T876    JT65    T4      AQJ
+  S  AKQJ4   A72     5       9842
+  W  2       Q93     J9863   KT75
+
+auction:
+  W Pass
+  N 1D     = 13+ points, usually four or more diamonds
+  E Pass
+  S 1S     = 6+ points, four or more spades
+     not *: 14 points and five spades: show your suit.
+  W Pass
+  N 1NT    = A balanced minimum, 13-14
+  E Pass
+  S 4S     = Game in spades
+     key: 14 points opposite 13-14 is plenty for game. Partner has at least two spades, and with ace-king-queen-jack, five spades play well even opposite two small: bid 4♠.
+     not 3NT: With a singleton diamond and nothing in clubs, no-trump is risky. Your spades are so strong that 4♠ is safe even if partner has only two.
+     not 2S: You have 14 points and partner has 13-14: that's game. 2♠ would let partner pass.
+     not 3S: You have 14 points and partner has 13-14: that's game, so bid it. A jump to 3♠ would only invite.
+     not *: You have 14 points and partner has 13-14. Which game?
+  W Pass
+  N Pass
+  E Pass
+
+auction recap:
+  Partner opened 1♦ and rebid 1NT, a balanced minimum. With 14 points and
+  strong spades, you bid 4♠. You are declarer,
+  because you bid spades first, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 5
+  spades: 0 = Ace, king, queen, jack.
+  hearts: 2 = Only the ace in your hand. Dummy's king is one trick, but count your own two small hearts as losers for now.
+  diamonds: 0 = Your singleton, and dummy has the ace.
+  clubs: 3 = No honors at all. Count three: dummy can't ruff the fourth while it still has clubs.
+  remind: You can afford three losers in 4♠. Count them suit by suit in your own hand.
+  remind: Dummy's diamonds are the way to get rid of two losers. What must happen first?
+
+play:
+  1   W H3  N H4  E HT  S HA
+      note: West leads a low heart. East's ten forces out your ace.
+  2   S SA  W S2  N S3  E S6
+      note: The plan: draw trumps, then throw your two small hearts on dummy's diamonds. Count the trumps as they go: five are out.
+  3   S SK  W C5  N S5  E S7
+      note: West shows out. East started with four trumps.
+  4   S SQ  W C7  N S9  E S8
+      note: Three rounds gone. East still has one trump.
+  5   S SJ*  W H9  N C3  E ST
+      note: Draw it.
+      SJ key: Keep counting. East had four trumps and has played three, so he still has one, and he would ruff a diamond with it.
+      SJ not D5: Not yet. Count East's trumps: he started with four and has played three. Draw his last one first, or he will ruff a diamond.
+  6   S D5  W D3  N DA  E D4
+      note: Trumps are drawn. Now the diamonds.
+  7   N DK  E DT  S H2  W D6
+      note: Throw a heart.
+  8   N DQ  E H6  S H7  W D8
+      note: East is out of diamonds. With his trumps gone, all he can do is discard. Throw your other small heart.
+  9   N HK  E H5  S C2  W HQ
+      note: Cash the ♥K too, throwing a club.
+  10  N C6  E CJ  S C4  W CT
+      note: Only clubs are left to play. Give up the club tricks you have to lose.
+  11  E CA  S C8  W CK  N D2
+  12  E CQ  S C9  W D9  N D7
+  13  E HJ  S S4  W DJ  N H8
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  The plan: draw trumps, then throw your two small hearts on dummy's
+  diamonds.
+
+  Trumps split 4-1, and the count told you when to stop. After three rounds,
+  East still had the ten. Play diamonds then, and East ruffs the queen: you
+  lose a heart as well as three clubs, and go down. One more round with the
+  jack, and the diamonds were safe.
