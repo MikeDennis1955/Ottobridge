@@ -1,0 +1,67 @@
+# Lesson 15: 1C-(1D)-X shows both majors; partner bids 2H over West's raise.
+title: Two majors at once
+id: L15-17
+type: exercise
+lesson: 15
+concepts: 15.1
+student: S
+board: 17
+
+deal:            # spades  hearts  diamonds  clubs
+  N  A5      AT74     96       KQ852
+  E  T76     K5       AKJ74    T93
+  S  KJ83    Q962     853      J4
+  W  Q942    J83      QT2      A76
+
+auction:
+  N 1C     = 13+ points, 5 clubs
+  E 1D     = An overcall: 5+ diamonds
+  S X*     = Negative double: four cards in each major
+     key: With both majors unbid, the double shows four of each. One call shows both of your suits.
+     not 1H: 1♥ now promises five hearts, and you'd lose your spades. Is there one call that shows four of each?
+     not 1S: 1♠ now promises five spades. Is there one call that shows four of each major?
+     not Pass: You have 7 points and both majors. Get them into the auction.
+     not *: You have four hearts, four spades and 7 points. Which call shows both?
+  W 2D     = A raise: 3 diamonds, 6-9 points
+  N 2H     = Four hearts, a minimum
+     key: Partner shows four hearts.
+  E Pass
+  S Pass*  = A fit, and nothing extra
+     key: You've found the heart fit. With 7 points, pass.
+     not 3H: With 7 points, the 2-level is high enough.
+     not *: Partner has four hearts. Anything more to say with 7 points?
+  W Pass
+
+auction recap:
+  Partner opened 1♣ and East overcalled 1♦. Your double showed four cards in
+  each major, and partner picked hearts. Partner is declarer, and so East
+  will lead to the first trick.
+
+play:
+  1   E DA  S D3  W D2  N D6
+      note: East leads the ♦A, from his overcall suit.
+  2   E DK  S D5  W DT  N D9
+  3   E ST  S S3  W S2  N SA
+      note: East switches to a spade. Declarer wins the ace.
+  4   N HT  E H5  S H2  W HJ
+      note: Declarer starts on trumps. West wins the jack.
+  5   W CA  N C2  E C3  S C4
+      note: West cashes the ♣A.
+  6   W DQ  N H4  E D4  S D8
+      note: Declarer ruffs the third diamond.
+  7   N HA  E HK  S H6  W H3
+      note: The ♥A drops East's king. That's all the trumps.
+  8   N H7  E S6  S H9  W H8
+  9   S SK  W S4  N S5  E S7
+  10  S CJ  W C6  N CQ  E C9
+  11  N CK  E CT  S S8  W C7
+  12  N C8  E D7  S SJ  W S9
+  13  N C5  E DJ  S HQ  W SQ
+      note: 9 tricks: 2♥ made with an overtrick.
+
+play recap:
+  Partner lost two diamonds, a heart and the ♣A: 2♥ made with an
+  overtrick.
+
+  Your double showed both majors at once. If you had bid 1♥ or 1♠, you'd
+  have promised five cards, and the other major might never have come up.

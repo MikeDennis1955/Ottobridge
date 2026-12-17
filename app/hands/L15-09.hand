@@ -1,0 +1,86 @@
+# Lesson 15: support double, responder has only four hearts and a spade stopper: 2NT; opener accepts.
+title: Only four of your own
+id: L15-09
+type: exercise
+lesson: 15
+concepts: 15.8
+student: S
+board: 9
+
+deal:            # spades  hearts  diamonds  clubs
+  N  73      A85      AQJ64    K73
+  E  62      K42      973      JT842
+  S  KJ4     QJ73     K82      Q95
+  W  AQT985  T96      T5       A6
+
+auction:
+  N 1D     = 13+ points, usually 4+ diamonds
+  E Pass
+  S 1H*    = 6+ points, 4+ hearts
+     key: Show your four-card major.
+     not 1NT: With a four-card major, show it first.
+     not *: Partner opened 1♦ and you have four hearts. What's your response?
+  W 1S     = An overcall: 5+ spades
+  N X      = Support double: exactly three hearts
+     key: Partner's double shows exactly three hearts.
+  E Pass
+  S 2NT*   = 11-12, a spade stopper, only four hearts
+     key: Four hearts and partner's three make only seven. With 12 points and the ♠K-J behind West, invite in no-trump.
+     not 2H: Partner has three hearts and you have four: a seven-card fit. Is there a better place?
+     not 3H: Four hearts and partner's three make seven, not enough for a trump suit you'd want.
+     not 1NT: You have 12 points: enough to invite game.
+     not 3NT: Maybe, but partner may have a minimum. 2NT lets her decide.
+     not Pass: Partner's double isn't for penalty. It shows three hearts.
+     not *: Partner has three hearts and you have four. With 12 points and spades stopped, what now?
+  W Pass
+  N 3NT    = Accepts: 14 points, a good diamond suit
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You responded 1♥ and West overcalled 1♠. Partner's support double showed
+  three hearts, so you had only seven. With 12 points and the ♠K-J, you
+  invited with 2NT, and partner went on to game. You are declarer, and so
+  West will lead to the first trick.
+
+planning:
+  winners: 8-10
+  spades: 1-2 = Your jack won the first trick, and your K-4 still guard the suit.
+  hearts: 1-2 = Your Q-J-7-3 opposite dummy's A-8-5: the king is out.
+  diamonds: 5 = Dummy's A-Q-J-6-4 opposite your K-8-2.
+  clubs: 1-2 = Your Q-9-5 opposite dummy's K-7-3: the ace is out.
+  remind: In 3NT you need nine tricks.
+
+play:
+  1   W S9  N S3  E S2  S SJ
+      note: West leads the ♠9. Your jack wins, and your K-4 still guard the suit.
+  2   S DK  W D5  N D4  E D3
+      note: The plan: run the diamonds and look for a club trick. Your king first: the high card from the short side.
+  3   S C5  W C6  N CK  E C2
+      note: A club toward dummy's king. West ducks, and the king wins.
+  4   N DA  E D7  S D2  W DT
+      note: Dummy's diamonds are all good.
+  5   N DQ  E D9  S D8  W S5
+  6   N DJ  E H2  S H3  W H6
+  7   N D6  E C4  S H7  W S8
+  8   N C7  E CT  S C9*  W CA
+      C9 key: Play low. If East had the ♣A he would have taken dummy's king, so West has it. Keep your queen for later.
+      C9 not CQ: Who has the ♣A? East didn't take dummy's king when he could. Your queen would only fall to West's ace.
+      note: East splits his honors and plays the 10. West took no chance to win dummy's ♣K, and East would have, so West has the ace. Covering would only feed your queen to it.
+  9   W HT  N HA  E H4  S HJ
+      note: West switches to a heart. Dummy's ace wins.
+  10  N C3  E C8  S CQ  W H9
+      note: Your ♣Q is your ninth trick.
+  11  S SK  W SA  N S7  E S6
+  12  W SQ  N H5  E CJ  S S4
+  13  W ST  N H8  E HK  S HQ
+      note: 9 tricks: 3NT made.
+
+play recap:
+  The plan: run the diamonds and pick up club tricks while your spades are
+  still guarded. 3NT made.
+
+  Partner's support double showed three hearts, so you had only seven.
+  Your 2NT said so, and showed spades stopped; partner, with a good
+  diamond suit, went on to game.

@@ -1,0 +1,72 @@
+# Lesson 15: opener with four-card support raises directly after 1D-P-1S-(2C); a double would show only three.
+title: Four-card support: raise
+id: L15-18
+type: exercise
+lesson: 15
+concepts: 15.7
+student: S
+board: 18
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AQ953   K84      64       J73
+  E  62      J73      T2       AKQT54
+  S  KJ84    A6       AQ753    92
+  W  T7      QT952    KJ98     86
+
+auction:
+  E Pass   = 10 HCP, six clubs: no weak two in clubs
+  S 1D*    = 13+ points, 5 diamonds
+     key: 14 HCP and five diamonds.
+     not 1S: Opening 1♠ promises five spades. You have four.
+     not *: 14 HCP, five diamonds and four spades. What do you open?
+  W Pass
+  N 1S     = 6+ points, 4+ spades
+  E 2C     = An overcall: 6 good clubs
+  S 3S*    = A jump raise: four spades, a good hand
+     key: With four spades, raise. Your 14 HCP, two doubletons and strong trumps make this more than a minimum: jump to 3♠ to invite game. A support double would promise exactly three.
+     not X: A support double shows exactly three spades. You have four: raise.
+     not 2S: A fair choice, but your hand has grown: four good trumps and two doubletons. Can you show a little more?
+     not 4S: Game is possible, but partner may have only 6 points. Invite, and let her decide.
+     not 2D: You have four spades for partner. Support comes first.
+     not *: Partner responded 1♠ and you have four of them. How good is your hand now?
+  W Pass
+  N 4S     = Accepts the invitation
+     key: Partner has 9 points and a fifth spade: enough to accept.
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You opened 1♦, partner responded 1♠, and East overcalled 2♣. With four
+  spades and a good hand you jumped to 3♠; a double would have shown only
+  three. Partner, with a fifth spade, accepted. Partner is declarer, and so East will lead to the first trick.
+
+play:
+  1   E CA  S C2  W C6  N C3
+      note: East leads the ♣A, from his overcall suit.
+  2   E CK  S C9  W C8  N C7
+  3   E CQ  S SJ  W H2  N CJ
+      note: Dummy ruffs the third club. West, out of clubs, throws a heart.
+  4   S SK  W S7  N S3  E S2
+      note: Declarer draws trumps, starting with dummy's king.
+  5   S S8  W ST  N SA  E S6
+  6   N H4  E H3  S HA  W H5
+      note: Declarer's plan: a diamond finesse. She can't cash the ♦A first, or the finesse is gone. Over to dummy's ♥A, back to the ♥K, then a diamond toward dummy's A-Q.
+  7   S H6  W H9  N HK  E H7
+  8   N D4  E D2  S DQ  W DK
+      note: The queen loses to West's king. It cost nothing: without the finesse, that trick was lost anyway.
+  9   W HQ  N H8  E HJ  S S4
+      note: Dummy ruffs West's heart.
+  10  S DA  W D8  N D6  E DT
+  11  S D7  W D9  N S5  E C4
+      note: Partner ruffs a diamond.
+  12  N SQ  E C5  S D3  W HT
+  13  N S9  E CT  S D5  W DJ
+      note: 10 tricks: 4♠ made.
+
+play recap:
+  Partner lost two clubs and the ♦K: 4♠ made.
+
+  Your jump to 3♠ showed four spades and a good hand. Partner, with five
+  spades, knew of nine trumps and accepted. A support double would have
+  shown only three.

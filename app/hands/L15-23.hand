@@ -1,0 +1,70 @@
+# Lesson 15 (from Mike's opening example, KT83 72 QT A9432, disguised): 1D-(1H)-X with four spades and five clubs; partner rebids 1NT.
+title: Four spades and some clubs
+id: L15-23
+type: exercise
+lesson: 15
+concepts: 15.1
+student: S
+board: 23
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AJ5     K94      Q8763    K5
+  E  64      AQJT8    AK4      J87
+  S  KT83    72       JT       A9432
+  W  Q972    653      952      QT6
+
+auction:
+  S Pass*  = 8 HCP
+     key: Eight points: pass.
+     not *: Eight points. Enough to open?
+  W Pass   = 4 HCP
+  N 1D     = 13+ points, usually 4+ diamonds
+  E 1H     = An overcall: 5+ hearts
+  S X*     = Negative double: exactly four spades, and probably clubs
+     key: Four spades and 8 points. Bidding 1♠ would promise five, so double. It also hints at clubs, which you have.
+     not 1S: Over their overcall, 1♠ promises five spades. You have four. Which call shows exactly four?
+     not 2C: A new suit at the 2-level needs about 10+ points. You have 8, and you'd miss your spades.
+     not Pass: You have 8 points and four spades. Find a way to tell partner.
+     not *: Partner opened 1♦, East overcalled 1♥, and you have four spades and 8 points. What now?
+  W Pass
+  N 1NT    = 12-14, balanced, a heart stopper, fewer than four spades
+     key: Partner has hearts stopped and doesn't have four spades.
+  E Pass
+  S Pass*  = No game
+     key: Your 8 points and partner's 12 to 14 don't make game.
+     not 2C: Partner has shown a balanced hand with hearts stopped. 1NT is a fine spot.
+     not 2NT: With 8 points opposite 12 to 14, game is unlikely.
+     not *: Partner showed a balanced minimum. Anything more to say?
+  W Pass
+
+auction recap:
+  Partner opened 1♦ and East overcalled 1♥. Your double showed exactly four
+  spades, with a hint of clubs. Partner had no four spades but hearts
+  stopped, and bid 1NT. Partner is declarer, and so East will lead to the
+  first trick.
+
+play:
+  1   E HQ  S H2  W H3  N HK
+      note: East leads the ♥Q, from his A-Q-J-10. Declarer wins the king.
+  2   N D3  E D4  S DT  W D2
+      note: Declarer leads a diamond. East ducks, and dummy's 10 wins.
+  3   S CA  W C6  N C5  E C7
+      note: Dummy's ♣A, then a club to the king.
+  4   S C9  W CT  N CK  E C8
+  5   N S5  E S4  S SK  W S2
+  6   S ST  W S7  N SJ  E S6
+      note: Dummy's ♠10 toward declarer's A-J. West plays low, and the jack wins: West has the queen.
+  7   N SA  E H8  S S3  W S9
+  8   N DQ  E DK  S DJ  W D5
+  9   E HA  S H7  W H5  N H4
+  10  E HJ  S C2  W H6  N H9
+  11  E DA  S C3  W D9  N D6
+  12  E HT  S C4  W SQ  N D7
+  13  E CJ  S S8  W CQ  N D8
+      note: 7 tricks: 1NT made.
+
+play recap:
+  Partner took three spades, two clubs, a heart and a diamond: 1NT made.
+
+  Your double showed exactly four spades, with a hint of clubs. Partner
+  had only three spades, but hearts stopped, so 1NT described his hand.

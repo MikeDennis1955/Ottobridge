@@ -1,0 +1,70 @@
+# Lesson 15: with three-card support for partner's overcall, raise it (1H-1S-2H-2S); a responsive double would deny spades.
+title: Support for the overcall
+id: L15-14
+type: exercise
+lesson: 15
+concepts: 15.6
+student: S
+board: 14
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AKT75   952      A4       J73
+  E  932     JT8      QT987    K6
+  S  Q84     73       KJ62     Q985
+  W  J6      AKQ64    53       AT42
+
+auction:
+  E Pass   = 6 HCP
+  S Pass*  = 8 HCP
+     key: Eight points: not an opening bid.
+     not *: Eight points and no long suit. Enough to open?
+  W 1H     = 13+ points, 5+ hearts
+  N 1S     = An overcall: 5+ good spades, about 10+ points
+  E 2H     = A raise: 3 hearts, a weak hand
+  S 2S*    = A raise: 3-card support
+     key: Partner's overcall promised five spades and you have three: eight trumps. Raise.
+     not X: A responsive double says you'd rather not play in spades, and suggests the minors. But you have three spades: tell partner.
+     not 3S: Eight trumps say compete to the 2-level.
+     not Pass: You have eight trumps and 8 points. Don't let them have it at 2♥.
+     not *: Partner overcalled 1♠ and you have three spades. What now?
+  W Pass   = 14 HCP: nothing extra, and eight trumps
+  N Pass   = Nothing extra
+  E Pass
+
+auction recap:
+  West opened 1♥, partner overcalled 1♠, and East raised hearts. With
+  four-four in the minors you might have doubled, but your three spades and
+  partner's five make eight trumps: a raise said so in one bid. Partner is
+  declarer, and so East will lead to the first trick.
+
+play:
+  1   E HJ  S H3  W HQ  N H2
+      note: East leads a heart, his partner's suit. West wins the queen.
+  2   W HA  N H5  E H8  S H7
+      note: West cashes the ♥A. Dummy is now out of hearts.
+  3   W C2  N C3  E CK  S C5
+      note: West switches to a low club, and East wins the king.
+  4   E C6  S C8  W CA  N C7
+      note: East returns a club to West's ace.
+  5   W CT  N CJ  E S2  S C9
+      note: West leads a third club, and East ruffs.
+  6   E DQ  S D2  W D3  N DA
+      note: Declarer's plan: draw trumps and take the diamonds.
+  7   N SA  E S3  S S4  W S6
+      note: The ♠A first.
+  8   N S5  E S9  S SQ  W SJ
+      note: Then over to dummy's queen, not the king. If West had J-x-x-x, East would show out now, and declarer's K-10 would still sit over West's jack for a finesse. Today West's jack falls, and that's all the trumps.
+  9   S DK  W D5  N D4  E D7
+      note: Dummy's ♦K and ♦J win: East's queen went under the ace.
+  10  S DJ  W H4  N H9  E D8
+  11  S CQ  W C4  N S7  E D9
+  12  N SK  E HT  S S8  W H6
+  13  N ST  E DT  S D6  W HK
+      note: 8 tricks: 2♠ made.
+
+play recap:
+  Partner lost two hearts, two clubs and a club ruff: 2♠ made.
+
+  You had four-four in the minors for a responsive double, but you also
+  had three spades for partner. A raise said "we have eight trumps" in one
+  bid, and that was the news partner needed.

@@ -1,0 +1,79 @@
+# Lesson 15: opener with four spades and a minimum after 1C-(1H)-X-(2H): bid 2S, not 3S.
+title: Answer at the cheapest level
+id: L15-06
+type: exercise
+lesson: 15
+concepts: 15.5
+student: S
+board: 6
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KT85    974      A83      Q62
+  E  A2      J63      J9762    743
+  S  QJ73    82       KQ4      AJ95
+  W  964     AKQT5    T5       KT8
+
+auction:
+  E Pass   = 6 HCP
+  S 1C*    = 13+ points; with four clubs and three diamonds, open 1♣
+     key: 13 HCP, and clubs are your longer minor.
+     not 1S: Opening 1♠ promises five spades. You have four.
+     not *: You have 13 HCP: four spades, four clubs and three diamonds. What do you open?
+  W 1H     = An overcall: 5+ hearts
+  N X      = Negative double: exactly four spades
+  E 2H     = A raise: 3 hearts, a weak hand
+  S 2S*    = Four spades, a minimum opening
+     key: Partner's double showed four spades, and you have four: eight trumps. With a minimum opening, compete at the 2-level.
+     not 3S: Partner's double can be as little as 7 or 8 points, and you have a minimum. Eight trumps say compete to the 2-level, not the 3-level.
+     not 4S: Your minimum opening and partner's 7 or 8 points don't add up to game.
+     not Pass: You have four spades opposite partner's four. Don't let them buy it at the 2-level when you have eight trumps.
+     not X: Partner has already doubled to show four spades. Tell her you have four too.
+     not *: Partner's double showed four spades. You have four too, and a minimum. How high?
+  W Pass
+  N Pass   = A minimum double
+  E Pass
+
+auction recap:
+  You opened 1♣, West overcalled 1♥, and partner's negative double showed
+  four spades. East's raise didn't stop you: with four spades of your own,
+  you knew about eight trumps, and with a minimum you bid just 2♠. You are
+  declarer, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 4
+  spades: 1 = Your Q-J-7-3 opposite dummy's K-10-8-5: the ace is out.
+  hearts: 2 = Two small hearts, in West's suit.
+  diamonds: 0 = Your K-Q-4 opposite dummy's A-8-3.
+  clubs: 1 = Your A-J-9-5 opposite dummy's Q-6-2: the king is out.
+  remind: You can afford five losers in 2♠. Count them suit by suit in your own hand.
+
+play:
+  1   W HA  N H4  E H3  S H2
+      note: West leads the ♥A, from his strong hearts.
+  2   W HK  N H7  E H6  S H8
+  3   W HQ  N H9  E HJ  S S3
+      note: You ruff the third heart.
+  4   S SQ  W S4  N S5  E SA
+      note: Drive out the ♠A.
+  5   E DJ  S D4  W D5  N DA
+      note: East switches to a diamond. Dummy's ace wins.
+  6   N SK  E S2  S S7  W S6
+  7   N ST  E D2  S SJ  W S9
+      note: That's all the trumps.
+  8   S CA  W C8  N C2  E C3
+  9   S DK  W DT  N D3  E D6
+  10  S DQ  W H5  N D8  E D7
+  11  S CJ  W CT  N C6  E C4
+      note: Your jack wins: West keeps his king for now.
+  12  S C9  W CK  N CQ  E C7
+  13  W HT  N S8  E D9  S C5
+      note: 9 tricks: 2♠ made with an overtrick.
+
+play recap:
+  The plan: drive out the ♠A, draw trumps, and take your diamonds and
+  clubs. You lost two hearts, the ♠A and the ♣K.
+
+  The bidding was the point. Partner's double showed four spades, you had
+  four, and eight trumps say compete to the 2-level. With a minimum you
+  bid just 2♠, and it made.

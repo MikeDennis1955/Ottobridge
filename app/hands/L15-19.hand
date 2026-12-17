@@ -1,0 +1,80 @@
+# Lesson 15: opener with 16 and four hearts jumps to 3H after 1C-(1S)-X; partner bids game.
+title: A jump to invite
+id: L15-19
+type: exercise
+lesson: 15
+concepts: 15.5
+student: S
+board: 19
+
+deal:            # spades  hearts  diamonds  clubs
+  N  973     AT73     Q65      K84
+  E  KT2     652      T973     652
+  S  5       KQ84     KJ2      AQJ73
+  W  AQJ864  J9       A84      T9
+
+auction:
+  S 1C*    = 13+ points, 5 clubs
+     key: 16 HCP and five clubs, with a singleton: open 1♣.
+     not 1NT: 1NT shows a balanced hand. You have a singleton spade.
+     not 1H: Opening 1♥ promises five hearts. You have four.
+     not *: 16 HCP, five clubs and four hearts. What do you open?
+  W 1S     = An overcall: 6 good spades
+  N X      = Negative double: 4+ hearts (no room to bid them at the 1-level)
+  E Pass
+  S 3H*    = Four hearts and extra values: invites game
+     key: Partner's double shows four or more hearts. You have four, 16 HCP and a singleton. Jump to 3♥ to invite game.
+     not 2H: The cheapest heart bid shows a minimum. You have 16 HCP and a singleton spade.
+     not 4H: Partner's double could be only 7 or 8 points. Jump to 3♥ and let her judge.
+     not 2NT: 2NT says you have spades stopped. You have one small spade.
+     not *: Partner has shown hearts. You have four of them and a good hand. How high?
+  W Pass
+  N 4H     = Accepts: a maximum double
+     key: Partner has 9 points and the ♥A: enough to accept.
+  E Pass
+  S Pass
+  W Pass
+
+auction recap:
+  You opened 1♣ and West overcalled 1♠. Partner's double showed hearts. With
+  four hearts and 16 points you jumped to 3♥, inviting game, and partner
+  accepted. You are declarer, and so West will lead to the first trick.
+
+planning:
+  trumps out: 5
+  losers: 2-3
+  spades: 1 = Your singleton spade, in West's suit.
+  hearts: 0 = Your K-Q-8-4 opposite dummy's A-10-7-3.
+  diamonds: 1 = Your K-J-2 opposite dummy's Q-6-5: the ace is out.
+  clubs: 0 = Your A-Q-J-7-3 opposite dummy's K-8-4.
+  remind: You can afford three losers in 4♥. Count them suit by suit in your own hand.
+
+play:
+  1   W SA  N S3  E S2  S S5
+      note: West leads the ♠A, from his overcall suit.
+  2   W DA  N D5  E D3  S D2
+      note: West cashes the ♦A.
+  3   W SQ  N S7  E ST  S H4
+      note: You ruff West's spade.
+  4   S HK  W H9  N H3  E H2
+      note: Draw trumps.
+  5   S HQ  W HJ  N H7  E H5
+  6   S H8  W S4  N HT  E H6
+      note: Dummy's 10 wins the third round, and that's all the trumps.
+  7   N CK  E C2  S C3  W C9
+      note: Now the clubs, dummy's king first: the high card from the short side.
+  8   N C8  E C5  S CJ  W CT
+  9   S CA  W D4  N C4  E C6
+  10  S DK  W D8  N D6  E D7
+  11  S CQ  W S6  N S9  E D9
+  12  S C7  W S8  N DQ  E DT
+  13  S DJ  W SJ  N HA  E SK
+      note: 11 tricks: 4♥ made with an overtrick.
+
+play recap:
+  The plan: draw trumps and run the clubs. You lost only a spade and the
+  ♦A.
+
+  The auction was the point. Partner's double showed hearts; your jump to
+  3♥ showed four of them and extra values, and partner, with a good
+  double, accepted.

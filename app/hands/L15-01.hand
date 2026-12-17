@@ -1,0 +1,70 @@
+# Lesson 15: negative double with exactly four spades after 1C-(1H). Partner shows her four spades with 2S over West's raise.
+title: Four spades, not five
+id: L15-01
+type: exercise
+lesson: 15
+concepts: 15.1
+student: S
+board: 1
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AQ84    72       K5       KJ963
+  E  95      AQJ96    QJ8      T75
+  S  KT73    853      A963     Q4
+  W  J62     KT4      T742     A82
+
+auction:
+  N 1C     = 13+ points, usually 4+ clubs
+  E 1H     = An overcall: 5+ hearts, about 10+ points
+  S X*     = Negative double: exactly four spades, enough to compete
+     key: You have four spades and 9 points. Bidding 1♠ would promise five, so double instead: that shows exactly four.
+     not 1S: Over their overcall, 1♠ now promises five spades. You have four. Which call shows exactly four?
+     not Pass: You have 9 points and a four-card major. Find a way to tell partner.
+     not 1NT: 1NT shows a heart stopper, and you have three small hearts. Your four spades are the bigger news.
+     not *: Partner opened, East overcalled, and you have four spades and 9 points. Which call shows exactly four?
+  W 2H     = 3-card heart support, a weak hand
+  N 2S     = Four spades, a minimum opening
+     key: Partner has four spades too: she bids them over West's raise.
+  E Pass
+  S Pass*  = Nothing extra
+     key: Partner bid 2♠ with a minimum hand. Your 9 points don't make game likely: pass.
+     not 3S: Partner made the cheapest spade bid she could, so she has a minimum. With your 9 points, game is unlikely. Is there anything more to say?
+     not 4S: Partner's 2♠ was the cheapest bid she had: a minimum. With your 9 points, game is a long shot.
+     not *: Partner has found the spade fit at the 2-level. Anything more to say with 9 points?
+  W Pass
+
+auction recap:
+  Partner opened 1♣ and East overcalled 1♥. Your double showed exactly four
+  spades, and when West raised hearts, partner showed her own four spades.
+  Without the double, a 1♠ response would have promised five. Partner is
+  declarer, and so East will lead to the first trick.
+
+play:
+  1   E HA  S H3  W H4  N H2
+      note: East leads the ♥A from his overcall suit.
+  2   E HQ  S H5  W HT  N H7
+  3   E CT  S CQ  W CA  N C3
+      note: East switches to the ♣10. Dummy covers with the queen: the honor from the short side first. West wins the ace.
+  4   W S2  N S4  E S5  S S7
+      note: West switches to a trump. Declarer's plan: draw trumps, then run the clubs.
+  5   S SK  W S6  N S8  E S9
+  6   S ST  W SJ  N SQ  E C5
+      note: That's all the trumps.
+  7   N CK  E C7  S C4  W C2
+      note: Now the clubs. With dummy's queen already gone, nothing blocks them.
+  8   N CJ  E H6  S D3  W C8
+  9   N C9  E D8  S D6  W D2
+  10  N C6  E H9  S H8  W D4
+  11  N DK  E DJ  S D9  W D7
+  12  N D5  E DQ  S DA  W DT
+  13  S S3  W HK  N SA  E HJ
+      note: 10 tricks: 2♠ made with two overtricks.
+
+play recap:
+  Partner lost two hearts and the ♣A: 2♠ made with two overtricks.
+  Covering East's ♣10 with dummy's queen, the honor from the short side,
+  kept the clubs from blocking.
+
+  The double did the work. 1♠ would have promised five spades; your double
+  showed exactly four, and when West raised, partner knew she could bid
+  her four spades and find a fit.

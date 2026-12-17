@@ -1,0 +1,84 @@
+# Lesson 15 (from Mike's QJT854 example, disguised): after a support double and their raise to 3D, compete to 3H with nine trumps. 3H goes down one on the club position; 3D would have made.
+title: Nine trumps: compete
+id: L15-13
+type: exercise
+lesson: 15
+concepts: 15.8
+student: S
+board: 13
+
+deal:            # spades  hearts  diamonds  clubs
+  N  AK4     K62      853      KJ73
+  E  T7632   4        762      AQ84
+  S  85      QJT753   A4       962
+  W  QJ9     A98      KQJT9    T5
+
+auction:
+  N 1C     = 13+ points, usually 4+ clubs
+  E Pass
+  S 1H*    = 6+ points, 4+ hearts
+     key: Six hearts: show them.
+     not *: Partner opened and you have six hearts and 7 points. What's your response?
+  W 2D     = An overcall: 5+ good diamonds
+  N X      = Support double: exactly three hearts
+     key: Partner's double shows exactly three hearts.
+  E 3D     = A raise: 3 diamonds, a weak hand
+  S 3H*    = Competing: nine trumps
+     key: Your six hearts and partner's three make nine. Nine trumps say compete to the 3-level. This isn't an invitation: you're just competing.
+     not Pass: East's raise took away your 2♥ bid. But you know about nine trumps: how high does the Law say to compete?
+     not 4H: You have 7 points, and partner's double says nothing about extra strength. Nine trumps say the 3-level.
+     not *: Partner has three hearts and you have six. How high can you compete?
+  W Pass
+  N Pass   = A minimum: she knows you're just competing
+     key: Partner reads 3♥ as competing, not inviting.
+  E Pass
+
+auction recap:
+  You responded 1♥ and West overcalled 2♦. Partner's support double showed
+  three hearts, and when East raised to 3♦ you competed to 3♥ with nine
+  trumps. Partner passed: she knew you were competing, not inviting. You
+  are declarer, and so West will lead to the first trick.
+
+planning:
+  trumps out: 4
+  losers: 4-5
+  spades: 0 = Your 8-5 opposite dummy's A-K-4.
+  hearts: 1 = The ace is out.
+  diamonds: 1 = Your A-4 opposite dummy's 8-5-3: the 4 is a loser.
+  clubs: 2-3 = Your 9-6-2 opposite dummy's K-J-7-3: the ace and queen are out.
+  remind: You can afford four losers in 3♥. Count them suit by suit in your own hand.
+
+play:
+  1   W DK  N D3  E D2  S DA
+      note: West leads the ♦K, top of his sequence. Your ace wins.
+  2   S HQ  W H8  N H2  E H4
+      note: The plan: draw trumps, then hope the clubs are kind.
+  3   S HJ  W HA  N H6  E S2
+      note: West takes the ♥A.
+  4   W DQ  N D5  E D6  S D4
+      note: West cashes his ♦Q.
+  5   W CT  N CJ*  E CQ  S C2
+      CJ key: Cover the 10 with the jack. If East has the queen, your 9 moves up.
+      CJ not C3: If dummy plays low, East can let West's 10 win, and your 9 never moves up. Cover an honor with an honor.
+      note: West switches to the ♣10. Dummy covers with the jack, and East wins the queen. Now your 9 has moved up.
+  6   E CA  S C6  W C5  N C3
+      note: East cashes the ♣A.
+  7   E C4  S C9  W H9  N C7
+      note: A third club. Your 9 is high now, but West ruffs it with his last trump.
+  8   W DJ  N D8  E D7  S H3
+      note: You ruff West's diamond.
+  9   S H7  W D9  N HK  E S3
+  10  N CK  E C8  S S5  W DT
+  11  N SA  E S6  S S8  W S9
+  12  N S4  E S7  S H5  W SJ
+  13  S HT  W SQ  N SK  E ST
+      note: 8 tricks: 3♥ down one.
+
+play recap:
+  The plan: draw trumps and hope for something in clubs. East held both
+  the ♣A and ♣Q behind dummy's K-J, and West ruffed your good ♣9, so you
+  lost a heart, a diamond, two clubs and a club ruff: 3♥ down one.
+
+  Your 3♥ was still right. Nine trumps say compete to the 3-level, and
+  East-West would have made 3♦. Down one costs less than letting them
+  score their partscore.

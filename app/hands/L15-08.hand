@@ -1,0 +1,70 @@
+# Lesson 15 (from Mike's first responsive-double example, disguised): 1H-X-2H, responsive double with 3 spades and 4 clubs; partner picks clubs.
+title: Not enthusiastic about spades
+id: L15-08
+type: exercise
+lesson: 15
+concepts: 15.6
+student: S
+board: 8
+
+deal:            # spades  hearts  diamonds  clubs
+  N  KQ84    62       KQ7      QJ53
+  E  652     J73      A9542    T7
+  S  JT7     Q84      T83      AK92
+  W  A93     AKT95    J6       864
+
+auction:
+  W 1H     = 13+ points, 5+ hearts
+  N X      = Takeout double: opening values, support for the unbid suits
+  E 2H     = A raise: 3 hearts, a weak hand
+  S X*     = Responsive double: values to compete, no clear suit
+     key: You have 10 points and only three spades. Your side has the balance of the points, but which suit? Double, and let partner choose.
+     not 2S: Three small spades opposite partner's four would be a seven-card fit. Is there a way to look for something better?
+     not 3C: Partner's double promised the minors, but maybe not four clubs. Double, and she will pick the suit she likes.
+     not Pass: Partner has an opening hand and you have 10 points. Your side has more than half the deck: don't let them have it at the 2-level.
+     not *: You have 10 points, three spades and four clubs. Which call lets partner choose?
+  W Pass   = Nothing extra
+  N 3C     = Clubs: four of them
+     key: Partner picks clubs.
+  E Pass
+  S Pass*  = Done
+     key: Partner has picked the suit, and your double has told your story.
+     not 3NT: Your hearts are Q-8-4 and partner has two small. West's hearts would run. Settle for the partscore.
+     not *: Partner chose clubs. Anything to add?
+  W Pass
+
+auction recap:
+  West opened 1♥, partner doubled, and East raised. You had the values to
+  compete but only three spades, so your responsive double asked partner to
+  choose. She chose her four clubs, a fit with your four. Partner is
+  declarer, and so East will lead to the first trick.
+
+play:
+  1   E H3  S H4  W H9  N H2
+      note: East leads a heart, his partner's suit. West wins the 9.
+  2   W HA  N H6  E H7  S H8
+      note: West cashes the ♥A.
+  3   W SA  N S4  E S2  S S7
+      note: West takes the ♠A.
+  4   W HK  N C3  E HJ  S HQ
+      note: Declarer ruffs the third heart.
+  5   N CQ  E C7  S C2  W C4
+      note: Declarer's plan: draw trumps, then drive out the ♦A.
+  6   N CJ  E CT  S C9  W C6
+  7   N C5  E D2  S CK  W C8
+      note: That's all the trumps.
+  8   S DT  W D6  N D7  E DA
+      note: Declarer drives out the ♦A.
+  9   E D9  S D3  W DJ  N DQ
+  10  N SK  E S5  S ST  W S3
+  11  N SQ  E S6  S SJ  W S9
+  12  N DK  E D4  S D8  W H5
+  13  N S8  E D5  S CA  W HT
+      note: 9 tricks: 3♣ made.
+
+play recap:
+  Partner lost two hearts, the ♠A and the ♦A: 3♣ made.
+
+  Your responsive double found the right suit. Bidding 2♠ would have put
+  you in a seven-card fit; doubling let partner pick her four clubs,
+  opposite your four.
