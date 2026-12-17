@@ -59,19 +59,19 @@ play:
       note: West leads the ♦10. Your queen wins.
   2   S SK  W S2  N S3  E SA
       note: The plan: knock out the ♠A and draw trumps. The ♣A is the only other trick you lose.
-  3   E D9  S DK  W D5  N D7
-  4   S SQ  W H3  N S8  E S4
-  5   S SJ  W H5  N H4  E S6
-      note: Trumps are drawn.
-  6   S C5  W C2  N CK  E C6
-  7   N CQ  E C7  S D4  W CA
-      note: West takes the ♣A: the second missing ace.
-  8   W H8  N H7  E HT  S HQ
-  9   S HA  W H9  N HJ  E H2
-  10  S ST  W C3  N CJ  E H6
-  11  S S9  W C4  N DJ  E C8
-  12  S S7  W C9  N HK  E CT
-  13  S S5  W D6  N DA  E D8
+  3   E C6  S C5  W CA  N CJ
+      note: East sees dummy's clubs and switches. West takes the ♣A: the second missing ace.
+  4   W D6  N D7  E D8  S DK
+  5   S SQ  W H3  N S8  E S4
+  6   S SJ  W H5  N H4  E S6
+      note: Trumps are drawn. The rest are yours.
+  7   S HA  W H8  N H7  E H2
+  8   S HQ  W H9  N HJ  E H6
+  9   S D4  W D5  N DA  E D9
+  10  N DJ  E HT  S S5  W C2
+  11  S ST  W C3  N CK  E C7
+  12  S S9  W C4  N CQ  E C8
+  13  S S7  W C9  N HK  E CT
       note: 11 tricks: 4♠ made with an overtrick.
 
 play recap:
