@@ -36,7 +36,10 @@ auction:
   N 7S     = Yes: two of the top three spade honors
      key: Partner has the ♠A and ♠Q.
   E Pass
-  S Pass   = Grand slam reached
+  S Pass*  = Grand slam reached
+     key: Partner has the ♠A and ♠Q: thirteen tricks are there. Pass.
+     not 7NT: Good thinking, and technically the better contract: thirteen tricks are just as sure in no-trump, and it scores more (at matchpoints it's a must). Our script stops in 7♠ to keep the focus on the grand slam force.
+     not *: Partner said yes: she has two of the top three spades. You're in the grand slam you were aiming for.
   W Pass
 
 auction recap:
