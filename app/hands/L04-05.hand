@@ -37,10 +37,10 @@ planning:
   remind: You need 9 tricks. Count the obvious winners in each suit: spades, hearts, diamonds, clubs.
   remind: You have two chances for a ninth trick. Which hand has to lead spades, and how many ways do you have to get there?
 play:
-  1   W CQ  N C3  E C6  S C2*
+  1   W CQ  N C3*  E C6  S C2
       note: Eight obvious winners. The ninth can come from a spade led toward your king, or from a 3-3 diamond split.
-      C2 key: Hold up. West has a lot of clubs. Duck once, and East may have none left to lead back if East gets in.
-      C2 not *: Did you think about holding up? Win now, and if East gets in with the ♠A, East can lead a club to West's winners.
+      C3 key: Hold up. West has a lot of clubs. Duck once, and East may have none left to lead back if East gets in.
+      C3 not CA: Did you think about holding up? Win now, and if East gets in with the ♠A, East can lead a club to West's winners.
   2   W CJ  N CA  E H2  S C8
       note: East shows out, so East has no clubs left. Win dummy's ace. It's dummy's last way in outside diamonds.
   3   N S2  E S4  S SK*  W S8
